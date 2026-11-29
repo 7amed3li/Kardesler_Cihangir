@@ -127,6 +127,11 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    other: {
+      "naver-site-verification": "b6319ec49f26fbce746741e399b67884a3cd1be3",
+    },
+  },
   other: {
     "theme-color": "#EDE3CE",
     "apple-mobile-web-app-capable": "yes",
