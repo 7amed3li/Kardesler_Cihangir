@@ -130,6 +130,7 @@ export const metadata = {
   verification: {
     other: {
       "yandex-verification": "710cc37d4dff5409",
+      "naver-site-verification": "b6319ec49f26fbce746741e399b67884a3cd1be3",
     },
   },
   other: {
