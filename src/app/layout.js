@@ -127,6 +127,11 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    other: {
+      "yandex-verification": "710cc37d4dff5409",
+    },
+  },
   other: {
     "theme-color": "#EDE3CE",
     "apple-mobile-web-app-capable": "yes",
