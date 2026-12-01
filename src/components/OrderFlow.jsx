@@ -9,6 +9,7 @@ import Image from "next/image";
 import { ClipboardList, X, Plus, Minus, Trash2, MessageCircle, Check, CheckCircle, MapPin, ChevronDown, ChevronUp, Phone, LocateFixed, Loader2, Search } from "lucide-react";
 import WhatsAppIcon from "./WhatsAppIcon";
 import { buildWhatsAppOrderUrl } from "../lib/whatsappOrder";
+import { menuTranslations, translations } from "../i18n/translations";
 import { PORTION_LABELS_TR } from "../lib/portions";
 import { MAHALLELER } from "../lib/mahalleler";
 import { trackEvent } from "../lib/trackingUtils";
@@ -123,6 +124,15 @@ export default function OrderFlow() {
   const symbol = getCurrencySymbol();
   const labels = t.orderFlow || {};
   const wa = t.whatsappOrder || {};
+
+  // The WhatsApp order message is ALWAYS Turkish (owner ruling
+  // 2026-12-02: the message lands with the kitchen, whatever language
+  // the customer browsed the site in) — dish names, message labels and
+  // the payment line all read from the Turkish locale, never from the
+  // active one. Same pattern as the portion labels above.
+  const waTr = translations["tr"]?.whatsappOrder || {};
+  const totalTr = translations["tr"]?.orderFlow?.total;
+  const menuTr = menuTranslations["tr"] || {};
 
   // Payment method for delivery orders: "cash" (default) or "card", both
   // paid at the door. Persisted next to the cart (kardesler_cart) so the
@@ -470,7 +480,7 @@ export default function OrderFlow() {
   // the identical message with a maps link appended at send time.
   const waOrderArgs = {
         cart,
-        getItemName: (id) => menuT.items[id]?.name || id,
+        getItemName: (id) => menuTr.items?.[id]?.name || menuT.items[id]?.name || id,
         getLivePrice,
         // Portion-aware pricing + labels: cart lines are keyed by
         // dish + portion, so a Duble line must be priced at 2x and
@@ -481,17 +491,17 @@ export default function OrderFlow() {
           return p !== "full" ? portionLabels[p] || p : null;
         },
         labels: {
-          title: wa.title || "New Order",
-          total: labels.total || "Total",
-          name: wa.name || "Name",
-          address: wa.address || "Address",
-          note: wa.note || "Note",
-          payment: wa.payment || "Payment",
+          title: waTr.title || "Yeni Sipariş",
+          total: totalTr || "Toplam",
+          name: waTr.name || "İsim",
+          address: waTr.address || "Adres",
+          note: waTr.note || "Not",
+          payment: waTr.payment || "Ödeme",
         },
         payment:
           paymentMethod === "card"
-            ? wa.payCardAtDoor || "Card at the door"
-            : wa.payCashAtDoor || "Cash at the door",
+            ? waTr.payCardAtDoor || "Kapıda Kart ile Ödeme"
+            : waTr.payCashAtDoor || "Kapıda Nakit Ödeme",
         delivery: {
           name: address.name.trim(),
           address: fullAddress,
