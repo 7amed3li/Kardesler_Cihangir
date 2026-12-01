@@ -235,12 +235,19 @@ export default function OrderFlow() {
   const setOrderMode = (value) => setOrderModeState(value);
   const isDineIn = orderMode === "dinein";
 
-  // Delivery address (mandatory for WhatsApp orders). The whole form is
-  // persisted next to the cart (kardesler_cart) so returning customers are
-  // prefilled; every keystroke saves, so edits and completed orders alike
-  // update the saved address. City is fixed to İstanbul — the restaurant
-  // only delivers there — and the district is one of the 5 delivery areas.
+  // Delivery address (mandatory for WhatsApp orders). Form entries
+  // are a session draft; between visits only a consented, expiring
+  // saved record survives (see the saved-address state below). City
+  // is fixed to İstanbul — the restaurant only delivers there — and
+  // the district is one of the 4 delivery areas.
   const ADDRESS_STORAGE_KEY = "kardesler_address";
+  // In-progress form entries live in sessionStorage only (gone when
+  // the tab closes). The localStorage record above is written ONLY
+  // with the customer's explicit consent (the "remember my address"
+  // checkbox) at send time, and expires after 90 days — see the
+  // consent model at the saved-address state below.
+  const ADDRESS_DRAFT_KEY = "kardesler_address_draft";
+  const ADDRESS_TTL_MS = 90 * 24 * 60 * 60 * 1000;
   const DELIVERY_CITY = "İstanbul";
   const DELIVERY_DISTRICTS = ["Beyoğlu", "Şişli", "Beşiktaş", "Fatih"];
   // Minimum order amounts (₺) per delivery district — owner rule
@@ -249,6 +256,25 @@ export default function OrderFlow() {
   const DISTRICT_MINIMUMS = { "Beyoğlu": 400, "Şişli": 1000, "Beşiktaş": 1000, "Fatih": 1000 };
   const EMPTY_ADDRESS = { name: "", district: "", neighborhood: "", details: "", buildingNo: "", floor: "", apartment: "", note: "" };
   const [address, setAddressState] = useState(EMPTY_ADDRESS);
+  // Safe address saving (owner order 2026-12-02, KVKK-shaped): a
+  // consented record { fields, expiresAt } in localStorage is the
+  // ONLY thing kept between visits. While it exists and is valid,
+  // the address section shows a collapsed card (summary + Edit /
+  // Use another / Delete) instead of the open form, and the order
+  // can be sent without touching the address at all.
+  const [savedAddress, setSavedAddress] = useState(null);
+  const [addressView, setAddressView] = useState("form"); // "saved" | "form"
+  // The consent checkbox in the form. Starts unchecked for new
+  // customers; checked while editing the saved record itself.
+  const [rememberAddress, setRememberAddress] = useState(false);
+  // True while the form holds a one-off address started from the
+  // saved card ("use another address"): the saved record is only
+  // replaced if that order is sent with the consent box checked.
+  const [oneOffAddress, setOneOffAddress] = useState(false);
+  // True while the form is editing the saved record itself —
+  // unchecking the consent box in that mode deletes the record
+  // immediately (the consent it rests on was just withdrawn).
+  const editingSavedRef = useRef(false);
   // Expanded by default: the address form sits directly under the cart
   // items (before the order button in the sticky footer) and must be
   // reachable without hunting — owner UX fix 2026-11-26. Still
@@ -324,28 +350,55 @@ export default function OrderFlow() {
   const detailsTextareaRef = useRef(null);
 
   useEffect(() => {
+    // Sanitise any stored object into the current field shape
+    // (legacy objects may still carry a phone — ignored on purpose;
+    // the phone field was removed, see addressErrors).
+    const sanitize = (src) => ({
+      name: src.name || "",
+      district: DELIVERY_DISTRICTS.includes(src.district) ? src.district : "",
+      neighborhood: src.neighborhood || "",
+      details: src.details || "",
+      buildingNo: src.buildingNo || "",
+      floor: src.floor || "",
+      apartment: src.apartment || "",
+      note: src.note || "",
+    });
     try {
-      const saved = JSON.parse(localStorage.getItem(ADDRESS_STORAGE_KEY) || "null");
-      if (saved && typeof saved === "object") {
-        // Legacy saved objects may still carry a phone — ignored on
-        // purpose (the phone field was removed; see addressErrors).
-        setAddressState({
-          name: saved.name || "",
-          district: DELIVERY_DISTRICTS.includes(saved.district) ? saved.district : "",
-          neighborhood: saved.neighborhood || "",
-          details: saved.details || "",
-          buildingNo: saved.buildingNo || "",
-          floor: saved.floor || "",
-          apartment: saved.apartment || "",
-          note: saved.note || "",
-        });
+      const raw = JSON.parse(localStorage.getItem(ADDRESS_STORAGE_KEY) || "null");
+      if (raw && typeof raw === "object" && raw.fields && typeof raw.expiresAt === "number") {
+        if (raw.expiresAt > Date.now()) {
+          const fields = sanitize(raw.fields);
+          setSavedAddress({ fields, expiresAt: raw.expiresAt });
+          setAddressState(fields);
+          setAddressView("saved");
+          setAddressOpen(false);
+          return;
+        }
+        // Expired record: drop it and fall through to the draft.
+        try { localStorage.removeItem(ADDRESS_STORAGE_KEY); } catch {}
+      } else if (raw && typeof raw === "object") {
+        // Legacy record, saved silently by the pre-consent build:
+        // prefill the form ONCE as a session draft — it becomes a
+        // saved address again only if the customer opts in and
+        // sends an order. The legacy copy is removed either way.
+        const fields = sanitize(raw);
+        try { localStorage.removeItem(ADDRESS_STORAGE_KEY); } catch {}
+        try { sessionStorage.setItem(ADDRESS_DRAFT_KEY, JSON.stringify(fields)); } catch {}
+        setAddressState(fields);
+        return;
       }
+    } catch {}
+    try {
+      const draft = JSON.parse(sessionStorage.getItem(ADDRESS_DRAFT_KEY) || "null");
+      if (draft && typeof draft === "object") setAddressState(sanitize(draft));
     } catch {}
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Persist in the setter (same pattern as the payment method) so the
-  // initial empty state can never overwrite a saved address on mount.
+  // Draft persistence in the setter: form entries mirror into
+  // sessionStorage (this tab only, gone when it closes) so a reload
+  // mid-order keeps the form — nothing is written to localStorage
+  // here; that happens only at send time with consent.
   const setAddress = (patch) => {
     // Any manual edit (or a successful autofill patch) dismisses the
     // location note from a previous locate attempt.
@@ -353,11 +406,90 @@ export default function OrderFlow() {
     setAddressState((prev) => {
       const next = { ...prev, ...patch };
       try {
-        localStorage.setItem(ADDRESS_STORAGE_KEY, JSON.stringify(next));
+        sessionStorage.setItem(ADDRESS_DRAFT_KEY, JSON.stringify(next));
       } catch {}
       return next;
     });
   };
+
+  // Saved-card actions. Edit opens the form on the record's own
+  // fields with the consent box checked (it IS the consented
+  // record); "use another" opens an empty one-off form and leaves
+  // the record untouched; Delete removes the record at once and
+  // opens the empty form.
+  const editSavedAddress = () => {
+    editingSavedRef.current = true;
+    setOneOffAddress(false);
+    setRememberAddress(true);
+    setAddressState(savedAddress.fields);
+    setAddressView("form");
+    setAddressOpen(true);
+  };
+  const useAnotherAddress = () => {
+    editingSavedRef.current = false;
+    setOneOffAddress(true);
+    setRememberAddress(false);
+    setAddressState(EMPTY_ADDRESS);
+    try { sessionStorage.removeItem(ADDRESS_DRAFT_KEY); } catch {}
+    setAddressView("form");
+    setAddressOpen(true);
+  };
+  const deleteSavedAddress = () => {
+    try { localStorage.removeItem(ADDRESS_STORAGE_KEY); } catch {}
+    try { sessionStorage.removeItem(ADDRESS_DRAFT_KEY); } catch {}
+    setSavedAddress(null);
+    editingSavedRef.current = false;
+    setOneOffAddress(false);
+    setRememberAddress(false);
+    setAddressState(EMPTY_ADDRESS);
+    setAddressView("form");
+    setAddressOpen(true);
+  };
+  // Consent checkbox. Unchecking it while editing the saved record
+  // deletes that record immediately — the consent it rests on was
+  // just withdrawn. In every other mode it only decides what
+  // happens at send time.
+  const toggleRemember = (checked) => {
+    setRememberAddress(checked);
+    if (!checked && editingSavedRef.current) {
+      try { localStorage.removeItem(ADDRESS_STORAGE_KEY); } catch {}
+      setSavedAddress(null);
+      editingSavedRef.current = false;
+    }
+  };
+  // Runs synchronously inside the order button's click, after the
+  // validations pass and before navigation: with consent, the sent
+  // address becomes (or renews) the saved record with a fresh
+  // 90-day expiry; without consent nothing is kept. The session
+  // draft is cleared either way — the order it belonged to is sent.
+  const persistAddressOnSend = () => {
+    try { sessionStorage.removeItem(ADDRESS_DRAFT_KEY); } catch {}
+    if (rememberAddress) {
+      const record = { fields: { ...address }, expiresAt: Date.now() + ADDRESS_TTL_MS };
+      try { localStorage.setItem(ADDRESS_STORAGE_KEY, JSON.stringify(record)); } catch {}
+      // Ask the browser to keep this origin's storage out of its
+      // automatic eviction (best-effort buckets can be cleared under
+      // storage pressure on full phones). One-way, silent, no
+      // security effect — it only protects the record's 90 days.
+      try { navigator.storage?.persist?.(); } catch {}
+      setSavedAddress(record);
+    }
+  };
+  // Closing the drawer with a saved record on file returns the
+  // section to the saved card (unsent edits and one-off drafts are
+  // for that visit only).
+  useEffect(() => {
+    if (isCartOpen || !savedAddress) return;
+    // Deferred a frame (repo lint pattern for storage-sync effects).
+    const raf = requestAnimationFrame(() => {
+      setAddressState(savedAddress.fields);
+      setAddressView("saved");
+      setAddressOpen(false);
+      setOneOffAddress(false);
+      editingSavedRef.current = false;
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [isCartOpen, savedAddress]);
 
   // Manual edits go through here: editing a field the autofill wrote
   // also clears that field's "detected" ring — the customer has now
@@ -865,6 +997,74 @@ export default function OrderFlow() {
                       : "border-[#9C7A3F]/15"
                   }`}
                 >
+                  {addressView === "saved" && savedAddress ? (
+                    /* Saved-address card: a valid consented record
+                       collapses the whole section to a summary with
+                       three actions — the order sends as-is, with no
+                       form and no confirmation step. */
+                    <div className="p-4 space-y-3">
+                      <div className="flex items-start gap-3">
+                        <div className="w-9 h-9 rounded-full bg-[#9C7A3F]/15 flex items-center justify-center shrink-0">
+                          <MapPin size={18} className="text-[#9C7A3F]" />
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <p className="text-sm font-bold text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
+                            {labels.addressTitle || "Delivery Address"}
+                          </p>
+                          <p className="text-[13px] font-semibold text-[#2B2620] truncate" style={{ fontFamily: "var(--font-inter)" }}>
+                            {savedAddress.fields.name}
+                          </p>
+                          <p className="text-[12px] text-[#7A7364] leading-snug" style={{ fontFamily: "var(--font-inter)" }}>
+                            {[
+                              savedAddress.fields.district,
+                              savedAddress.fields.neighborhood.trim(),
+                              savedAddress.fields.details.trim(),
+                              [
+                                savedAddress.fields.buildingNo.trim() ? `Bina No: ${savedAddress.fields.buildingNo.trim()}` : "",
+                                savedAddress.fields.floor.trim() ? `Kat: ${savedAddress.fields.floor.trim()}` : "",
+                                savedAddress.fields.apartment.trim() ? `Daire: ${savedAddress.fields.apartment.trim()}` : "",
+                              ]
+                                .filter(Boolean)
+                                .join(", "),
+                            ]
+                              .filter(Boolean)
+                              .join(" / ")}
+                          </p>
+                          <p className="text-[11px] text-[#4E5F4C] font-medium flex items-center gap-1 mt-1" style={{ fontFamily: "var(--font-inter)" }}>
+                            <CheckCircle size={12} />
+                            {labels.addressSaved || "Address saved"}
+                          </p>
+                        </div>
+                      </div>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={editSavedAddress}
+                          className="px-3.5 py-2 rounded-full text-[13px] font-bold border border-[#9C7A3F] text-[#9C7A3F] bg-[#FAF7F0] hover:bg-[#9C7A3F]/10 transition-colors"
+                          style={{ fontFamily: "var(--font-inter)" }}
+                        >
+                          {labels.editAddress || "Edit"}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={useAnotherAddress}
+                          className="px-3.5 py-2 rounded-full text-[13px] font-bold border border-[#9C7A3F]/30 text-[#2B2620] bg-white hover:border-[#9C7A3F] transition-colors"
+                          style={{ fontFamily: "var(--font-inter)" }}
+                        >
+                          {labels.useAnotherAddress || "Use another address"}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={deleteSavedAddress}
+                          className="px-2 py-2 text-[12px] font-bold text-[#A0422E] underline underline-offset-2"
+                          style={{ fontFamily: "var(--font-inter)" }}
+                        >
+                          {labels.deleteSavedAddress || "Delete saved address"}
+                        </button>
+                      </div>
+                    </div>
+                  ) : (
+                    <>
                   <button
                     type="button"
                     onClick={() => setAddressOpen((v) => !v)}
@@ -1210,7 +1410,50 @@ export default function OrderFlow() {
                           {labels.noteHint || "Please do not enter health information (allergies, etc.) in this field."}
                         </p>
                       </div>
+
+                      {/* Remember-my-address consent — the ONLY way an
+                          address is kept between visits: explicit
+                          opt-in (unchecked by default), written at
+                          send time, expires in 90 days. Same custom
+                          checkbox unit as the payment options. While
+                          a saved record exists, its delete control
+                          sits right here next to the consent. */}
+                      <div className="pt-1 space-y-1">
+                        <button
+                          type="button"
+                          role="checkbox"
+                          aria-checked={rememberAddress}
+                          onClick={() => toggleRemember(!rememberAddress)}
+                          className="flex items-center gap-[6px] px-1 py-1.5 text-start transition-all duration-200 active:scale-[0.98]"
+                          style={{ fontFamily: "var(--font-inter)" }}
+                        >
+                          <span
+                            className={`w-[15px] h-[15px] shrink-0 rounded-[4px] border-[1.5px] flex items-center justify-center transition-all duration-200 ${
+                              rememberAddress
+                                ? "bg-[#4E5F4C] border-[#4E5F4C]"
+                                : "bg-transparent border-[#7A7364]/50"
+                            }`}
+                          >
+                            {rememberAddress && <Check size={11} strokeWidth={3.5} className="text-white" />}
+                          </span>
+                          <span className={`text-[13px] leading-tight ${rememberAddress ? "font-semibold text-[#4E5F4C]" : "font-normal text-[#2B2620]"}`}>
+                            {labels.rememberAddress || "Remember my address on this device for 90 days"}
+                          </span>
+                        </button>
+                        {savedAddress && (
+                          <button
+                            type="button"
+                            onClick={deleteSavedAddress}
+                            className="px-1 py-1 text-[12px] font-bold text-[#A0422E] underline underline-offset-2"
+                            style={{ fontFamily: "var(--font-inter)" }}
+                          >
+                            {labels.deleteSavedAddress || "Delete saved address"}
+                          </button>
+                        )}
+                      </div>
                     </div>
+                  )}
+                    </>
                   )}
                 </div>
               )}
@@ -1474,6 +1717,11 @@ export default function OrderFlow() {
                         event_label: "cart_drawer_checkout",
                         items_count: cartCount,
                       });
+                      // Safe address saving: with the consent box
+                      // checked, this sent address becomes (or
+                      // renews) the 90-day saved record; without it,
+                      // nothing is kept between visits.
+                      persistAddressOnSend();
                       // Location opt-in: the position was captured
                       // in the BACKGROUND when the opt-in was
                       // switched on, so sending never waits for GPS
