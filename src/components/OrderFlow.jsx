@@ -134,6 +134,23 @@ export default function OrderFlow() {
   const totalTr = translations["tr"]?.orderFlow?.total;
   const menuTr = menuTranslations["tr"] || {};
 
+  // Turkish names of the site languages — the order message carries
+  // exactly one marker of the customer's browsing language, as its
+  // last line ("Dil: Arapça"), so the kitchen knows which language
+  // the customer speaks (owner ruling 2026-12-02).
+  const LANG_NAMES_TR = {
+    tr: "Türkçe",
+    en: "İngilizce",
+    ar: "Arapça",
+    fa: "Farsça",
+    fr: "Fransızca",
+    ru: "Rusça",
+    de: "Almanca",
+    it: "İtalyanca",
+    es: "İspanyolca",
+    zh: "Çince",
+  };
+
   // Payment method for delivery orders: "cash" (default) or "card", both
   // paid at the door. Persisted next to the cart (kardesler_cart) so the
   // choice survives reloads, and read at order time into the WhatsApp
@@ -507,6 +524,7 @@ export default function OrderFlow() {
           address: fullAddress,
           note: address.note.trim(),
         },
+        langLabel: LANG_NAMES_TR[lang] || lang,
       };
   const whatsappUrl = pricesLoading ? null : buildWhatsAppOrderUrl(waOrderArgs);
   // Mahalle picker list: the selected district's official mahalles,

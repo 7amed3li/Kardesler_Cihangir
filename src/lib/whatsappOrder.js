@@ -54,11 +54,16 @@ export function buildWhatsAppChatUrl(greeting) {
 // - location (optional): { lat, lng } captured from the device when the
 //   customer opts in ("add my location to the order" — mainly for
 //   foreign customers who can't write a Turkish address). Appended as
-//   the final line as a Google Maps link with a fixed Turkish label
+//   a Google Maps link line with a fixed Turkish label
 //   ("Konum" — the message is kitchen language, like the portions).
+// - langLabel (optional): the Turkish name of the language the customer
+//   browsed the site in (e.g. "Arapça"). Appended as the very last line
+//   ("Dil: …") — the single marker the kitchen gets of the customer's
+//   language (owner ruling 2026-12-02); the message itself stays fully
+//   Turkish.
 // Returns null when the cart is empty or any price is unavailable, so the
 // caller can hide the button instead of sending a broken order.
-export function buildWhatsAppOrderUrl({ cart, getItemName, getLivePrice, getUnitPrice, getPortionLabel, labels, payment, delivery, location }) {
+export function buildWhatsAppOrderUrl({ cart, getItemName, getLivePrice, getUnitPrice, getPortionLabel, labels, payment, delivery, location, langLabel }) {
   if (!Array.isArray(cart) || cart.length === 0) return null;
 
   const lines = [];
@@ -94,6 +99,7 @@ export function buildWhatsAppOrderUrl({ cart, getItemName, getLivePrice, getUnit
     ...(location
       ? [`Konum: https://www.google.com/maps?q=${location.lat.toFixed(6)},${location.lng.toFixed(6)}`]
       : []),
+    ...(langLabel ? [`Dil: ${langLabel}`] : []),
   ].join("\n");
 
   return waUrl(message);
