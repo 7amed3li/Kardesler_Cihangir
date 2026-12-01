@@ -17,14 +17,17 @@ export function formatTRY(amount) {
   return tryFormatter.format(amount);
 }
 
+// Direct api.whatsapp.com endpoint: wa.me answers with an HTTP 302
+// redirect to this same endpoint, so linking here saves one full
+// network round trip on every tap (measured, 2026-12-02).
 function waUrl(text) {
-  return `https://wa.me/${RESTAURANT_WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+  return `https://api.whatsapp.com/send?phone=${RESTAURANT_WHATSAPP_NUMBER}&text=${encodeURIComponent(text)}`;
 }
 
 // Plain chat link with a short prefilled greeting (sticky bar entry point,
 // no cart context).
 export function buildWhatsAppChatUrl(greeting) {
-  return greeting ? waUrl(greeting) : `https://wa.me/${RESTAURANT_WHATSAPP_NUMBER}`;
+  return greeting ? waUrl(greeting) : `https://api.whatsapp.com/send?phone=${RESTAURANT_WHATSAPP_NUMBER}`;
 }
 
 // Cart checkout link: composes a structured order message from the cart.
