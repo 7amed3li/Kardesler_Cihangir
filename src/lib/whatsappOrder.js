@@ -89,7 +89,15 @@ export function buildWhatsAppOrderUrl({ cart, getItemName, getLivePrice, getUnit
       ]
     : [`${labels.name}:`, `${labels.address}:`, `${labels.note}:`];
 
-  const divider = "———————————";
+  // Compact layout (2026-12-02): the shop phone auto-prints the
+  // order from the WhatsApp notification (MacroDroid + RawBT to the
+  // kitchen's LAN printer), and notification text can be truncated
+  // at the end — so the essentials come first and short: items,
+  // total, payment, then name/address/note, and only then the long
+  // Maps link and the Dil marker, which are the lines a truncated
+  // print can afford to lose. Short dividers and no blank padding
+  // keep a typical order well inside the notification limit.
+  const divider = "—————————";
   const message = [
     `*${labels.title} — Kardeşler Kebap*`,
     divider,
@@ -97,7 +105,6 @@ export function buildWhatsAppOrderUrl({ cart, getItemName, getLivePrice, getUnit
     divider,
     `*${labels.total}: ${formatTRY(grandTotal)}*`,
     ...(payment ? [`${labels.payment}: ${payment}`] : []),
-    "",
     ...contactLines,
     ...(location
       ? [`Konum: https://www.google.com/maps?q=${location.lat.toFixed(6)},${location.lng.toFixed(6)}`]
