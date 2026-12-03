@@ -17,7 +17,7 @@ export const devProfileContent = {
       points: [
         "Loads fast on mobile, where 85%+ of restaurant visitors come from",
         "Automatically shows menu prices in the visitor's currency (TRY, USD, EUR, GBP, RUB, SAR)",
-        "Fully translated into 10 languages, so tourists searching in their own language can find the restaurant",
+        "Fully translated into 11 languages, so tourists searching in their own language can find the restaurant",
         "Built with Next.js, the same technology used by companies like Nike and TikTok — chosen for speed and Google visibility, not to sound impressive on a page like this"
       ]
     },
@@ -75,7 +75,7 @@ export const devProfileContent = {
       points: [
         "Restoran ziyaretçilerinin %85'inden fazlasının geldiği mobilde hızlı açılıyor",
         "Ziyaretçinin para birimine göre menü fiyatlarını otomatik gösteriyor (TRY, USD, EUR, GBP, RUB, SAR)",
-        "10 dile tam çevrilmiş, böylece kendi dilinde arama yapan turistler restoranı bulabiliyor",
+        "11 dile tam çevrilmiş, böylece kendi dilinde arama yapan turistler restoranı bulabiliyor",
         "Nike ve TikTok gibi şirketlerin kullandığı Next.js teknolojisiyle kuruldu — burada etkileyici görünmek için değil, hız ve Google görünürlüğü için tercih edildi"
       ]
     },
@@ -133,7 +133,7 @@ export const devProfileContent = {
       points: [
         "بيفتح بسرعة على الموبايل، اللي منه بيجي أكتر من 85% من زوار المطاعم",
         "يعرض أسعار المنيو تلقائيًا بعملة الزائر (ليرة تركي، دولار، يورو، جنيه إسترليني، روبل، ريال سعودي)",
-        "مترجم بالكامل لـ 10 لغات، عشان أي سائح بيدور بلغته يلاقي المطعم",
+        "مترجم بالكامل لـ 11 لغات، عشان أي سائح بيدور بلغته يلاقي المطعم",
         "اتبنى بتقنية Next.js نفس التقنية اللي بتستخدمها شركات زي Nike وTikTok — اخترتها للسرعة وظهور قوقل، مش عشان تبان تقنية فخمة في الصفحة دي"
       ]
     },
@@ -191,7 +191,7 @@ export const devProfileContent = {
       points: [
         "Lädt rasend schnell auf dem Smartphone (woher über 85% der Restaurant-Gäste kommen)",
         "Zeigt Menüpreise automatisch in der Währung des Besuchers an (TRY, USD, EUR, GBP, RUB, SAR)",
-        "Komplett in 10 Sprachen übersetzt, damit Touristen das Restaurant in ihrer Muttersprache finden",
+        "Komplett in 11 Sprachen übersetzt, damit Touristen das Restaurant in ihrer Muttersprache finden",
         "Erstellt mit Next.js, der gleichen Technologie wie bei Nike und TikTok — gewählt für Geschwindigkeit und Google-Sichtbarkeit, nicht nur für den Wow-Effekt"
       ]
     },
@@ -249,7 +249,7 @@ export const devProfileContent = {
       points: [
         "Carga rápida en móviles, de donde provienen más del 85% de las visitas de restaurantes",
         "Muestra automáticamente los precios del menú en la moneda del visitante (TRY, USD, EUR, GBP, RUB, SAR)",
-        "Traducido completamente a 10 idiomas, para que los turistas lo encuentren en su propio idioma",
+        "Traducido completamente a 11 idiomas, para que los turistas lo encuentren en su propio idioma",
         "Desarrollado con Next.js, la misma tecnología usada por Nike y TikTok — elegida por su velocidad y visibilidad en Google"
       ]
     },
@@ -307,7 +307,7 @@ export const devProfileContent = {
       points: [
         "بارگذاری بسیار سریع در موبایل، جایی که بیش از ۸۵٪ مشتریان رستوران از آنجا می‌آیند",
         "نمایش خودکار قیمت منو به ارز بازدیدکننده (لیر، دلار، یورو، پوند، روبل، ریال سعودی)",
-        "ترجمه کامل به ۱۰ زبان، تا توریست‌ها بتوانند به زبان خودشان رستوران را پیدا کنند",
+        "ترجمه کامل به ۱۱ زبان، تا توریست‌ها بتوانند به زبان خودشان رستوران را پیدا کنند",
         "ساخته شده با Next.js، همان تکنولوژی که نایک و تیک‌تاک استفاده می‌کنند — انتخاب شده برای سرعت و سئوی گوگل"
       ]
     },
@@ -365,7 +365,7 @@ export const devProfileContent = {
       points: [
         "Se charge rapidement sur mobile, d'où proviennent plus de 85% des clients de restaurants",
         "Affiche automatiquement les prix du menu dans la devise du visiteur (TRY, USD, EUR, GBP, RUB, SAR)",
-        "Entièrement traduit en 10 langues pour que les touristes puissent trouver le restaurant dans leur propre langue",
+        "Entièrement traduit en 11 langues pour que les touristes puissent trouver le restaurant dans leur propre langue",
         "Conçu avec Next.js, la même technologie utilisée par Nike et TikTok — choisie pour sa rapidité et sa visibilité sur Google"
       ]
     },
@@ -423,7 +423,7 @@ export const devProfileContent = {
       points: [
         "Si carica velocemente su mobile, da dove proviene oltre l'85% dei clienti dei ristoranti",
         "Mostra automaticamente i prezzi del menu nella valuta del visitatore (TRY, USD, EUR, GBP, RUB, SAR)",
-        "Completamente tradotto in 10 lingue, così i turisti possono trovare il ristorante nella propria lingua",
+        "Completamente tradotto in 11 lingue, così i turisti possono trovare il ristorante nella propria lingua",
         "Sviluppato con Next.js, la stessa tecnologia usata da Nike e TikTok — scelta per la velocità e la visibilità su Google"
       ]
     },
@@ -481,7 +481,7 @@ export const devProfileContent = {
       points: [
         "Быстро загружается на мобильных устройствах (откуда приходит более 85% гостей ресторанов)",
         "Автоматически показывает цены в меню в валюте посетителя (TRY, USD, EUR, GBP, RUB, SAR)",
-        "Полностью переведен на 10 языков, чтобы туристы находили ресторан на своем родном языке",
+        "Полностью переведен на 11 языков, чтобы туристы находили ресторан на своем родном языке",
         "Создан на Next.js, технологии, которую используют Nike и TikTok — выбранной ради скорости и высоких позиций в Google"
       ]
     },
@@ -539,7 +539,7 @@ export const devProfileContent = {
       points: [
         "在移动设备上加载迅速（超过85%的餐厅访客使用手机访问）",
         "根据访客所在地区自动显示对应的菜单货币 (TRY, USD, EUR, GBP, RUB, SAR)",
-        "完全翻译为10种语言，确保使用母语搜索的游客能够找到您的餐厅",
+        "完全翻译为11种语言，确保使用母语搜索的游客能够找到您的餐厅",
         "采用与Nike和TikTok相同的Next.js技术构建 — 专为速度与Google搜索排名优化"
       ]
     },
@@ -597,7 +597,7 @@ export const devProfileContent = {
       points: [
         "레스토랑 손님의 85% 이상이 찾는 모바일에서도 빠르게 열려요",
         "방문자의 통화로 메뉴 가격을 자동으로 보여줘요 (TRY, USD, EUR, GBP, RUB, SAR)",
-        "10개 언어로 완전히 번역되어, 자기 언어로 검색하는 관광객이 레스토랑을 찾을 수 있어요",
+        "11개 언어로 완전히 번역되어, 자기 언어로 검색하는 관광객이 레스토랑을 찾을 수 있어요",
         "Nike와 TikTok 같은 회사가 쓰는 Next.js 기술로 만들었어요. 이 페이지에서 멋있어 보이려고 고른 게 아니라 속도와 Google 노출을 위해 선택했어요"
       ]
     },

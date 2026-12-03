@@ -1,5 +1,5 @@
 /**
- * Breakfast Landing Page Translations — 10 Languages
+ * Breakfast Landing Page Translations — 11 Languages
  * All breakfast-page-specific strings live here.
  */
 

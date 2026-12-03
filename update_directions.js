@@ -6,7 +6,7 @@ let content = fs.readFileSync(path, 'utf8');
 // I will just completely overwrite the file since it's easier to maintain structure,
 // but wait, I don't want to lose the user's modifications (like price changes).
 // Actually, earlier I noted that I will use a Node script to replace the specific fields.
-// But writing the translations for 10 languages inside the string replace is very long.
+// But writing the translations for 11 languages inside the string replace is very long.
 
 // Let's use string replace for English, Arabic, Turkish, Russian, Persian, French, German, Italian, Spanish, Chinese.
 
