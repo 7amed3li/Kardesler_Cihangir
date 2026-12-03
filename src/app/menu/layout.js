@@ -38,6 +38,7 @@ export const metadata = {
       it: "https://www.kardeslercihangir.com/it/menu",
       es: "https://www.kardeslercihangir.com/es/menu",
       zh: "https://www.kardeslercihangir.com/zh/menu",
+      ko: "https://www.kardeslercihangir.com/ko/menu",
     },
   },
   openGraph: {

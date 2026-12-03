@@ -504,6 +504,57 @@ const breakfastTranslations = {
     badgeText: "奇杭吉尔 • 始于1998",
     vegLabel: "素食",
   },
+
+  // ═══════════════════════════════════════════════════════════════
+  // KOREAN
+  // ═══════════════════════════════════════════════════════════════
+  ko: {
+    metaTitle: "탁심 근처 Cihangir에서 즐기는 정통 터키식 아침 식사 | Kardeşler Kebap & Breakfast",
+    metaDescription: "전통 터키식 아침 식사와 Serpme Kahvaltı를 매일 Cihangir에서 제공해요. 탁심에서 걸어서 금방 닿는 거리예요. 예약 없이 바로 오셔도 됩니다. 아침 식사는 09:00부터 13:00까지예요.",
+    h1: "탁심 근처 Cihangir의 정통 터키식 아침 식사",
+    heroSubtitle: "케밥 & 아침 식사",
+    heroDescription: "전통 터키식 아침 식사와 Serpme Kahvaltı를 탁심 광장에서 걸어서 금방 닿는 Cihangir에서 매일 제공해요. 예약 없이 편하게 오셔도 돼요. 아침 식사는 매일 09:00부터 13:00까지예요.",
+    ctaCall: "레스토랑에 전화하기",
+    ctaDirections: "길 찾기",
+    ctaViewMenu: "아침 메뉴 보기",
+    ctaBookNow: "길 찾기",
+    serpmeTitle: "대표 Serpme Kahvaltı",
+    serpmeDesc: "15가지가 넘는 메뉴로 푸짐하게 차린 전통 터키식 아침 식사로, 두 분이 함께 드실 수 있어요.",
+    forTwoPeople: "2인용",
+    breakfastDishesTitle: "단품 아침 메뉴",
+    breakfastDishesSubtitle: "주문 즉시 갓 만들어 드리는 터키식 달걀 요리",
+    breakfastHoursTitle: "아침 식사 제공 시간",
+    addressTitle: "Cihangir에서 찾아오시는 길",
+    fullAddress: "Defterdar Yokuşu No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, Istanbul",
+    nearbyTitle: "이스탄불에서 가장 매력적인 동네 한가운데",
+    nearbyText: `Kardeşler는 번화한 도심 가까이에 있는 조용한 동네 Cihangir에 있습니다. 탁심 광장에서 걸어서 약 10분 거리이며, 이스티클랄 거리, 갈라타, 카라쾨이, 시슈하네, 돌마바흐체 궁전과도 가까워요.`,
+    walkInsWelcome: "예약 없이 바로 오셔도 됩니다",
+    priceDisclaimer: "가격은 바뀔 수 있습니다. 오늘 가격은 현재 메뉴를 확인하시거나 레스토랑에 전화해 주세요.",
+    faqTitle: "자주 묻는 질문",
+    faq: [
+      { q: "아침 식사도 예약이 필요한가요?", a: "예약은 필요 없어요. 조용한 레스토랑에 자리가 넉넉하니 편한 시간에 바로 오시면 됩니다." },
+      { q: "Serpme Kahvaltı는 무엇이고 몇 인분인가요?", a: "Serpme Kahvaltı는 치즈, 올리브, 꿀, 카이막, 달걀, 여러 가지 잼, 시미트 등 15가지가 넘는 메뉴를 한 상에 차려 내는 전통 터키식 아침 식사예요. 저희 Serpme Kahvaltı는 2인분으로 제공됩니다." },
+      { q: "아침 식사는 몇 시까지 제공되나요?", a: "아침 식사는 매일 09:00부터 13:00까지 제공해요. 전체 메뉴는 09:00부터 02:00까지 주문하실 수 있어요." },
+      { q: "채식 아침 메뉴도 있나요?", a: "네, 있어요. 메네멘(달걀과 피망을 함께 익힌 전통 요리), 오믈렛, 사한다 유무르타(구리 팬에 부친 달걀 프라이)는 모두 채식 메뉴예요. Serpme Kahvaltı에도 채식 메뉴가 많이 들어갑니다." },
+      {
+      q: `탁심, 갈라타, 카라쾨이에서 레스토랑까지 어떻게 가나요?`,
+      a: `
+      <br><strong>탁심 광장에서:</strong> 공화국 기념비를 등지고 Burger King과 탁심 병원 쪽으로 걸어오세요. 이 거리를 따라 루마니아 영사관을 지나 계속 내려오시면 됩니다. 약 10분쯤 걸으면 왼쪽 모퉁이에 큰 약국이 보입니다. 거기서 왼쪽으로 돌면 레스토랑이 바로 앞에 있어요.
+      <br><strong>이스티클랄 거리에서:</strong> 넓은 탁심 광장까지 걸어오세요. 택시 승강장 쪽으로 오른쪽으로 돌아 보스포루스와 나란히 이어지는 거리를 따라 7분쯤 내려오시면 조용한 Cihangir에 닿습니다. 저희는 그 모퉁이에 있어요.
+      <br><strong>갈라타 타워에서:</strong> 사진을 찍으신 뒤 시슈하네 광장까지 올라오세요. M2 지하철을 타고 한 정거장 가서 탁심에서 내리셔도 되고, 이스티클랄 거리를 끝까지 걸어오셔도 됩니다.
+      <br><strong>카라쾨이와 갈라타포트에서:</strong> 파란색 T1 트램을 타고 카바타슈 방향으로 오다가 토파네에서 내리세요. 길을 건너 클르츠 알리 파샤 모스크 옆의 짧은 자갈 언덕길을 올라오시면 바로 Cihangir입니다.
+      <br><strong>돌마바흐체 궁전에서:</strong> 카바타슈역까지 2분쯤 걸어오신 뒤 푸니쿨라(F1)를 타면 3분 만에 탁심 광장에 도착합니다. 거기서 기분 좋게 걸어 내려오시면 됩니다.
+    `
+    },
+      { q: "아침 식사 가격은 얼마인가요?", a: "2인용 Serpme Kahvaltı는 부담 없는 가격으로 준비했고, 단품 달걀 요리도 본 메뉴와 같은 가격입니다. 정확한 가격은 전체 메뉴에서 확인하실 수 있어요." },
+    ],
+    menuLinkText: "전체 메뉴 보기",
+    contactLinkText: "문의하기",
+    mapsLinkText: "Google 지도",
+    heroImageAlt: "이스탄불 Cihangir Kardeşler에서 차려 낸 전통 터키식 아침 식사 Serpme Kahvaltı",
+    badgeText: "Cihangir • 1998년부터",
+    vegLabel: "채식",
+  },
 };
 
 export default breakfastTranslations;

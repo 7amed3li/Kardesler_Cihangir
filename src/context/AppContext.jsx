@@ -109,7 +109,7 @@ export function AppProvider({ children }) {
 
   useEffect(() => {
     // URL Locale > LocalStorage Locale
-    const locales = ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh'];
+    const locales = ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh', 'ko'];
     const pathLocale = window.location.pathname.split('/')[1];
     const initialLang = locales.includes(pathLocale) ? pathLocale : "tr";
     localStorage.setItem("app_lang", initialLang);

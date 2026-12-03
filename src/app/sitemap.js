@@ -15,6 +15,7 @@ export default async function sitemap() {
     it: `${baseUrl}/it/best-kebab-taksim`,
     es: `${baseUrl}/es/best-kebab-taksim`,
     zh: `${baseUrl}/zh/best-kebab-taksim`,
+    ko: `${baseUrl}/ko/best-kebab-taksim`,
   };
 
   return [
@@ -36,6 +37,7 @@ export default async function sitemap() {
           it: `${baseUrl}/it`,
           es: `${baseUrl}/es`,
           zh: `${baseUrl}/zh`,
+          ko: `${baseUrl}/ko`,
         },
       },
     },
@@ -52,6 +54,7 @@ export default async function sitemap() {
         it: `${baseUrl}/it/menu`,
         es: `${baseUrl}/es/menu`,
         zh: `${baseUrl}/zh/menu`,
+        ko: `${baseUrl}/ko/menu`,
       };
       const menuPages = [
         { url: `${baseUrl}/menu`, priority: 0.95 },
@@ -64,6 +67,7 @@ export default async function sitemap() {
         { url: `${baseUrl}/it/menu`, priority: 0.95 },
         { url: `${baseUrl}/es/menu`, priority: 0.95 },
         { url: `${baseUrl}/zh/menu`, priority: 0.95 },
+        { url: `${baseUrl}/ko/menu`, priority: 0.95 },
       ];
       return menuPages.map(p => ({
         url: p.url,
@@ -76,7 +80,7 @@ export default async function sitemap() {
     // ── Best Kebab Landing Pages ──
     ...(() => {
       const slug = 'best-kebab-taksim';
-      const locales = ["en", "ar", "tr", "ru", "fa", "fr", "de", "it", "es", "zh"];
+      const locales = ["en", "ar", "tr", "ru", "fa", "fr", "de", "it", "es", "zh", "ko"];
       const landingAlternates = {};
       
       locales.forEach(loc => {
@@ -105,6 +109,7 @@ export default async function sitemap() {
         it: `${baseUrl}/it/${bfSlug}`,
         es: `${baseUrl}/es/${bfSlug}`,
         zh: `${baseUrl}/zh/${bfSlug}`,
+        ko: `${baseUrl}/ko/${bfSlug}`,
       };
       const bfPages = [
         { url: `${baseUrl}/${bfSlug}`, priority: 0.9 },
@@ -117,6 +122,7 @@ export default async function sitemap() {
         { url: `${baseUrl}/it/${bfSlug}`, priority: 0.85 },
         { url: `${baseUrl}/es/${bfSlug}`, priority: 0.85 },
         { url: `${baseUrl}/zh/${bfSlug}`, priority: 0.85 },
+        { url: `${baseUrl}/ko/${bfSlug}`, priority: 0.85 },
       ];
       return bfPages.map(p => ({
         url: p.url,
@@ -144,7 +150,7 @@ export default async function sitemap() {
       changeFrequency: 'monthly',
       priority: 0.5,
     },
-    // ── Developer Profile Pages (All 10 Languages) ──
+    // ── Developer Profile Pages (All 11 Languages) ──
     ...(() => {
       const devAlternates = {
         tr: `${baseUrl}/tasarim-gelistirme`,
@@ -157,6 +163,7 @@ export default async function sitemap() {
         it: `${baseUrl}/it/design-development`,
         es: `${baseUrl}/es/design-development`,
         zh: `${baseUrl}/zh/design-development`,
+        ko: `${baseUrl}/ko/design-development`,
       };
       const devPages = [
         { url: `${baseUrl}/tasarim-gelistirme`, priority: 0.8 },
@@ -169,6 +176,7 @@ export default async function sitemap() {
         { url: `${baseUrl}/it/design-development`, priority: 0.7 },
         { url: `${baseUrl}/es/design-development`, priority: 0.7 },
         { url: `${baseUrl}/zh/design-development`, priority: 0.7 },
+        { url: `${baseUrl}/ko/design-development`, priority: 0.7 },
       ];
       return devPages.map(p => ({
         url: p.url,
@@ -180,7 +188,7 @@ export default async function sitemap() {
     })(),
     // ── Dynamic Dish Pages (Live from Database) ──
     ...(await (async () => {
-      const locales = ["en", "ar", "tr", "ru", "fa", "fr", "de", "it", "es", "zh"];
+      const locales = ["en", "ar", "tr", "ru", "fa", "fr", "de", "it", "es", "zh", "ko"];
       const dishPages = [];
       
       try {

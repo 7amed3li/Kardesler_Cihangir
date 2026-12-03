@@ -45,6 +45,7 @@ export default function Footer() {
     it: "/it/best-kebab-taksim",
     es: "/es/best-kebab-taksim",
     zh: "/zh/best-kebab-taksim",
+    ko: "/ko/best-kebab-taksim",
     en: "/best-kebab-taksim",
   }[lang] || (lang === "en" ? "/best-kebab-taksim" : `/${lang}/best-kebab-taksim`);
 
@@ -81,6 +82,7 @@ export default function Footer() {
                 {fc.quickLinks || (
                   lang === "ar" ? "روابط سريعة" :
                   lang === "zh" ? "快速链接" :
+                  lang === "ko" ? "빠른 링크" :
                   lang === "de" ? "Schnellzugriff" :
                   lang === "it" ? "Link Rapidi" :
                   lang === "es" ? "Enlaces Rápidos" :
@@ -100,6 +102,7 @@ export default function Footer() {
                     {fc.home || (
                       lang === "ar" ? "الرئيسية" :
                       lang === "zh" ? "首页" :
+                  lang === "ko" ? "홈" :
                       lang === "de" ? "Startseite" :
                       lang === "it" ? "Home" :
                       lang === "es" ? "Inicio" :
@@ -119,6 +122,7 @@ export default function Footer() {
                     {fc.menu || (
                       lang === "ar" ? "القائمة الكاملة" :
                       lang === "zh" ? "完整菜单" :
+                  lang === "ko" ? "전체 메뉴" :
                       lang === "de" ? "Gesamte Speisekarte" :
                       lang === "it" ? "Menu Completo" :
                       lang === "es" ? "Menú Completo" :
@@ -138,6 +142,7 @@ export default function Footer() {
                     {fc.taksimGuide || (
                       lang === "ar" ? "دليل أفضل كباب في تقسيم" :
                       lang === "zh" ? "塔克西姆最佳烤肉指南" :
+                  lang === "ko" ? "탁심 최고의 케밥 가이드" :
                       lang === "de" ? "Bester Kebab Taksim Guide" :
                       lang === "it" ? "Guida Miglior Kebab Taksim" :
                       lang === "es" ? "Guía Mejor Kebab en Taksim" :
@@ -150,7 +155,7 @@ export default function Footer() {
               <li>
                 <Link
                   href={
-                    { tr: "/tr/turkish-breakfast-cihangir", ar: "/ar/turkish-breakfast-cihangir", ru: "/ru/turkish-breakfast-cihangir", fa: "/fa/turkish-breakfast-cihangir", fr: "/fr/turkish-breakfast-cihangir", de: "/de/turkish-breakfast-cihangir", it: "/it/turkish-breakfast-cihangir", es: "/es/turkish-breakfast-cihangir", zh: "/zh/turkish-breakfast-cihangir", en: "/turkish-breakfast-cihangir" }[lang] || "/turkish-breakfast-cihangir"
+                    { tr: "/tr/turkish-breakfast-cihangir", ar: "/ar/turkish-breakfast-cihangir", ru: "/ru/turkish-breakfast-cihangir", fa: "/fa/turkish-breakfast-cihangir", fr: "/fr/turkish-breakfast-cihangir", de: "/de/turkish-breakfast-cihangir", it: "/it/turkish-breakfast-cihangir", es: "/es/turkish-breakfast-cihangir", zh: "/zh/turkish-breakfast-cihangir", ko: "/ko/turkish-breakfast-cihangir", en: "/turkish-breakfast-cihangir" }[lang] || "/turkish-breakfast-cihangir"
                   }
                   className="text-[#9C7A3F] font-bold hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
                 >
@@ -165,6 +170,7 @@ export default function Footer() {
                      lang === "it" ? "Colazione turca" :
                      lang === "es" ? "Desayuno turco" :
                      lang === "zh" ? "土耳其早餐" :
+                  lang === "ko" ? "터키식 아침 식사" :
                      "Explore Turkish Breakfast"}
                   </span>
                 </Link>
@@ -179,6 +185,7 @@ export default function Footer() {
                     {fc.about || (
                       lang === "ar" ? "من نحن" :
                       lang === "zh" ? "关于我们" :
+                  lang === "ko" ? "매장 소개" :
                       lang === "de" ? "Über uns" :
                       lang === "it" ? "Chi Siamo" :
                       lang === "es" ? "Nosotros" :
@@ -198,6 +205,7 @@ export default function Footer() {
                     {fc.contact || (
                       lang === "ar" ? "التواصل" :
                       lang === "zh" ? "联系我们" :
+                  lang === "ko" ? "문의" :
                       lang === "de" ? "Kontakt" :
                       lang === "it" ? "Contatti" :
                       lang === "es" ? "Contacto" :
@@ -249,6 +257,7 @@ export default function Footer() {
                 {fc.contact || (
                   lang === "ar" ? "التواصل" :
                   lang === "zh" ? "联系方式" :
+                  lang === "ko" ? "연락처" :
                   lang === "de" ? "Kontakt" :
                   lang === "it" ? "Contatti" :
                   lang === "es" ? "Contacto" :
@@ -275,6 +284,7 @@ export default function Footer() {
                 {fc.hoursValue || fc.hours || (
                   lang === "ar" ? "يومياً: 09:00 - 02:00" :
                   lang === "zh" ? "每日营业：09:00 - 02:00" :
+                  lang === "ko" ? "매일: 09:00 - 02:00" :
                   lang === "de" ? "Täglich: 09:00 - 02:00 Uhr" :
                   lang === "it" ? "Tutti i giorni: 09:00 - 02:00" :
                   lang === "es" ? "Todos los días: 09:00 - 02:00" :
@@ -292,6 +302,7 @@ export default function Footer() {
                 {fc.whatsapp || (
                   lang === "ar" ? "طلب عبر الهاتف" :
                   lang === "zh" ? "电话订购" :
+                  lang === "ko" ? "전화 주문" :
                   lang === "de" ? "Telefonische Bestellung" :
                   lang === "it" ? "Ordine telefonico" :
                   lang === "es" ? "Pedido telefónico" :

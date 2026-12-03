@@ -159,6 +159,7 @@ export default function ReviewSection() {
       it: "Recensioni verificate a 5 stelle dei clienti",
       es: "Reseñas verificadas de 5 estrellas en vivo",
       zh: "真实顾客5星好评",
+      ko: "실시간 별 5개 검증된 고객 리뷰",
     },
     filter5Star: {
       tr: "5 Yıldızlı Yorumlar",
@@ -171,6 +172,7 @@ export default function ReviewSection() {
       it: "Recensioni a 5 stelle",
       es: "Reseñas de 5 estrellas",
       zh: "5星好评",
+      ko: "별 5개 리뷰",
     },
     filterPhotos: {
       tr: "Fotoğraflı Yorumlar",
@@ -183,6 +185,7 @@ export default function ReviewSection() {
       it: "Con foto dei piatti",
       es: "Con fotos de platos",
       zh: "带美食图片",
+      ko: "음식 사진이 있는 리뷰",
     },
     verifiedGuest: {
       tr: "Doğrulanmış 5★ Deneyim",
@@ -195,6 +198,7 @@ export default function ReviewSection() {
       it: "Ospite 5★ verificato",
       es: "Huésped 5★ verificado",
       zh: "已验证 5★ 顾客",
+      ko: "검증된 5★ 손님",
     },
     verifyLink: {
       tr: "Orijinal Yorumu İncele",
@@ -207,6 +211,7 @@ export default function ReviewSection() {
       it: "Vedi recensione originale",
       es: "Ver reseña original",
       zh: "查看原评",
+      ko: "원본 리뷰 보기",
     },
     totalStats: {
       tr: "Toplam 4,550+ Doğrulanmış Yorum",
@@ -219,6 +224,7 @@ export default function ReviewSection() {
       it: "Oltre 4.550+ recensioni verificate su varie piattaforme",
       es: "Más de 4.550+ reseñas verificadas en todas las plataformas",
       zh: "各平台累计超过 4,550+ 条真实评价",
+      ko: "여러 플랫폼에서 모인 검증된 리뷰 4,550+개",
     },
     photoBadge: {
       tr: "Fotoğraf",
@@ -231,6 +237,7 @@ export default function ReviewSection() {
       it: "Foto",
       es: "Foto",
       zh: "照片",
+      ko: "사진",
     }
   };
 
@@ -564,6 +571,7 @@ export default function ReviewSection() {
                 lang === "it" ? "Ci hai visitato di recente?" :
                 lang === "es" ? "¿Nos has visitado recientemente?" :
                 lang === "zh" ? "您最近到访过我们店吗？" :
+                lang === "ko" ? "최근에 저희 가게에 오신 적 있으세요?" :
                 lang === "fr" ? "Nous avez-vous rendu visite récemment ?" :
                 lang === "ru" ? "Вы посещали нас в последнее время?" :
                 lang === "en" ? "Have you visited us recently?" :
@@ -578,6 +586,7 @@ export default function ReviewSection() {
                 lang === "it" ? "Condividi la tua esperienza su Google, Yemeksepeti o Yandex" :
                 lang === "es" ? "Comparte tu experiencia en Google, Yemeksepeti o Yandex" :
                 lang === "zh" ? "在 Google、Yemeksepeti 或 Yandex 上分享您的就餐体验" :
+                lang === "ko" ? "Google, Yemeksepeti 또는 Yandex에서 경험을 나눠 주세요" :
                 lang === "fr" ? "Partagez votre expérience sur Google, Yemeksepeti ou Yandex" :
                 lang === "ru" ? "Поделитесь впечатлениями в Google, Yemeksepeti или Yandex" :
                 lang === "en" ? "Share your experience with us on Google, Yemeksepeti or Yandex" :

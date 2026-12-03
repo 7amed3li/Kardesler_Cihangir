@@ -189,6 +189,7 @@ export default function DeveloperProfile({ content, isRTL, lang }) {
               lang === "it" ? "Torna a Kardeşler Cihangir" :
               lang === "es" ? "Volver a Kardeşler Cihangir" :
               lang === "zh" ? "返回 Kardeşler Cihangir" :
+              lang === "ko" ? "Kardeşler Cihangir로 돌아가기" :
               "Return to Kardeşler Cihangir"
             )}
           </span>

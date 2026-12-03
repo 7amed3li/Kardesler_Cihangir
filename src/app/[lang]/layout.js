@@ -13,7 +13,8 @@ export async function generateMetadata({ params }) {
     de: 'de_DE',
     it: 'it_IT',
     es: 'es_ES',
-    zh: 'zh_CN'
+    zh: 'zh_CN',
+    ko: 'ko_KR'
   };
 
   // Localized titles per language
@@ -28,6 +29,7 @@ export async function generateMetadata({ params }) {
     it: "Kardeşler Kebap & Pide Cihangir | Cucina turca autentica dal 1998",
     es: "Kardeşler Kebap & Pide Cihangir | Cocina turca auténtica desde 1998",
     zh: "Kardeşler 烤肉 & 土耳其披萨 吉汉吉尔 | 1998年至今的正宗土耳其美食",
+    ko: "Kardeşler Kebap & Pide Cihangir | 1998년부터 이어온 정통 터키 요리",
   };
 
   // Localized descriptions per language
@@ -42,6 +44,7 @@ export async function generateMetadata({ params }) {
     it: "Cucina turca autentica nel cuore di Cihangir, 5 min da Piazza Taksim. 100+ piatti — Adana kebab, pide al forno a legna, lahmacun, colazione turca. Aperto 09:00–02:00.",
     es: "Cocina turca auténtica en el corazón de Cihangir, 5 min de la Plaza Taksim. 100+ platos — kebab Adana, pide al horno de piedra, lahmacun, desayuno turco. Abierto 09:00–02:00.",
     zh: "位于吉汉吉尔中心地带的正宗土耳其美食，距塔克西姆广场5分钟。100+道菜——阿达纳烤肉、石窑披萨、薄饼、土耳其早餐。每天09:00–02:00。",
+    ko: "지한기르 중심에서 즐기는 정통 터키 요리, 탁심 광장에서 도보 5분. 아다나 케밥, 돌 화덕 피데, 라흐마준, 터키식 아침 식사까지 100가지가 넘는 메뉴. 매일 09:00–02:00 영업합니다.",
   };
   
   const currentLocale = localeMap[lang] || 'tr_TR';
@@ -64,6 +67,7 @@ export async function generateMetadata({ params }) {
         it: `${baseUrl}/it`,
         es: `${baseUrl}/es`,
         zh: `${baseUrl}/zh`,
+        ko: `${baseUrl}/ko`,
       },
     },
     openGraph: {

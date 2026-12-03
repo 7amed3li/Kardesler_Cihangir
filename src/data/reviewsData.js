@@ -57,6 +57,7 @@ export const reviewsList = [
       it: "Ieri",
       es: "Ayer",
       zh: "昨天",
+      ko: "어제",
     },
     tag: {
       tr: "Masa Servisi",
@@ -69,6 +70,7 @@ export const reviewsList = [
       it: "Al tavolo",
       es: "En el local",
       zh: "店内就餐",
+      ko: "매장 식사",
     },
     dish: "Adana Kebap",
     text: {
@@ -82,6 +84,7 @@ export const reviewsList = [
       it: "Il miglior kebab Adana a Cihangir! Meze freschi, pane lavash bollente appena sfornato. Autentica ospitalità e gusto da 5 stelle.",
       es: "¡El mejor kebab Adana en Cihangir! Mezes frescos, pan lavash caliente recién salido del horno. Hospitalidad auténtica y sabor de 5 estrellas.",
       zh: "在 Cihangir 吃过最棒的阿达纳烤肉！前菜非常新鲜，拉瓦什薄饼刚出炉还冒着热气。真正的土耳其式热情好客，绝对的五星品质。",
+      ko: "Cihangir에서 먹은 아다나 케밥 중에 제일 맛있었어요! 메제가 신선하고 라바시가 오븐에서 갓 나와 따끈따끈하게 왔어요. 정겨운 동네 식당 분위기에 맛까지, 별 다섯 개가 아깝지 않아요.",
     },
     link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
   },
@@ -103,6 +106,7 @@ export const reviewsList = [
       it: "3 giorni fa",
       es: "Hace 3 días",
       zh: "3天前",
+      ko: "3일 전",
     },
     tag: {
       tr: "Turist Misafir",
@@ -115,6 +119,7 @@ export const reviewsList = [
       it: "Ospite Turista",
       es: "Turista",
       zh: "游客就餐",
+      ko: "관광객 손님",
     },
     dish: "Beyti Kebap",
     text: {
@@ -128,6 +133,7 @@ export const reviewsList = [
       it: "La tappa più deliziosa del nostro viaggio a Istanbul! Il Beyti kebab e il budino di riso al forno erano semplicemente magnifici. Da provare a Cihangir!",
       es: "¡La parada más deliciosa de nuestro viaje a Estambul! El Beyti kebab y el arroz con leche al horno fueron sencillamente magníficos. ¡Imprescindible en Cihangir!",
       zh: "我们伊斯坦布尔之行中最美味的一站！Beyti 烤肉和烤米布丁太惊艳了。来 Cihangir 的朋友绝对不容错过！",
+      ko: "이스탄불 여행에서 제일 맛있게 먹은 곳이었어요. Beyti 케밥이랑 오븐에 구운 쉬트라치가 정말 대단했어요. Cihangir에 오시는 분들은 꼭 드셔 보세요!",
     },
     link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
   },
@@ -149,6 +155,7 @@ export const reviewsList = [
       it: "4 giorni fa",
       es: "Hace 4 días",
       zh: "4天前",
+      ko: "4일 전",
     },
     tag: {
       tr: "Gurme Tercihi",
@@ -161,6 +168,7 @@ export const reviewsList = [
       it: "Scelta Gourmet",
       es: "Elección Gourmet",
       zh: "老饕推荐",
+      ko: "미식가 추천",
     },
     dish: "Karışık Kebap",
     text: {
@@ -174,6 +182,7 @@ export const reviewsList = [
       it: "Il piatto di kebab misto era incredibilmente abbondante e saporito. Costolette di agnello e spiedini tenerissimi. Prezzi molto onesti vicino a Taksim.",
       es: "El plato de kebab mixto fue increíblemente generoso y sabroso. Las chuletas de cordero y brochetas se deshacían como mantequilla. Precios muy razonables cerca de Taksim.",
       zh: "什锦烤肉拼盘份量惊人且极其美味。小羊排和烤肉串鲜嫩多汁如同融化一般。靠近塔克西姆广场，价格也非常公道。",
+      ko: "모둠 케밥 양이 정말 푸짐하고 맛있었어요. 양갈비랑 꼬치가 입에서 살살 녹아요. 탁심 근처인데 가격도 아주 합리적이에요.",
     },
     link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
   },
@@ -195,6 +204,7 @@ export const reviewsList = [
       it: "1 settimana fa",
       es: "Hace 1 semana",
       zh: "1周前",
+      ko: "1주 전",
     },
     tag: {
       tr: "Müdavim",
@@ -207,6 +217,7 @@ export const reviewsList = [
       it: "Cliente Abituale",
       es: "Cliente Habitual",
       zh: "常客",
+      ko: "단골손님",
     },
     dish: "Serpme Kahvaltı",
     text: {
@@ -220,6 +231,7 @@ export const reviewsList = [
       it: "Un autentico punto di riferimento culinario che mantiene una qualità eccellente da anni. La colazione Serpme e i kebab al forno a legna non hanno eguali a Cihangir.",
       es: "Un verdadero referente gastronómico que nunca decepciona en calidad. El desayuno tradicional y los kebabs al horno de leña no tienen comparación en Cihangir.",
       zh: "多年来始终保持极高品质的宝藏餐厅。丰富丰盛的土耳其大平盘早餐和柴火炭烤肉在 Cihangir 独树一帜。",
+      ko: "몇 년째 품질이 한결같은 진짜 맛집이에요. 푸짐하게 차려지는 터키식 아침 식사랑 장작불 케밥은 Cihangir에서 여기만 한 곳이 없어요.",
     },
     link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
   },
@@ -241,6 +253,7 @@ export const reviewsList = [
       it: "2 settimane fa",
       es: "Hace 2 semanas",
       zh: "2周前",
+      ko: "2주 전",
     },
     tag: {
       tr: "Yabancı Ziyaretçi",
@@ -253,6 +266,7 @@ export const reviewsList = [
       it: "Ospite Internazionale",
       es: "Visitante Internacional",
       zh: "国际食客",
+      ko: "해외 방문객",
     },
     dish: "Künefe",
     text: {
@@ -266,6 +280,7 @@ export const reviewsList = [
       it: "Il künefe bollente dopo il kebab è stato un vero trionfo! Il formaggio fila alla perfezione e lo sciroppo è dosato perfettamente. Servizio impeccabile.",
       es: "¡El künefe caliente después del kebab fue un festín absoluto! El queso se estira a la perfección y el almíbar tiene el punto exacto. Servicio de diez.",
       zh: "烤肉之后呈上的滚烫库纳法（Künefe）简直是味蕾盛宴！奶酪拉丝极长，糖浆甜度恰到好处。服务无可挑剔。",
+      ko: "케밥을 먹고 나서 나온 따끈한 퀴네페가 정말 잔치 같았어요! 치즈가 쭉쭉 늘어나고 시럽도 딱 적당했어요. 서비스도 훌륭했어요.",
     },
     link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
   },
@@ -289,6 +304,7 @@ export const reviewsList = [
       it: "Ieri",
       es: "Ayer",
       zh: "昨天",
+      ko: "어제",
     },
     tag: {
       tr: "Paket Sipariş",
@@ -301,6 +317,7 @@ export const reviewsList = [
       it: "Consegna a Domicilio",
       es: "Pedido a Domicilio",
       zh: "外卖订单",
+      ko: "배달 주문",
     },
     dish: "Lahmacun",
     text: {
@@ -314,6 +331,7 @@ export const reviewsList = [
       it: "Ordine arrivato in 20 minuti caldissimo! I lahmacun erano croccantissimi e la carne di ottima qualità. Il miglior servizio di consegna a Cihangir.",
       es: "¡El pedido llegó en 20 minutos humeante! Los lahmacun estaban supercrujientes y la carne de excelente calidad. El reparto más confiable de Cihangir.",
       zh: "外卖在20分钟内就送到了，打开还冒着热气！薄脆比萨香脆可口，肉馅品质非常高。Cihangir 地区最值得信赖的外卖。",
+      ko: "주문이 20분 만에 김이 모락모락 나는 상태로 왔어요. 라흐마준이 바삭바삭하고 고기 질도 아주 좋았어요. Cihangir에서 제일 믿을 만한 배달이에요.",
     },
     link: "https://www.yemeksepeti.com/restaurant/v8xk/kardesler-kebap",
   },
@@ -335,6 +353,7 @@ export const reviewsList = [
       it: "2 giorni fa",
       es: "Hace 2 días",
       zh: "2天前",
+      ko: "2일 전",
     },
     tag: {
       tr: "Fırın Lezzeti",
@@ -347,6 +366,7 @@ export const reviewsList = [
       it: "Dal Forno a Legna",
       es: "Al Horno de Leña",
       zh: "石炉烘烤",
+      ko: "돌 오븐 맛",
     },
     dish: "Sucuklu Pide",
     text: {
@@ -360,6 +380,7 @@ export const reviewsList = [
       it: "La pide con formaggio kashar e sucuk è leggendaria. Ingredienti abbondanti, impasto cotto alla perfezione nel forno in pietra. Corriere molto gentile!",
       es: "La pide de queso y sucuk es legendaria. Ingredientes abundantes y masa horneada a la perfección en horno de piedra. ¡El repartidor fue muy educado!",
       zh: "卡夏尔奶酪牛肉肠皮塔饼太绝了。料给得很足，石炉烤出的面饼恰到好处。外送员态度也非常好。非常感谢！",
+      ko: "카샤르 치즈랑 수죽을 올린 피데가 정말 최고예요. 재료가 푸짐하고 반죽은 돌 오븐에서 완벽하게 구워졌어요. 배달해 주신 분도 아주 친절했어요. 감사합니다!",
     },
     link: "https://www.yemeksepeti.com/restaurant/v8xk/kardesler-kebap",
   },
@@ -381,6 +402,7 @@ export const reviewsList = [
       it: "5 giorni fa",
       es: "Hace 5 días",
       zh: "5天前",
+      ko: "5일 전",
     },
     tag: {
       tr: "Hızlı Teslimat",
@@ -393,6 +415,7 @@ export const reviewsList = [
       it: "Consegna Rapida",
       es: "Entrega Rápida",
       zh: "极速送达",
+      ko: "빠른 배달",
     },
     dish: "İskender Kebap",
     text: {
@@ -406,6 +429,7 @@ export const reviewsList = [
       it: "La salsa di pomodoro e il burro fuso sono arrivati caldi in contenitori separati, mantenendo il pane perfettamente croccante. Grazie per tanta cura!",
       es: "La salsa y la mantequilla caliente llegaron en recipientes separados, manteniendo el pan crujiente. ¡Gracias por tanto esmero en el empaque!",
       zh: "伊斯肯德烤肉的特调番茄酱与热黄油分装在独立容器中保温，让底层的面包保持香脆而不变软烂。感谢如此用心的包装！",
+      ko: "İskender 케밥의 소스랑 버터가 따로 따뜻한 용기에 담겨 와서 피데가 눅눅해지지 않고 바삭했어요. 세심한 포장 감사합니다.",
     },
     link: "https://www.yemeksepeti.com/restaurant/v8xk/kardesler-kebap",
   },
@@ -429,6 +453,7 @@ export const reviewsList = [
       it: "2 giorni fa",
       es: "Hace 2 días",
       zh: "2天前",
+      ko: "2일 전",
     },
     tag: {
       tr: "Otantik Atmosfer",
@@ -441,6 +466,7 @@ export const reviewsList = [
       it: "Atmosfera Autentica",
       es: "Ambiente Auténtico",
       zh: "地道氛围",
+      ko: "정통 분위기",
     },
     dish: "Kuzu Pirzola",
     text: {
@@ -454,6 +480,7 @@ export const reviewsList = [
       it: "Trovato su Yandex Maps. Le costolette di agnello e i meze erano eccezionali. Personale cordiale e disponibile. Merita 5 stelle piene.",
       es: "Lo encontramos por Yandex Maps. Las chuletas de cordero y los mezes estuvieron increíbles. Personal muy amable y servicial. 5 estrellas merecidísimas.",
       zh: "通过 Yandex 地图找到这家店。烤羊排和各类前菜太赞了。员工服务热情周到。当之无愧的五星好评。",
+      ko: "Yandex 지도에서 보고 찾아갔어요. 양갈비랑 메제가 대단했어요. 직원분들도 아주 친절하고 잘 챙겨 주셨어요. 별 다섯 개를 받을 만해요.",
     },
     link: "https://yandex.com.tr/harita/org/kardesler_kebap_cafe/1044439169/reviews/",
   },
@@ -475,6 +502,7 @@ export const reviewsList = [
       it: "6 giorni fa",
       es: "Hace 6 días",
       zh: "6天前",
+      ko: "6일 전",
     },
     tag: {
       tr: "Harika Lezzet",
@@ -487,6 +515,7 @@ export const reviewsList = [
       it: "Gusto Superbo",
       es: "Sabor Fantástico",
       zh: "绝佳风味",
+      ko: "훌륭한 맛",
     },
     dish: "Ali Nazik",
     text: {
@@ -500,6 +529,7 @@ export const reviewsList = [
       it: "Il kebab Ali Nazik aveva il miglior sapore di melanzane arrostite che abbia mai assaggiato. Grazie anche per il tè turco offerto. Consigliatissimo!",
       es: "El kebab Ali Nazik tenía el sabor a berenjena asada más delicioso que he probado jamás. Muchas gracias además por el té de cortesía. ¡Muy recomendado!",
       zh: "Ali Nazik 烤肉中的炭烤烟熏茄泥是我吃过最棒的。还特别感谢店家赠送的土耳其红茶。强烈推荐大家来尝试！",
+      ko: "Ali Nazik 케밥의 구운 가지 맛이 제가 먹어 본 것 중에 제일 좋았어요. 차이까지 챙겨 주셔서 감사했어요. 꼭 추천합니다.",
     },
     link: "https://yandex.com.tr/harita/org/kardesler_kebap_cafe/1044439169/reviews/",
   },

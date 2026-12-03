@@ -16,6 +16,7 @@ export async function generateMetadata({ params }) {
     it: "Menu | Ristorante Kardeşler Kebap Cihangir",
     es: "Menú | Restaurante Kardeşler Kebap Cihangir",
     zh: "菜单 | Kardeşler 烤肉餐厅 吉汉吉尔",
+    ko: "메뉴 | Kardeşler 케밥 지한기르",
   };
   const descriptions = {
     tr: "Kardeşler Kebap Cihangir geleneksel odun ateşi ve zırh kıyması lezzetleri. Kebap, pide, lahmacun ve zengin Türk kahvaltısı menüsü.",
@@ -28,6 +29,7 @@ export async function generateMetadata({ params }) {
     it: "Menu del ristorante Kardeşler Kebap a Cihangir: autentici kebab alla brace, pide, lahmacun e colazione tradizionale turca.",
     es: "Menú del restaurante Kardeşler Kebap en Cihangir: auténticos kebabs a la leña, pides, lahmacun y desayuno tradicional turco.",
     zh: "Kardeşler 烤肉餐厅吉汉吉尔菜单：正宗木炭烤肉、土耳其披萨（Pide）、薄饼（Lahmacun）及丰盛土耳其传统早餐。",
+    ko: "Kardeşler 케밥 지한기르 메뉴: 장작불에 구운 정통 케밥, 피데, 라흐마준과 푸짐한 터키식 아침 식사.",
   };
 
   const currentTitle = titles[lang] || titles.en;
@@ -49,7 +51,8 @@ export async function generateMetadata({ params }) {
         de: `${siteUrl}/de/menu`,
         it: `${siteUrl}/it/menu`,
         es: `${siteUrl}/es/menu`,
-        zh: `${siteUrl}/zh/menu`
+        zh: `${siteUrl}/zh/menu`,
+        ko: `${siteUrl}/ko/menu`
       }
     },
     openGraph: {

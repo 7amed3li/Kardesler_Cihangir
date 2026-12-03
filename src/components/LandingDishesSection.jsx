@@ -517,6 +517,56 @@ export const landingDishesData = {
       image: "/images/kunefe.webp",
     },
   ],
+  ko: [
+    {
+      id: "adana",
+      menuItemId: "adana_urfa",
+      name: "Zırhta Çekilmiş Hakiki Adana Kebabı",
+      tag: "1998년부터 이어온 대표 메뉴",
+      desc: "매일 준비하는 신선한 양고기와 소고기를 전통적인 Zırh 칼로 손으로 다져 참나무 숯불에서 굽습니다. 손으로 만든 피데와 구운 고추를 곁들여 냅니다.",
+      image: "/images/adana.webp",
+    },
+    {
+      id: "beyti",
+      menuItemId: "beyti_kebap",
+      name: "Özel Soslu Sarma Beyti Kebabı",
+      tag: "오랜 전통 레시피",
+      desc: "돌 오븐에서 갓 나온 따뜻한 라바시에 케밥을 싸고, 버터 토마토 소스와 걸러낸 요거트를 곁들여 냅니다.",
+      image: "/images/beyti-1024x677.webp",
+    },
+    {
+      id: "karisik",
+      menuItemId: "karisik_kebap_1",
+      name: "Ziyafet Karışık Izgara Tepsisi",
+      tag: "2-3인용 잔치 상",
+      desc: "참나무 숯불에 구운 아다나 케밥, 양고기 시시, 닭고기 시시, İnegöl 쾨프테와 닭 날개, 구운 채소와 신선한 메제를 함께 냅니다.",
+      image: "/images/27-Karisik-Kebap_1.webp",
+    },
+    {
+      id: "kusbasi-pide",
+      menuItemId: "kusbasili_kasarli_pide",
+      name: "Kuşbaşılı Kaşarlı Taş Fırın Pidesi",
+      tag: "450°C 돌 오븐",
+      desc: "주문 즉시 펴는 얇은 반죽에 양념한 소고기와 녹아내리는 카샤르 치즈를 올려 장작불에서 노릇하게 굽습니다.",
+      image: "/images/kusbasili_kasarli_pide.webp",
+    },
+    {
+      id: "lahmacun",
+      menuItemId: "lahmacun_item",
+      name: "Çıtır Çıtır Taş Fırın Lahmacun",
+      tag: "주문 즉시 오븐에서",
+      desc: "아주 얇고 바삭한 반죽에 정성껏 준비한 다진 고기 소를 올려 돌 오븐에서 굽고, 곱슬 상추와 파슬리, 토마토, 레몬을 곁들여 냅니다.",
+      image: "/images/lahmacun.webp",
+    },
+    {
+      id: "kunefe",
+      menuItemId: "kunefe",
+      name: "Bol Antep Fıstıklı Hatay Künefesi",
+      tag: "따뜻하게 냅니다",
+      desc: "황금빛 카다이프, 쭉 늘어나는 Hatay 치즈, 따뜻한 시럽과 진짜 Antep 피스타치오 가루로 달콤한 마무리를 선사합니다.",
+      image: "/images/kunefe.webp",
+    },
+  ],
 };
 
 const currencyOptions = [
@@ -618,6 +668,15 @@ const uiLabels = {
     orderNow: "致电订购",
     woodFired: "橡木炭烤",
     viewFullMenu: "查看完整数字菜单 (100多种菜品)",
+  },
+  ko: {
+    badge: "셰프의 특별 추천",
+    title: "참나무 숯불에 구운 전설적인 요리",
+    subtitle: "실시간 공식 메뉴 가격을 다른 통화로도 볼 수 있어요:",
+    currencyHint: "표시 통화를 선택하세요:",
+    orderNow: "전화로 주문하기",
+    woodFired: "참나무 숯불 구이",
+    viewFullMenu: "전체 디지털 메뉴 보기 (100가지 이상)",
   },
 };
 

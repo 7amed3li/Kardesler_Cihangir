@@ -16,6 +16,7 @@ export const metadata = {
       it: "https://www.kardeslercihangir.com/it/design-development",
       es: "https://www.kardeslercihangir.com/es/design-development",
       zh: "https://www.kardeslercihangir.com/zh/design-development",
+      ko: "https://www.kardeslercihangir.com/ko/design-development",
       "x-default": "https://www.kardeslercihangir.com/tasarim-gelistirme",
     },
   },

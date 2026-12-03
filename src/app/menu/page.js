@@ -23,7 +23,7 @@ function BreakfastBanner() {
     ru: "/ru/turkish-breakfast-cihangir", fa: "/fa/turkish-breakfast-cihangir",
     fr: "/fr/turkish-breakfast-cihangir", de: "/de/turkish-breakfast-cihangir",
     it: "/it/turkish-breakfast-cihangir", es: "/es/turkish-breakfast-cihangir",
-    zh: "/zh/turkish-breakfast-cihangir", tr: "/turkish-breakfast-cihangir",
+    zh: "/zh/turkish-breakfast-cihangir", ko: "/ko/turkish-breakfast-cihangir", tr: "/turkish-breakfast-cihangir",
   }[lang] || "/turkish-breakfast-cihangir";
 
   const label = lang === "ar" ? "استكشف الإفطار التركي ←" :
@@ -35,6 +35,7 @@ function BreakfastBanner() {
     lang === "it" ? "Scopri la colazione turca →" :
     lang === "es" ? "Descubre el desayuno turco →" :
     lang === "zh" ? "探索土耳其早餐 →" :
+    lang === "ko" ? "터키식 아침 식사 보기 →" :
     "Explore Our Turkish Breakfast →";
 
   return (
@@ -171,6 +172,7 @@ function FeaturedDishesShowcase({ onExplore, onSelectCategory }) {
     if (activeLang === "it") return "I Più Venduti";
     if (activeLang === "es") return "Los Más Vendidos";
     if (activeLang === "zh") return "热销推荐";
+    if (activeLang === "ko") return "인기 메뉴";
     if (activeLang === "fr") return "Meilleures Ventes";
     return "Best Sellers";
   };

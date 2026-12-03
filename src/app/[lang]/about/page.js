@@ -164,6 +164,7 @@ export default function AboutPage() {
                     lang === "fa" ? "آدرس" :
                     lang === "ru" ? "Адрес" :
                     lang === "zh" ? "地址" :
+                    lang === "ko" ? "주소" :
                     lang === "de" ? "Adresse" :
                     lang === "it" ? "Indirizzo" :
                     lang === "es" ? "Dirección" :

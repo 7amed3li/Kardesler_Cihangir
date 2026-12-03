@@ -1,4 +1,4 @@
-import { Cairo, Inter } from "next/font/google";
+import { Cairo, Inter, Noto_Sans_KR } from "next/font/google";
 import { AppProvider } from "@/context/AppContext";
 import Header from "@/components/Header";
 import SmartSplash from "@/components/SmartSplash";
@@ -17,6 +17,17 @@ const cairo = Cairo({
   display: "swap",
   variable: "--font-cairo",
   preload: true,
+});
+
+// Korean only: Cairo and Inter carry no Hangul glyphs, so the ko locale
+// renders in Noto Sans KR (loaded with the same next/font pattern; the
+// font files download only when Korean text is rendered).
+const notoSansKr = Noto_Sans_KR({
+  subsets: ["latin"],
+  weight: ["400", "500", "700", "900"],
+  display: "swap",
+  variable: "--font-noto-kr",
+  preload: false,
 });
 
 const inter = Inter({
@@ -91,6 +102,7 @@ export const metadata = {
       it: "/it",
       es: "/es",
       zh: "/zh",
+      ko: "/ko",
     },
   },
   icons: {
@@ -338,7 +350,7 @@ export default async function RootLayout({ children }) {
       lang={locale}
       dir={dir}
       suppressHydrationWarning
-      className={`h-full antialiased ${cairo.variable} ${inter.variable}`}
+      className={`h-full antialiased ${cairo.variable} ${inter.variable} ${notoSansKr.variable}`}
       data-scroll-behavior="smooth"
     >
       <head>

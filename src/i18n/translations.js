@@ -8,6 +8,7 @@ import de from "./locales/de.json";
 import it from "./locales/it.json";
 import es from "./locales/es.json";
 import zh from "./locales/zh.json";
+import ko from "./locales/ko.json";
 
 import menuTr from "./menu/tr.json";
 import menuEn from "./menu/en.json";
@@ -19,8 +20,9 @@ import menuDe from "./menu/de.json";
 import menuIt from "./menu/it.json";
 import menuEs from "./menu/es.json";
 import menuZh from "./menu/zh.json";
+import menuKo from "./menu/ko.json";
 
-export const translations = { tr, en, ar, fa, fr, ru, de, it, es, zh };
+export const translations = { tr, en, ar, fa, fr, ru, de, it, es, zh, ko };
 
 export const menuTranslations = { 
   tr: menuTr, 
@@ -32,5 +34,6 @@ export const menuTranslations = {
   de: menuDe, 
   it: menuIt, 
   es: menuEs, 
-  zh: menuZh 
+  zh: menuZh,
+  ko: menuKo
 };

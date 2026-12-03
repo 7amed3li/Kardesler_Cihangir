@@ -17,6 +17,7 @@ const allAlternates = {
   it: `${siteUrl}/it/${slug}`,
   es: `${siteUrl}/es/${slug}`,
   zh: `${siteUrl}/zh/${slug}`,
+  ko: `${siteUrl}/ko/${slug}`,
 };
 
 export const metadata = {

@@ -20,6 +20,7 @@ export const BREAKFAST_HOURS = {
     it: "Tutti i giorni 09:00 – 13:00",
     es: "Todos los días 09:00 – 13:00",
     zh: "每天 09:00 – 13:00",
+    ko: "매일 09:00 – 13:00",
   },
 };
 
@@ -71,6 +72,7 @@ export const UTM_CAMPAIGNS = {
   it: "breakfast_it",
   es: "breakfast_es",
   zh: "breakfast_zh",
+  ko: "breakfast_ko",
 };
 
 // ─── URL Helpers ───

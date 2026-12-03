@@ -298,6 +298,36 @@ const kebabTranslations = {
     hoursText: "每天营业 | 上午 09:00 – 凌晨 02:00",
     reservationsLabel: "预订",
     reservationsText: "欢迎随时光临。"
+  },
+  ko: {
+    metaTitle: "탁심과 Cihangir 최고의 케밥 | 정통 숯불 구이 (1998년부터)",
+    metaDescription: "역사가 깃든 Cihangir에서 참나무 숯불에 구운 정통 케밥과 돌 오븐 피데를 맛보세요. 탁심 최고의 케밥, 걸어서 10분 거리입니다. 예약 없이 오셔도 됩니다.",
+    badge1: "1998년부터",
+    badge2: "역사적인 Cihangir",
+    h1Line1: "탁심 최고의 케밥",
+    h1Line2: "천연 참나무 숯불 위에서",
+    heroDesc: "보헤미안 분위기가 살아 있는 Cihangir에서 28년 넘게 오스만 요리 전통을 지켜 오고 있습니다. 손으로 다진 고기, 천연 숯불, 450°C 돌 오븐에서 갓 구운 피데를 만나 보세요.",
+    btnExplore: "메뉴 보기",
+    btnDirections: "길 찾기",
+    stat1Label: "설립",
+    stat2Label: "할랄 고기",
+    stat3Label: "Google 평점",
+    stat4Label: "돌 오븐",
+    craftBadge: "장인의 손맛",
+    craftTitle1: "즈르흐 케밥의",
+    craftTitle2: "전통",
+    craftDesc1: "관광객을 상대하는 상업적인 식당들과 달리, 저희는 고기 가는 기계를 쓰지 않아요. 장인들이 매일 전통 즈르흐 칼로 고기를 손수 다져요. 수백 년 이어진 아나톨리아 방식이라 고기 본연의 육즙과 식감이 그대로 살아 있습니다.",
+    craftDesc2: "순수한 참나무 숯불 위에서 천천히 구운 아다나 케밥과 우르파 케밥은 가스 그릴로는 낼 수 없는 깊은 훈연 향을 전해 줘요.",
+    craftFeature1: "100% 현지 소고기와 양고기",
+    craftFeature2: "화학 연화제 무첨가",
+    locationTitle: "Cihangir에서 찾아오시는 길",
+    locationSubtitle: "탁심 광장에서 걸어서 단 10분 거리예요",
+    addressLabel: "주소",
+    addressText: "Firuzağa Mah. Firuzağa Camii Sok. No:1A, Cihangir, Beyoğlu, Istanbul",
+    hoursLabel: "영업시간",
+    hoursText: "매일 영업 | 09:00 – 02:00",
+    reservationsLabel: "예약",
+    reservationsText: "예약 없이 언제든 편하게 오셔도 됩니다."
   }
 };
 

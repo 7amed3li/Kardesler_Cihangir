@@ -152,6 +152,15 @@ export default function RestaurantMap({
       loading: "地图加载中...",
       tapToOpen: "点击打开地图",
     },
+    ko: {
+      openMaps: "지도에서 열기",
+      restaurantName: "Kardeşler Kebap",
+      address: "Firuzağa No: 1/A, Cihangir",
+      nearTaksim: "탁심 광장에서 5분",
+      getDirections: "길 찾기",
+      loading: "지도 불러오는 중...",
+      tapToOpen: "지도를 열려면 터치하세요",
+    },
   };
 
   const currentLabels = labels[currentLang] || labels.en || labels.tr;

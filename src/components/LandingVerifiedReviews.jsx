@@ -90,6 +90,15 @@ const uiTexts = {
     viewAllGoogle: "阅读所有评价",
     verifyReview: "在 Google 上核实",
   },
+  ko: {
+    badge: "검증된 실제 손님 리뷰",
+    title: "실제 손님들의 이야기",
+    subtitle: "Google 지도와 공식 플랫폼에 기록된 실제 리뷰예요. 리뷰를 누르면 출처에서 바로 확인할 수 있어요:",
+    verifiedBadge: "Google에서 검증됨",
+    viewAllReviews: "Google 지도에서 1,280개 이상의 리뷰 모두 읽기",
+    viewAllGoogle: "모든 리뷰 읽기",
+    verifyReview: "Google에서 확인하기",
+  },
 };
 
 export default function LandingVerifiedReviews({ currentLocale = "ar" }) {

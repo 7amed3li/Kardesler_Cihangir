@@ -15,8 +15,9 @@ import de from "@/i18n/menu/de.json";
 import it from "@/i18n/menu/it.json";
 import es from "@/i18n/menu/es.json";
 import zh from "@/i18n/menu/zh.json";
+import ko from "@/i18n/menu/ko.json";
 
-const translations = { tr, en, ar, ru, fa, fr, de, it, es, zh };
+const translations = { tr, en, ar, ru, fa, fr, de, it, es, zh, ko };
 const lang = "en"; // Default fallback locale
 
 export async function generateStaticParams() {

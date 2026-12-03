@@ -32,6 +32,7 @@ export default function Header() {
     es: "/es/turkish-breakfast-cihangir",
     de: "/de/turkish-breakfast-cihangir",
     zh: "/zh/turkish-breakfast-cihangir",
+    ko: "/ko/turkish-breakfast-cihangir",
     tr: "/turkish-breakfast-cihangir",
   }[lang] || "/turkish-breakfast-cihangir";
 
@@ -39,6 +40,7 @@ export default function Header() {
     if (key === "home") {
       if (lang === "ar") return "الرئيسية";
       if (lang === "zh") return "首页";
+      if (lang === "ko") return "홈";
       if (lang === "de") return "Startseite";
       if (lang === "it") return "Home";
       if (lang === "es") return "Inicio";
@@ -51,6 +53,7 @@ export default function Header() {
     if (key === "menu") {
       if (lang === "ar") return "القائمة الكاملة";
       if (lang === "zh") return "完整菜单";
+      if (lang === "ko") return "전체 메뉴";
       if (lang === "de") return "Speisekarte";
       if (lang === "it") return "Menu";
       if (lang === "es") return "Menú";
@@ -63,6 +66,7 @@ export default function Header() {
     if (key === "about") {
       if (lang === "ar") return "من نحن";
       if (lang === "zh") return "关于我们";
+      if (lang === "ko") return "매장 소개";
       if (lang === "de") return "Über uns";
       if (lang === "it") return "Chi Siamo";
       if (lang === "es") return "Nosotros";
@@ -75,6 +79,7 @@ export default function Header() {
     if (key === "contact") {
       if (lang === "ar") return "التواصل والحجز";
       if (lang === "zh") return "联系我们";
+      if (lang === "ko") return "문의";
       if (lang === "de") return "Kontakt";
       if (lang === "it") return "Contatti";
       if (lang === "es") return "Contacto";
@@ -87,6 +92,7 @@ export default function Header() {
     if (key === "reserve") {
       if (lang === "ar") return "حجز طاولة";
       if (lang === "zh") return "预订";
+      if (lang === "ko") return "예약";
       if (lang === "de") return "Reservieren";
       if (lang === "it") return "Prenota";
       if (lang === "es") return "Reservar";
@@ -99,6 +105,7 @@ export default function Header() {
     if (key === "taksimGuide") {
       if (lang === "ar") return "دليل أفضل كباب في تقسيم";
       if (lang === "zh") return "塔克西姆最佳烤肉指南";
+      if (lang === "ko") return "탁심 최고의 케밥 가이드";
       if (lang === "de") return "Bester Kebab Taksim Guide";
       if (lang === "it") return "Guida Miglior Kebab Taksim";
       if (lang === "es") return "Guía Mejor Kebab en Taksim";
@@ -111,6 +118,7 @@ export default function Header() {
     if (key === "breakfastGuide") {
       if (lang === "ar") return "أفضل فطور تركي";
       if (lang === "zh") return "最佳土耳其早餐";
+      if (lang === "ko") return "최고의 터키식 아침 식사";
       if (lang === "de") return "Bestes Türkisches Frühstück";
       if (lang === "it") return "Miglior Colazione Turca";
       if (lang === "es") return "Mejor Desayuno Turco";

@@ -1,0 +1,550 @@
+{
+  "categories": {
+    "kahvalti": "터키식 아침 식사",
+    "kebap": "케밥",
+    "ozel_menu": "셰프 특선 케밥",
+    "mezeli_kebaplar": "메제를 곁들인 케밥",
+    "durumler": "뒤륌 랩",
+    "pide": "피데",
+    "lahmacun": "라흐마준",
+    "meze": "메제와 전채 요리",
+    "salata": "샐러드",
+    "tatli": "디저트",
+    "soguk_icecek": "차가운 음료",
+    "sicak_icecek": "따뜻한 음료"
+  },
+  "items": {
+    "serpme_kahvalti": {
+      "name": "Serpme Kahvaltı (2 Kişilik)",
+      "desc": "치즈 플레이트, 여러 가지 올리브, 꿀과 카이막, 여러 가지 잼, 할루미 치즈, 감자튀김, 초콜릿, 호두 헬와, 달걀, 바바가누시, 말린 살구와 호두, 시미트를 함께 내는 2인용 아침 식사입니다."
+    },
+    "pacanga_boregi": {
+      "name": "Paçanga Böreği",
+      "desc": "바삭한 유프카 속에 파스트르마와 녹인 카샤르 치즈, 토마토와 고추를 채워 따뜻하게 내는 전채 요리입니다."
+    },
+    "omlet": {
+      "name": "Omlet",
+      "desc": "신선한 농장 달걀을 버터를 두른 팬에서 연한 황금빛으로 부친 맛있는 오믈렛입니다."
+    },
+    "menemen": {
+      "name": "Menemen",
+      "desc": "구운 고추와 즙이 많은 토마토, 순수 버터와 달걀을 구리 팬에 익힌 전통 메네멘입니다."
+    },
+    "sigara_boregi": {
+      "name": "Sigara Böreği",
+      "desc": "얇고 바삭한 유프카에 화이트 치즈와 잘게 다진 파슬리를 말아 황금빛으로 튀겨 따뜻하게 내는 뵈렉입니다."
+    },
+    "gozleme_cesitleri": {
+      "name": "Gözleme Çeşitleri",
+      "desc": "손으로 얇게 편 유프카를 철판에서 구운 전통 음식으로, 치즈와 감자, 다진 고기 중에서 속을 고를 수 있으며 버터를 발라 따뜻하게 냅니다."
+    },
+    "pastirmali_yumurta": {
+      "name": "Pastırmalı Yumurta",
+      "desc": "특별한 향신료와 호로파로 양념한 카이세리 파스트르마와 신선한 농장 달걀을 버터를 두른 구리 팬에서 지글지글 익힌 요리입니다."
+    },
+    "simitli_yumurta": {
+      "name": "Simitli Yumurta",
+      "desc": "참깨를 묻힌 신선한 이스탄불 시미트 가운데에 녹인 카샤르 치즈와 버터에 익힌 농장 달걀을 올린 아침 식사 클래식 메뉴입니다."
+    },
+    "sahanda_yumurta": {
+      "name": "Sahanda Yumurta",
+      "desc": "신선한 농장 달걀을 순수 시골 버터로 구리 팬에 익힌 요리입니다."
+    },
+    "sucuklu_yumurta": {
+      "name": "Sucuklu Yumurta",
+      "desc": "향신료로 양념한 수죽과 신선한 달걀을 버터를 두른 구리 팬에 함께 익힌 요리입니다."
+    },
+    "kavurmali_yumurta": {
+      "name": "Kavurmalı Yumurta",
+      "desc": "오래 천천히 익힌 소고기 카부르마와 신선한 달걀을 구리 팬에 함께 낸 요리입니다."
+    },
+    "kuzu_gerdan_corba": {
+      "name": "Kuzu Gerdan Çorba",
+      "desc": "뼈를 푹 우린 육수에 몇 시간 동안 익힌 부드러운 양고기 목살 수프입니다."
+    },
+    "sehriyeli_tavuk_corbasi": {
+      "name": "Şehriyeli Tavuk Çorbası",
+      "desc": "신선한 닭가슴살과 가는 국수, 후추 향이 어우러진 따뜻한 닭고기 수프입니다."
+    },
+    "ezogelin_mercimek_corbasi": {
+      "name": "Ezogelin / Mercimek Çorbası",
+      "desc": "붉은 렌틸콩을 전통 방식으로 끓여 민트와 버터, 레몬을 곁들여 내는 부드러운 수프입니다."
+    },
+    "adana_urfa": {
+      "name": "Adana Kebap (Acılı) veya Urfa Kebap (Acısız)",
+      "desc": "아다나 케밥은 맵고 우르파 케밥은 맵지 않은 메뉴입니다. 손으로 다진 고기 140g을 참나무 숯불에 구워 구운 고추와 토마토, 따뜻한 라바시와 함께 냅니다."
+    },
+    "mardin_kebap": {
+      "name": "Mardin Kebap",
+      "desc": "마늘과 특별한 향신료로 양념한 손다짐 고기 180g을 마르딘식으로 구운 케밥입니다."
+    },
+    "beyti_kebap": {
+      "name": "Beyti Kebap",
+      "desc": "손다짐 고기 170g을 바삭한 라바시에 말아 구운 뒤 토마토소스와 버터, 요거트를 곁들인 베이티 케밥입니다."
+    },
+    "domatesli_kebap": {
+      "name": "Domatesli Kebap",
+      "desc": "손다짐 고기 150g과 구운 토마토 조각을 숯불에 함께 구운 케밥입니다."
+    },
+    "patlicanli_kebap": {
+      "name": "Patlıcanlı Kebap",
+      "desc": "숯불에 구운 가지 사이에 특별한 손다짐 고기를 넣어 구운 케밥 160g입니다."
+    },
+    "hunkarbegendi": {
+      "name": "Hünkâr Beğendi",
+      "desc": "벨벳처럼 부드러운 구운 가지 퓌레 위에 버터로 익힌 양고기 조각을 올린 요리 170g입니다."
+    },
+    "adana_kuzu_sis_kebap": {
+      "name": "Adana & Kuzu Şiş Kebap",
+      "desc": "아다나 케밥과 양고기 시시를 함께 낸 조합 350g으로, 두 가지 맛을 참나무 숯불에 구워 한 접시에 담았습니다."
+    },
+    "adana_tavuk_sis_kebap": {
+      "name": "Adana & Tavuk Şiş Kebap",
+      "desc": "아다나 케밥과 닭고기 시시를 함께 낸 조합 350g으로, 매콤한 다진 고기와 양념한 닭가슴살을 숯불에 구웠습니다."
+    },
+    "kuzu_tavuk_sis_kebap": {
+      "name": "Kuzu & Tavuk Şiş Kebap",
+      "desc": "양고기 시시와 닭고기 시시를 함께 낸 조합 350g으로, 두 가지 고기를 숯불 그릴에 구워 한 접시에 담았습니다."
+    },
+    "kuzu_sis_kebap": {
+      "name": "Kuzu Şiş Kebap",
+      "desc": "부드럽게 양념한 양다리살 150g을 꼬치에 꿰어 숯불 그릴에 구운 요리입니다."
+    },
+    "ali_nazik_kebap": {
+      "name": "Ali Nazik Kebap",
+      "desc": "요거트를 곁들인 구운 가지 위에 버터로 구운 고기 조각과 구운 고추를 올린 요리 150g입니다."
+    },
+    "inegol_kofte": {
+      "name": "İnegöl Köfte",
+      "desc": "특별한 다진 고기로 만든 부드러운 이네괼식 그릴 쾨프테 150g입니다."
+    },
+    "vali_kebabi": {
+      "name": "Vali Kebabı",
+      "desc": "아다나 케밥과 양고기 시시, 닭고기 시시, 쾨프테를 함께 낸 푸짐한 조합 220g입니다."
+    },
+    "tavuk_sis_izgara": {
+      "name": "Tavuk Şiş Izgara",
+      "desc": "특별한 소스로 양념한 신선한 닭가슴살 150g을 숯불 그릴에 구운 요리입니다."
+    },
+    "tavuk_kanat": {
+      "name": "Tavuk Kanat",
+      "desc": "바삭한 껍질과 특별한 향신료 양념으로 붉게 구운 닭날개 170g입니다."
+    },
+    "kuzu_lokum": {
+      "name": "Kuzu Lokum",
+      "desc": "특별히 숙성한 양고기 안심 조각 220g을 숯불에 구운 부드러운 요리입니다."
+    },
+    "kuzu_pirzola": {
+      "name": "Kuzu Pirzola",
+      "desc": "숯불에 붉게 구운 신선한 양갈비 320g입니다."
+    },
+    "kiremit_kebap": {
+      "name": "Kiremit Kebap",
+      "desc": "흙 접시에 토마토소스와 고추, 녹인 카샤르 치즈를 넣어 오븐에 구운 케밥 160g입니다."
+    },
+    "iskender_kebap": {
+      "name": "İskender Kebap",
+      "desc": "손톱 모양 피데 위에 손다짐 고기와 토마토소스, 지글지글 끓인 버터와 요거트를 곁들인 이스켄데르 케밥 140g입니다."
+    },
+    "yogurtlu_kebap": {
+      "name": "Yoğurtlu Kebap",
+      "desc": "바삭한 피데 조각 위에 케밥을 올리고 특별한 토마토소스와 걸쭉한 요거트를 곁들인 요리 140g입니다."
+    },
+    "alti_ezmeli_kebap": {
+      "name": "Altı Ezmeli Kebap",
+      "desc": "구운 토마토와 고추로 만든 에즈메 위에 손다짐 고기 케밥을 올린 요리 140g입니다."
+    },
+    "dana_bonfile": {
+      "name": "Dana Bonfile",
+      "desc": "숙성한 소고기 안심을 부드러운 조각으로 낸 요리 200g입니다."
+    },
+    "dana_cop_sis": {
+      "name": "Dana Çöp Şiş",
+      "desc": "작게 자른 소고기 200g을 작은 꼬치에 꿰어 숯불에 구운 요리입니다."
+    },
+    "karisik_kebap_1": {
+      "name": "Karışık Kebap 1",
+      "desc": "닭고기 시시와 양고기 시시, 아다나 케밥, 쾨프테와 풍성한 메제 가니시를 함께 낸 모둠 케밥 350g입니다."
+    },
+    "karisik_kebap_2": {
+      "name": "Karışık Kebap 2",
+      "desc": "2~3인이 함께 즐기는 푸짐한 가족용 모둠 케밥 550g입니다."
+    },
+    "mardin_kebap_menu": {
+      "name": "Mardin Kebap Menü",
+      "desc": "마르딘 케밥 180g에 메제와 샐러드, 차가운 음료를 함께 내는 세트 메뉴입니다."
+    },
+    "tavuk_kanat_menu": {
+      "name": "Tavuk Kanat Menü",
+      "desc": "닭날개 160g에 메제와 필라브, 음료를 함께 내는 세트 메뉴입니다."
+    },
+    "kuzu_ciger_menu": {
+      "name": "Kuzu Ciğer Menü",
+      "desc": "양간 꼬치 170g에 라바시와 수마크 양파, 메제를 함께 내는 세트 메뉴입니다."
+    },
+    "kuzu_sis_menu": {
+      "name": "Kuzu Şiş Kebap Menü",
+      "desc": "양고기 시시 140g에 메제 플레이트와 필라브, 음료를 함께 내는 세트 메뉴입니다."
+    },
+    "mezeli_adana_urfa": {
+      "name": "Mezeli Adana & Urfa Kebap",
+      "desc": "손다짐 아다나 케밥 또는 우르파 케밥 140g에 신선한 메제 4종과 따뜻한 라바시를 함께 냅니다."
+    },
+    "mezeli_dana_cop_sis": {
+      "name": "Mezeli Dana Çöp Şiş",
+      "desc": "소고기 작은 꼬치 200g에 풍성한 메제 플레이트와 오븐 라바시를 함께 냅니다."
+    },
+    "mezeli_kuzu_pirzola": {
+      "name": "Mezeli Kuzu Pirzola",
+      "desc": "양갈비 320g에 매일 준비하는 신선한 메제 4종과 오븐 라바시를 함께 냅니다."
+    },
+    "mezeli_kuzu_lokum": {
+      "name": "Mezeli Kuzu Lokum",
+      "desc": "양고기 로쿰 220g에 풍성한 메제 여러 가지를 함께 냅니다."
+    },
+    "mezeli_inegol_kofte": {
+      "name": "Mezeli İnegöl Köfte",
+      "desc": "이네괼 쾨프테 150g에 신선한 메제 플레이트와 오븐 라바시를 함께 냅니다."
+    },
+    "mezeli_kuzu_sis": {
+      "name": "Mezeli Kuzu Şiş",
+      "desc": "양고기 시시 150g에 풍성한 메제를 함께 냅니다."
+    },
+    "mezeli_dana_bonfile": {
+      "name": "Mezeli Dana Bonfile",
+      "desc": "소고기 안심 200g에 특별한 메제 여러 가지를 함께 냅니다."
+    },
+    "mezeli_durum": {
+      "name": "Mezeli Dürüm",
+      "desc": "뒤륌 케밥 90g에 메제를 함께 내는 메뉴입니다."
+    },
+    "mezeli_tavuk_kanat": {
+      "name": "Mezeli Tavuk Kanat",
+      "desc": "닭날개 150g에 메제를 함께 내는 메뉴입니다."
+    },
+    "mezeli_tavuk_sis": {
+      "name": "Mezeli Tavuk Şiş",
+      "desc": "닭고기 시시 150g에 메제를 함께 내는 메뉴입니다."
+    },
+    "karisik_meze_tabagi": {
+      "name": "Karışık Meze Tabağı",
+      "desc": "매일 준비하는 정통 올리브오일 메제와 전채 6종을 함께 낸 모둠 플레이트입니다."
+    },
+    "adana_durum": {
+      "name": "Adana Dürüm",
+      "desc": "손다짐 고기로 만든 아다나 케밥 95g을 오븐 라바시에 말아 채소와 양파를 곁들인 뒤륌입니다."
+    },
+    "urfa_durum": {
+      "name": "Urfa Dürüm",
+      "desc": "맵지 않은 우르파 케밥 95g을 오븐 라바시에 말아 만든 뒤륌입니다."
+    },
+    "dana_cop_sis_durum": {
+      "name": "Dana Çöp Şiş Dürüm",
+      "desc": "소고기 작은 꼬치 95g을 라바시에 말아 만든 뒤륌입니다."
+    },
+    "tavuk_sis_durum": {
+      "name": "Tavuk Şiş Dürüm",
+      "desc": "그릴에 구운 닭고기 시시 95g에 채소를 곁들여 라바시에 말아 만든 뒤륌입니다."
+    },
+    "kuzu_sis_durum": {
+      "name": "Kuzu Şiş Dürüm",
+      "desc": "부드러운 양고기 시시 95g을 바삭한 라바시에 말아 만든 뒤륌입니다."
+    },
+    "kuzu_ciger_durum": {
+      "name": "Kuzu Ciğer Dürüm",
+      "desc": "숯불에 구운 양간 95g에 커민과 수마크 양파를 곁들여 라바시에 말아 만든 뒤륌입니다."
+    },
+    "kofte_durum": {
+      "name": "Köfte Dürüm",
+      "desc": "그릴에 구운 쾨프테 95g을 오븐 라바시에 말아 만든 뒤륌입니다."
+    },
+    "cigkofte_durum": {
+      "name": "Çiğköfte Dürüm",
+      "desc": "전통 매콤한 고기 없는 치으쾨프테를 상추와 석류 소스와 함께 말아 만든 뒤륌입니다."
+    },
+    "kasarli_pide": {
+      "name": "Kaşarlı Pide",
+      "desc": "돌 오븐에서 장작불로 구워 진짜 카샤르 치즈가 녹아내리는 바삭한 피데입니다."
+    },
+    "kasarli_yumurtali_pide": {
+      "name": "Kaşarlı Yumurtalı Pide",
+      "desc": "녹인 카샤르 치즈 위에 신선한 농장 달걀을 깨뜨려 넣고 구운 오븐 피데입니다."
+    },
+    "kasarli_sucuklu_pide": {
+      "name": "Kaşarlı Sucuklu Pide",
+      "desc": "녹인 카샤르 치즈와 수죽 조각을 올려 장작불에 구운 피데입니다."
+    },
+    "kasarli_sucuklu_yumurtali_pide": {
+      "name": "Kaşarlı Sucuklu Yumurtalı Pide",
+      "desc": "카샤르 치즈와 향신료로 양념한 수죽, 달걀이 돌 오븐에서 어우러진 피데입니다."
+    },
+    "kiymali_pide": {
+      "name": "Kıymalı Pide",
+      "desc": "특별히 볶은 소고기 다짐육과 양파, 토마토를 채워 돌 오븐에 구운 피데입니다."
+    },
+    "kiymali_kasarli_pide": {
+      "name": "Kıymalı Kaşarlı Pide",
+      "desc": "소고기 다짐육 위에 녹인 카샤르 치즈를 올린 맛있는 오븐 피데입니다."
+    },
+    "kusbasili_pide": {
+      "name": "Kuşbaşılı Pide",
+      "desc": "칼로 다진 소고기와 고추, 토마토를 채운 전통 피데입니다."
+    },
+    "kusbasili_kasarli_pide": {
+      "name": "Kuşbaşılı Kaşarlı Pide",
+      "desc": "깍둑썰기한 소고기 위에 녹인 카샤르 치즈를 올려 돌 오븐에 구운 피데입니다."
+    },
+    "kavurmali_pide": {
+      "name": "Kavurmalı Pide",
+      "desc": "특별히 부드러운 소고기 카부르마를 채워 장작불에 구운 피데입니다."
+    },
+    "kavurmali_kasarli_pide": {
+      "name": "Kavurmalı Kaşarlı Pide",
+      "desc": "소고기 카부르마와 녹인 카샤르 치즈가 풍성하게 어우러진 오븐 피데입니다."
+    },
+    "beyaz_peynirli_pide": {
+      "name": "Beyaz Peynirli Pide",
+      "desc": "순수한 에지네 화이트 치즈와 파슬리를 채워 구운 오븐 피데입니다."
+    },
+    "kasarli_mantarli_sebzeli_pide": {
+      "name": "Kaşarlı Mantarli Sebzeli Pide",
+      "desc": "신선한 양송이버섯과 알록달록한 고추, 토마토와 카샤르 치즈를 올린 채식 피데입니다."
+    },
+    "pastirmali_kasarli_pide": {
+      "name": "Pastırmalı Kaşarlı Pide",
+      "desc": "호로파로 양념한 카이세리 파스트르마와 녹인 카샤르 치즈를 올린 오븐 피데입니다."
+    },
+    "tavuklu_kasarli_pide": {
+      "name": "Tavuklu Kaşarlı Pide",
+      "desc": "볶은 닭고기와 카샤르 치즈를 올려 장작불에 구운 피데입니다."
+    },
+    "etli_konya": {
+      "name": "Etli Konya Pidesi",
+      "desc": "코니아식으로 얇고 길게 만든 다진 고기 피데입니다."
+    },
+    "etli_etmek": {
+      "name": "Etli Ekmek",
+      "desc": "전통 방식으로 얇게 편 반죽에 고기를 올린 에틀리 에크멕입니다."
+    },
+    "lahmacun_item": {
+      "name": "Çıtır Fırın Lahmacun",
+      "desc": "얇은 돌 오븐 반죽 위에 손다짐 고기와 향신료를 올린 라흐마준으로, 채소와 레몬을 곁들여 냅니다."
+    },
+    "ozel_lahmacun": {
+      "name": "Özel Lahmacun",
+      "desc": "일반 라흐마준보다 순수한 고기를 더 많이 넣고 양파를 전혀 쓰지 않은 특선 라흐마준입니다."
+    },
+    "kuru_cacik": {
+      "name": "Kuru Cacık",
+      "desc": "걸쭉한 요거트에 다진 오이와 마늘, 올리브오일과 민트를 곁들인 메제입니다."
+    },
+    "otlu_yogurtlu_meze": {
+      "name": "Otlu Yoğurtlu Meze",
+      "desc": "신선한 에게해 허브와 걸쭉한 요거트로 만든 차가운 메제입니다."
+    },
+    "havuc_tarator": {
+      "name": "Havuç Taratör",
+      "desc": "볶은 달콤한 당근과 마늘 요거트, 호두를 곁들인 차가운 메제입니다."
+    },
+    "babagannush": {
+      "name": "Babagannuş",
+      "desc": "구운 가지와 구운 고추, 토마토와 마늘, 올리브오일을 으깬 바바가누시입니다."
+    },
+    "ezme_salata": {
+      "name": "Acılı Ezme Salata",
+      "desc": "신선한 토마토와 고추를 잘게 다져 석류 소스와 호두를 곁들인 매콤한 에즈메입니다."
+    },
+    "humus": {
+      "name": "Sıcak/Soğuk Humus",
+      "desc": "삶은 병아리콩과 타히니, 커민과 올리브오일로 만든 전통 후무스입니다."
+    },
+    "mevsim_salatasi": {
+      "name": "Mevsim Salatası",
+      "desc": "신선한 당근과 적양배추, 옥수수에 올리브오일과 레몬소스를 곁들인 샐러드입니다."
+    },
+    "coban_salata": {
+      "name": "Çoban Salata",
+      "desc": "깍둑썰기한 토마토와 오이, 고추와 양파, 파슬리에 올리브오일을 곁들인 샐러드입니다."
+    },
+    "cig_kofte": {
+      "name": "Çiğ Köfte Porsiyon",
+      "desc": "전통 매콤한 고기 없는 치으쾨프테를 석류 소스와 상추와 함께 내는 한 접시입니다."
+    },
+    "icli_kofte": {
+      "name": "İçli Köfte (3 Adet/Porsiyon)",
+      "desc": "다진 고기와 호두 소를 채워 바삭하게 구우거나 튀긴 이칠리 쾨프테 3개입니다."
+    },
+    "cacik": {
+      "name": "Cacık",
+      "desc": "걸러낸 요거트에 다진 신선한 오이와 마늘, 말린 민트를 곁들인 자즉입니다."
+    },
+    "yogurt": {
+      "name": "Süzme Yoğurt",
+      "desc": "순수한 양젖과 우유로 만든 걸쭉한 수제 요거트입니다."
+    },
+    "kunefe": {
+      "name": "Hatay Künefesi",
+      "desc": "바삭한 카다이프 사이에 무염 치즈가 녹아내리고 따뜻한 시럽과 피스타치오를 올린 하타이 퀴네페입니다."
+    },
+    "firin_sutlac": {
+      "name": "Fırın Sütlaç",
+      "desc": "흙 그릇에 넣어 오븐에 구워 캐러멜화된 쉬트라치입니다."
+    },
+    "kazandibi": {
+      "name": "Geleneksel Kazandibi",
+      "desc": "바닥이 살짝 그을려 캐러멜화된 전통 우유 디저트입니다."
+    },
+    "trilece": {
+      "name": "Karamelli Trileçe",
+      "desc": "세 가지 우유에 적신 가벼운 케이크 위에 맛있는 캐러멜소스를 올린 디저트입니다."
+    },
+    "cola": {
+      "name": "Coca-Cola (33 cl)",
+      "desc": "차가운 캔 음료입니다."
+    },
+    "fanta": {
+      "name": "Fanta (33 cl)",
+      "desc": "차가운 캔 음료입니다."
+    },
+    "sprite": {
+      "name": "Sprite (33 cl)",
+      "desc": "차가운 캔 음료입니다."
+    },
+    "camlica": {
+      "name": "Çamlıca Gazoz",
+      "desc": "전통 유리병에 담긴 탄산음료입니다."
+    },
+    "litrelik_cola": {
+      "name": "Litrelik Coca-Cola (1 L)",
+      "desc": "가족이 함께 마시는 차가운 대용량 음료입니다."
+    },
+    "ayran_kucuk": {
+      "name": "Yayık Ayran (Küçük)",
+      "desc": "거품이 풍성하고 차가운 작은 잔 아이란입니다."
+    },
+    "ayran_litrelik": {
+      "name": "Yayık Ayran (1 L)",
+      "desc": "얼음처럼 차가운 1리터 아이란입니다."
+    },
+    "salgam": {
+      "name": "Şalgam Suyu",
+      "desc": "아다나식으로 맵거나 맵지 않게 고를 수 있는 샬감 주스입니다."
+    },
+    "meyve_sulari": {
+      "name": "Meyve Suları",
+      "desc": "복숭아와 체리, 믹스 과일 주스입니다."
+    },
+    "ice_tea": {
+      "name": "Ice Tea",
+      "desc": "복숭아 또는 레몬 향 아이스티입니다."
+    },
+    "sikma_portakal": {
+      "name": "Taze Sıkma Portakal Suyu",
+      "desc": "100퍼센트 천연 재료로 갓 짜낸 오렌지 주스입니다."
+    },
+    "sikma_nar": {
+      "name": "Taze Sıkma Nar Suyu",
+      "desc": "100퍼센트 천연 재료로 갓 짜낸 석류 주스입니다."
+    },
+    "limonata": {
+      "name": "Ev Yapımı Limonata",
+      "desc": "신선한 민트 잎을 곁들인 시원한 수제 레모네이드입니다."
+    },
+    "soda": {
+      "name": "Maden Suyu / Soda",
+      "desc": "천연 미네랄이 풍부한 탄산수입니다."
+    },
+    "su": {
+      "name": "Su",
+      "desc": "차가운 병에 담긴 샘물입니다."
+    },
+    "kucuk_cay": {
+      "name": "Küçük Çay",
+      "desc": "작은 잔에 내는 터키식 홍차입니다."
+    },
+    "buyuk_cay": {
+      "name": "Büyük Çay",
+      "desc": "큰 잔에 내는 터키식 홍차입니다."
+    },
+    "ada_cayi": {
+      "name": "Ada Çayı",
+      "desc": "세이지 차입니다."
+    },
+    "nescafe": {
+      "name": "Nescafe",
+      "desc": "인스턴트 커피입니다."
+    },
+    "kivi_cayi": {
+      "name": "Kivi",
+      "desc": "키위 차입니다."
+    },
+    "oralet": {
+      "name": "Oralet",
+      "desc": "오렌지 향 따뜻한 음료입니다."
+    },
+    "elma_cayi": {
+      "name": "Elma Çayı",
+      "desc": "사과 차입니다."
+    },
+    "turk_kahvesi": {
+      "name": "Türk Kahvesi",
+      "desc": "터키 커피입니다."
+    },
+    "kuzu_ciger": {
+      "name": "Kuzu Ciğer",
+      "desc": "전통 양간 꼬치입니다."
+    },
+    "elma_dilim_patates": {
+      "name": "Elma Dilim Patates",
+      "desc": "웨지 감자입니다."
+    },
+    "kizartmasi_patates": {
+      "name": "Kızartması Patates",
+      "desc": "감자튀김입니다."
+    },
+    "ton_balikli_salata": {
+      "name": "Ton Balıklı Salata",
+      "desc": "참치를 곁들인 신선한 샐러드입니다."
+    },
+    "tavuklu_salata": {
+      "name": "Tavuklu Salata",
+      "desc": "닭고기를 곁들인 샐러드입니다."
+    },
+    "karides_guvec": {
+      "name": "Karides Güveç",
+      "desc": "전통 흙 냄비에 익힌 새우 요리입니다."
+    },
+    "vejetaryen_vegan_tabagi": {
+      "name": "Vejetaryen & Vegan Tabağı",
+      "desc": "여러 가지 올리브오일 메제와 구운 채소, 신선한 가니시로 풍성하게 구성한 비건 플레이트입니다."
+    },
+    "pastirma_kavurmali_kasarli_pide": {
+      "name": "Pastırma Kavurmalı Kaşarlı Pide",
+      "desc": "바삭한 반죽 위에 특별한 카이세리 파스트르마와 리제 카부르마, 녹인 카샤르 치즈를 올린 피데입니다."
+    },
+    "ispanakli_pide": {
+      "name": "Ispanaklı Pide",
+      "desc": "신선한 시금치와 양파, 특별한 향신료로 속을 채워 구운 맛있는 피데입니다."
+    },
+    "patatesli_pide": {
+      "name": "Patatesli Pide",
+      "desc": "특별한 향신료로 양념한 감자 퓌레를 채워 구운 부드러운 피데입니다."
+    },
+    "peymacun": {
+      "name": "Peymacun",
+      "desc": "바삭한 라흐마준 반죽 위에 치즈를 듬뿍 올리고 향신료를 곁들인 특별한 요리입니다."
+    },
+    "kopogl": {
+      "name": "Köpoğlu",
+      "desc": "구운 가지와 고추, 마늘을 곁들인 걸쭉 요거트 위에 맛있는 토마토소스를 올린 요리입니다."
+    },
+    "saksuka": {
+      "name": "Şakşuka",
+      "desc": "올리브오일에 볶은 구운 가지와 고추, 토마토소스로 만든 전통 메제입니다."
+    },
+    "yogurtlu_karamelize_sogan": {
+      "name": "Yoğurtlu Karamelize Soğan",
+      "desc": "약한 불에서 캐러멜화한 달콤한 양파와 걸쭉한 요거트가 부드럽게 어우러진 요리입니다."
+    }
+  }
+}

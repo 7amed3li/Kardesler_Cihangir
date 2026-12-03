@@ -46,6 +46,7 @@ const timelineContent = {
     it: "Un viaggio lungo 28 anni",
     es: "Un viaje culinario de 28 años",
     zh: "28年传承之旅",
+    ko: "28년간 이어온 전통",
   },
   title: {
     tr: "Babadan Oğula Miras",
@@ -58,6 +59,7 @@ const timelineContent = {
     it: "Un'eredità da padre in figlio",
     es: "Un legado de padres a hijos",
     zh: "父子相传的匠心传承",
+    ko: "아버지에게서 아들로 이어진 유산",
   },
   e1998: {
     tr: "Kardeşler, Firuzağa köşesinde küçük bir lokanta olarak açıldı. Tek bir odun fırını ve meşe kömürü mangalıyla hizmete başladı.",
@@ -70,6 +72,7 @@ const timelineContent = {
     it: "I fratelli aprono il loro locale all'angolo di Firuzağa a Cihangir, con un forno a legna e una brace a carbone di quercia.",
     es: "Los hermanos abrieron su pequeño restaurante en la esquina de Firuzağa en Cihangir, con un horno de leña y parrilla de carbón de roble.",
     zh: "兄弟俩在吉汉吉尔的 Firuzağa 街角创办了这家小店，凭着一座木柴烤炉和一个橡木炭火烤炉开启了美食之旅。",
+    ko: "카르데슐레르는 지한기르 피루자아 골목 모퉁이에 작은 식당으로 문을 열었습니다. 장작 화덕 하나와 참나무 숯불 그릴 하나로 시작한 가게입니다.",
   },
   e2005: {
     tr: "Restoran genişledi. Menü, taş fırında pişen çıtır pide ve zırh kıyması lahmacun çeşitleriyle zenginleşti. Beyoğlu'nda tanınan bir lezzet durağı haline geldi.",
@@ -82,6 +85,7 @@ const timelineContent = {
     it: "Il ristorante si espande e diventa un punto di riferimento a Beyoğlu, arricchendo il menu con pide croccanti e lahmacun cotti nel forno a legna.",
     es: "El restaurante se amplió y se convirtió en un destino reconocido en Beyoğlu, incorporando pides crujientes y lahmacun al horno de leña.",
     zh: "餐厅规模扩大，成为贝伊奥卢地区知名的烤肉胜地，菜单新增了石炉烤制的香脆土耳其披萨（Pide）和薄饼（Lahmacun）。",
+    ko: "가게가 넓어졌습니다. 돌 화덕에서 구운 바삭한 피데와 손으로 다진 고기로 만든 라흐마준이 메뉴에 더해지며 베이올루에서 손꼽히는 맛집이 되었습니다.",
   },
   e2015: {
     tr: "İkinci nesil devraldı. Aynı aile tarifleri, aynı odun ateşi, aynı esnaf geleneği. Yeni enerji ile zamansız lezzet geleceğe taşındı.",
@@ -94,6 +98,7 @@ const timelineContent = {
     it: "La seconda generazione prende le redini. Stesse ricette di famiglia, stesso fuoco e tradizione artigianale che unisce passato e futuro.",
     es: "La segunda generación toma el relevo. Las mismas recetas familiares, el mismo fuego y la misma tradición artesanal con energía renovada.",
     zh: "第二代传承人接棒经营。秉持相同的家族秘方、相同的炭火技艺与工匠传统，为经典美味注入现代活力。",
+    ko: "2대가 가업을 이어받았습니다. 같은 가족 레시피, 같은 장작불, 같은 장인 정신에 새로운 활력을 더해 변하지 않는 맛을 지켜갑니다.",
   },
   e2026: {
     tr: "28 yıllık köklü gelenek. 106+ lezzet çeşidi, 11 kategori. Google'da 1.280+ doğrulanmış misafir yorumu. Hâlâ ilk günkü aşk ve ateşle pişiriyoruz.",
@@ -106,6 +111,7 @@ const timelineContent = {
     it: "28 anni di tradizione gastronomica. Oltre 106 piatti in 11 categorie. Più di 1.280 recensioni verificate su Google. Cucinati con lo stesso amore e fuoco.",
     es: "28 años de tradición culinaria. Más de 106 platos en 11 categorías. Más de 1.280 reseñas verificadas en Google. Cocinados con el mismo amor y fuego.",
     zh: "28年深厚美食底蕴。11大品类超过106道佳肴，Google 地图上超过1,280+条真实好评。始终以最初的热情与炭火精心烹制。",
+    ko: "28년간 이어온 요리 전통. 11개 카테고리에 106가지가 넘는 메뉴, 구글 리뷰 1,280개 이상. 처음 그날의 열정과 불맛 그대로 요리합니다.",
   }
 };
 
@@ -121,6 +127,7 @@ const reservationContent = {
     it: "Prenota il tuo tavolo",
     es: "Reserva tu mesa",
     zh: "预订您的餐位",
+    ko: "테이블 예약",
   },
   text: {
     tr: "Rezervasyon talebinizi WhatsApp üzerinden saniyeler içinde gönderin; onayınız aynı sohbetten gelsin.",
@@ -133,6 +140,7 @@ const reservationContent = {
     it: "Invia la tua richiesta di prenotazione su WhatsApp in pochi secondi: la conferma arriva nella stessa chat.",
     es: "Envía tu solicitud de reserva por WhatsApp en segundos: la confirmación llega en el mismo chat.",
     zh: "通过 WhatsApp 几秒钟即可发送预订请求，确认信息将在同一聊天中回复。",
+    ko: "WhatsApp으로 몇 초 만에 예약 요청을 보내세요. 확인 답변은 같은 채팅으로 보내드립니다.",
   },
   button: {
     tr: "Rezervasyon Yap",
@@ -145,6 +153,7 @@ const reservationContent = {
     it: "Prenota ora",
     es: "Reservar ahora",
     zh: "立即预订",
+    ko: "예약하기",
   },
 };
 
@@ -215,7 +224,8 @@ export default function Home() {
                 de: "Cihangir, Istanbul",
                 it: "Cihangir, Istanbul",
                 es: "Cihangir, Estambul",
-                zh: "伊斯坦布尔 · 吉汉吉尔"
+                zh: "伊斯坦布尔 · 吉汉吉尔",
+                ko: "이스탄불 · 지한기르"
               }[lang] || "Cihangir, Istanbul"}
             </span>
           </div>
@@ -237,7 +247,8 @@ export default function Home() {
                     de: "Türkisches Frühstück",
                     it: "Colazione Turca",
                     es: "Desayuno Turco",
-                    zh: "土耳其传统早餐"
+                    zh: "土耳其传统早餐",
+                    ko: "터키식 아침 식사"
                   }[lang] || "Turkish Breakfast")
                 : (t.welcome || "Kardeşler")}
             </h1>
@@ -259,7 +270,8 @@ export default function Home() {
                       de: "GUTEN MORGEN",
                       it: "BUONGIORNO",
                       es: "BUENOS DÍAS",
-                      zh: "早上好"
+                      zh: "早上好",
+                      ko: "좋은 아침입니다"
                     }[lang] || "GOOD MORNING")
                   : (t.heroTagline || "KEBAP & PİDE")}
               </p>
@@ -283,7 +295,8 @@ export default function Home() {
                   de: "Beginnen Sie Ihren Tag mit dem besten Frühstücksangebot in Taksim",
                   it: "Inizia la giornata con la migliore colazione vicino a Taksim",
                   es: "Comienza el día con el mejor desayuno tradicional en Taksim",
-                  zh: "在塔克西姆享用最地道的土耳其传统早餐开启新的一天"
+                  zh: "在塔克西姆享用最地道的土耳其传统早餐开启新的一天",
+                  ko: "탁심 최고의 아침 식사로 하루를 시작하세요"
                 }[lang] || "Start your day with the best breakfast spread in Taksim")
               : (t.subtitle || "Where tradition meets taste in the heart of Cihangir")}
           </p>

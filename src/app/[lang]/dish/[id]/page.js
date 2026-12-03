@@ -15,6 +15,7 @@ import de from "@/i18n/menu/de.json";
 import it from "@/i18n/menu/it.json";
 import es from "@/i18n/menu/es.json";
 import zh from "@/i18n/menu/zh.json";
+import ko from "@/i18n/menu/ko.json";
 
 import trLocale from "@/i18n/locales/tr.json";
 import enLocale from "@/i18n/locales/en.json";
@@ -26,8 +27,9 @@ import deLocale from "@/i18n/locales/de.json";
 import itLocale from "@/i18n/locales/it.json";
 import esLocale from "@/i18n/locales/es.json";
 import zhLocale from "@/i18n/locales/zh.json";
+import koLocale from "@/i18n/locales/ko.json";
 
-const translations = { tr, en, ar, ru, fa, fr, de, it, es, zh };
+const translations = { tr, en, ar, ru, fa, fr, de, it, es, zh, ko };
 const uiLocales = {
   tr: trLocale,
   en: enLocale,
@@ -39,10 +41,11 @@ const uiLocales = {
   it: itLocale,
   es: esLocale,
   zh: zhLocale,
+  ko: koLocale,
 };
 
 export async function generateStaticParams() {
-  const locales = ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"];
+  const locales = ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh", "ko"];
   const params = [];
   
   menuData.forEach((category) => {
@@ -91,11 +94,11 @@ export async function generateMetadata({ params }) {
 
   const seoPrefix = {
     en: "Best", tr: "Cihangir'in En İyi", ar: "أفضل", ru: "Лучший", 
-    fr: "Meilleur", fa: "بهترین", de: "Beste", it: "Il Miglior", es: "Mejor", zh: "最好的"
+    fr: "Meilleur", fa: "بهترین", de: "Beste", it: "Il Miglior", es: "Mejor", zh: "最好的", ko: "최고의"
   };
   const inCihangir = {
     en: "in Cihangir", tr: "", ar: "في جيهانغير", ru: "в Джихангире", 
-    fr: "à Cihangir", fa: "در جیهانگیر", de: "in Cihangir", it: "a Cihangir", es: "en Cihangir", zh: "在吉汉吉尔"
+    fr: "à Cihangir", fa: "در جیهانگیر", de: "in Cihangir", it: "a Cihangir", es: "en Cihangir", zh: "在吉汉吉尔", ko: "지한기르"
   };
 
   const prefix = seoPrefix[lang] || seoPrefix.en;

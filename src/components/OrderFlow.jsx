@@ -197,6 +197,7 @@ export default function OrderFlow() {
     it: "İtalyanca",
     es: "İspanyolca",
     zh: "Çince",
+    ko: "Korece",
   };
 
   // Payment method for delivery orders: "cash" (default) or "card", both

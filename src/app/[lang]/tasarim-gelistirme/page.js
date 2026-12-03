@@ -3,7 +3,7 @@ import DeveloperProfile from "@/components/DeveloperProfile";
 import { devProfileContent } from "@/data/developerProfile";
 
 export async function generateStaticParams() {
-  return ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"].map((lang) => ({
+  return ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh", "ko"].map((lang) => ({
     lang,
   }));
 }
@@ -30,6 +30,7 @@ export async function generateMetadata({ params }) {
         it: `${siteUrl}/it/design-development`,
         es: `${siteUrl}/es/design-development`,
         zh: `${siteUrl}/zh/design-development`,
+        ko: `${siteUrl}/ko/design-development`,
         "x-default": `${siteUrl}/tasarim-gelistirme`,
       },
     },

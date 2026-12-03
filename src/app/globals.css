@@ -73,6 +73,17 @@ body {
   overflow-x: hidden;
 }
 
+/* Korean locale: Cairo and Inter have no Hangul coverage, so both font
+   variables resolve to Noto Sans KR on ko pages only. */
+html[lang="ko"] {
+  --font-cairo: var(--font-noto-kr);
+  --font-inter: var(--font-noto-kr);
+}
+
+html[lang="ko"] .font-sans {
+  font-family: var(--font-noto-kr), "Noto Sans KR", sans-serif;
+}
+
 /* Utility to hide scrollbars */
 .no-scrollbar::-webkit-scrollbar {
   display: none;

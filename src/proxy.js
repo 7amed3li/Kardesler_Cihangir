@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-const locales = ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh'];
+const locales = ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh', 'ko'];
 const defaultLocale = 'en';
 
 // In-memory rate limiter for Edge/Node Middleware

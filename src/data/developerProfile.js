@@ -578,5 +578,63 @@ export const devProfileContent = {
       emailLink: "mailto:hamed.m.kamel2@gmail.com",
       portfolioLink: "https://hamedmohamed.dev"
     }
+  },
+  ko: {
+    meta: {
+      title: "레스토랑 및 지역 업체 웹사이트 디자인, Hamed Mohamed | 이스탄불",
+      description: "이스탄불의 레스토랑과 지역 업체를 위해 빠르고 다국어를 지원하며 SEO에 맞춘 웹사이트를 만듭니다. 이 사이트가 실제 사례예요. 견적을 받아 보세요."
+    },
+    hero: {
+      name: "Hamed Mohamed",
+      role: "레스토랑과 지역 업체를 위한 웹 디자이너 겸 개발자",
+      headline: "방문자를 고객으로 바꾸는 빠르고 다국어 웹사이트를 만듭니다. 지금 보고 계신 이 사이트처럼요.",
+      ctaQuote: "견적 받기",
+      ctaWork: "작업 보기 →"
+    },
+    proof: {
+      title: "실제 사례",
+      subtitle: "이 사이트, kardeslercihangir.com은 모형이 아니라 실제로 운영 중인 제 작업물입니다.",
+      points: [
+        "레스토랑 손님의 85% 이상이 찾는 모바일에서도 빠르게 열려요",
+        "방문자의 통화로 메뉴 가격을 자동으로 보여줘요 (TRY, USD, EUR, GBP, RUB, SAR)",
+        "10개 언어로 완전히 번역되어, 자기 언어로 검색하는 관광객이 레스토랑을 찾을 수 있어요",
+        "Nike와 TikTok 같은 회사가 쓰는 Next.js 기술로 만들었어요. 이 페이지에서 멋있어 보이려고 고른 게 아니라 속도와 Google 노출을 위해 선택했어요"
+      ]
+    },
+    services: {
+      title: "업체를 위해 무엇을 만들 수 있나요:",
+      items: [
+        { title: "레스토랑 및 업체 웹사이트", desc: "예쁘게만 보이는 게 아니라 방문자를 고객으로 바꾸도록 설계해요" },
+        { title: "다국어 설정", desc: "관광객과 해외 고객에게 그분들의 언어로 다가가세요" },
+        { title: "지역 SEO", desc: "근처 고객이 Google에서 검색할 때 눈에 띄세요" },
+        { title: "지속적인 지원", desc: "사이트가 오픈한 뒤에도 연락할 수 있어요. 결제만 받고 사라지지 않아요" }
+      ]
+    },
+    whyMe: {
+      title: "왜 저인가요?",
+      items: [
+        "에이전시 중개인이 없어요. 사이트를 만드는 사람과 직접 이야기하세요.",
+        "틀에 박힌 템플릿은 쓰지 않아요. 업체마다 실제로 필요한 것에 맞춰 만들어요.",
+        "접객업을 이미 잘 이해하고 있어요. 이 프로젝트가 그 증거예요."
+      ]
+    },
+    process: {
+      title: "진행 과정",
+      items: [
+        { title: "짧은 통화", desc: "업체 이야기와 지금 잘 안 되는 부분을 들려주세요" },
+        { title: "제안서", desc: "범위와 일정, 가격을 명확하게, 예상 밖의 일 없이" },
+        { title: "제작", desc: "끝에 완성본만 보는 게 아니라 진행 과정을 함께 보세요" },
+        { title: "오픈과 지원", desc: "문제를 고치고 작은 업데이트를 할 수 있도록 곁에 있어요" }
+      ]
+    },
+    cta: {
+      title: "업체에도 이런 사이트가 필요하신가요?",
+      whatsapp: "WhatsApp으로 연락하기",
+      email: "이메일 보내기",
+      portfolio: "작업 더 보기 →",
+      whatsappLink: "https://wa.me/905060453906",
+      emailLink: "mailto:hamed.m.kamel2@gmail.com",
+      portfolioLink: "https://hamedmohamed.dev"
+    }
   }
 };

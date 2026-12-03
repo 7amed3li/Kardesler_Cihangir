@@ -106,6 +106,16 @@ const notFoundI18n = {
     whatsapp: "WhatsApp 快速订购",
     location: "我们在吉汉吉尔的地址",
   },
+  ko: {
+    badge: "404 오류",
+    title: "페이지를 찾을 수 없습니다",
+    subtitle: "찾으시는 요리가 다른 테이블에 있을지도 몰라요!",
+    desc: "페이지가 이동되었거나 주소가 바뀌었을 수 있습니다. 정통 터키 메뉴를 바로 확인해 보세요:",
+    menuBtn: "전체 메뉴 보기",
+    homeBtn: "홈으로 돌아가기",
+    whatsapp: "WhatsApp으로 빠르게 주문하기",
+    location: "지한기르 매장 위치",
+  },
 };
 
 export default function NotFound() {
@@ -124,6 +134,7 @@ export default function NotFound() {
     { code: "it", label: "IT" },
     { code: "es", label: "ES" },
     { code: "zh", label: "中文" },
+    { code: "ko", label: "한국어" },
   ];
 
   return (

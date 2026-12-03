@@ -16,6 +16,7 @@ const languagesConfig = [
   { code: "it", name: "Italiano", short: "IT", flag: "🇮🇹" },
   { code: "es", name: "Español", short: "ES", flag: "🇪🇸" },
   { code: "zh", name: "中文", short: "ZH", flag: "🇨🇳" },
+  { code: "ko", name: "한국어", short: "KO", flag: "🇰🇷" },
 ];
 
 export default function LanguageSwitcher() {
@@ -35,7 +36,7 @@ export default function LanguageSwitcher() {
 
     // Split pathname into parts
     const parts = pathname.split("/").filter(Boolean);
-    const knownLocales = ["ar", "tr", "ru", "fa", "fr", "de", "it", "es", "zh", "en"];
+    const knownLocales = ["ar", "tr", "ru", "fa", "fr", "de", "it", "es", "zh", "en", "ko"];
     
     if (parts.length > 0 && knownLocales.includes(parts[0])) {
       parts.shift(); // Remove the locale part from the array
