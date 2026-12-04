@@ -22,7 +22,7 @@ const GOOGLE_ADS_CONVERSIONS = {
     dlEvent: "google_ads_call_conversion",
   },
   whatsapp: {
-    sendTo: "AW-17852480798/DVkMCK2AosAdEJ763MBC",
+    sendTo: "AW-17852480798/H0nPCNmFo8AdEJ763MBC",
     dlEvent: "google_ads_whatsapp_conversion",
   },
   directions: {
