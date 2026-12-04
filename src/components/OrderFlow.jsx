@@ -1482,7 +1482,7 @@ export default function OrderFlow() {
                     style={{ fontFamily: "var(--font-cairo)" }}
                   >
                     {labels.neighborhoodLabel || "Neighborhood"}
-                    <span className="text-[#7A7364] font-medium"> — {address.district}</span>
+                    <span className="font-medium"> — {address.district}</span>
                   </h3>
                   <button
                     type="button"

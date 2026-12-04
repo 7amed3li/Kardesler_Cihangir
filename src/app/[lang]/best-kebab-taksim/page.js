@@ -85,7 +85,7 @@ export default async function BestKebabTaksimPage({ params }) {
             style={{ fontFamily: "var(--font-cairo)" }}
           >
             {t.h1Line1} <br />
-            <span className="text-[#9C7A3F] font-serif italic font-medium lowercase text-3xl sm:text-5xl">{t.h1Line2}</span>
+            <span className="font-serif italic font-medium lowercase text-3xl sm:text-5xl">{t.h1Line2}</span>
           </h1>
 
           <p className="max-w-2xl mx-auto text-sm sm:text-base md:text-lg text-[#2B2620]/70 font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
