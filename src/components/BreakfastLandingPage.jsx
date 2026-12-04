@@ -116,6 +116,20 @@ export default function BreakfastLandingPage({ locale = "en" }) {
         </div>
       </section>
 
+      {/* ── 1.5. WHERE TO HAVE BREAKFAST IN CIHANGIR ── */}
+      {t.whereBreakfastQ && (
+        <section className="py-16 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center space-y-4">
+            <h2 className="text-2xl sm:text-3xl font-black text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
+              {t.whereBreakfastQ}
+            </h2>
+            <p className="text-[#2B2620]/70 text-sm sm:text-base leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+              {t.whereBreakfastA}
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* ── 2. BREAKFAST MENU GRID (MAGAZINE STYLE) ── */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="text-center space-y-4 mb-16">
@@ -188,6 +202,14 @@ export default function BreakfastLandingPage({ locale = "en" }) {
             <p className="text-xs text-[#2B2620]/60 leading-relaxed uppercase tracking-wider">
               {t.faq[2].a}
             </p>
+            {t.lateNightLinkText && (
+              <Link
+                href={locale === "tr" ? "/tr/late-night-food-taksim" : "/en/late-night-food-taksim"}
+                className="inline-flex items-center gap-2 text-[#9C7A3F] font-bold text-[10px] tracking-[0.2em] uppercase hover:text-[#2B2620] transition-colors"
+              >
+                <span className="underline underline-offset-4 decoration-[#9C7A3F]/50">{t.lateNightLinkText}</span>
+              </Link>
+            )}
           </div>
           <div className="space-y-4 flex flex-col items-center md:border-l md:border-r border-[#9C7A3F]/20 px-4">
             <div className="flex items-center justify-center gap-3">

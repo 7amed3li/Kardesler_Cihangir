@@ -652,6 +652,21 @@ export default function Home() {
                   {t.locationHours || "Everyday: 09:00 AM – 02:00 AM"}
                 </p>
               </div>
+
+              {t.locationLateNight && (
+                <div className="ps-14 space-y-2">
+                  <p className="text-[#2B2620] text-sm sm:text-base font-medium leading-relaxed max-w-sm" style={{ fontFamily: "var(--font-inter)" }}>
+                    {t.locationLateNight}
+                  </p>
+                  <Link
+                    href={`/${lang}/late-night-food-taksim`}
+                    className="inline-flex items-center gap-2 text-[#9C7A3F] font-bold text-xs uppercase tracking-widest hover:text-[#2B2620] transition-colors"
+                  >
+                    <span>{t.locationLateNightLink}</span>
+                    <ArrowRight size={14} />
+                  </Link>
+                </div>
+              )}
             </div>
           </div>
 

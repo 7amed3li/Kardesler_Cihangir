@@ -132,6 +132,26 @@ export default async function sitemap() {
         alternates: { languages: bfAlternates },
       }));
     })(),
+    // ── Late-Night Landing Pages (EN + TR) ──
+    ...(() => {
+      const lnSlug = 'late-night-food-taksim';
+      const lnAlternates = {
+        'x-default': `${baseUrl}/${lnSlug}`,
+        en: `${baseUrl}/en/${lnSlug}`,
+        tr: `${baseUrl}/tr/${lnSlug}`,
+      };
+      const lnPages = [
+        { url: `${baseUrl}/en/${lnSlug}`, priority: 0.9 },
+        { url: `${baseUrl}/tr/${lnSlug}`, priority: 0.9 },
+      ];
+      return lnPages.map(p => ({
+        url: p.url,
+        lastModified: currentDate,
+        changeFrequency: 'weekly',
+        priority: p.priority,
+        alternates: { languages: lnAlternates },
+      }));
+    })(),
     {
       url: `${baseUrl}/about`,
       lastModified: currentDate,

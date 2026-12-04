@@ -28,6 +28,9 @@ const breakfastTranslations = {
     nearbyTitle: "In the Heart of Istanbul's Most Charming Neighborhood",
     nearbyText: `Kardeşler is located in Cihangir, a peaceful neighborhood near the bustling city center. We are approximately a 10-minute walk from Taksim Square, and close to İstiklal Street, Galata, Karaköy, Şişhane, and Dolmabahçe Palace.`,
     walkInsWelcome: "Walk-ins Welcome — No Reservation Needed",
+    whereBreakfastQ: "Where should I have breakfast in Cihangir?",
+    whereBreakfastA: "At Kardeşler Kebap, five minutes from Taksim Square: serpme kahvaltı and a full Turkish breakfast every day from 09:00 to 13:00, with no reservation needed.",
+    lateNightLinkText: "Late Night Food: Open Until 2 AM",
     priceDisclaimer: "Prices may change. Please check the current menu or call the restaurant for today's prices.",
     faqTitle: "Frequently Asked Questions",
     faq: [
@@ -79,6 +82,9 @@ const breakfastTranslations = {
     nearbyTitle: "İstanbul'un En Şirin Mahallesinin Kalbinde",
     nearbyText: `Kardeşler, hareketli şehir merkezine yakın, huzurlu Cihangir'de yer almaktadır. Taksim Meydanı'na yaklaşık 10 dakikalık yürüme mesafesindeyiz. İstiklal Caddesi, Galata, Karaköy, Şişhane ve Dolmabahçe Sarayı'na çok yakınız.`,
     walkInsWelcome: "Rezervasyon Gerekmez — Doğrudan Gelebilirsiniz",
+    whereBreakfastQ: "Cihangir'de kahvaltı nerede yapılır?",
+    whereBreakfastA: "Kardeşler Kebap'ta: Taksim Meydanı'na beş dakika yürüme mesafesinde, her gün 09.00 ile 13.00 arasında serpme kahvaltı; rezervasyon gerekmiyor.",
+    lateNightLinkText: "Gece Yemeği: 02.00'ye Kadar Açık",
     priceDisclaimer: "Fiyatlar değişebilir. Güncel fiyatlar için menüyü kontrol edin veya restoranmızı arayın.",
     faqTitle: "Sık Sorulan Sorular",
     faq: [

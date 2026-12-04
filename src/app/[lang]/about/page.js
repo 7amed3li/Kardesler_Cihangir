@@ -16,6 +16,7 @@ const aboutContent = {
     orderLine: "Sipariş Hattı",
     workHoursLabel: "Çalışma Saatleri",
     workHours: "Her gün: 09:00 - 02:00",
+    lateNightNote: "Her gün 09.00'da açılır, 02.00'de kapanırız; mutfak kapanışa kadar menünün tamamını çıkarır.",
     followUs: "Bizi Takip Edin",
     whatsapp: "WhatsApp Sipariş",
     findUs: "Bizi Bulun",
@@ -29,6 +30,7 @@ const aboutContent = {
     orderLine: "Order Line",
     workHoursLabel: "Working Hours",
     workHours: "Everyday: 09:00 AM - 02:00 AM",
+    lateNightNote: "We open at 09:00 and close at 02:00 every day, and the kitchen serves the full menu right up to closing time.",
     followUs: "Follow Us",
     whatsapp: "WhatsApp Order",
     findUs: "Find Us",
@@ -197,6 +199,9 @@ export default function AboutPage() {
               <div>
                 <h3 className="font-bold text-[#2B2620] text-sm mb-1">{content.workHoursLabel}</h3>
                 <p className="text-[#7A7364] text-sm font-medium">{content.workHours}</p>
+                {content.lateNightNote && (
+                  <p className="text-[#7A7364] text-sm font-medium mt-1 leading-relaxed">{content.lateNightNote}</p>
+                )}
               </div>
             </div>
           </div>
