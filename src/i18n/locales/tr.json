@@ -91,6 +91,7 @@
     "locating": "Konum bulunuyor…",
     "locationOutsideArea": "Konumunuz teslimat bölgemizin dışında görünüyor",
     "locationFailed": "Konum alınamadı, lütfen adresinizi yazın",
+    "locationDenied": "Konum izni kapalı. Tarayıcı ayarlarından izin verebilir veya adresinizi aşağıya yazabilirsiniz",
     "addLocationToOrder": "Konumumu siparişe ekle",
     "locationFilledCheck": "Konumunuzdan dolduruldu — lütfen kontrol edin",
     "otherMahalle": "Diğer",

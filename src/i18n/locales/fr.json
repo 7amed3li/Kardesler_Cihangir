@@ -79,6 +79,7 @@
     "locating": "Localisation…",
     "locationOutsideArea": "Votre position semble être en dehors de notre zone de livraison",
     "locationFailed": "Position introuvable — veuillez saisir votre adresse",
+    "locationDenied": "L'autorisation de localisation est désactivée. Vous pouvez l'activer dans les réglages du navigateur ou saisir votre adresse ci-dessous",
     "addLocationToOrder": "Ajouter ma position à la commande",
     "locationFilledCheck": "Rempli depuis votre position — veuillez vérifier",
     "otherMahalle": "Autre",

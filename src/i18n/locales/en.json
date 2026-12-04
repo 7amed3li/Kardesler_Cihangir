@@ -91,6 +91,7 @@
     "locating": "Locating…",
     "locationOutsideArea": "Your location appears to be outside our delivery area",
     "locationFailed": "Couldn't get your location — please type your address",
+    "locationDenied": "Location permission is off. You can allow it in your browser settings, or type your address below",
     "addLocationToOrder": "Add my location to the order",
     "locationFilledCheck": "Filled from your location — please check",
     "otherMahalle": "Other",

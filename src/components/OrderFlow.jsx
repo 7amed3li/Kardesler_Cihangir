@@ -14,28 +14,50 @@ import { PORTION_LABELS_TR } from "../lib/portions";
 import { MAHALLELER } from "../lib/mahalleler";
 import { trackEvent } from "../lib/trackingUtils";
 
-// Accuracy-gated position capture — shared by the address autofill and
-// the "add my location to the order" opt-in. A one-shot
-// getCurrentPosition returns the fastest fix, which without high
-// accuracy requested is often a Wi-Fi/cell position 100-500 m off:
-// wider than a whole mahalle in Beyoğlu, and it silently filled the
-// wrong neighbourhood (Kuloğlu for a customer in Cihangir). Instead we
-// WATCH fixes with high accuracy requested and no cached values, keep
-// the best fix seen, stop as soon as one is good enough (<= 30 m),
-// and give up at 15 s with the best fix seen. Resolves null when no
-// fix arrives at all (denied / unavailable) — callers treat that as
-// "no location", never as an error worth blocking on. The resolved
-// fix carries its accuracy radius so callers can gate on it.
+// Two-stage position capture — shared by the address autofill and
+// the "add my location to the order" opt-in.
+//
+// Why two stages (the iPhone failure, diagnosed 2026-12-04): the old
+// capture demanded a high-accuracy fix from the first call —
+// watchPosition with enableHighAccuracy: true, maximumAge: 0. On iOS
+// that maps to CoreLocation's kCLLocationAccuracyBest, and indoors
+// (thick old-city walls, no GPS sky view) iOS WITHHOLDS the coarse
+// Wi-Fi/cell fix it already has while it waits for a GPS-quality one.
+// Two things then killed the capture on iPhone while Android's fused
+// provider sailed through: the watch's error callback fired first
+// (POSITION_UNAVAILABLE / TIMEOUT are transient on iOS while GPS
+// warms up) and the old handler resolved null on ANY error; or no
+// fix at all arrived inside the window and 15 s of spinner ended in
+// "failed". Stage 1 therefore asks for the fast coarse fix first
+// (high accuracy OFF, a cached fix up to 60 s old allowed — iOS
+// answers that in 1-3 s, and a coarse fix already settles the ilçe).
+// Stage 2 refines it with a high-accuracy watch, but transient
+// errors no longer end anything: only PERMISSION_DENIED settles the
+// capture early. The watch passes NO timeout option — WebKit fires
+// TIMEOUT errors of its own — our own deadlines govern instead: a
+// fix <= 30 m settles at once; a fix <= 75 m (enough for the
+// district, and for a boundary-derived mahalle per the caller's
+// gates) settles after a short 4 s refinement grace; the hard
+// deadline is 14 s with the best fix seen.
+//
+// Resolves { fix, denied }: fix is the best position seen (carrying
+// its accuracy radius so callers can gate on it) or null when no fix
+// arrived at all; denied is true only when the browser reported
+// PERMISSION_DENIED, so the caller can show the "permission is off"
+// note instead of the generic failure. Never rejects, never blocks
+// manual entry.
 function captureAccuratePosition() {
   return new Promise((resolve) => {
     if (!("geolocation" in navigator)) {
-      resolve(null);
+      resolve({ fix: null, denied: false });
       return;
     }
     let best = null;
     let settled = false;
     let watchId = null;
-    const finish = (value) => {
+    let softTimer = null;
+    let hardTimer = null;
+    const finish = (denied) => {
       if (settled) return;
       settled = true;
       if (watchId !== null) {
@@ -43,32 +65,79 @@ function captureAccuratePosition() {
           navigator.geolocation.clearWatch(watchId);
         } catch {}
       }
-      resolve(value);
+      if (softTimer !== null) clearTimeout(softTimer);
+      if (hardTimer !== null) clearTimeout(hardTimer);
+      resolve({ fix: best, denied: !!denied });
     };
-    const startedAt = Date.now();
+    const noteFix = (pos) => {
+      if (settled) return;
+      const fix = {
+        latitude: pos.coords.latitude,
+        longitude: pos.coords.longitude,
+        accuracy: pos.coords.accuracy,
+      };
+      if (!best || fix.accuracy < best.accuracy) best = fix;
+      if (best.accuracy <= 30) {
+        finish(false);
+      } else if (best.accuracy <= 75 && softTimer === null) {
+        // Already usable: give GPS a brief chance to tighten the
+        // fix (a tighter fix can unlock a node-named mahalle), then
+        // settle with what we have instead of spinning on.
+        softTimer = setTimeout(() => finish(false), 4000);
+      }
+    };
+    // Stage 2, started once stage 1 answers (or stalls): refine with
+    // a high-accuracy watch. Started at most once.
+    let watchStarted = false;
+    const startWatch = () => {
+      if (watchStarted || settled) return;
+      watchStarted = true;
+      try {
+        watchId = navigator.geolocation.watchPosition(
+          noteFix,
+          (err) => {
+            // Only a denial is final. POSITION_UNAVAILABLE and
+            // TIMEOUT are transient on iOS while GPS warms up —
+            // keep any fix already seen and let the deadlines
+            // decide (the old code resolved null right here, which
+            // is what made the feature look dead on iPhone).
+            if (err && err.code === 1 && !best) finish(true);
+          },
+          { enableHighAccuracy: true, maximumAge: 0 }
+        );
+      } catch {}
+    };
+    // Hard stop across both stages: some browsers never call back
+    // on a stalled request.
+    hardTimer = setTimeout(() => finish(false), 14000);
+    // Stage 1: the fast coarse fix.
+    let stage1Answered = false;
     try {
-      watchId = navigator.geolocation.watchPosition(
+      navigator.geolocation.getCurrentPosition(
         (pos) => {
-          const fix = {
-            latitude: pos.coords.latitude,
-            longitude: pos.coords.longitude,
-            accuracy: pos.coords.accuracy,
-          };
-          if (!best || fix.accuracy < best.accuracy) best = fix;
-          if (fix.accuracy <= 30) finish(fix);
-          else if (Date.now() - startedAt >= 15000) finish(best);
+          stage1Answered = true;
+          noteFix(pos);
+          startWatch();
         },
-        // Denied / unavailable: if a usable fix already arrived, keep
-        // it; otherwise resolve null (the caller's "failed" path).
-        () => finish(best),
-        { enableHighAccuracy: true, maximumAge: 0, timeout: 15000 }
+        (err) => {
+          stage1Answered = true;
+          // Denied: no second stage will change that answer.
+          if (err && err.code === 1) {
+            finish(true);
+            return;
+          }
+          startWatch();
+        },
+        { enableHighAccuracy: false, maximumAge: 60000, timeout: 8000 }
       );
     } catch {
-      resolve(null);
-      return;
+      startWatch();
     }
-    // Hard stop: some browsers never call back on a stalled watch.
-    setTimeout(() => finish(best), 15500);
+    // Stage-1 watchdog: if neither callback fired (a stalled
+    // request), move on to the watch rather than waiting it out.
+    setTimeout(() => {
+      if (!stage1Answered) startWatch();
+    }, 9000);
   });
 }
 
@@ -102,8 +171,8 @@ function startPositionCapture(cacheRef, busyRef) {
           accuracy: pos.coords.accuracy,
         });
         if (pos.coords.accuracy > 100) {
-          captureAccuratePosition().then((fix) => {
-            if (fix) storeFix(fix);
+          captureAccuratePosition().then((result) => {
+            if (result && result.fix) storeFix(result.fix);
             busyRef.current = false;
           });
         } else {
@@ -286,8 +355,9 @@ export default function OrderFlow() {
   const [minAttempted, setMinAttempted] = useState(false);
   // "Use my location" autofill: spinner state + a quiet inline note
   // ("outside" = geocoded district is not one of the 4 delivery areas,
-  // "failed" = permission denied / timeout / geocode error, "filled" =
-  // the form was just prefilled from the position — please verify).
+  // "denied" = location permission is off, "failed" = timeout /
+  // unavailable / geocode error, "filled" = the form was just
+  // prefilled from the position — please verify).
   // The note clears on the next manual field edit or the next attempt.
   const [locating, setLocating] = useState(false);
   const [locationNote, setLocationNote] = useState(null);
@@ -535,10 +605,14 @@ export default function OrderFlow() {
     if (locating) return;
     setLocating(true);
     setLocationNote(null);
-    const fix = await captureAccuratePosition();
+    const result = await captureAccuratePosition();
+    const fix = result && result.fix;
     if (!fix) {
       setLocating(false);
-      setLocationNote("failed");
+      // A denial gets its own note (how to switch permission back
+      // on); every other no-fix outcome is the generic failure. The
+      // manual form stays untouched either way.
+      setLocationNote(result && result.denied ? "denied" : "failed");
       return;
     }
     try {
@@ -1123,6 +1197,11 @@ export default function OrderFlow() {
                         {locationNote === "outside" && (
                           <p className="text-[12px] text-[#A0422E] mt-1.5" style={{ fontFamily: "var(--font-inter)" }}>
                             {labels.locationOutsideArea || "Your location appears to be outside our delivery area"}
+                          </p>
+                        )}
+                        {locationNote === "denied" && (
+                          <p className="text-[12px] text-[#7A7364] mt-1.5" style={{ fontFamily: "var(--font-inter)" }}>
+                            {labels.locationDenied || "Location permission is off, please type your address"}
                           </p>
                         )}
                         {locationNote === "failed" && (

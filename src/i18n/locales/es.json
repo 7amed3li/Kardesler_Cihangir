@@ -92,6 +92,7 @@
     "locating": "Buscando ubicación…",
     "locationOutsideArea": "Tu ubicación parece estar fuera de nuestra zona de reparto",
     "locationFailed": "No se pudo obtener tu ubicación — escribe tu dirección",
+    "locationDenied": "El permiso de ubicación está desactivado. Puedes activarlo en los ajustes del navegador o escribir tu dirección abajo",
     "addLocationToOrder": "Añadir mi ubicación al pedido",
     "locationFilledCheck": "Completado desde tu ubicación — compruébalo",
     "otherMahalle": "Otro",

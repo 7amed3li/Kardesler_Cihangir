@@ -92,6 +92,7 @@
     "locating": "Standort wird gesucht…",
     "locationOutsideArea": "Ihr Standort scheint außerhalb unseres Liefergebiets zu liegen",
     "locationFailed": "Standort konnte nicht ermittelt werden — bitte Adresse eingeben",
+    "locationDenied": "Die Standortfreigabe ist aus. Sie können sie in den Browser-Einstellungen erlauben oder Ihre Adresse unten eingeben",
     "addLocationToOrder": "Meinen Standort zur Bestellung hinzufügen",
     "locationFilledCheck": "Aus Ihrem Standort ausgefüllt — bitte prüfen",
     "otherMahalle": "Andere",
