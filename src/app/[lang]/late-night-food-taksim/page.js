@@ -18,6 +18,7 @@ import lateNightTranslations from "@/i18n/lateNightTranslations";
 import { menuTranslations } from "@/i18n/translations";
 import { menuData } from "@/data/menuData";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
+import { getLivePricesMap } from "@/lib/services/priceService";
 
 const slug = "late-night-food-taksim";
 const siteUrl = RESTAURANT_INFO.siteUrl;
@@ -39,9 +40,10 @@ const OG_LOCALES = {
 };
 
 // Dish groups shown on the page, aligned with t.dishGroups order.
-// Prices and images come from menuData; names and descriptions from the
-// per-locale menu translations. Only items with a verified menuData price
-// are listed here.
+// Names, descriptions and images come from the menu data and translations;
+// prices are NEVER read from static files. They are rendered from the live
+// database price map (getLivePricesMap, the same source as /api/prices),
+// so a price change in the database updates this page automatically.
 const DISH_GROUPS = [
   ["hunkarbegendi", "adana_kuzu_sis_kebap", "adana_tavuk_sis_kebap", "kuzu_ciger_menu"],
   ["pastirma_kavurmali_kasarli_pide", "ispanakli_pide", "etli_konya", "peymacun"],
@@ -99,6 +101,25 @@ export default async function LateNightFoodTaksimPage({ params }) {
   const isRTL = lang === "ar" || lang === "fa";
   const prefix = `/${lang}`;
   const menuT = menuTranslations[lang] || menuTranslations.en;
+
+  // Live prices from the database (Supabase items table via priceService).
+  const livePrices = await getLivePricesMap();
+  const livePrice = (id) => {
+    const value = livePrices[id];
+    return value == null || value === "" ? null : Number(value);
+  };
+  // Fills {ayranPrice} / {juicePrice} tokens in prose with live prices.
+  // Returns null when a needed price has no database record, so the caller
+  // can drop the sentence instead of showing a stale or invented number.
+  const fillDrinkPrices = (text) => {
+    const ayran = livePrice("ayran_kucuk");
+    const juice = livePrice("sikma_portakal");
+    if (ayran == null || juice == null) return null;
+    return text
+      .replaceAll("{ayranPrice}", formatPrice(ayran, lang))
+      .replaceAll("{juicePrice}", formatPrice(juice, lang));
+  };
+  const drinkNotes = t.dishGroups.map((g) => (g.drinkNote ? fillDrinkPrices(g.drinkNote) : null));
 
   const dishName = (id) =>
     menuT.items[id]?.name || menuTranslations.en.items[id]?.name || menuTranslations.tr.items[id]?.name || id;
@@ -264,11 +285,13 @@ export default async function LateNightFoodTaksimPage({ params }) {
               </div>
               <p className="text-[#2B2620]/70 text-sm sm:text-base leading-relaxed mb-6 max-w-3xl" style={{ fontFamily: "var(--font-inter)" }}>
                 {t.dishGroups[gi].intro}
+                {drinkNotes[gi] && <> {drinkNotes[gi]}</>}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                 {groupIds.map((id) => {
                   const item = MENU_BY_ID[id];
-                  if (!item || item.price == null) return null;
+                  if (!item) return null;
+                  const price = livePrice(id);
                   return (
                     <div key={id} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 overflow-hidden flex flex-col">
                       {item.image && (
@@ -287,9 +310,11 @@ export default async function LateNightFoodTaksimPage({ params }) {
                           <h4 className="font-bold text-[#2B2620] text-sm sm:text-base leading-snug" style={{ fontFamily: "var(--font-inter)" }}>
                             {dishName(id)}
                           </h4>
-                          <span className="shrink-0 font-black text-[#9C7A3F] text-sm sm:text-base whitespace-nowrap">
-                            {formatPrice(item.price, lang)}
-                          </span>
+                          {price != null && (
+                            <span className="shrink-0 font-black text-[#9C7A3F] text-sm sm:text-base whitespace-nowrap">
+                              {formatPrice(price, lang)}
+                            </span>
+                          )}
                         </div>
                         <p className="text-xs sm:text-sm text-[#2B2620]/65 leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
                           {dishDesc(id)}

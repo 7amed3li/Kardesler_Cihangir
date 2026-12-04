@@ -47,7 +47,8 @@ const lateNightTranslations = {
       },
       {
         title: "Something Sweet",
-        intro: "Künefe is made to order, so ask for it a little before you want it. Ayran is ₺85 and freshly squeezed orange juice is ₺250.",
+        intro: "Künefe is made to order, so ask for it a little before you want it.",
+        drinkNote: "Ayran is {ayranPrice} and freshly squeezed orange juice is {juicePrice}.",
       },
     ],
     fullMenuTitle: "The Full Menu, All Night",
@@ -154,7 +155,8 @@ const lateNightTranslations = {
       },
       {
         title: "Tatlı Bir Kapanış",
-        intro: "Künefe sipariş üzerine yapılır, biraz erken söylemekte fayda var. Ayran 85 ₺, taze sıkılmış portakal suyu 250 ₺.",
+        intro: "Künefe sipariş üzerine yapılır, biraz erken söylemekte fayda var.",
+        drinkNote: "Ayran {ayranPrice}, taze sıkılmış portakal suyu {juicePrice}.",
       },
     ],
     fullMenuTitle: "Menünün Tamamı, Bütün Gece",
@@ -261,7 +263,8 @@ const lateNightTranslations = {
       },
       {
         title: "وآخرتها حلو",
-        intro: "الكنافة تُحضَّر عند الطلب، فاطلبها قبل أن تحتاجها بقليل. العيران 85 ليرة، وعصير البرتقال الطازج 250 ليرة.",
+        intro: "الكنافة تُحضَّر عند الطلب، فاطلبها قبل أن تحتاجها بقليل.",
+        drinkNote: "العيران {ayranPrice}، وعصير البرتقال الطازج {juicePrice}.",
       },
     ],
     fullMenuTitle: "المنيو كله، طول الليل",
@@ -368,7 +371,8 @@ const lateNightTranslations = {
       },
       {
         title: "На сладкое",
-        intro: "Кюнефе готовят под заказ, так что закажите его чуть заранее. Айран 85 ₺, свежевыжатый апельсиновый сок 250 ₺.",
+        intro: "Кюнефе готовят под заказ, так что закажите его чуть заранее.",
+        drinkNote: "Айран {ayranPrice}, свежевыжатый апельсиновый сок {juicePrice}.",
       },
     ],
     fullMenuTitle: "Всё меню, всю ночь",
@@ -475,7 +479,8 @@ const lateNightTranslations = {
       },
       {
         title: "آخرش یک چیز شیرین",
-        intro: "کنافه به سفارش درست می‌شود، پس کمی زودتر بگویید. دوغ ۸۵ لیر است و آب پرتقال تازه ۲۵۰ لیر.",
+        intro: "کنافه به سفارش درست می‌شود، پس کمی زودتر بگویید.",
+        drinkNote: "دوغ {ayranPrice} است و آب پرتقال تازه {juicePrice}.",
       },
     ],
     fullMenuTitle: "منوی کامل، تا آخر شب",
@@ -582,7 +587,8 @@ const lateNightTranslations = {
       },
       {
         title: "Pour finir en douceur",
-        intro: "Le künefe se fait à la commande, pensez à le demander un peu à l’avance. Ayran 85 ₺, jus d’orange pressé 250 ₺.",
+        intro: "Le künefe se fait à la commande, pensez à le demander un peu à l’avance.",
+        drinkNote: "Ayran {ayranPrice}, jus d’orange pressé {juicePrice}.",
       },
     ],
     fullMenuTitle: "Toute la carte, toute la nuit",
@@ -689,7 +695,8 @@ const lateNightTranslations = {
       },
       {
         title: "Zum Schluss etwas Süßes",
-        intro: "Künefe wird frisch auf Bestellung gemacht, also am besten etwas früher Bescheid sagen. Ayran 85 ₺, frisch gepresster Orangensaft 250 ₺.",
+        intro: "Künefe wird frisch auf Bestellung gemacht, also am besten etwas früher Bescheid sagen.",
+        drinkNote: "Ayran {ayranPrice}, frisch gepresster Orangensaft {juicePrice}.",
       },
     ],
     fullMenuTitle: "Die ganze Karte, die ganze Nacht",
@@ -796,7 +803,8 @@ const lateNightTranslations = {
       },
       {
         title: "Per chiudere in dolcezza",
-        intro: "Il künefe si prepara al momento: ordinatelo con un po’ di anticipo. Ayran a 85 ₺, spremuta d’arancia fresca a 250 ₺.",
+        intro: "Il künefe si prepara al momento: ordinatelo con un po’ di anticipo.",
+        drinkNote: "Ayran a {ayranPrice}, spremuta d’arancia fresca a {juicePrice}.",
       },
     ],
     fullMenuTitle: "Tutto il menu, tutta la notte",
@@ -903,7 +911,8 @@ const lateNightTranslations = {
       },
       {
         title: "Y de postre",
-        intro: "El künefe se hace al momento, así que pídelo con un poco de antelación. Ayran a 85 ₺ y zumo de naranja recién exprimido a 250 ₺.",
+        intro: "El künefe se hace al momento, así que pídelo con un poco de antelación.",
+        drinkNote: "Ayran a {ayranPrice} y zumo de naranja recién exprimido a {juicePrice}.",
       },
     ],
     fullMenuTitle: "La carta entera, toda la noche",
@@ -1010,7 +1019,8 @@ const lateNightTranslations = {
       },
       {
         title: "最后来点甜的",
-        intro: "库纳法是现点现做的，想吃的话早点说一声。咸酸奶 85 ₺，鲜榨橙汁 250 ₺。",
+        intro: "库纳法是现点现做的，想吃的话早点说一声。",
+        drinkNote: "咸酸奶 {ayranPrice}，鲜榨橙汁 {juicePrice}。",
       },
     ],
     fullMenuTitle: "全菜单，整晚都有",
@@ -1117,7 +1127,8 @@ const lateNightTranslations = {
       },
       {
         title: "마무리는 달달하게",
-        intro: "퀴네페는 주문하면 그때 만들어요. 드시고 싶으면 조금 일찍 말씀해 주세요. 아이란 85 ₺, 착즙 오렌지 주스 250 ₺예요.",
+        intro: "퀴네페는 주문하면 그때 만들어요. 드시고 싶으면 조금 일찍 말씀해 주세요.",
+        drinkNote: "아이란 {ayranPrice}, 착즙 오렌지 주스 {juicePrice}예요.",
       },
     ],
     fullMenuTitle: "전체 메뉴, 밤새도록",
