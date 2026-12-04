@@ -172,7 +172,7 @@ export default async function sitemap() {
       }));
     })(),
     // ── Story & Guide Pages (All 11 Languages) ──
-    // Dish stories, first-visit guide, live prices page, Cihangir guide.
+    // Dish stories, first-visit guide, Cihangir guide.
     // Root URL of each slug serves the Turkish default; alternates cover
     // all 11 locales plus x-default.
     ...(() => {
@@ -183,7 +183,6 @@ export default async function sitemap() {
         'hunkar-begendi-story',
         'kunefe-story',
         'first-visit-kebab-guide',
-        'menu-prices',
         'cihangir-food-guide',
       ];
       const storyLocales = ['en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh', 'ko'];
