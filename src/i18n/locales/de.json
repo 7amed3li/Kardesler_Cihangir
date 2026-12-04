@@ -151,6 +151,7 @@
     "orderLine": "Bestellhotline",
     "workHoursLabel": "Öffnungszeiten",
     "workHours": "Täglich: 09:00 - 02:00 Uhr",
+    "lateNightNote": "Wir öffnen jeden Tag um 09:00 Uhr und schließen um 02:00 Uhr, und die Küche serviert die gesamte Karte bis zur Schließung.",
     "followUs": "Folgen Sie Uns",
     "whatsapp": "Telefonische Bestellung",
     "findUs": "Finden Sie Uns"
@@ -185,6 +186,8 @@
   "galleryBadge": "Atmosphäre & Geschmack",
   "galleryTitle": "Fotogalerie",
   "locationHours": "Täglich: 09:00 – 02:00 Uhr",
+  "locationLateNight": "Jeden Tag bis 2 Uhr geöffnet, und die gesamte Karte wird auch nach Mitternacht serviert.",
+  "locationLateNightLink": "Spät essen nahe Taksim",
   "callNow": "Jetzt Anrufen",
   "directions": "Route",
   "vipBooking": "VIP & Tischreservierung",

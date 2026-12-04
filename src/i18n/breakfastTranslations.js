@@ -127,6 +127,9 @@ const breakfastTranslations = {
     nearbyTitle: "في قلب أجمل أحياء إسطنبول",
     nearbyText: `يقع كارديشلر في جيهانكير، حي هادئ قريب من وسط المدينة. نبعد حوالي 10 دقائق مشياً عن ميدان تقسيم، وقريبون من شارع الاستقلال، غلاطة، كاراكوي، شيشهانه، وقصر دولمة بهتشه.`,
     walkInsWelcome: "الحضور المباشر مرحب به — لا حاجة للحجز المسبق",
+    whereBreakfastQ: "أين يجب أن أتناول الإفطار في جيهانكير؟",
+    whereBreakfastA: "في كارديشلر كباب، على بعد خمس دقائق من ميدان تقسيم: إفطار سربمه وفطور تركي كامل كل يوم من 09:00 إلى 13:00، دون حاجة إلى حجز.",
+    lateNightLinkText: "طعام آخر الليل: مفتوح حتى 2 فجراً",
     priceDisclaimer: "قد تتغير الأسعار. يُرجى مراجعة القائمة الحالية أو الاتصال بالمطعم للتأكد من الأسعار.",
     faqTitle: "الأسئلة الشائعة",
     faq: [
@@ -178,6 +181,9 @@ const breakfastTranslations = {
     nearbyTitle: "В сердце самого очаровательного района Стамбула",
     nearbyText: `Kardeşler расположен в Джихангире, в тихом районе рядом с центром. Мы находимся примерно в 10 минутах ходьбы от площади Таксим, недалеко от улицы Истикляль, Галаты, Каракёя, Шишхане и дворца Долмабахче.`,
     walkInsWelcome: "Без бронирования — приходите в любое время",
+    whereBreakfastQ: "Где позавтракать в Джихангире?",
+    whereBreakfastA: "В Kardeşler Kebap, в пяти минутах от площади Таксим: серпме кахвалты и полный турецкий завтрак каждый день с 09:00 до 13:00, бронирование не нужно.",
+    lateNightLinkText: "Еда ночью: открыто до 02:00",
     priceDisclaimer: "Цены могут меняться. Пожалуйста, проверьте актуальное меню или позвоните в ресторан.",
     faqTitle: "Часто задаваемые вопросы",
     faq: [
@@ -229,6 +235,9 @@ const breakfastTranslations = {
     nearbyTitle: "در قلب دلنشین‌ترین محله استانبول",
     nearbyText: `کاردشلر در جیهانگیر واقع شده است، محله‌ای آرام نزدیک مرکز شهر. ما حدود ۱۰ دقیقه پیاده‌روی از میدان تقسیم فاصله داریم و نزدیک خیابان استقلال، گالاتا، کاراکوی، شیشهانه و کاخ دلمه باغچه هستیم.`,
     walkInsWelcome: "بدون نیاز به رزرو — مستقیماً تشریف بیاورید",
+    whereBreakfastQ: "در جهانگیر کجا صبحانه بخورم؟",
+    whereBreakfastA: "در کارداشلر کباب، در پنج دقیقه‌ای میدان تقسیم: صبحانه گسترده (سرپمه) و صبحانه کامل ترکی هر روز از ۰۹:۰۰ تا ۱۳:۰۰، بدون نیاز به رزرو.",
+    lateNightLinkText: "غذای آخر شب: باز تا ۲ بامداد",
     priceDisclaimer: "قیمت‌ها ممکن است تغییر کنند. لطفاً منوی فعلی را بررسی کنید یا با رستوران تماس بگیرید.",
     faqTitle: "سوالات متداول",
     faq: [
@@ -280,6 +289,9 @@ const breakfastTranslations = {
     nearbyTitle: "Au cœur du quartier le plus charmant d'Istanbul",
     nearbyText: `Kardeşler est situé à Cihangir, un quartier paisible près du centre-ville. Nous sommes à environ 10 minutes à pied de la place Taksim, près de la rue İstiklal, de Galata, Karaköy, Şişhane et du palais de Dolmabahçe.`,
     walkInsWelcome: "Venez directement — Aucune réservation nécessaire",
+    whereBreakfastQ: "Où prendre le petit-déjeuner à Cihangir ?",
+    whereBreakfastA: "Chez Kardeşler Kebap, à cinq minutes de la place Taksim : serpme kahvaltı et petit-déjeuner turc complet tous les jours de 09h00 à 13h00, sans réservation.",
+    lateNightLinkText: "Manger tard : ouvert jusqu’à 2 h",
     priceDisclaimer: "Les prix peuvent changer. Veuillez consulter le menu actuel ou appeler le restaurant.",
     faqTitle: "Questions fréquentes",
     faq: [
@@ -331,6 +343,9 @@ const breakfastTranslations = {
     nearbyTitle: "Im Herzen des charmantesten Viertels Istanbuls",
     nearbyText: `Kardeşler liegt in Cihangir, einem ruhigen Viertel nahe dem Stadtzentrum. Wir sind etwa 10 Gehminuten vom Taksim-Platz entfernt, nahe der İstiklal-Straße, Galata, Karaköy, Şişhane und dem Dolmabahçe-Palast.`,
     walkInsWelcome: "Ohne Reservierung — Kommen Sie einfach vorbei",
+    whereBreakfastQ: "Wo sollte ich in Cihangir frühstücken?",
+    whereBreakfastA: "Bei Kardeşler Kebap, fünf Minuten vom Taksim-Platz: Serpme Kahvaltı und ein komplettes türkisches Frühstück, jeden Tag von 09:00 bis 13:00 Uhr, ohne Reservierung.",
+    lateNightLinkText: "Spät essen: bis 2 Uhr geöffnet",
     priceDisclaimer: "Preise können sich ändern. Bitte überprüfen Sie die aktuelle Speisekarte oder rufen Sie das Restaurant an.",
     faqTitle: "Häufig gestellte Fragen",
     faq: [
@@ -382,6 +397,9 @@ const breakfastTranslations = {
     nearbyTitle: "Nel cuore del quartiere più affascinante di Istanbul",
     nearbyText: `Kardeşler si trova a Cihangir, un quartiere tranquillo vicino al centro città. Siamo a circa 10 minuti a piedi da Piazza Taksim, vicino a Via İstiklal, Galata, Karaköy, Şişhane e Palazzo Dolmabahçe.`,
     walkInsWelcome: "Venite direttamente — Nessuna prenotazione necessaria",
+    whereBreakfastQ: "Dove fare colazione a Cihangir?",
+    whereBreakfastA: "Da Kardeşler Kebap, a cinque minuti da piazza Taksim: serpme kahvaltı e colazione turca completa tutti i giorni dalle 09:00 alle 13:00, senza prenotazione.",
+    lateNightLinkText: "Mangiare tardi: aperto fino alle 2",
     priceDisclaimer: "I prezzi possono variare. Consultare il menu attuale o chiamare il ristorante.",
     faqTitle: "Domande frequenti",
     faq: [
@@ -433,6 +451,9 @@ const breakfastTranslations = {
     nearbyTitle: "En el corazón del barrio más encantador de Estambul",
     nearbyText: `Kardeşler está ubicado en Cihangir, un barrio tranquilo cerca del centro de la ciudad. Estamos a aproximadamente 10 minutos caminando de la Plaza Taksim, cerca de la calle İstiklal, Galata, Karaköy, Şişhane y el Palacio Dolmabahçe.`,
     walkInsWelcome: "Venga directamente — No se necesita reserva",
+    whereBreakfastQ: "¿Dónde desayunar en Cihangir?",
+    whereBreakfastA: "En Kardeşler Kebap, a cinco minutos de la plaza Taksim: serpme kahvaltı y un desayuno turco completo todos los días de 09:00 a 13:00, sin reserva.",
+    lateNightLinkText: "Comer tarde: abierto hasta las 2",
     priceDisclaimer: "Los precios pueden cambiar. Consulte el menú actual o llame al restaurante.",
     faqTitle: "Preguntas frecuentes",
     faq: [
@@ -484,6 +505,9 @@ const breakfastTranslations = {
     nearbyTitle: "伊斯坦布尔最迷人街区的中心",
     nearbyText: `Kardeşler 位于奇杭吉尔，是市中心附近的安静街区。距塔克西姆广场约10分钟步行路程，靠近独立大街、加拉太、卡拉柯伊、希希哈内和多尔玛巴赫切宫。`,
     walkInsWelcome: "无需预订 — 随时欢迎光临",
+    whereBreakfastQ: "在吉汉吉尔应该去哪里吃早餐？",
+    whereBreakfastA: "Kardeşler Kebap，距塔克西姆广场五分钟：每天09:00至13:00供应塞尔普梅早餐和完整的土耳其早餐，无需预订。",
+    lateNightLinkText: "深夜美食：营业至凌晨2点",
     priceDisclaimer: "价格可能会变动。请查看当前菜单或致电餐厅确认。",
     faqTitle: "常见问题",
     faq: [
@@ -535,6 +559,9 @@ const breakfastTranslations = {
     nearbyTitle: "이스탄불에서 가장 매력적인 동네 한가운데",
     nearbyText: `Kardeşler는 번화한 도심 가까이에 있는 조용한 동네 Cihangir에 있습니다. 탁심 광장에서 걸어서 약 10분 거리이며, 이스티클랄 거리, 갈라타, 카라쾨이, 시슈하네, 돌마바흐체 궁전과도 가까워요.`,
     walkInsWelcome: "예약 없이 바로 오셔도 됩니다",
+    whereBreakfastQ: "지한기르에서 아침 식사는 어디서 해야 하나요?",
+    whereBreakfastA: "탁심 광장에서 5분 거리인 Kardeşler Kebap에서: 매일 09:00부터 13:00까지 세르프메 카흐발트와 완전한 터키식 아침 식사를 예약 없이 드실 수 있습니다.",
+    lateNightLinkText: "심야 음식: 새벽 2시까지 영업",
     priceDisclaimer: "가격은 바뀔 수 있습니다. 오늘 가격은 현재 메뉴를 확인하시거나 레스토랑에 전화해 주세요.",
     faqTitle: "자주 묻는 질문",
     faq: [

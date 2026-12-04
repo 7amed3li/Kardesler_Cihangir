@@ -1,34 +1,92 @@
 import React from "react";
 import Link from "next/link";
-import { MapPin, Clock, Phone, Navigation, Star, UtensilsCrossed, Truck } from "lucide-react";
+import Image from "next/image";
+import {
+  MapPin,
+  Clock,
+  Phone,
+  Navigation,
+  Star,
+  UtensilsCrossed,
+  Truck,
+  CalendarCheck,
+  Footprints,
+  TrainFront,
+  CableCar,
+} from "lucide-react";
 import lateNightTranslations from "@/i18n/lateNightTranslations";
+import { menuTranslations } from "@/i18n/translations";
+import { menuData } from "@/data/menuData";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 
 const slug = "late-night-food-taksim";
 const siteUrl = RESTAURANT_INFO.siteUrl;
+
+const LOCALES = ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh", "ko"];
+
+const OG_LOCALES = {
+  tr: "tr_TR",
+  en: "en_US",
+  ar: "ar_EG",
+  ru: "ru_RU",
+  fa: "fa_IR",
+  fr: "fr_FR",
+  de: "de_DE",
+  it: "it_IT",
+  es: "es_ES",
+  zh: "zh_CN",
+  ko: "ko_KR",
+};
+
+// Dish groups shown on the page, aligned with t.dishGroups order.
+// Prices and images come from menuData; names and descriptions from the
+// per-locale menu translations. Only items with a verified menuData price
+// are listed here.
+const DISH_GROUPS = [
+  ["hunkarbegendi", "adana_kuzu_sis_kebap", "adana_tavuk_sis_kebap", "kuzu_ciger_menu"],
+  ["pastirma_kavurmali_kasarli_pide", "ispanakli_pide", "etli_konya", "peymacun"],
+  ["ezogelin_mercimek_corbasi", "sehriyeli_tavuk_corbasi", "humus", "icli_kofte"],
+  ["kunefe", "firin_sutlac"],
+];
+
+const MENU_BY_ID = {};
+for (const category of menuData) {
+  for (const item of category.items) {
+    MENU_BY_ID[item.id] = item;
+  }
+}
+
+function formatPrice(value, lang) {
+  const locale = lang === "fa" ? "fa-IR" : lang === "ar" ? "ar-u-nu-latn" : lang;
+  return `${new Intl.NumberFormat(locale, { maximumFractionDigits: 0 }).format(value)} ₺`;
+}
+
+const FACT_ICONS = [Clock, UtensilsCrossed, MapPin, CalendarCheck, Truck];
+const ROUTE_ICONS = [Footprints, TrainFront, CableCar];
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
   const lang = resolvedParams?.lang || "tr";
   const t = lateNightTranslations[lang] || lateNightTranslations.en;
 
+  const languages = { "x-default": `${siteUrl}/${slug}` };
+  for (const locale of LOCALES) {
+    languages[locale] = `${siteUrl}/${locale}/${slug}`;
+  }
+
   return {
     title: t.metaTitle,
     description: t.metaDescription,
     alternates: {
       canonical: `${siteUrl}/${lang}/${slug}`,
-      languages: {
-        "x-default": `${siteUrl}/${slug}`,
-        en: `${siteUrl}/en/${slug}`,
-        tr: `${siteUrl}/tr/${slug}`,
-      },
+      languages,
     },
     openGraph: {
       title: t.metaTitle,
       description: t.metaDescription,
       url: `${siteUrl}/${lang}/${slug}`,
       siteName: RESTAURANT_INFO.name,
-      locale: lang === "tr" ? "tr_TR" : "en_US",
+      locale: OG_LOCALES[lang] || "en_US",
       type: "website",
     },
   };
@@ -39,7 +97,13 @@ export default async function LateNightFoodTaksimPage({ params }) {
   const lang = resolvedParams?.lang || "tr";
   const t = lateNightTranslations[lang] || lateNightTranslations.en;
   const isRTL = lang === "ar" || lang === "fa";
-  const prefix = lang === "en" ? "/en" : `/${lang}`;
+  const prefix = `/${lang}`;
+  const menuT = menuTranslations[lang] || menuTranslations.en;
+
+  const dishName = (id) =>
+    menuT.items[id]?.name || menuTranslations.en.items[id]?.name || menuTranslations.tr.items[id]?.name || id;
+  const dishDesc = (id) =>
+    menuT.items[id]?.desc || menuTranslations.en.items[id]?.desc || "";
 
   const faqSchema = {
     "@context": "https://schema.org",
@@ -153,7 +217,141 @@ export default async function LateNightFoodTaksimPage({ params }) {
         </div>
       </section>
 
-      {/* ── 2. DELIVERY ── */}
+      {/* ── 2. QUICK FACTS ── */}
+      <section className="py-14 px-4 sm:px-6 lg:px-8 border-b border-[#9C7A3F]/20">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-2xl sm:text-3xl font-black text-[#2B2620] text-center mb-10" style={{ fontFamily: "var(--font-cairo)" }}>
+            {t.factsTitle}
+          </h2>
+          <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-4">
+            {t.facts.map((fact, i) => {
+              const Icon = FACT_ICONS[i] || Clock;
+              return (
+                <div key={fact.label} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 p-5 space-y-2">
+                  <div className="flex items-center gap-2">
+                    <Icon size={18} className="text-[#9C7A3F] shrink-0" />
+                    <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-[11px]">{fact.label}</h3>
+                  </div>
+                  <p className="text-sm text-[#2B2620]/75 font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+                    {fact.value}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* ── 3. WHAT TO EAT AFTER MIDNIGHT ── */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center space-y-4 mb-14">
+            <h2 className="text-3xl sm:text-4xl font-black text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
+              {t.dishesTitle}
+            </h2>
+            <p className="max-w-2xl mx-auto text-[#2B2620]/70 text-sm sm:text-base leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+              {t.dishesIntro}
+            </p>
+          </div>
+
+          {DISH_GROUPS.map((groupIds, gi) => (
+            <div key={gi} className="mb-14 last:mb-0">
+              <div className="flex items-center gap-3 mb-2">
+                <UtensilsCrossed size={20} className="text-[#9C7A3F] shrink-0" />
+                <h3 className="text-xl sm:text-2xl font-black text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
+                  {t.dishGroups[gi].title}
+                </h3>
+              </div>
+              <p className="text-[#2B2620]/70 text-sm sm:text-base leading-relaxed mb-6 max-w-3xl" style={{ fontFamily: "var(--font-inter)" }}>
+                {t.dishGroups[gi].intro}
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                {groupIds.map((id) => {
+                  const item = MENU_BY_ID[id];
+                  if (!item || item.price == null) return null;
+                  return (
+                    <div key={id} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 overflow-hidden flex flex-col">
+                      {item.image && (
+                        <div className="relative w-full h-44">
+                          <Image
+                            src={item.image}
+                            alt={dishName(id)}
+                            fill
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                            style={{ objectFit: "cover" }}
+                          />
+                        </div>
+                      )}
+                      <div className="p-5 flex flex-col gap-2 flex-1">
+                        <div className="flex items-start justify-between gap-3">
+                          <h4 className="font-bold text-[#2B2620] text-sm sm:text-base leading-snug" style={{ fontFamily: "var(--font-inter)" }}>
+                            {dishName(id)}
+                          </h4>
+                          <span className="shrink-0 font-black text-[#9C7A3F] text-sm sm:text-base whitespace-nowrap">
+                            {formatPrice(item.price, lang)}
+                          </span>
+                        </div>
+                        <p className="text-xs sm:text-sm text-[#2B2620]/65 leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+                          {dishDesc(id)}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ── 4. FULL MENU PROSE ── */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-[#F7F2E7] border-y border-[#9C7A3F]/20">
+        <div className="max-w-3xl mx-auto text-center space-y-6">
+          <h2 className="text-3xl sm:text-4xl font-black text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
+            {t.fullMenuTitle}
+          </h2>
+          <p className="text-[#2B2620]/75 text-sm sm:text-base md:text-lg leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+            {t.fullMenuP1}
+          </p>
+          <p className="text-[#2B2620]/75 text-sm sm:text-base md:text-lg leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+            {t.fullMenuP2}
+          </p>
+        </div>
+      </section>
+
+      {/* ── 5. GETTING HERE LATE ── */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center space-y-4 mb-12">
+            <h2 className="text-3xl sm:text-4xl font-black text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
+              {t.directionsTitle}
+            </h2>
+            <p className="max-w-2xl mx-auto text-[#2B2620]/70 text-sm sm:text-base leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+              {t.directionsIntro}
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            {t.routes.map((route, i) => {
+              const Icon = ROUTE_ICONS[i] || Footprints;
+              return (
+                <div key={route.title} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 p-7 space-y-3">
+                  <div className="flex items-center gap-2.5">
+                    <Icon size={20} className="text-[#9C7A3F] shrink-0" />
+                    <h3 className="font-bold text-[#2B2620] text-base" style={{ fontFamily: "var(--font-inter)" }}>
+                      {route.title}
+                    </h3>
+                  </div>
+                  <p className="text-sm text-[#2B2620]/70 leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+                    {route.text}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* ── 6. DELIVERY ── */}
       <section className="py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto bg-[#F7F2E7] border border-[#9C7A3F]/20 p-8 sm:p-10 flex flex-col sm:flex-row items-start gap-6">
           <div className="flex-1 space-y-4">
@@ -176,7 +374,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
         </div>
       </section>
 
-      {/* ── 3. BUSINESS BLOCK ── */}
+      {/* ── 7. BUSINESS BLOCK ── */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 border-t border-[#9C7A3F]/20 bg-[#F7F2E7]">
         <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
@@ -221,7 +419,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
         </div>
       </section>
 
-      {/* ── 4. FAQ ── */}
+      {/* ── 8. FAQ ── */}
       <section className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl sm:text-4xl font-black text-[#2B2620] text-center mb-12" style={{ fontFamily: "var(--font-cairo)" }}>

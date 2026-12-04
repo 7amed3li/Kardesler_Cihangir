@@ -204,7 +204,7 @@ export default function BreakfastLandingPage({ locale = "en" }) {
             </p>
             {t.lateNightLinkText && (
               <Link
-                href={locale === "tr" ? "/tr/late-night-food-taksim" : "/en/late-night-food-taksim"}
+                href={`/${locale}/late-night-food-taksim`}
                 className="inline-flex items-center gap-2 text-[#9C7A3F] font-bold text-[10px] tracking-[0.2em] uppercase hover:text-[#2B2620] transition-colors"
               >
                 <span className="underline underline-offset-4 decoration-[#9C7A3F]/50">{t.lateNightLinkText}</span>

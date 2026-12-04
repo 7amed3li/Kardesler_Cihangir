@@ -132,17 +132,36 @@ export default async function sitemap() {
         alternates: { languages: bfAlternates },
       }));
     })(),
-    // ── Late-Night Landing Pages (EN + TR) ──
+    // ── Late-Night Landing Pages (All 11 Languages) ──
     ...(() => {
       const lnSlug = 'late-night-food-taksim';
       const lnAlternates = {
         'x-default': `${baseUrl}/${lnSlug}`,
+        tr: `${baseUrl}/${lnSlug}`,
         en: `${baseUrl}/en/${lnSlug}`,
-        tr: `${baseUrl}/tr/${lnSlug}`,
+        ar: `${baseUrl}/ar/${lnSlug}`,
+        ru: `${baseUrl}/ru/${lnSlug}`,
+        fa: `${baseUrl}/fa/${lnSlug}`,
+        fr: `${baseUrl}/fr/${lnSlug}`,
+        de: `${baseUrl}/de/${lnSlug}`,
+        it: `${baseUrl}/it/${lnSlug}`,
+        es: `${baseUrl}/es/${lnSlug}`,
+        zh: `${baseUrl}/zh/${lnSlug}`,
+        ko: `${baseUrl}/ko/${lnSlug}`,
       };
       const lnPages = [
+        { url: `${baseUrl}/${lnSlug}`, priority: 0.9 },
         { url: `${baseUrl}/en/${lnSlug}`, priority: 0.9 },
         { url: `${baseUrl}/tr/${lnSlug}`, priority: 0.9 },
+        { url: `${baseUrl}/ar/${lnSlug}`, priority: 0.85 },
+        { url: `${baseUrl}/ru/${lnSlug}`, priority: 0.85 },
+        { url: `${baseUrl}/fa/${lnSlug}`, priority: 0.85 },
+        { url: `${baseUrl}/fr/${lnSlug}`, priority: 0.85 },
+        { url: `${baseUrl}/de/${lnSlug}`, priority: 0.85 },
+        { url: `${baseUrl}/it/${lnSlug}`, priority: 0.85 },
+        { url: `${baseUrl}/es/${lnSlug}`, priority: 0.85 },
+        { url: `${baseUrl}/zh/${lnSlug}`, priority: 0.85 },
+        { url: `${baseUrl}/ko/${lnSlug}`, priority: 0.85 },
       ];
       return lnPages.map(p => ({
         url: p.url,

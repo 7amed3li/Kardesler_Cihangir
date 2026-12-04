@@ -151,6 +151,7 @@
     "orderLine": "Linea Ordini",
     "workHoursLabel": "Orari di Lavoro",
     "workHours": "Tutti i giorni: 09:00 - 02:00",
+    "lateNightNote": "Apriamo alle 09:00 e chiudiamo alle 02:00 tutti i giorni, e la cucina serve l’intero menu fino alla chiusura.",
     "followUs": "Seguici",
     "whatsapp": "Ordine telefonico",
     "findUs": "Trovaci"
@@ -185,6 +186,8 @@
   "galleryBadge": "Atmosfera & Sapori",
   "galleryTitle": "Galleria Fotografica",
   "locationHours": "Tutti i giorni: 09:00 – 02:00",
+  "locationLateNight": "Aperto tutti i giorni fino alle 2, con l’intero menu servito anche dopo mezzanotte.",
+  "locationLateNightLink": "Mangiare tardi vicino a Taksim",
   "callNow": "Chiama Ora",
   "directions": "Indicazioni",
   "vipBooking": "Prenotazione VIP & Tavoli",
