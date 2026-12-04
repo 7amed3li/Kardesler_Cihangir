@@ -171,6 +171,54 @@ export default async function sitemap() {
         alternates: { languages: lnAlternates },
       }));
     })(),
+    // ── Story & Guide Pages (All 11 Languages) ──
+    // Dish stories, first-visit guide, live prices page, Cihangir guide.
+    // Root URL of each slug serves the Turkish default; alternates cover
+    // all 11 locales plus x-default.
+    ...(() => {
+      const storySlugs = [
+        'adana-vs-urfa-kebab',
+        'lahmacun-story',
+        'ezogelin-soup-story',
+        'hunkar-begendi-story',
+        'kunefe-story',
+        'first-visit-kebab-guide',
+        'menu-prices',
+        'cihangir-food-guide',
+      ];
+      const storyLocales = ['en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh', 'ko'];
+      const entries = [];
+      for (const s of storySlugs) {
+        const alternates = { 'x-default': `${baseUrl}/${s}`, tr: `${baseUrl}/${s}` };
+        for (const loc of storyLocales) {
+          alternates[loc] = `${baseUrl}/${loc}/${s}`;
+        }
+        entries.push({
+          url: `${baseUrl}/${s}`,
+          lastModified: currentDate,
+          changeFrequency: 'weekly',
+          priority: 0.9,
+          alternates: { languages: alternates },
+        });
+        entries.push({
+          url: `${baseUrl}/tr/${s}`,
+          lastModified: currentDate,
+          changeFrequency: 'weekly',
+          priority: 0.9,
+          alternates: { languages: alternates },
+        });
+        for (const loc of storyLocales) {
+          entries.push({
+            url: `${baseUrl}/${loc}/${s}`,
+            lastModified: currentDate,
+            changeFrequency: 'weekly',
+            priority: 0.85,
+            alternates: { languages: alternates },
+          });
+        }
+      }
+      return entries;
+    })(),
     {
       url: `${baseUrl}/about`,
       lastModified: currentDate,
