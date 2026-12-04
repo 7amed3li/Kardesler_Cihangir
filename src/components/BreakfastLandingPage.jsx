@@ -181,15 +181,19 @@ export default function BreakfastLandingPage({ locale = "en" }) {
       <section className="border-t border-[#9C7A3F]/20 bg-[#F7F2E7] py-20 px-4">
         <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
           <div className="space-y-4 flex flex-col items-center">
-            <Clock size={32} className="text-[#9C7A3F]" strokeWidth={1.5} />
-            <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.breakfastHoursTitle}</h3>
+            <div className="flex items-center justify-center gap-3">
+              <Clock size={32} className="text-[#9C7A3F] shrink-0" strokeWidth={1.5} />
+              <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.breakfastHoursTitle}</h3>
+            </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed uppercase tracking-wider">
               {t.faq[2].a}
             </p>
           </div>
           <div className="space-y-4 flex flex-col items-center md:border-l md:border-r border-[#9C7A3F]/20 px-4">
-            <MapPin size={32} className="text-[#9C7A3F]" strokeWidth={1.5} />
-            <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.addressTitle}</h3>
+            <div className="flex items-center justify-center gap-3">
+              <MapPin size={32} className="text-[#9C7A3F] shrink-0" strokeWidth={1.5} />
+              <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.addressTitle}</h3>
+            </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed uppercase tracking-wider mb-4">
               {t.fullAddress}
             </p>
@@ -204,8 +208,10 @@ export default function BreakfastLandingPage({ locale = "en" }) {
             </a>
           </div>
           <div className="space-y-4 flex flex-col items-center">
-            <Phone size={32} className="text-[#9C7A3F]" strokeWidth={1.5} />
-            <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.contactLinkText}</h3>
+            <div className="flex items-center justify-center gap-3">
+              <Phone size={32} className="text-[#9C7A3F] shrink-0" strokeWidth={1.5} />
+              <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.contactLinkText}</h3>
+            </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed uppercase tracking-wider mb-4">
               {t.walkInsWelcome}
             </p>

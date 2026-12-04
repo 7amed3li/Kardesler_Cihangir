@@ -55,10 +55,12 @@ export default function LoyaltyCard() {
             </button>
 
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-tr from-[#D4AF37] to-[#8a6b1c] rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg shadow-[#D4AF37]/20">
-                <Gift size={32} className="text-black" />
+              <div className="flex items-center justify-center gap-3 mb-2">
+                <div className="w-12 h-12 bg-gradient-to-tr from-[#D4AF37] to-[#8a6b1c] rounded-full flex items-center justify-center shrink-0 shadow-lg shadow-[#D4AF37]/20">
+                  <Gift size={24} className="text-black" />
+                </div>
+                <h2 className="text-2xl font-bold text-white">{t.loyalty}</h2>
               </div>
-              <h2 className="text-2xl font-bold text-white mb-2">{t.loyalty}</h2>
               <p className="text-sm text-gray-400">
                 {visits >= 10
                   ? "Congratulations! You earned a free Künefe!"

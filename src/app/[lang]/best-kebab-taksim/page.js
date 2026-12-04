@@ -189,24 +189,30 @@ export default async function BestKebabTaksimPage({ params }) {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="p-8 border border-[#9C7A3F]/20 flex flex-col items-center text-center space-y-4 bg-[#EDE3CE]">
-              <MapPin size={24} className="text-[#9C7A3F]" />
-              <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.addressLabel}</h3>
+              <div className="flex items-center justify-center gap-2.5">
+                <MapPin size={24} className="text-[#9C7A3F] shrink-0" />
+                <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.addressLabel}</h3>
+              </div>
               <p className="text-xs text-[#2B2620]/60 leading-relaxed">
                 {t.addressText}
               </p>
             </div>
             
             <div className="p-8 border border-[#9C7A3F]/20 flex flex-col items-center text-center space-y-4 bg-[#EDE3CE]">
-              <Clock size={24} className="text-[#9C7A3F]" />
-              <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.hoursLabel}</h3>
+              <div className="flex items-center justify-center gap-2.5">
+                <Clock size={24} className="text-[#9C7A3F] shrink-0" />
+                <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.hoursLabel}</h3>
+              </div>
               <p className="text-xs text-[#2B2620]/60 leading-relaxed">
                 {t.hoursText}
               </p>
             </div>
 
             <div className="p-8 border border-[#9C7A3F]/20 flex flex-col items-center text-center space-y-4 bg-[#EDE3CE]">
-              <Phone size={24} className="text-[#9C7A3F]" />
-              <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.reservationsLabel}</h3>
+              <div className="flex items-center justify-center gap-2.5">
+                <Phone size={24} className="text-[#9C7A3F] shrink-0" />
+                <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.reservationsLabel}</h3>
+              </div>
               <p className="text-xs text-[#2B2620]/60 leading-relaxed mb-4">
                 {t.reservationsText}
               </p>
