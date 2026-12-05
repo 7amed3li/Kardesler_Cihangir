@@ -108,7 +108,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "4.6",
-      reviewCount: "1738",
+      reviewCount: "1743",
     },
     sameAs: [
       RESTAURANT_INFO.instagram,

@@ -175,7 +175,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "4.6",
-      reviewCount: "1738",
+      reviewCount: "1743",
     },
     sameAs: [
       RESTAURANT_INFO.instagram,

@@ -270,7 +270,7 @@ const globalSchemaGraph = {
       aggregateRating: {
         "@type": "AggregateRating",
         ratingValue: "4.6",
-        reviewCount: "1738",
+        reviewCount: "1743",
         bestRating: "5",
         worstRating: "1",
       },
