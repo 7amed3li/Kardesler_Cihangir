@@ -182,6 +182,7 @@ export default async function sitemap() {
         'ezogelin-soup-story',
         'hunkar-begendi-story',
         'kunefe-story',
+        'serpme-story',
         'first-visit-kebab-guide',
         'cihangir-food-guide',
       ];
