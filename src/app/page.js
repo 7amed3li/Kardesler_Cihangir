@@ -630,7 +630,7 @@ export default function Home() {
                 </div>
                 <div className="pt-1">
                   <p className="text-[#2B2620] text-sm sm:text-base font-medium leading-relaxed max-w-sm group-hover:text-[#9C7A3F] transition-colors" style={{ fontFamily: "var(--font-inter)" }}>
-                    Firuzağa Mah. Firuzağa Camii Sok. No:1A, Cihangir, Beyoğlu, İstanbul
+                    Defterdar Yokuşu No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, İstanbul
                   </p>
                 </div>
               </a>

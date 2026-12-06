@@ -214,17 +214,17 @@ export default function ReviewSection() {
       ko: "원본 리뷰 보기",
     },
     totalStats: {
-      tr: "Toplam 4,550+ Doğrulanmış Yorum",
-      en: "Over 4,550+ Verified Reviews Across Platforms",
-      ar: "أكثر من 4,550+ تقييم حقيقي وموثق عبر المنصات",
-      fa: "بیش از ۴,۵۵۰+ نظر واقعی در پلتفرم‌ها",
-      fr: "Plus de 4 550+ avis vérifiés",
-      ru: "Более 4 550+ проверенных отзывов",
-      de: "Über 4.550+ verifizierte Bewertungen auf allen Plattformen",
-      it: "Oltre 4.550+ recensioni verificate su varie piattaforme",
-      es: "Más de 4.550+ reseñas verificadas en todas las plataformas",
-      zh: "各平台累计超过 4,550+ 条真实评价",
-      ko: "여러 플랫폼에서 모인 검증된 리뷰 4,550+개",
+      tr: "Toplam 5,000+ Doğrulanmış Yorum",
+      en: "Over 5,000+ Verified Reviews Across Platforms",
+      ar: "أكثر من 5,000+ تقييم حقيقي وموثق عبر المنصات",
+      fa: "بیش از ۵,۰۰۰+ نظر واقعی در پلتفرم‌ها",
+      fr: "Plus de 5 000+ avis vérifiés",
+      ru: "Более 5 000+ проверенных отзывов",
+      de: "Über 5.000+ verifizierte Bewertungen auf allen Plattformen",
+      it: "Oltre 5.000+ recensioni verificate su varie piattaforme",
+      es: "Más de 5.000+ reseñas verificadas en todas las plataformas",
+      zh: "各平台累计超过 5,000+ 条真实评价",
+      ko: "여러 플랫폼에서 모인 검증된 리뷰 5,000+개",
     },
     photoBadge: {
       tr: "Fotoğraf",
@@ -311,7 +311,6 @@ export default function ReviewSection() {
             }`}
           >
             <span>{labels.filter5Star[lang] || labels.filter5Star.en}</span>
-            <span className="text-[10px] px-1.5 py-0.5 bg-black/10 rounded-full font-bold">4,970+</span>
           </button>
 
           {/* 3. Google Maps Filter */}

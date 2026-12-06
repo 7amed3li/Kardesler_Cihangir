@@ -9,7 +9,7 @@ const contactContent = {
   tr: {
     title: "İletişim",
     subtitle: "Bize ulaşın, rezervasyon yapın veya sipariş verin",
-    address: "Firuzağa Mah. Firuzağa Camii Sok. No: 1A, Cihangir, Beyoğlu, İstanbul",
+    address: "Defterdar Yokuşu No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, İstanbul",
     addressLabel: "Adres",
     phoneLabel: "Sipariş Hattı",
     hoursLabel: "Çalışma Saatleri",
@@ -21,7 +21,7 @@ const contactContent = {
   en: {
     title: "Contact",
     subtitle: "Reach out to us or place an order",
-    address: "Firuzağa Mah. Firuzağa Camii Sok. No: 1A, Cihangir, Beyoğlu, Istanbul",
+    address: "Defterdar Yokuşu No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, Istanbul",
     addressLabel: "Address",
     phoneLabel: "Order Line",
     hoursLabel: "Working Hours",
@@ -33,7 +33,7 @@ const contactContent = {
   ar: {
     title: "التواصل",
     subtitle: "تواصل معنا، احجز طاولة، أو قدّم طلبك",
-    address: "فيروز آغا مح. فيروز آغا جامع سوك. رقم: 1A، جيهانكير، بيوغلو، إسطنبول",
+    address: "فيروز آغا مح. دفتردار يوكوشو رقم: 1A، جيهانكير، بيوغلو، إسطنبول",
     addressLabel: "العنوان",
     phoneLabel: "خط الطلبات",
     hoursLabel: "ساعات العمل",
@@ -45,7 +45,7 @@ const contactContent = {
   fa: {
     title: "تماس با ما",
     subtitle: "برای رزرو میز، سفارش یا هرگونه سوال با ما در ارتباط باشید",
-    address: "استانبول، بی اوغلو، جهانگیر، محله فیروزآقا، کوچه مسجد فیروزآقا، پلاک ۱A",
+    address: "استانبول، بی اوغلو، جهانگیر، محله فیروزآقا، دفتردار یوکوشو، پلاک ۱A",
     addressLabel: "آدرس",
     phoneLabel: "تلفن تماس و سفارش",
     hoursLabel: "ساعات کاری",
@@ -57,7 +57,7 @@ const contactContent = {
   fr: {
     title: "Contact",
     subtitle: "Contactez-nous, réservez ou passez commande",
-    address: "Firuzağa Mah. Firuzağa Camii Sok. No: 1A, Cihangir, Beyoğlu, Istanbul",
+    address: "Defterdar Yokuşu No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, Istanbul",
     addressLabel: "Adresse",
     phoneLabel: "Ligne de commande",
     hoursLabel: "Horaires d'ouverture",
