@@ -267,13 +267,6 @@ const globalSchemaGraph = {
       acceptsReservations: "True",
       currenciesAccepted: "TRY",
       paymentAccepted: "Cash, Credit Card",
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.6",
-        reviewCount: "1743",
-        bestRating: "5",
-        worstRating: "1",
-      },
       hasMenu: {
         "@type": "Menu",
         name: "Kardeşler Cihangir Menu",

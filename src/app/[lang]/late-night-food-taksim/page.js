@@ -172,11 +172,6 @@ export default async function LateNightFoodTaksimPage({ params }) {
     acceptsReservations: "False",
     currenciesAccepted: "TRY",
     paymentAccepted: "Cash, Credit Card",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.6",
-      reviewCount: "1743",
-    },
     sameAs: [
       RESTAURANT_INFO.instagram,
       `https://www.google.com/maps/place/?q=place_id:${RESTAURANT_INFO.googleMapsPlaceId}`,

@@ -1781,6 +1781,11 @@ export default function OrderFlow() {
                       if (!addressComplete) {
                         e.preventDefault();
                         setOrderAttempted(true);
+                        // F10 (cycle 36): show the minimum hint on the
+                        // first click too when the cart is below the
+                        // district minimum, so the address validation
+                        // does not mask it.
+                        if (belowMinimum) setMinAttempted(true);
                         revealAddressForm(true);
                         return;
                       }
