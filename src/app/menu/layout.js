@@ -153,7 +153,7 @@ export default async function MenuLayout({ children }) {
         name: "Where can I eat the best authentic Lahmacun (لحم بعجين) near Taksim Square?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Kardeşler Kebap Cihangir serves crispy, stone-oven baked Lahmacun prepared with fresh minced lamb & beef, herbs, and served with sumac onions and fresh lemon. Located at Defterdar Yokuşu No:1/A, Firuzağa Mah., Cihangir, just a 5-minute walk from Taksim Square.",
+          text: "Kardeşler Kebap Cihangir serves crispy, stone-oven baked Lahmacun prepared with fresh minced lamb & beef, herbs, and served with sumac onions and fresh lemon. Located at Firuzağa Camii Sok. No:1/A, Firuzağa Mah., Cihangir, just a 5-minute walk from Taksim Square.",
         },
       },
       {

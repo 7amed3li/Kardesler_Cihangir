@@ -9,7 +9,7 @@ const contactContent = {
   tr: {
     title: "İletişim",
     subtitle: "Bize ulaşın, rezervasyon yapın veya sipariş verin",
-    address: "Defterdar Yokuşu No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, İstanbul",
+    address: "Firuzağa Camii Sok. No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, İstanbul",
     addressLabel: "Adres",
     phoneLabel: "Sipariş Hattı",
     hoursLabel: "Çalışma Saatleri",
@@ -21,7 +21,7 @@ const contactContent = {
   en: {
     title: "Contact",
     subtitle: "Reach out to us or place an order",
-    address: "Defterdar Yokuşu No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, Istanbul",
+    address: "Firuzağa Camii Sok. No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, Istanbul",
     addressLabel: "Address",
     phoneLabel: "Order Line",
     hoursLabel: "Working Hours",
@@ -57,7 +57,7 @@ const contactContent = {
   fr: {
     title: "Contact",
     subtitle: "Contactez-nous, réservez ou passez commande",
-    address: "Defterdar Yokuşu No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, Istanbul",
+    address: "Firuzağa Camii Sok. No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, Istanbul",
     addressLabel: "Adresse",
     phoneLabel: "Ligne de commande",
     hoursLabel: "Horaires d'ouverture",

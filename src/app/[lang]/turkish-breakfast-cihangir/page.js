@@ -160,7 +160,7 @@ const faqSchema = {
       name: "How do I get to the restaurant from Taksim?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We are in Cihangir, Beyoğlu. Head down Sıraselviler Avenue from Taksim Square and find us on Defterdar Yokuşu. Use the Get Directions button for Google Maps navigation.",
+        text: "We are in Cihangir, Beyoğlu. Head down Sıraselviler Avenue from Taksim Square and find us on Firuzağa Camii Sok. Use the Get Directions button for Google Maps navigation.",
       },
     },
   ],

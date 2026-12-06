@@ -236,10 +236,10 @@ const globalSchemaGraph = {
       ],
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Defterdar Yokuşu No:1/A, Firuzağa Mah.",
+        streetAddress: "Firuzağa Camii Sok. No:1/A, Firuzağa Mah.",
         addressLocality: "Cihangir, Beyoğlu",
         addressRegion: "İstanbul",
-        postalCode: "34425",
+        postalCode: "34433",
         addressCountry: "TR",
       },
       geo: {

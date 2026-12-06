@@ -55,11 +55,11 @@ const lateNightTranslations = {
     fullMenuP1: "Plenty of kitchens quietly shrink the menu after a certain hour: the grill closes, the oven goes off, and late guests get whatever is left. That worry sits behind the question every late-night list in this city gets asked, and it is not how Kardeşler works.",
     fullMenuP2: "Here the menu at 01:00 is the menu at lunch. The full menu runs from 09:00 to 02:00, all of it: kebabs, pide, lahmacun, soups, mezes and desserts. If it is on the menu at noon, you can order it after midnight.",
     directionsTitle: "Getting Here Late",
-    directionsIntro: "Kardeşler sits on Defterdar Yokuşu in Cihangir, the first street down from Taksim towards the Bosphorus. Late at night, most people come on foot.",
+    directionsIntro: "Kardeşler sits on Firuzağa Camii Sok. in Cihangir, a few minutes down from Taksim towards the Bosphorus. Late at night, most people come on foot.",
     routes: [
       {
         title: "On Foot from Taksim Square",
-        text: "Put the Republic Monument behind you and walk down Sıraselviler Avenue into Cihangir. The restaurant is on Defterdar Yokuşu, about five minutes from the square.",
+        text: "Put the Republic Monument behind you and walk down Sıraselviler Avenue into Cihangir. The restaurant is on Firuzağa Camii Sok., about five minutes from the square.",
       },
       {
         title: "M2 Metro",
@@ -163,11 +163,11 @@ const lateNightTranslations = {
     fullMenuP1: "Birçok mutfak belli bir saatten sonra menüyü sessizce daraltır: ızgara kapanır, fırın söner, gece gelen misafire ne kaldıysa o kalır. Bu şehirde gece açık mekan listelerinin hepsine sorulan sorunun arkasındaki kaygı bu. Kardeşler'de işleyiş böyle değil.",
     fullMenuP2: "Burada gece 01.00'deki menü, öğlen menüsünün aynısı. Menünün tamamı 09.00'dan 02.00'ye kadar servis edilir: kebaplar, pideler, lahmacun, çorbalar, mezeler ve tatlılar. Öğlen menüde ne varsa, gece yarısından sonra da sipariş edebilirsiniz.",
     directionsTitle: "Gece Geç Saatte Nasıl Gelinir?",
-    directionsIntro: "Kardeşler, Taksim'den Boğaz'a inen ilk sokaklardan Defterdar Yokuşu'nda, Cihangir'de. Gece geç saatte gelenlerin çoğu yürüyerek gelir.",
+    directionsIntro: "Kardeşler, Taksim'e yürüyerek birkaç dakika, Cihangir'de Firuzağa Camii Sokak'ta. Gece geç saatte gelenlerin çoğu yürüyerek gelir.",
     routes: [
       {
         title: "Taksim Meydanı'ndan Yürüyerek",
-        text: "Cumhuriyet Anıtı'nı arkanıza alıp Sıraselviler Caddesi'nden Cihangir'e doğru inin. Restoran Defterdar Yokuşu'nda, meydana yaklaşık beş dakika.",
+        text: "Cumhuriyet Anıtı'nı arkanıza alıp Sıraselviler Caddesi'nden Cihangir'e doğru inin. Restoran Firuzağa Camii Sokak'ta, meydana yaklaşık beş dakika.",
       },
       {
         title: "M2 Metrosu",
@@ -595,11 +595,11 @@ const lateNightTranslations = {
     fullMenuP1: "Beaucoup de cuisines réduisent leur carte en douce après une certaine heure : on éteint le grill, on ferme le four, et le client de nuit se contente de ce qui reste. C’est la crainte derrière la question posée à toutes les adresses nocturnes de la ville. Ici, on ne fait pas comme ça.",
     fullMenuP2: "À 1 h du matin, on vous sert la même carte qu’à midi. De 09h00 à 02h00, tout est là : kebabs, pides, lahmacun, soupes, mezzés et desserts. Un plat à la carte à midi se commande aussi après minuit.",
     directionsTitle: "Nous rejoindre tard le soir",
-    directionsIntro: "Kardeşler est dans Defterdar Yokuşu, à Cihangir, la première rue qui descend de Taksim vers le Bosphore. Le soir tard, on vient surtout à pied.",
+    directionsIntro: "Kardeşler est dans Firuzağa Camii Sok., à Cihangir, à quelques minutes de Taksim en descendant vers le Bosphore. Le soir tard, on vient surtout à pied.",
     routes: [
       {
         title: "À pied depuis la place Taksim",
-        text: "Dos au monument de la République, descendez l’avenue Sıraselviler vers Cihangir. Le restaurant est dans Defterdar Yokuşu, à cinq minutes environ de la place.",
+        text: "Dos au monument de la République, descendez l’avenue Sıraselviler vers Cihangir. Le restaurant est dans Firuzağa Camii Sok., à cinq minutes environ de la place.",
       },
       {
         title: "Métro M2",
@@ -703,11 +703,11 @@ const lateNightTranslations = {
     fullMenuP1: "Viele Küchen fahren die Karte ab einer gewissen Uhrzeit still herunter: Grill aus, Ofen zu, und für den späten Gast bleibt, was übrig ist. Genau diese Sorge steckt hinter der Frage, die jede Nachtadresse dieser Stadt zu hören bekommt. Bei uns läuft das anders.",
     fullMenuP2: "Um 1 Uhr nachts gibt es bei uns dieselbe Karte wie mittags. Von 09:00 bis 02:00 Uhr wird alles serviert: Kebaps, Pide, Lahmacun, Suppen, Meze und Desserts. Was mittags auf der Karte steht, bestellen Sie auch nach Mitternacht.",
     directionsTitle: "So kommen Sie nachts zu uns",
-    directionsIntro: "Kardeşler liegt in der Defterdar Yokuşu in Cihangir, der ersten Straße vom Taksim hinunter zum Bosporus. Nachts kommen die meisten Gäste zu Fuß.",
+    directionsIntro: "Kardeşler liegt in der Firuzağa Camii Sok. in Cihangir, wenige Minuten vom Taksim hinunter zum Bosporus. Nachts kommen die meisten Gäste zu Fuß.",
     routes: [
       {
         title: "Zu Fuß vom Taksim-Platz",
-        text: "Vom Republikdenkmal die Sıraselviler-Allee hinunter Richtung Cihangir. Das Restaurant liegt in der Defterdar Yokuşu, rund fünf Minuten vom Platz.",
+        text: "Vom Republikdenkmal die Sıraselviler-Allee hinunter Richtung Cihangir. Das Restaurant liegt in der Firuzağa Camii Sok., rund fünf Minuten vom Platz.",
       },
       {
         title: "Metro M2",
@@ -811,11 +811,11 @@ const lateNightTranslations = {
     fullMenuP1: "Tante cucine, passata una certa ora, riducono il menu in silenzio: griglia spenta, forno chiuso, e a chi arriva tardi resta quello che resta. È la preoccupazione dietro la domanda che fanno a tutti i locali notturni di questa città. Da noi non funziona così.",
     fullMenuP2: "Qui il menu dell’una di notte è quello del pranzo. Dalle 09:00 alle 02:00 si serve tutto: kebab, pide, lahmacun, zuppe, meze e dessert. Se un piatto è nel menu a mezzogiorno, lo potete ordinare dopo mezzanotte.",
     directionsTitle: "Come arrivare a tarda sera",
-    directionsIntro: "Kardeşler è in Defterdar Yokuşu, a Cihangir, la prima strada che scende da Taksim verso il Bosforo. A tarda sera quasi tutti arrivano a piedi.",
+    directionsIntro: "Kardeşler è in Firuzağa Camii Sok., a Cihangir, a pochi minuti da Taksim scendendo verso il Bosforo. A tarda sera quasi tutti arrivano a piedi.",
     routes: [
       {
         title: "A piedi da piazza Taksim",
-        text: "Dal Monumento alla Repubblica scendete lungo viale Sıraselviler verso Cihangir. Il ristorante è in Defterdar Yokuşu, a circa cinque minuti dalla piazza.",
+        text: "Dal Monumento alla Repubblica scendete lungo viale Sıraselviler verso Cihangir. Il ristorante è in Firuzağa Camii Sok., a circa cinque minuti dalla piazza.",
       },
       {
         title: "Metro M2",
@@ -919,11 +919,11 @@ const lateNightTranslations = {
     fullMenuP1: "Muchas cocinas, a partir de cierta hora, recortan la carta sin decir nada: parrilla apagada, horno cerrado, y al que llega tarde le toca lo que quede. Esa es la preocupación detrás de la pregunta que le hacen a todos los sitios nocturnos de esta ciudad. Aquí no trabajamos así.",
     fullMenuP2: "La carta de la 1 de la madrugada es la del mediodía. De 09:00 a 02:00 se sirve todo: kebabs, pides, lahmacun, sopas, mezes y postres. Lo que está en la carta a mediodía se puede pedir pasada la medianoche.",
     directionsTitle: "Cómo llegar de noche",
-    directionsIntro: "Kardeşler está en Defterdar Yokuşu, en Cihangir, la primera calle que baja de Taksim hacia el Bósforo. De noche, casi todo el mundo viene andando.",
+    directionsIntro: "Kardeşler está en Firuzağa Camii Sok., en Cihangir, a pocos minutos de Taksim bajando hacia el Bósforo. De noche, casi todo el mundo viene andando.",
     routes: [
       {
         title: "Andando desde la plaza Taksim",
-        text: "Desde el Monumento a la República, bajad por la avenida Sıraselviler hacia Cihangir. El restaurante está en Defterdar Yokuşu, a unos cinco minutos de la plaza.",
+        text: "Desde el Monumento a la República, bajad por la avenida Sıraselviler hacia Cihangir. El restaurante está en Firuzağa Camii Sok., a unos cinco minutos de la plaza.",
       },
       {
         title: "Metro M2",
@@ -1027,11 +1027,11 @@ const lateNightTranslations = {
     fullMenuP1: "很多厨房一过某个时间，就悄悄把菜单缩水：烤炉关了，石窑熄了，半夜来的客人只能吃剩下的。这座城市每一家深夜餐厅都会被问到这个问题，担心的就是这个。我们家不这样。",
     fullMenuP2: "凌晨1点的菜单，就是中午的菜单。从 09:00 到 02:00，烤肉、皮塔饼、土耳其薄饼、汤、前菜和甜点，全都点得到。中午菜单上有的，过午夜照样能点。",
     directionsTitle: "大半夜怎么过来",
-    directionsIntro: "Kardeşler 在吉汉吉尔的 Defterdar Yokuşu 街上，是从塔克西姆往博斯普鲁斯海峡方向下去的第一条街。大半夜来的客人，大多是走路过来的。",
+    directionsIntro: "Kardeşler 在吉汉吉尔的 Firuzağa Camii Sok. 街上，从塔克西姆往博斯普鲁斯海峡方向下去几分钟就到。大半夜来的客人，大多是走路过来的。",
     routes: [
       {
         title: "从塔克西姆广场走过来",
-        text: "背对共和国纪念碑，沿 Sıraselviler 大道往吉汉吉尔方向走。餐厅在 Defterdar Yokuşu 街上，离广场走路大约5分钟。",
+        text: "背对共和国纪念碑，沿 Sıraselviler 大道往吉汉吉尔方向走。餐厅在 Firuzağa Camii Sok. 街上，离广场走路大约5分钟。",
       },
       {
         title: "地铁 M2 线",
@@ -1135,11 +1135,11 @@ const lateNightTranslations = {
     fullMenuP1: "어느 주방이든 어느 시간이 지나면 메뉴를 조용히 줄이기 마련입니다. 그릴은 끄고 오븐은 닫고, 밤늦게 온 손님에게는 남은 것만 남는 거죠. 이 도시의 심야 음식점마다 듣는 질문 뒤에는 바로 그 걱정이 있어요. 저희는 그렇게 하지 않습니다.",
     fullMenuP2: "새벽 1시의 메뉴가 점심 메뉴와 똑같아요. 09:00부터 02:00까지 전부 나갑니다. 케밥, 피데, 라흐마준, 수프, 메제, 디저트까지요. 정오에 메뉴에 있으면 자정이 넘어서도 주문하실 수 있어요.",
     directionsTitle: "밤늦게 오시는 길",
-    directionsIntro: "Kardeşler는 지한기르 Defterdar Yokuşu에 있어요. 탁심에서 보스포루스 쪽으로 내려가는 첫 번째 거리예요. 밤늦게 오시는 분들은 대부분 걸어오세요.",
+    directionsIntro: "Kardeşler는 지한기르 Firuzağa Camii Sok.에 있어요. 탁심에서 보스포루스 쪽으로 내려가 몇 분이면 도착해요. 밤늦게 오시는 분들은 대부분 걸어오세요.",
     routes: [
       {
         title: "탁심 광장에서 걸어오기",
-        text: "공화국 기념비를 등지고 Sıraselviler 거리를 따라 지한기르 쪽으로 내려오세요. 식당은 Defterdar Yokuşu에 있고, 광장에서 걸어서 5분쯤 걸려요.",
+        text: "공화국 기념비를 등지고 Sıraselviler 거리를 따라 지한기르 쪽으로 내려오세요. 식당은 Firuzağa Camii Sok.에 있고, 광장에서 걸어서 5분쯤 걸려요.",
       },
       {
         title: "지하철 M2",

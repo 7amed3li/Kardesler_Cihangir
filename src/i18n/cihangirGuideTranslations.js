@@ -63,7 +63,7 @@ const cihangirGuideTranslations = {
       {
         title: "Getting to Cihangir",
         paras: [
-          "From Taksim Square it is a five-minute walk down Sıraselviler Avenue into the quarter; the restaurant stands on Defterdar Yokuşu at the Cihangir entrance of the neighbourhood. The M2 metro brings you to Taksim from either side of the city.",
+          "From Taksim Square it is a five-minute walk down Sıraselviler Avenue into the quarter; the restaurant stands on Firuzağa Camii Sok. at the Cihangir entrance of the neighbourhood. The M2 metro brings you to Taksim from either side of the city.",
           "From the waterfront, the F1 funicular climbs from Kabataş to Taksim in about three minutes, and Cihangir is the downhill walk from there. However you arrive, you arrive hungry in the right place: the kitchen is open until 02:00 every day.",
         ],
       },
@@ -156,7 +156,7 @@ const cihangirGuideTranslations = {
       {
         title: "Cihangir'e ulaşım",
         paras: [
-          "Taksim Meydanı'ndan Sıraselviler Caddesi'nden aşağı mahalleye beş dakikalık bir yürüyüş; lokanta Defterdar Yokuşu üstünde, mahallenin Cihangir girişinde durur. M2 metrosu sizi şehrin iki yanından da Taksim'e getirir.",
+          "Taksim Meydanı'ndan Sıraselviler Caddesi'nden aşağı mahalleye beş dakikalık bir yürüyüş; lokanta Firuzağa Camii Sokak üstünde, mahallenin Cihangir girişinde durur. M2 metrosu sizi şehrin iki yanından da Taksim'e getirir.",
           "Sahil tarafından F1 füniküleri Kabataş'tan Taksim'e yaklaşık üç dakikada çıkar; Cihangir oradan aşağı yürüyüştür. Nasıl gelirseniz gelin, doğru yere aç gelirsiniz: mutfak her gün 02:00'ye kadar açık.",
         ],
       },
@@ -528,7 +528,7 @@ const cihangirGuideTranslations = {
       {
         title: "Venir à Cihangir",
         paras: [
-          "Depuis la place Taksim, c'est cinq minutes à pied en descendant l'avenue Sıraselviler dans le quartier ; le restaurant se tient sur Defterdar Yokuşu, à l'entrée Cihangir du quartier. Le métro M2 vous amène à Taksim des deux côtés de la ville.",
+          "Depuis la place Taksim, c'est cinq minutes à pied en descendant l'avenue Sıraselviler dans le quartier ; le restaurant se tient sur Firuzağa Camii Sok., à l'entrée Cihangir du quartier. Le métro M2 vous amène à Taksim des deux côtés de la ville.",
           "Depuis le front de mer, le funiculaire F1 monte de Kabataş à Taksim en trois minutes environ, et Cihangir est la descente à pied depuis là. De quelque façon que vous arriviez, vous arrivez affamé au bon endroit : la cuisine est ouverte jusqu'à 02h00 tous les jours.",
         ],
       },
@@ -621,7 +621,7 @@ const cihangirGuideTranslations = {
       {
         title: "Nach Cihangir kommen",
         paras: [
-          "Vom Taksim-Platz sind es fünf Minuten zu Fuß die Sıraselviler-Allee hinunter ins Viertel; das Restaurant steht an der Defterdar Yokuşu am Cihangir-Eingang des Viertels. Die Metro M2 bringt Sie von beiden Seiten der Stadt nach Taksim.",
+          "Vom Taksim-Platz sind es fünf Minuten zu Fuß die Sıraselviler-Allee hinunter ins Viertel; das Restaurant steht an der Firuzağa Camii Sok. am Cihangir-Eingang des Viertels. Die Metro M2 bringt Sie von beiden Seiten der Stadt nach Taksim.",
           "Von der Wasserseite steigt die Standseilbahn F1 in etwa drei Minuten von Kabataş nach Taksim, und Cihangir ist der Abstieg zu Fuß von dort. Wie immer Sie ankommen, Sie kommen hungrig am richtigen Ort an: Die Küche ist jeden Tag bis 02:00 Uhr offen.",
         ],
       },
@@ -714,7 +714,7 @@ const cihangirGuideTranslations = {
       {
         title: "Arrivare a Cihangir",
         paras: [
-          "Da piazza Taksim sono cinque minuti a piedi giù per il viale Sıraselviler nel quartiere; il ristorante sta su Defterdar Yokuşu all'ingresso Cihangir del quartiere. La metro M2 vi porta a Taksim da entrambi i lati della città.",
+          "Da piazza Taksim sono cinque minuti a piedi giù per il viale Sıraselviler nel quartiere; il ristorante sta su Firuzağa Camii Sok. all'ingresso Cihangir del quartiere. La metro M2 vi porta a Taksim da entrambi i lati della città.",
           "Dal lungomare, la funicolare F1 sale da Kabataş a Taksim in circa tre minuti, e Cihangir è la discesa a piedi da lì. Comunque arriviate, arrivate affamati nel posto giusto: la cucina è aperta fino alle 02:00 ogni giorno.",
         ],
       },
@@ -807,7 +807,7 @@ const cihangirGuideTranslations = {
       {
         title: "Llegar a Cihangir",
         paras: [
-          "Desde la plaza Taksim son cinco minutos a pie bajando la avenida Sıraselviler hacia el barrio; el restaurante está en Defterdar Yokuşu, en la entrada Cihangir del barrio. El metro M2 te trae a Taksim desde ambos lados de la ciudad.",
+          "Desde la plaza Taksim son cinco minutos a pie bajando la avenida Sıraselviler hacia el barrio; el restaurante está en Firuzağa Camii Sok., en la entrada Cihangir del barrio. El metro M2 te trae a Taksim desde ambos lados de la ciudad.",
           "Desde el paseo marítimo, el funicular F1 sube de Kabataş a Taksim en unos tres minutos, y Cihangir es la bajada a pie desde allí. Llegues como llegues, llegas hambriento al sitio correcto: la cocina está abierta hasta las 02:00 cada día.",
         ],
       },
@@ -900,7 +900,7 @@ const cihangirGuideTranslations = {
       {
         title: "怎么到 Cihangir",
         paras: [
-          "从塔克西姆广场沿 Sıraselviler 大道往下步行五分钟进入街区；餐厅位于 Defterdar Yokuşu，在街区的 Cihangir 入口处。M2 地铁从城市两侧都能把您带到塔克西姆。",
+          "从塔克西姆广场沿 Sıraselviler 大道往下步行五分钟进入街区；餐厅位于 Firuzağa Camii Sok.，在街区的 Cihangir 入口处。M2 地铁从城市两侧都能把您带到塔克西姆。",
           "从水边，F1 缆车约三分钟从 Kabataş 爬到塔克西姆，Cihangir 就是从那里往下走。不管您怎么来，您都是饿着来到对的地方：厨房每天营业到 02:00。",
         ],
       },

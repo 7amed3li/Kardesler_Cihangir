@@ -30,10 +30,10 @@ export const RESTAURANT_INFO = {
   phone: "+905439233696",
   phoneDisplay: "+90 543 923 36 96",
   address: {
-    street: "Defterdar Yokuşu No:1/A, Firuzağa Mah.",
+    street: "Firuzağa Camii Sok. No:1/A, Firuzağa Mah.",
     locality: "Cihangir, Beyoğlu",
     region: "İstanbul",
-    postalCode: "34425",
+    postalCode: "34433",
     country: "TR",
   },
   coordinates: {
