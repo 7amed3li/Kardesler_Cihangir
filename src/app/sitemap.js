@@ -99,9 +99,10 @@ export default async function sitemap() {
     ...(() => {
       const bfSlug = 'turkish-breakfast-cihangir';
       const bfAlternates = {
-        en: `${baseUrl}/${bfSlug}`,
+        'x-default': `${baseUrl}/${bfSlug}`,
+        tr: `${baseUrl}/${bfSlug}`,
+        en: `${baseUrl}/en/${bfSlug}`,
         ar: `${baseUrl}/ar/${bfSlug}`,
-        tr: `${baseUrl}/tr/${bfSlug}`,
         ru: `${baseUrl}/ru/${bfSlug}`,
         fa: `${baseUrl}/fa/${bfSlug}`,
         fr: `${baseUrl}/fr/${bfSlug}`,
@@ -113,6 +114,7 @@ export default async function sitemap() {
       };
       const bfPages = [
         { url: `${baseUrl}/${bfSlug}`, priority: 0.9 },
+        { url: `${baseUrl}/en/${bfSlug}`, priority: 0.9 },
         { url: `${baseUrl}/ar/${bfSlug}`, priority: 0.9 },
         { url: `${baseUrl}/tr/${bfSlug}`, priority: 0.9 },
         { url: `${baseUrl}/ru/${bfSlug}`, priority: 0.85 },

@@ -9,7 +9,8 @@ const bt = breakfastTranslations[locale];
 
 const allAlternates = {
   "x-default": `${siteUrl}/${slug}`,
-  en: `${siteUrl}/${slug}`,
+  tr: `${siteUrl}/${slug}`,
+  en: `${siteUrl}/en/${slug}`,
   ar: `${siteUrl}/ar/${slug}`,
   tr: `${siteUrl}/tr/${slug}`,
   ru: `${siteUrl}/ru/${slug}`,

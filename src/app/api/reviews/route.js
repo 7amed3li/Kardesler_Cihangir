@@ -30,7 +30,7 @@ export async function GET() {
     const googlePlaceId = process.env.GOOGLE_PLACE_ID || "ChIJMz3TWu23yhQRZJD_LzDM82g"; // Kardeşler Kebap Cihangir
 
     let liveGoogleRating = "4.6";
-    let liveGoogleCount = "1,730+";
+    let liveGoogleCount = "1,747+";
     let liveYemeksepetiRating = "4.5";
     let liveYemeksepetiCount = "2,450+";
     let liveYandexRating = "4.7";
@@ -108,8 +108,8 @@ export async function GET() {
         name: "Yandex Maps",
         rating: liveYandexRating,
         reviewsCount: liveYandexCount,
-        link: "https://yandex.com.tr/maps/org/kardesler_kebap_cafe/1044439169/reviews/",
-        writeReviewUrl: "https://yandex.com.tr/maps/org/kardesler_kebap_cafe/1044439169/reviews/",
+        link: "https://yandex.com.tr/maps/org/kardesler_kebap_cafe/1133108290/reviews/",
+        writeReviewUrl: "https://yandex.com.tr/maps/org/kardesler_kebap_cafe/1133108290/reviews/",
         color: "#FF0000",
         badgeBg: "rgba(255, 0, 0, 0.12)",
         badgeBorder: "rgba(255, 0, 0, 0.3)",

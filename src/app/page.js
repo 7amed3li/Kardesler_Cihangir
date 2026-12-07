@@ -101,17 +101,17 @@ const timelineContent = {
     ko: "2대가 가업을 이어받았습니다. 같은 가족 레시피, 같은 장작불, 같은 장인 정신에 새로운 활력을 더해 변하지 않는 맛을 지켜갑니다.",
   },
   e2026: {
-    tr: "28 yıllık köklü gelenek. 106+ lezzet çeşidi, 11 kategori. Google'da 1.730+ doğrulanmış misafir yorumu. Hâlâ ilk günkü aşk ve ateşle pişiriyoruz.",
-    en: "28 years of culinary heritage. 106+ dishes across 11 categories. Over 1,730+ verified Google reviews. Still cooking with the same love and fire.",
-    ar: "28 عاماً من العراقة والريادة. أكثر من 106 أطباق ضمن 11 فئة متنوعة. أكثر من 1,730 تقييم معتمد على Google. وما زلنا نطهو بنفس الشغف والنار الأولى.",
-    fa: "۲۸ سال اصالت و افتخار. بیش از ۱۰۶ نوع غذای متنوع در ۱۱ دسته‌بندی. بیش از ۱۷۳۰ نظر تایید شده در گوگل. همچنان با همان عشق و حرارت می‌پزیم.",
-    ru: "28 лет гастрономического наследия. Более 106 блюд в 11 категориях. 1 730+ отзывов на Google. Мы готовим с той же любовью и страстью.",
-    fr: "28 ans d'héritage culinaire. Plus de 106 plats dans 11 catégories. Plus de 1 730 avis vérifiés sur Google. Cuisiné avec le même amour et la même flamme.",
-    de: "28 Jahre kulinarische Tradition. Über 106 Spezialitäten in 11 Kategorien. Mehr als 1.730 verifizierte Google-Bewertungen. Zubereitet mit derselben Liebe und Glut.",
-    it: "28 anni di tradizione gastronomica. Oltre 106 piatti in 11 categorie. Più di 1.730 recensioni verificate su Google. Cucinati con lo stesso amore e fuoco.",
-    es: "28 años de tradición culinaria. Más de 106 platos en 11 categorías. Más de 1.730 reseñas verificadas en Google. Cocinados con el mismo amor y fuego.",
-    zh: "28年深厚美食底蕴。11大品类超过106道佳肴，Google 地图上超过1,730+条真实好评。始终以最初的热情与炭火精心烹制。",
-    ko: "28년간 이어온 요리 전통. 11개 카테고리에 106가지가 넘는 메뉴, 구글 리뷰 1,730개 이상. 처음 그날의 열정과 불맛 그대로 요리합니다.",
+    tr: "28 yıllık köklü gelenek. 106+ lezzet çeşidi, 11 kategori. Google'da 1.747+ doğrulanmış misafir yorumu. Hâlâ ilk günkü aşk ve ateşle pişiriyoruz.",
+    en: "28 years of culinary heritage. 106+ dishes across 11 categories. Over 1,747+ verified Google reviews. Still cooking with the same love and fire.",
+    ar: "28 عاماً من العراقة والريادة. أكثر من 106 أطباق ضمن 11 فئة متنوعة. أكثر من 1,747 تقييم معتمد على Google. وما زلنا نطهو بنفس الشغف والنار الأولى.",
+    fa: "۲۸ سال اصالت و افتخار. بیش از ۱۰۶ نوع غذای متنوع در ۱۱ دسته‌بندی. بیش از ۱۷۴۷ نظر تایید شده در گوگل. همچنان با همان عشق و حرارت می‌پزیم.",
+    ru: "28 лет гастрономического наследия. Более 106 блюд в 11 категориях. 1 747+ отзывов на Google. Мы готовим с той же любовью и страстью.",
+    fr: "28 ans d'héritage culinaire. Plus de 106 plats dans 11 catégories. Plus de 1 747 avis vérifiés sur Google. Cuisiné avec le même amour et la même flamme.",
+    de: "28 Jahre kulinarische Tradition. Über 106 Spezialitäten in 11 Kategorien. Mehr als 1.747 verifizierte Google-Bewertungen. Zubereitet mit derselben Liebe und Glut.",
+    it: "28 anni di tradizione gastronomica. Oltre 106 piatti in 11 categorie. Più di 1.747 recensioni verificate su Google. Cucinati con lo stesso amore e fuoco.",
+    es: "28 años de tradición culinaria. Más de 106 platos en 11 categorías. Más de 1.747 reseñas verificadas en Google. Cocinados con el mismo amor y fuego.",
+    zh: "28年深厚美食底蕴。11大品类超过106道佳肴，Google 地图上超过1,747+条真实好评。始终以最初的热情与炭火精心烹制。",
+    ko: "28년간 이어온 요리 전통. 11개 카테고리에 106가지가 넘는 메뉴, 구글 리뷰 1,747개 이상. 처음 그날의 열정과 불맛 그대로 요리합니다.",
   }
 };
 
