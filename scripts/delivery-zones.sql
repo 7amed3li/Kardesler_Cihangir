@@ -22,8 +22,28 @@ CREATE TABLE IF NOT EXISTS public.delivery_zones (
     min_order numeric NOT NULL DEFAULT 0,
     note text,
     updated_at timestamptz NOT NULL DEFAULT now(),
-    UNIQUE (district, neighborhood)
+    UNIQUE (district, neighborhood),
+    CONSTRAINT delivery_zones_district_check
+        CHECK (district IN ('Beyoğlu', 'Şişli', 'Beşiktaş', 'Fatih')),
+    CONSTRAINT delivery_zones_min_order_check
+        CHECK (min_order >= 0 AND min_order <= 100000)
 );
+
+-- Defense in depth for databases where the table already exists
+-- without the CHECK constraints (the admin API writes through the
+-- service role, which bypasses RLS, so these constraints are the
+-- database-level backstop for the route validation).
+DO $$
+BEGIN
+    IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE conname = 'delivery_zones_district_check') THEN
+        ALTER TABLE public.delivery_zones ADD CONSTRAINT delivery_zones_district_check
+            CHECK (district IN ('Beyoğlu', 'Şişli', 'Beşiktaş', 'Fatih'));
+    END IF;
+    IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE conname = 'delivery_zones_min_order_check') THEN
+        ALTER TABLE public.delivery_zones ADD CONSTRAINT delivery_zones_min_order_check
+            CHECK (min_order >= 0 AND min_order <= 100000);
+    END IF;
+END $$;
 
 ALTER TABLE public.delivery_zones ENABLE ROW LEVEL SECURITY;
 
@@ -194,3 +214,44 @@ ON CONFLICT (district, neighborhood) DO UPDATE SET
     min_order = EXCLUDED.min_order,
     note = EXCLUDED.note,
     updated_at = now();
+
+-- Audit trail for zone changes (mirrors public.price_history in
+-- schema.sql). The admin API writes one row per create, update, or
+-- delete in the same request as the change itself, through the service
+-- role, with modified_by taken from the verified session. A missing
+-- history row means the API call failed, by design. zone_id uses
+-- ON DELETE SET NULL so the history survives a hard delete of the zone.
+CREATE TABLE IF NOT EXISTS public.delivery_zone_history (
+    id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+    zone_id uuid REFERENCES public.delivery_zones(id) ON DELETE SET NULL,
+    district text,
+    neighborhood text,
+    action text NOT NULL CHECK (action IN ('create', 'update', 'delete')),
+    old_active boolean,
+    new_active boolean,
+    old_min_order numeric,
+    new_min_order numeric,
+    modified_by uuid REFERENCES auth.users(id) ON DELETE SET NULL,
+    created_at timestamptz NOT NULL DEFAULT now()
+);
+
+ALTER TABLE public.delivery_zone_history ENABLE ROW LEVEL SECURITY;
+
+-- Role helper from schema.sql (same definition); CREATE OR REPLACE
+-- keeps this file self-contained and safe to run on its own.
+CREATE OR REPLACE FUNCTION public.get_user_role()
+RETURNS TEXT AS $$
+  SELECT COALESCE(
+    current_setting('request.jwt.claims', true)::json->'user_metadata'->>'role',
+    'user'
+  );
+$$ LANGUAGE SQL STABLE;
+
+-- History is readable only by owner and developer sessions. There are
+-- deliberately no INSERT, UPDATE, or DELETE policies: writes arrive
+-- only through the service role in the admin API, and history rows are
+-- never editable through the app.
+DROP POLICY IF EXISTS "Owner and developer read access on delivery_zone_history" ON public.delivery_zone_history;
+CREATE POLICY "Owner and developer read access on delivery_zone_history"
+    ON public.delivery_zone_history FOR SELECT
+    USING (public.get_user_role() IN ('owner', 'developer'));

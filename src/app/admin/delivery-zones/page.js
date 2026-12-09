@@ -46,7 +46,7 @@ export default async function DeliveryZonesPage() {
             Bölgeler yüklenemedi: {zonesError.message}. Tablo henüz oluşturulmadıysa scripts/delivery-zones.sql dosyasını Supabase SQL editöründe çalıştırın.
           </div>
         ) : (
-          <DeliveryZonesClient zones={zones || []} />
+          <DeliveryZonesClient zones={zones || []} role={role} />
         )}
       </main>
     </div>
