@@ -177,6 +177,17 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href={`/${lang}/delivery-areas`}
+                  className="text-[#7A7364] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
+                >
+                  <ArrowIcon size={13} className="text-[#9C7A3F]" />
+                  <span>
+                    {(t.deliveryAreas && t.deliveryAreas.title) || "Teslimat Bölgelerimiz"}
+                  </span>
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/about"
                   className="text-[#7A7364] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
                 >

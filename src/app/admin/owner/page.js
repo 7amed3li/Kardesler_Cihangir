@@ -30,11 +30,16 @@ export default async function OwnerPage() {
           <h1 className="text-xl font-bold text-gold tracking-widest uppercase">Kardeşler Kebap</h1>
           <p className="text-xs text-cream-dim uppercase tracking-wider">Fiyat Yönetim Paneli</p>
         </div>
-        <form action="/api/auth/signout" method="POST">
-          <button type="submit" className="text-sm px-4 py-2 border border-copper/50 rounded hover:bg-copper/10 transition-colors text-copper">
-            Çıkış Yap
-          </button>
-        </form>
+        <div className="flex items-center gap-3">
+          <a href="/admin/delivery-zones" className="text-sm px-4 py-2 border border-teal-dim/50 rounded hover:bg-teal/10 transition-colors text-teal">
+            Teslimat Bölgeleri
+          </a>
+          <form action="/api/auth/signout" method="POST">
+            <button type="submit" className="text-sm px-4 py-2 border border-copper/50 rounded hover:bg-copper/10 transition-colors text-copper">
+              Çıkış Yap
+            </button>
+          </form>
+        </div>
       </nav>
       
       <main className="max-w-5xl mx-auto p-6">

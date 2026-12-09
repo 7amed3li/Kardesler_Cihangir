@@ -12,6 +12,7 @@ import { buildWhatsAppOrderUrl } from "../lib/whatsappOrder";
 import { menuTranslations, translations } from "../i18n/translations";
 import { PORTION_LABELS_TR } from "../lib/portions";
 import { MAHALLELER } from "../lib/mahalleler";
+import { zoneRowsFor } from "../lib/zoneMatch";
 import { trackEvent } from "../lib/trackingUtils";
 
 // Two-stage position capture — shared by the address autofill and
@@ -230,6 +231,7 @@ export default function OrderFlow() {
     changeCartLinePortion,
     pricesLoading,
     pricesError,
+    deliveryZones,
   } = useAppContext();
 
   // Portion labels inside the cart are ALWAYS Turkish (owner ruling
@@ -240,6 +242,7 @@ export default function OrderFlow() {
 
   const symbol = getCurrencySymbol();
   const labels = t.orderFlow || {};
+  const daLabels = t.deliveryAreas || {};
   const wa = t.whatsappOrder || {};
 
   // The WhatsApp order message is ALWAYS Turkish (owner ruling
@@ -748,8 +751,21 @@ export default function OrderFlow() {
   // drawer shows ("Tahmini Toplam", ₺). Null while no district is chosen
   // or prices are unavailable (the order button is hidden then anyway).
   const districtMinimum = DISTRICT_MINIMUMS[address.district] ?? null;
+
+  // Per-neighborhood delivery zone (Yemeksepeti panel data, served from
+  // the delivery_zones table): once district and mahalle are both
+  // chosen, the zone rows decide. A mahalle is open when any of its
+  // rows is active, and its minimum is the lowest minimum among its
+  // active rows; when every matching row is inactive the mahalle is
+  // closed and checkout is blocked. With no matching rows (or zones
+  // not loaded) the flat district minimum above stays in force.
+  const zoneRows = zoneRowsFor(deliveryZones, address.district, (address.neighborhood || "").trim());
+  const zoneOpenRows = zoneRows.filter((z) => z.active);
+  const zoneClosed = zoneRows.length > 0 && zoneOpenRows.length === 0;
+  const zoneMinimum = zoneOpenRows.length > 0 ? Math.min(...zoneOpenRows.map((z) => z.minOrder)) : null;
+  const effectiveMinimum = zoneClosed ? null : (zoneMinimum ?? districtMinimum);
   const belowMinimum =
-    districtMinimum !== null && cartTotal !== null && cartTotal < districtMinimum;
+    effectiveMinimum !== null && cartTotal !== null && cartTotal < effectiveMinimum;
   const fillMoney = (v) => `${convertPrice(v)} ${symbol}`;
   const fillTokens = (tpl, map) =>
     Object.entries(map).reduce((s, [k, v]) => s.split(`{${k}}`).join(String(v)), tpl);
@@ -1224,16 +1240,27 @@ export default function OrderFlow() {
 
                       {minAttempted && belowMinimum && (
                         <p className="text-[12px] font-medium text-[#A0422E] bg-[#A0422E]/10 rounded-lg px-3 py-2" style={{ fontFamily: "var(--font-inter)" }}>
-                          {fillTokens(
-                            labels.minimumOrderHint ||
-                              "The minimum order for {district} is {min}. Your cart is {total}; add {missing} more to place your order.",
-                            {
-                              district: address.district,
-                              min: fillMoney(districtMinimum),
-                              total: fillMoney(cartTotal),
-                              missing: fillMoney(districtMinimum - cartTotal),
-                            }
-                          )}
+                          {zoneMinimum !== null
+                            ? fillTokens(
+                                daLabels.mahalleMinimumHint ||
+                                  "The minimum order for {mahalle} is {min}. Your cart is {total}; add {missing} more to place your order.",
+                                {
+                                  mahalle: (address.neighborhood || "").trim(),
+                                  min: fillMoney(effectiveMinimum),
+                                  total: fillMoney(cartTotal),
+                                  missing: fillMoney(effectiveMinimum - cartTotal),
+                                }
+                              )
+                            : fillTokens(
+                                labels.minimumOrderHint ||
+                                  "The minimum order for {district} is {min}. Your cart is {total}; add {missing} more to place your order.",
+                                {
+                                  district: address.district,
+                                  min: fillMoney(districtMinimum),
+                                  total: fillMoney(cartTotal),
+                                  missing: fillMoney(districtMinimum - cartTotal),
+                                }
+                              )}
                         </p>
                       )}
 
@@ -1271,12 +1298,21 @@ export default function OrderFlow() {
                             {labels.fieldRequired || "This field is required"}
                           </p>
                         )}
-                        {districtMinimum !== null && (
+                        {zoneMinimum !== null ? (
                           <p className="text-[11px] text-[#7A7364] mt-1" style={{ fontFamily: "var(--font-inter)" }}>
-                            {fillTokens(labels.districtMinimum || "Minimum order for this district: {amount}", {
-                              amount: fillMoney(districtMinimum),
+                            {fillTokens(daLabels.mahalleMinimum || "Minimum order for {mahalle}: {amount}", {
+                              mahalle: (address.neighborhood || "").trim(),
+                              amount: fillMoney(zoneMinimum),
                             })}
                           </p>
+                        ) : (
+                          districtMinimum !== null && (
+                            <p className="text-[11px] text-[#7A7364] mt-1" style={{ fontFamily: "var(--font-inter)" }}>
+                              {fillTokens(labels.districtMinimum || "Minimum order for this district: {amount}", {
+                                amount: fillMoney(districtMinimum),
+                              })}
+                            </p>
+                          )
                         )}
                       </div>
 
@@ -1404,6 +1440,13 @@ export default function OrderFlow() {
                         {orderAttempted && addressErrors.neighborhood && (
                           <p className="text-[11px] text-[#A0422E] mt-1" style={{ fontFamily: "var(--font-inter)" }}>
                             {labels.fieldRequired || "This field is required"}
+                          </p>
+                        )}
+                        {zoneClosed && (
+                          <p className="text-[12px] font-medium text-[#A0422E] bg-[#A0422E]/10 rounded-lg px-3 py-2 mt-2" style={{ fontFamily: "var(--font-inter)" }}>
+                            {fillTokens(daLabels.neighborhoodClosed || "We do not deliver to {mahalle} right now. Please choose another neighborhood or call us.", {
+                              mahalle: (address.neighborhood || "").trim(),
+                            })}
                           </p>
                         )}
                       </div>
@@ -1787,6 +1830,15 @@ export default function OrderFlow() {
                         // does not mask it.
                         if (belowMinimum) setMinAttempted(true);
                         revealAddressForm(true);
+                        return;
+                      }
+                      // Closed mahalle: the zone rows say this
+                      // neighborhood is not served at the moment, so the
+                      // order cannot go out at all — block and show the
+                      // closed note by the neighborhood field.
+                      if (zoneClosed) {
+                        e.preventDefault();
+                        revealAddressForm(false);
                         return;
                       }
                       // District minimum — checked after the address, on

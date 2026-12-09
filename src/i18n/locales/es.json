@@ -124,6 +124,19 @@
     "districtMinimum": "Pedido mínimo para este distrito: {amount}",
     "minimumOrderHint": "El pedido mínimo para {district} es {min}. Tu carrito es {total}; añade {missing} más para hacer el pedido."
   },
+  "deliveryAreas": {
+    "metaTitle": "Zonas de reparto y pedidos mínimos por barrio | Kardeşler Kebap",
+    "metaDescription": "Kardeşler Kebap reparte en Beyoğlu, Şişli, Beşiktaş y Fatih. Consulta si tu barrio tiene servicio y cuál es su pedido mínimo.",
+    "title": "Zonas de reparto",
+    "intro": "Nuestra cocina de Cihangir envía comida caliente a cuatro distritos. El pedido mínimo cambia de un barrio a otro, así que busca el tuyo en las listas de abajo.",
+    "districtHeading": "Barrios de {district}",
+    "minOrderLabel": "Pedido mínimo",
+    "neighborhoodClosed": "Ahora mismo no repartimos en {mahalle}. Elige otro barrio o llámanos.",
+    "mahalleMinimumHint": "El pedido mínimo para {mahalle} es {min}. Tu carrito suma {total}; añade {missing} más para hacer el pedido.",
+    "mahalleMinimum": "Pedido mínimo para {mahalle}: {amount}",
+    "orderCta": "Ver el menú",
+    "fallbackNote": "Los importes por barrio aparecerán aquí muy pronto. Mientras tanto, valen los mínimos generales de cada distrito que ves abajo."
+  },
   "footer": {
     "quickLinks": "Enlaces Rápidos",
     "home": "Inicio",

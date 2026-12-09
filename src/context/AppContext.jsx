@@ -72,6 +72,10 @@ export function AppProvider({ children }) {
   const [livePrices, setLivePrices] = useState({});
   const [pricesLoading, setPricesLoading] = useState(true);
   const [pricesError, setPricesError] = useState(null);
+  // Per-neighborhood delivery zones from the delivery_zones table.
+  // Empty until loaded (and stays empty when the table has no rows):
+  // the cart then falls back to the flat district minimums.
+  const [deliveryZones, setDeliveryZones] = useState([]);
 
   // ═══════════════════════════════════════════
   // CART STATE
@@ -185,6 +189,21 @@ export function AppProvider({ children }) {
       }
     }
     fetchPrices();
+
+    // Fetch delivery zones alongside prices. A failure here is not
+    // surfaced: zones only refine the minimum check, and without them
+    // the cart uses the district minimums as before.
+    async function fetchZones() {
+      try {
+        const res = await fetch('/api/delivery-zones', { cache: 'no-store' });
+        if (!res.ok) return;
+        const result = await res.json();
+        if (result.success && Array.isArray(result.data)) {
+          setDeliveryZones(result.data);
+        }
+      } catch (_) { /* ignore: district minimums remain in effect */ }
+    }
+    fetchZones();
 
     return () => {
       clearTimeout(initialFetchTimer);
@@ -438,6 +457,7 @@ export function AppProvider({ children }) {
     orderStatus,
     pricesLoading,
     pricesError,
+    deliveryZones,
   };
 
   return (

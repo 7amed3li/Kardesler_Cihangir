@@ -124,6 +124,19 @@
     "districtMinimum": "该地区最低订单金额：{amount}",
     "minimumOrderHint": "{district} 的最低订单金额为 {min}。您的购物车为 {total}；再添加 {missing} 即可下单。"
   },
+  "deliveryAreas": {
+    "metaTitle": "配送区域与各社区最低消费 | Kardeşler Kebap",
+    "metaDescription": "Kardeşler Kebap 为贝伊奥卢、希什利、贝西克塔斯和法提赫四个区配送。查看您所在的社区是否在配送范围内，以及最低起送金额。",
+    "title": "我们的配送区域",
+    "intro": "我们位于吉汉吉尔的厨房为四个区送热菜。每个社区的最低起送金额都不一样，下单前先在下面的列表里找到您所在的社区。",
+    "districtHeading": "{district} 的社区",
+    "minOrderLabel": "最低起送",
+    "neighborhoodClosed": "目前我们不配送到 {mahalle}。请选择其他社区，或打电话给我们。",
+    "mahalleMinimumHint": "{mahalle} 的最低起送金额是 {min}。您的购物车现在是 {total}，再加 {missing} 就能下单。",
+    "mahalleMinimum": "{mahalle} 的最低起送金额：{amount}",
+    "orderCta": "查看菜单",
+    "fallbackNote": "各社区的单独金额很快会在这里公布。在此之前，以下单区统一的最低金额为准。"
+  },
   "footer": {
     "quickLinks": "快速链接",
     "home": "网站首页",

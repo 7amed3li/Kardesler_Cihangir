@@ -173,6 +173,24 @@ export default async function sitemap() {
         alternates: { languages: lnAlternates },
       }));
     })(),
+    // ── Delivery Areas Pages (All 11 Languages) ──
+    // Locale URLs only: this slug has no root-level page, so x-default
+    // points at the Turkish locale URL.
+    ...(() => {
+      const daSlug = 'delivery-areas';
+      const daLocales = ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh', 'ko'];
+      const daAlternates = { 'x-default': `${baseUrl}/tr/${daSlug}` };
+      for (const loc of daLocales) {
+        daAlternates[loc] = `${baseUrl}/${loc}/${daSlug}`;
+      }
+      return daLocales.map((loc) => ({
+        url: `${baseUrl}/${loc}/${daSlug}`,
+        lastModified: currentDate,
+        changeFrequency: 'weekly',
+        priority: loc === 'tr' || loc === 'en' ? 0.9 : 0.85,
+        alternates: { languages: daAlternates },
+      }));
+    })(),
     // ── Story & Guide Pages (All 11 Languages) ──
     // Dish stories, first-visit guide, Cihangir guide.
     // Root URL of each slug serves the Turkish default; alternates cover

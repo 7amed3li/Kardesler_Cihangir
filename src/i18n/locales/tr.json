@@ -123,6 +123,19 @@
     "districtMinimum": "Bu bölge için minimum sipariş: {amount}",
     "minimumOrderHint": "{district} için minimum sipariş tutarı {min}. Sepetiniz {total}; sipariş verebilmek için {missing} daha ekleyin."
   },
+  "deliveryAreas": {
+    "metaTitle": "Teslimat Bölgelerimiz ve Mahalle Minimumları | Kardeşler Kebap",
+    "metaDescription": "Kardeşler Kebap Beyoğlu, Şişli, Beşiktaş ve Fatih'e teslimat yapıyor. Mahallenizin açık olup olmadığını ve minimum sipariş tutarını bu sayfadan öğrenin.",
+    "title": "Teslimat Bölgelerimiz",
+    "intro": "Cihangir'deki mutfağımızdan dört ilçeye sıcak teslimat yapıyoruz. Minimum sipariş tutarı mahalleden mahalleye değişir; siparişten önce kendi mahallenizin tutarına göz atın.",
+    "districtHeading": "{district} Mahalleleri",
+    "minOrderLabel": "Minimum sipariş",
+    "neighborhoodClosed": "Şu an {mahalle} mahallesine teslimat yapmıyoruz. Başka bir mahalle seçin ya da bizi arayın.",
+    "mahalleMinimumHint": "{mahalle} için minimum sipariş {min}. Sepetiniz {total}; siparişi tamamlamak için {missing} daha ekleyin.",
+    "mahalleMinimum": "{mahalle} için minimum sipariş: {amount}",
+    "orderCta": "Menüyü Gör",
+    "fallbackNote": "Mahalle bazındaki tutarlar kısa süre içinde burada olacak. O güne kadar ilçe geneli için geçerli minimumlar aşağıdadır."
+  },
   "footer": {
     "quickLinks": "Hızlı Bağlantılar",
     "home": "Ana Sayfa",
