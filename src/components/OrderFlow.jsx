@@ -753,15 +753,18 @@ export default function OrderFlow() {
   const districtMinimum = DISTRICT_MINIMUMS[address.district] ?? null;
 
   // Per-neighborhood delivery zone (Yemeksepeti panel data, served from
-  // the delivery_zones table): once district and mahalle are both
-  // chosen, the zone rows decide. A mahalle is open when any of its
-  // rows is active, and its minimum is the lowest minimum among its
-  // active rows; when every matching row is inactive the mahalle is
-  // closed and checkout is blocked. With no matching rows (or zones
-  // not loaded) the flat district minimum above stays in force.
+  // the delivery_zones table, which holds open areas only): once the
+  // zones are loaded and district and mahalle are both chosen, the zone
+  // rows decide. A mahalle is open when any of its rows is active, and
+  // its minimum is the lowest minimum among its active rows; a mahalle
+  // with no open row is not served and checkout is blocked. While the
+  // zones have not loaded (or the fetch failed) the flat district
+  // minimum above stays in force.
   const zoneRows = zoneRowsFor(deliveryZones, address.district, (address.neighborhood || "").trim());
   const zoneOpenRows = zoneRows.filter((z) => z.active);
-  const zoneClosed = zoneRows.length > 0 && zoneOpenRows.length === 0;
+  const zonesLoaded = Array.isArray(deliveryZones) && deliveryZones.length > 0;
+  const mahalleChosen = Boolean(address.district && (address.neighborhood || "").trim());
+  const zoneClosed = zonesLoaded && mahalleChosen && zoneOpenRows.length === 0;
   const zoneMinimum = zoneOpenRows.length > 0 ? Math.min(...zoneOpenRows.map((z) => z.minOrder)) : null;
   const effectiveMinimum = zoneClosed ? null : (zoneMinimum ?? districtMinimum);
   const belowMinimum =

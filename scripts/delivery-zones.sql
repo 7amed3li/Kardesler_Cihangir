@@ -4,6 +4,9 @@
 -- photographed and transcribed on 2026-12-09 (155 zones across the 4
 -- districts the website serves: Beşiktaş, Beyoğlu, Fatih, Şişli).
 -- Kağıthane is not a website delivery district and is not seeded here.
+-- Only OPEN zones are seeded (146): areas the panel has closed are not
+-- stored at all (owner's rule, 2026-12-09), and the cart treats any
+-- mahalle with no open zone row as not served.
 --
 -- The cart reads a zone's minimum instead of the flat district minimum;
 -- the public /[lang]/delivery-areas page lists the open zones from this
@@ -56,18 +59,11 @@ CREATE POLICY "Enable read access for all users on delivery_zones"
 INSERT INTO public.delivery_zones (district, neighborhood, active, min_order, note) VALUES
     ('Beşiktaş', 'Abbasağa Mh.', true, 2000, NULL),
     ('Beşiktaş', 'Akat Mh.', true, 3000, NULL),
-    ('Beşiktaş', 'Arnavutköy Mh.', false, 3000, NULL),
     ('Beşiktaş', 'Balmumcu Mh.', true, 3000, NULL),
-    ('Beşiktaş', 'Bebek Mh.', false, 3000, NULL),
     ('Beşiktaş', 'Cihannüma Mh.', true, 2000, NULL),
     ('Beşiktaş', 'Dikilitaş Mh.', true, 2000, NULL),
     ('Beşiktaş', 'Etiler Mh.', true, 3000, NULL),
-    ('Beşiktaş', 'Galatasaray Adası', false, 0, NULL),
     ('Beşiktaş', 'Gayrettepe Mh.', true, 2500, NULL),
-    ('Beşiktaş', 'Konaklar Mh.', false, 2000, NULL),
-    ('Beşiktaş', 'Kuruçeşme Mh.', false, 3000, NULL),
-    ('Beşiktaş', 'Kültür Mh.', false, 3000, NULL),
-    ('Beşiktaş', 'Levazım Mh.', false, 3000, NULL),
     ('Beşiktaş', 'Levent Mh.', true, 2500, NULL),
     ('Beşiktaş', 'Mecidiye Mh.', true, 1000, NULL),
     ('Beşiktaş', 'Muradiye Mh.', true, 1500, NULL),
@@ -75,7 +71,6 @@ INSERT INTO public.delivery_zones (district, neighborhood, active, min_order, no
     ('Beşiktaş', 'Ortaköy Mh.', true, 4000, NULL),
     ('Beşiktaş', 'Sinanpaşa Mh.', true, 1500, NULL),
     ('Beşiktaş', 'Türkali Mh.', true, 1500, NULL),
-    ('Beşiktaş', 'Ulus Mh.', false, 3500, NULL),
     ('Beşiktaş', 'Vişnezade Mh.', true, 1800, NULL),
     ('Beşiktaş', 'Yıldız Mh.', true, 2500, NULL),
     ('Beyoğlu', 'Arap Cami Mh.', true, 500, NULL),
@@ -189,7 +184,6 @@ INSERT INTO public.delivery_zones (district, neighborhood, active, min_order, no
     ('Şişli', 'Duatepe Mh.', true, 800, NULL),
     ('Şişli', 'Ergenekon Mh.', true, 1000, NULL),
     ('Şişli', 'Esentepe Plazalar Blg.', true, 2500, 'fotoğraftan doğrulanamadı, kontrol edilecek'),
-    ('Şişli', 'Esentepe Zincirlikuyu Blg.', false, 2500, NULL),
     ('Şişli', 'Eskişehir Mh.', true, 800, NULL),
     ('Şişli', 'Feriköy Mh.', true, 800, NULL),
     ('Şişli', 'Fulya Mh.', true, 2000, NULL),
