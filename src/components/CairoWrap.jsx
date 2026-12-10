@@ -1,15 +1,7 @@
-import { Cairo } from "next/font/google";
-
-// Loaded only on ar/fa routes via dynamic import in RootShell, so the
-// Cairo @font-face CSS stays out of every other locale's bundle.
-const cairo = Cairo({
-  subsets: ["latin", "arabic"],
-  weight: ["400", "700", "800"],
-  display: "swap",
-  variable: "--font-cairo",
-  preload: false,
-});
-
+// Cairo is self-hosted via @font-face in globals.css and only downloads
+// on pages that render Arabic-script glyphs (unicode-range), so this
+// wrapper no longer needs to load a font. Kept as a pass-through so
+// RootShell structure stays unchanged.
 export default function CairoWrap({ children }) {
-  return <div className={`${cairo.variable} contents`}>{children}</div>;
+  return <div className="contents">{children}</div>;
 }

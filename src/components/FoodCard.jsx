@@ -132,7 +132,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
                 alt={name} 
                 fill 
                 style={{ objectFit: "contain" }} 
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                sizes={isVertical ? "(max-width: 640px) 92vw, 400px" : "(max-width: 640px) 128px, 160px"}
                 priority={false}
               />
             </div>

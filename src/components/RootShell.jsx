@@ -1,4 +1,3 @@
-import { Inter } from "next/font/google";
 import { AppProvider } from "@/context/AppContext";
 import Header from "@/components/Header";
 import dynamic from "next/dynamic";
@@ -12,12 +11,6 @@ import "@/app/globals.css";
 
 
 
-const inter = Inter({
-  subsets: ["latin", "latin-ext"],
-  display: "swap",
-  variable: "--font-inter",
-  preload: true,
-});
 
 export const rootMetadata = {
   metadataBase: new URL("https://www.kardeslercihangir.com"),
@@ -323,10 +316,15 @@ export default function RootShell({ locale = 'en', appLocale, children }) {
       lang={locale}
       dir={dir}
       suppressHydrationWarning
-      className={`h-full antialiased ${inter.variable}`}
+      className="h-full antialiased"
       data-scroll-behavior="smooth"
     >
       <head>
+        <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/inter-latin-ext.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        {(locale === 'ar' || locale === 'fa') && (
+          <link rel="preload" href="/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        )}
         {locale === 'ko' && (
           <>
             <link rel="preconnect" href="https://fonts.googleapis.com" />

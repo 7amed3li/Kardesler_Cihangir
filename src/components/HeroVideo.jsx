@@ -2,7 +2,6 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { mediaUrl } from "@/lib/media";
 
 // Hero background: the poster image is the LCP element and loads with
 // priority. The 2 MB promo video only starts after the page is idle or
@@ -48,11 +47,11 @@ export default function HeroVideo() {
           loop
           playsInline
           preload="auto"
-          poster={mediaUrl("/images/hero-bg.webp")}
+          poster="/img/1024/images/hero-bg.webp"
           onCanPlay={() => setVideoReady(true)}
           className={`absolute inset-0 w-full h-full object-cover z-0 transition-opacity duration-700 ${videoReady ? "opacity-100" : "opacity-0"}`}
         >
-          <source src={mediaUrl("/videos/hero-promo-v2.mp4")} type="video/mp4" />
+          <source src="/videos/hero-promo-v2.mp4" type="video/mp4" />
         </video>
       )}
     </>
