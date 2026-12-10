@@ -1,6 +1,6 @@
 "use client";
 
-import React, { createContext, useContext, useState, useEffect, useCallback, useRef } from "react";
+import React, { createContext, useContext, useState, useEffect, useCallback, useRef, useMemo } from "react";
 // WhatsApp functionality removed based on user request (phone calls only)
 import SaudiRiyalIcon from "../components/SaudiRiyalIcon";
 import {
@@ -433,13 +433,13 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
     });
   };
 
-  const t = createDeepProxy(localeData, fallbackTranslations);
-  const menuT = createDeepProxy(menuLocaleData, fallbackMenuTranslations);
+  const t = useMemo(() => createDeepProxy(localeData, fallbackTranslations), [localeData, fallbackTranslations]);
+  const menuT = useMemo(() => createDeepProxy(menuLocaleData, fallbackMenuTranslations), [menuLocaleData, fallbackMenuTranslations]);
   const isRtl = lang === "ar" || lang === "fa";
 
   // Context Value
   // ═══════════════════════════════════════════
-  const value = {
+  const value = useMemo(() => ({
     // Language
     lang,
     changeLang,
@@ -479,7 +479,7 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
     pricesLoading,
     pricesError,
     deliveryZones,
-  };
+  }), [lang, t, menuT, isRtl, currency, exchangeRates, ratesSource, ratesLastUpdated, getLivePrice, cart, isCartOpen, isReservationOpen, cartCount, cartTotal, cartPulse, addToCart, removeFromCart, clearCart, getItemQuantity, getPortionQuantity, changeCartLinePortion, getPortionUnitPrice, submitOrder, orderStatus, pricesLoading, pricesError, deliveryZones]);
 
   return (
     <AppContext.Provider value={value}>

@@ -5,7 +5,6 @@ const OrderFlowWrapper = dynamic(() => import("@/components/OrderFlowWrapper"));
 const ReservationModalWrapper = dynamic(() => import("@/components/ReservationModalWrapper"));
 const MobileStickyCTA = dynamic(() => import("@/components/MobileStickyCTAWrapper"));
 const CairoWrap = dynamic(() => import("@/components/CairoWrap"));
-import DeferredAnalytics from "@/components/DeferredAnalytics";
 import { getLocaleData } from "@/lib/serverLocale";
 import { getLivePricesMap } from "@/lib/services/priceService";
 import "@/app/globals.css";
@@ -345,7 +344,11 @@ export default async function RootShell({ locale = 'en', appLocale, children }) 
         />
       </head>
       <body className="min-h-full flex flex-col bg-[#EDE3CE] text-[#2B2620] font-[var(--font-inter)]" suppressHydrationWarning>
-        <DeferredAnalytics />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){var loaded=false;function load(){if(loaded)return;loaded=true;window.dataLayer=window.dataLayer||[];window.dataLayer.push({"gtm.start":Date.now(),event:"gtm.js"});var g=document.createElement("script");g.async=true;g.src="https://www.googletagmanager.com/gtm.js?id=GTM-PRHLP84Z";document.head.appendChild(g);window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};window.gtag("js",new Date());window.gtag("config","AW-17852480798");var ga4=${JSON.stringify(process.env.NEXT_PUBLIC_GA4_ID || "")};if(ga4)window.gtag("config",ga4);var a=document.createElement("script");a.async=true;a.src="https://www.googletagmanager.com/gtag/js?id="+(ga4||"AW-17852480798");document.head.appendChild(a);}["pointerdown","touchstart","keydown"].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});setTimeout(load,30000);})();`,
+          }}
+        />
 
         {(() => {
           const inner = (
