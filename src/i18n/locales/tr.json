@@ -139,8 +139,8 @@
   "footer": {
     "quickLinks": "Hızlı Bağlantılar",
     "home": "Ana Sayfa",
-    "menu": "Menü",
-    "taksimGuide": "Taksim Kebap Rehberi",
+    "menu": "Menü ve Fiyatlar",
+    "taksimGuide": "Taksim'de En İyi Kebap",
     "about": "Hakkımızda",
     "contact": "İletişim",
     "social": "Sosyal Medya",
@@ -152,7 +152,8 @@
     "paymentNote": "Masada nakit, kredi kartı, temassız İstanbulkart ve tüm kurumsal yemek kartları ile ödeme yapabilirsiniz.",
     "rights": "Tüm hakları saklıdır.",
     "madeBy": "Tasarım ve Geliştirme:",
-    "kvkk": "KVKK Aydınlatma Metni"
+    "kvkk": "KVKK Aydınlatma Metni",
+    "lateNight": "Gece Açık Restoran Taksim"
   },
   "aboutPage": {
     "storyTitle": "Hikayemiz: Babadan Oğula Bir Lezzet Mirası",

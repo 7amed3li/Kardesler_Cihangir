@@ -139,7 +139,7 @@
   "footer": {
     "quickLinks": "빠른 링크",
     "home": "홈",
-    "menu": "전체 메뉴",
+    "menu": "메뉴와 가격",
     "taksimGuide": "탁심 근처 최고의 케밥",
     "about": "소개",
     "contact": "연락처",
@@ -152,7 +152,8 @@
     "paymentNote": "테이블에서 현금, 신용카드, 비접촉 İstanbulkart와 모든 법인 식사 카드로 결제할 수 있어요.",
     "rights": "모든 권리 보유.",
     "madeBy": "디자인 및 개발",
-    "kvkk": "KVKK 개인정보 안내문"
+    "kvkk": "KVKK 개인정보 안내문",
+    "lateNight": "탁심 야식 맛집"
   },
   "aboutPage": {
     "storyTitle": "저희 이야기: 아버지에게서 아들로 이어진 유산",

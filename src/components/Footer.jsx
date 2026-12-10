@@ -152,6 +152,17 @@ export default function Footer({ lang = "tr", t = {} }) {
               </li>
               <li>
                 <Link
+                  href={`/${lang}/late-night-food-taksim`}
+                  className="text-[#6E4F1A] font-bold hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
+                >
+                  <ArrowIcon size={13} className="text-[#6E4F1A]" />
+                  <span className="underline underline-offset-4 decoration-[#9C7A3F]/50 group-hover:decoration-[#2B2620]">
+                    {fc.lateNight || "Late Night Food in Taksim"}
+                  </span>
+                </Link>
+              </li>
+              <li>
+                <Link
                   href={`/${lang}/delivery-areas`}
                   className="text-[#514A3C] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
                 >

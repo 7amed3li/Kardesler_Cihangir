@@ -140,7 +140,7 @@
   "footer": {
     "quickLinks": "Schnellzugriff",
     "home": "Startseite",
-    "menu": "Gesamte Speisekarte",
+    "menu": "Speisekarte und Preise",
     "taksimGuide": "Bester Kebab Taksim",
     "about": "Über Uns",
     "contact": "Kontakt",
@@ -153,7 +153,8 @@
     "paymentNote": "Wir akzeptieren Bargeld, Kreditkarten (Visa, Mastercard, Troy), kontaktlose İstanbulkart und alle türkischen Firmen-Essenskarten (MultiNet, Metropol, Setcard, Pluxee, Ticket).",
     "rights": "Alle Rechte vorbehalten.",
     "madeBy": "Entworfen & Entwickelt von",
-    "kvkk": "KVKK Aufklärungstext"
+    "kvkk": "KVKK Aufklärungstext",
+    "lateNight": "Nachts essen in Taksim"
   },
   "aboutPage": {
     "storyTitle": "Unsere Geschichte: Ein Vermächtnis von Vater zu Sohn",

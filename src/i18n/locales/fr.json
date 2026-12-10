@@ -127,8 +127,8 @@
   "footer": {
     "quickLinks": "Accès Rapide",
     "home": "Accueil",
-    "menu": "Menu Complet",
-    "taksimGuide": "Guide Kebab Taksim",
+    "menu": "Menu et prix",
+    "taksimGuide": "Meilleur kebab à Taksim",
     "about": "À Propos",
     "contact": "Contact",
     "social": "Réseaux Sociaux",
@@ -140,7 +140,8 @@
     "paymentMethods": "Modes de Paiement Acceptés",
     "paymentSubtitle": "Toutes les cartes bancaires, İstanbulkart sans contact et cartes repas d'entreprise sont acceptées",
     "paymentNote": "Nous acceptons les espèces, les cartes de crédit (Visa, Mastercard, Troy), İstanbulkart sans contact et toutes les cartes repas d'entreprise turques (MultiNet, Metropol, Setcard, Pluxee, Ticket).",
-    "kvkk": "Notice d'information KVKK"
+    "kvkk": "Notice d'information KVKK",
+    "lateNight": "Manger tard à Taksim"
   },
   "aboutPage": {
     "storyTitle": "Notre Histoire : Un Héritage de Père en Fils",

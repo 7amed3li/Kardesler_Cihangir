@@ -140,7 +140,7 @@
   "footer": {
     "quickLinks": "快速链接",
     "home": "网站首页",
-    "menu": "完整菜单",
+    "menu": "菜单和价格",
     "taksimGuide": "塔克西姆（Taksim）最佳烤肉指南",
     "about": "关于我们",
     "contact": "联系我们",
@@ -153,7 +153,8 @@
     "paymentNote": "我们接受现金、信用卡（Visa、Mastercard、Troy）、İstanbulkart闪付，以及所有土耳其企业餐饮卡（MultiNet、Metropol、Setcard、Pluxee、Ticket）。",
     "rights": "版权所有。",
     "madeBy": "网站设计与开发：",
-    "kvkk": "KVKK 信息告知文本"
+    "kvkk": "KVKK 信息告知文本",
+    "lateNight": "塔克西姆深夜美食"
   },
   "aboutPage": {
     "storyTitle": "我们的故事：世代传承的家族财富",

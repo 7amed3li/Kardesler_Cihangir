@@ -140,7 +140,7 @@
   "footer": {
     "quickLinks": "Link Rapidi",
     "home": "Home",
-    "menu": "Menu Completo",
+    "menu": "Menu e prezzi",
     "taksimGuide": "Miglior Kebab vicino a Taksim",
     "about": "Chi Siamo",
     "contact": "Contatti",
@@ -153,7 +153,8 @@
     "paymentNote": "Accettiamo Contanti, Carte di Credito (Visa, Mastercard, Troy), İstanbulkart contactless e tutte le carte pasto aziendali turche (MultiNet, Metropol, Setcard, Pluxee, Ticket).",
     "rights": "Tutti i diritti riservati.",
     "madeBy": "Progettato e Sviluppato da",
-    "kvkk": "Informativa KVKK"
+    "kvkk": "Informativa KVKK",
+    "lateNight": "Mangiare di notte a Taksim"
   },
   "aboutPage": {
     "storyTitle": "La Nostra Storia: Un'Eredità di Padre in Figlio",

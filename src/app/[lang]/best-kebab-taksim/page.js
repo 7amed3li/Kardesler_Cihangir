@@ -45,6 +45,14 @@ const faqSchema = {
     },
     {
       "@type": "Question",
+      name: "What are the opening hours and where are the menu prices?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Kardeşler Kebap is open every day from 09:00 to 02:00 and the full menu runs until closing. Current menu prices are on the menu page of this site, and you can call +90 543 923 36 96 to order or ask.",
+      },
+    },
+    {
+      "@type": "Question",
       name: "Do you serve Halal meat?",
       acceptedAnswer: {
         "@type": "Answer",

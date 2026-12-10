@@ -139,7 +139,7 @@
   "footer": {
     "quickLinks": "Quick Links",
     "home": "Home",
-    "menu": "Full Menu",
+    "menu": "Menu and Prices",
     "taksimGuide": "Best Kebab Near Taksim",
     "about": "About Us",
     "contact": "Contact",
@@ -152,7 +152,8 @@
     "paymentNote": "We accept Cash, Credit Cards (Visa, Mastercard, Troy), Contactless İstanbulkart, and all Turkish corporate meal cards (MultiNet, Metropol, Setcard, Pluxee, Ticket).",
     "rights": "All rights reserved.",
     "madeBy": "Designed & Developed by",
-    "kvkk": "KVKK Information Notice"
+    "kvkk": "KVKK Information Notice",
+    "lateNight": "Late Night Food in Taksim"
   },
   "aboutPage": {
     "storyTitle": "Our Story: A Legacy from Father to Son",

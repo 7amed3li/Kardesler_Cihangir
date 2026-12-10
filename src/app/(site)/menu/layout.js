@@ -3,9 +3,9 @@ import { menuData } from "@/data/menuData";
 import trMenu from "@/i18n/menu/tr.json";
 
 export const metadata = {
-  title: "Menu | Kardeşler Cihangir — Authentic Kebap, Lahmacun & Stone-Oven Pide",
+  title: "Menu and Prices | Kardeşler Kebap Cihangir, Taksim",
   description:
-    "Explore our complete digital menu: authentic wood-fired kebabs, crispy stone-baked lahmacun (لحم بعجين), pide, rich Turkish breakfast & fresh mezes. 5 min from Taksim Square, Istanbul.",
+    "Cihangir menu prices for charcoal kebab, stone-oven lahmacun and pide, serpme Turkish breakfast and mezes. Five minutes from Taksim Square, open daily 09:00 to 02:00, phone +90 543 923 36 96.",
   keywords: [
     "best kebab taksim",
     "lahmacun taksim",
@@ -41,7 +41,7 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: "Menu | Kardeşler Cihangir — Kebap, Lahmacun & Pide",
+    title: "Menu and Prices | Kardeşler Kebap Cihangir",
     description:
       "Explore 100+ authentic Turkish dishes: kebabs, stone-baked lahmacun, pide, breakfast and mezes in Cihangir, Taksim.",
     url: "https://www.kardeslercihangir.com/menu",
@@ -51,7 +51,7 @@ export const metadata = {
         url: "https://www.kardeslercihangir.com/images/27-Karisik-Kebap_1.webp",
         width: 1200,
         height: 630,
-        alt: "Kardeşler Cihangir Menu — Kebap & Lahmacun",
+        alt: "Kardeşler Cihangir menu and prices, kebap and lahmacun",
       },
     ],
   },
