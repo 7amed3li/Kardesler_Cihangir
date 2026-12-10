@@ -1,4 +1,4 @@
-import KunefeStoryPage, { generateMetadata as localizedMetadata } from "../[lang]/kunefe-story/page";
+import KunefeStoryPage, { generateMetadata as localizedMetadata } from "../../[lang]/kunefe-story/page";
 
 export async function generateMetadata() {
   return await localizedMetadata({ params: { lang: "tr" } });

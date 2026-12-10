@@ -1,4 +1,4 @@
-import LahmacunStoryPage, { generateMetadata as localizedMetadata } from "../[lang]/lahmacun-story/page";
+import LahmacunStoryPage, { generateMetadata as localizedMetadata } from "../../[lang]/lahmacun-story/page";
 
 export async function generateMetadata() {
   return await localizedMetadata({ params: { lang: "tr" } });

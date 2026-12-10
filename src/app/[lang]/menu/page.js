@@ -1,4 +1,4 @@
-import MenuPage from "@/app/menu/page";
+import MenuPage from "@/app/(site)/menu/page";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 
 const siteUrl = RESTAURANT_INFO.siteUrl;

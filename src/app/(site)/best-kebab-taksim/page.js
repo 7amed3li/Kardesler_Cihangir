@@ -1,4 +1,4 @@
-import BestKebabTaksimPage, { generateMetadata as localizedMetadata } from "../[lang]/best-kebab-taksim/page";
+import BestKebabTaksimPage, { generateMetadata as localizedMetadata } from "../../[lang]/best-kebab-taksim/page";
 
 export async function generateMetadata() {
   return await localizedMetadata({ params: { lang: "tr" } });

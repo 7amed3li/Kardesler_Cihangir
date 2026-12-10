@@ -1,4 +1,4 @@
-import FirstVisitGuidePage, { generateMetadata as localizedMetadata } from "../[lang]/first-visit-kebab-guide/page";
+import FirstVisitGuidePage, { generateMetadata as localizedMetadata } from "../../[lang]/first-visit-kebab-guide/page";
 
 export async function generateMetadata() {
   return await localizedMetadata({ params: { lang: "tr" } });

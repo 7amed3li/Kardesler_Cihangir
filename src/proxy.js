@@ -95,35 +95,18 @@ export function proxy(request) {
     return res;
   }
 
-  // 4. Inject locale for dynamic routing
-  const pathnameIsMissingLocale = locales.every(
-    (locale) => !pathname.startsWith(`/${locale}/`) && pathname !== `/${locale}`
-  );
-
-  let locale = defaultLocale;
-  if (!pathnameIsMissingLocale) {
-    locale = pathname.split('/')[1];
-  }
-
-  const requestHeaders = new Headers(request.headers);
-  requestHeaders.set('x-locale', locale);
-
-  return NextResponse.next({
-    request: {
-      headers: requestHeaders,
-    },
-  });
+  return NextResponse.next();
 }
 
 export const config = {
+  // CPU saving: public pages are static/ISR and served from the CDN, so the
+  // proxy only runs where it does real work: admin protection and legacy
+  // WordPress/WooCommerce redirects. Locale comes from the [lang] segment.
   matcher: [
-    /*
-     * Match all request paths except:
-     * - api (API routes)
-     * - _next/static (static files)
-     * - _next/image (image optimization files)
-     * - static assets: images, logo.webp, etc.
-     */
-    "/((?!api|_next/static|_next/image|images|favicon.ico|logo.webp|manifest.webmanifest).*)",
+    "/admin/:path*",
+    "/urun/:path*",
+    "/product/:path*",
+    "/urun-kategori/:path*",
+    "/product-category/:path*",
   ],
 };

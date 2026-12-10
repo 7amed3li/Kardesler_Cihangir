@@ -1,3 +1,5 @@
+export const revalidate = 3600;
+
 import { menuData } from "@/data/menuData";
 
 export default async function sitemap() {

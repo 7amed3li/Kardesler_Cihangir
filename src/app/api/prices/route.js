@@ -8,7 +8,7 @@ export async function GET() {
       { success: true, data: pricesMap },
       {
         headers: {
-          'Cache-Control': 'no-store',
+          'Cache-Control': 'public, max-age=0, s-maxage=60, stale-while-revalidate=120',
         },
       }
     );

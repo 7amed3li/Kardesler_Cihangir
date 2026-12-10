@@ -1,4 +1,4 @@
-import SerpmeStoryPage, { generateMetadata as localizedMetadata } from "../[lang]/serpme-story/page";
+import SerpmeStoryPage, { generateMetadata as localizedMetadata } from "../../[lang]/serpme-story/page";
 
 export async function generateMetadata() {
   return await localizedMetadata({ params: { lang: "tr" } });

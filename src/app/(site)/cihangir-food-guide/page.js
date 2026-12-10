@@ -1,4 +1,4 @@
-import CihangirGuidePage, { generateMetadata as localizedMetadata } from "../[lang]/cihangir-food-guide/page";
+import CihangirGuidePage, { generateMetadata as localizedMetadata } from "../../[lang]/cihangir-food-guide/page";
 
 export async function generateMetadata() {
   return await localizedMetadata({ params: { lang: "tr" } });

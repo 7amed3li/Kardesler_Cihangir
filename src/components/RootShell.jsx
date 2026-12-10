@@ -8,8 +8,7 @@ import MobileStickyCTA from "@/components/MobileStickyCTA";
 import { Analytics } from "@vercel/analytics/next";
 import { GoogleTagManager } from '@next/third-parties/google';
 import Script from "next/script";
-import { headers } from "next/headers";
-import "./globals.css";
+import "@/app/globals.css";
 
 const cairo = Cairo({
   subsets: ["latin", "arabic"],
@@ -38,7 +37,7 @@ const inter = Inter({
   preload: true,
 });
 
-export const metadata = {
+export const rootMetadata = {
   metadataBase: new URL("https://www.kardeslercihangir.com"),
   title: "Kardeşler Kebap & Pide Cihangir | 1998'den Beri Geleneksel Lezzetler",
   description:
@@ -333,9 +332,7 @@ const globalSchemaGraph = {
 
 import Footer from "@/components/Footer";
 
-export default async function RootLayout({ children }) {
-  const headersList = await headers();
-  const locale = headersList.get('x-locale') || 'tr';
+export default function RootShell({ locale = 'en', children }) {
   const dir = locale === 'ar' || locale === 'fa' ? 'rtl' : 'ltr';
   
   return (

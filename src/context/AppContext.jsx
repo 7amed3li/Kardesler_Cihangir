@@ -172,7 +172,7 @@ export function AppProvider({ children }) {
       setPricesLoading(true);
       setPricesError(null);
       try {
-        const res = await fetch('/api/prices', { cache: 'no-store' });
+        const res = await fetch('/api/prices');
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const result = await res.json();
         
@@ -195,7 +195,7 @@ export function AppProvider({ children }) {
     // the cart uses the district minimums as before.
     async function fetchZones() {
       try {
-        const res = await fetch('/api/delivery-zones', { cache: 'no-store' });
+        const res = await fetch('/api/delivery-zones');
         if (!res.ok) return;
         const result = await res.json();
         if (result.success && Array.isArray(result.data)) {

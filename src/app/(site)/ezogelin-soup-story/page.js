@@ -1,4 +1,4 @@
-import EzogelinStoryPage, { generateMetadata as localizedMetadata } from "../[lang]/ezogelin-soup-story/page";
+import EzogelinStoryPage, { generateMetadata as localizedMetadata } from "../../[lang]/ezogelin-soup-story/page";
 
 export async function generateMetadata() {
   return await localizedMetadata({ params: { lang: "tr" } });

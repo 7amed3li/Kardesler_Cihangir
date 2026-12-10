@@ -1,3 +1,11 @@
+import RootShell, { rootMetadata } from "@/components/RootShell";
+
+const LOCALES = ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh', 'ko'];
+
+export function generateStaticParams() {
+  return LOCALES.map((lang) => ({ lang }));
+}
+
 export async function generateMetadata({ params }) {
   const { lang } = await params;
   const baseUrl = "https://www.kardeslercihangir.com";
@@ -51,6 +59,7 @@ export async function generateMetadata({ params }) {
   const url = `${baseUrl}/${lang}`;
 
   return {
+    ...rootMetadata,
     title: titles[lang] || titles.en,
     description: descriptions[lang] || descriptions.en,
     alternates: {
@@ -71,6 +80,7 @@ export async function generateMetadata({ params }) {
       },
     },
     openGraph: {
+      ...rootMetadata.openGraph,
       title: titles[lang] || titles.en,
       description: descriptions[lang] || descriptions.en,
       url: url,
@@ -79,7 +89,9 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default function LangLayout({ children }) {
-  return children;
+export default async function LangRootLayout({ children, params }) {
+  const { lang } = await params;
+  const locale = LOCALES.includes(lang) ? lang : 'en';
+  return <RootShell locale={locale}>{children}</RootShell>;
 }
 
