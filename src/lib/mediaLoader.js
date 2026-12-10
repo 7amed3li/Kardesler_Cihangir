@@ -10,7 +10,7 @@ const VARIANT_WIDTHS = [96, 192, 384, 640];
 
 export default function mediaLoader({ src, width }) {
   if (src.startsWith("http://") || src.startsWith("https://")) return src;
-  const variant = VARIANT_WIDTHS.find((w) => width <= w);
+  const variant = VARIANT_WIDTHS.find((w) => width <= w) || (width <= 828 ? 640 : null);
   if (variant && (src.startsWith("/images/") || src === "/logo.webp")) {
     return `/img/${variant}${encodeURI(src)}`;
   }

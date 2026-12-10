@@ -200,7 +200,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-[#2B2620]/55 z-[1]"></div>
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#EDE3CE] z-[1]"></div>
 
-        <div className={`relative z-10 w-full max-w-2xl mx-auto flex flex-col items-center space-y-7 transition-all duration-1000 ease-out transform ${heroVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
+        <div className="relative z-10 w-full max-w-2xl mx-auto flex flex-col items-center space-y-7">
           
           {/* Location Pill */}
           <div className="inline-flex items-center justify-center gap-2 px-5 py-2 rounded-full border border-[#9C7A3F]/30 bg-[#F7F2E7]/80 backdrop-blur-sm text-xs font-semibold tracking-wider text-[#4E5F4C] shadow-sm mb-4">

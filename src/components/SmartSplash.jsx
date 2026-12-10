@@ -251,7 +251,7 @@ export default function SmartSplash() {
           src="/logo.webp"
           alt="Kardeşler Logo"
           fill
-          sizes="(max-width: 380px) 100vw, 380px"
+          sizes="240px"
         />
         <div className="shine" />
       </div>

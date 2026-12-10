@@ -154,7 +154,7 @@ export default function Header() {
                 alt="Kardeşler Cihangir Logo" 
                 fill 
                 priority 
-                unoptimized={true}
+                sizes="56px"
                 style={{ objectFit: 'contain' }} 
                 className="transition-transform group-hover:scale-105" 
               />

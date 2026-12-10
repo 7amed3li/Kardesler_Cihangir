@@ -140,7 +140,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
 
             {/* Price Tag — Compact flat badge */}
             <div className="absolute top-2 start-2 z-20 flex items-center pointer-events-none">
-              <span className="flex items-center px-2.5 py-1 rounded-[4px] bg-[#9C7A3F] text-[#EAF0E6] font-bold text-xs tracking-wide shadow-xs" style={{ fontFamily: "var(--font-inter)" }}>
+              <span className="flex items-center px-2.5 py-1 rounded-[4px] bg-[#6E4F1A] text-[#FFFFFF] font-bold text-xs tracking-wide shadow-xs" style={{ fontFamily: "var(--font-inter)" }}>
                 {pricesLoading ? (
                   <span className="animate-pulse">...</span>
                 ) : displayPrice == null ? (

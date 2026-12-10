@@ -2,9 +2,10 @@ import { Cairo, Inter, Noto_Sans_KR } from "next/font/google";
 import { AppProvider } from "@/context/AppContext";
 import Header from "@/components/Header";
 import SmartSplash from "@/components/SmartSplash";
-import OrderFlowWrapper from "@/components/OrderFlowWrapper";
-import ReservationModalWrapper from "@/components/ReservationModalWrapper";
-import MobileStickyCTA from "@/components/MobileStickyCTA";
+import dynamic from "next/dynamic";
+const OrderFlowWrapper = dynamic(() => import("@/components/OrderFlowWrapper"));
+const ReservationModalWrapper = dynamic(() => import("@/components/ReservationModalWrapper"));
+const MobileStickyCTA = dynamic(() => import("@/components/MobileStickyCTA"));
 import { Analytics } from "@vercel/analytics/next";
 import DeferredAnalytics from "@/components/DeferredAnalytics";
 import "@/app/globals.css";
@@ -14,7 +15,7 @@ const cairo = Cairo({
   weight: ["400", "700", "800"],
   display: "swap",
   variable: "--font-cairo",
-  preload: false,
+  preload: true,
 });
 
 // Korean only: Cairo and Inter carry no Hangul glyphs, so the ko locale

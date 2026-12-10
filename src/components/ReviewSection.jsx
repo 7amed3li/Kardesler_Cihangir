@@ -503,7 +503,7 @@ export default function ReviewSection() {
               <div className="flex items-center gap-2.5">
                 <PlatformIcon id={activePhotoModal.platform} size="md" />
                 <div>
-                  <h4 className="text-sm font-bold text-[#2B2620]">{activePhotoModal.author}</h4>
+                  <p className="text-sm font-bold text-[#2B2620]">{activePhotoModal.author}</p>
                   <div className="flex items-center gap-1 text-[11px] text-[#6E4F1A]">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} size={11} className="fill-[#9C7A3F]" />

@@ -14,7 +14,7 @@ export const PAYMENT_METHODS = [
         <Banknote className="w-5 h-5 text-teal shrink-0" />
         <div className="flex flex-col text-start leading-none">
           <span className="text-[11px] font-black text-cream tracking-tight">NAKİT</span>
-          <span className="text-[8px] text-cream-dim/60 font-semibold uppercase">Cash / كاش</span>
+          <span className="text-[8px] text-[#514A3C] font-semibold uppercase">Cash / كاش</span>
         </div>
       </div>
     ),
@@ -73,7 +73,7 @@ export const PAYMENT_METHODS = [
           <span className="font-extrabold text-[11px] text-[#008375] tracking-tight">
             istanbul<span className="text-[#E30613]">kart</span>
           </span>
-          <span className="text-[7px] text-slate-400 font-semibold tracking-tighter">TEMASSIZ ÖDEME</span>
+          <span className="text-[7px] text-slate-700 font-semibold tracking-tighter">TEMASSIZ ÖDEME</span>
         </div>
       </div>
     ),
@@ -90,7 +90,7 @@ export const PAYMENT_METHODS = [
           <span className="font-extrabold text-[11px] text-[#E30613] tracking-tight">
             multi<span className="text-[#2D3192]">net</span>
           </span>
-          <span className="text-[7px] text-slate-400 font-semibold tracking-tighter">YEMEK KARTI & APP</span>
+          <span className="text-[7px] text-slate-700 font-semibold tracking-tighter">YEMEK KARTI & APP</span>
         </div>
       </div>
     ),
@@ -103,7 +103,7 @@ export const PAYMENT_METHODS = [
     logo: (
       <div className="flex items-center justify-center w-full h-full">
         <span className="font-black text-xs text-[#0A2540] tracking-tight">
-          metropol<span className="text-[#FF5A00]">card</span>
+          metropol<span className="text-[#B23A00]">card</span>
         </span>
       </div>
     ),
@@ -131,7 +131,7 @@ export const PAYMENT_METHODS = [
         <span className="w-2 h-2 rounded-full bg-[#00EB5E] animate-pulse shrink-0"></span>
         <div className="flex flex-col text-start leading-none">
           <span className="font-black text-xs text-[#00EB5E] tracking-tight">pluxee</span>
-          <span className="text-[7px] text-cream-dim/60 font-semibold">(SODEXO)</span>
+          <span className="text-[7px] text-[#514A3C] font-semibold">(SODEXO)</span>
         </div>
       </div>
     ),
