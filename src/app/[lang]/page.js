@@ -336,7 +336,7 @@ export default function Home() {
         </div>
 
         {/* Scroll Indicator */}
-        <div className={`absolute bottom-8 start-1/2 -translate-x-1/2 z-10 transition-opacity duration-1000 delay-500 ${heroVisible ? "opacity-100" : "opacity-0"}`}>
+        <div className={`absolute bottom-8 start-1/2 -translate-x-1/2 z-10 transition-opacity duration-1000 delay-500 opacity-100`}>
           <div className="flex flex-col items-center gap-2 text-[#6E4F1A]/70 animate-bounce">
             <CaretDown size={24} weight="thin" />
           </div>
@@ -349,7 +349,7 @@ export default function Home() {
       <div className="max-w-6xl mx-auto px-4 sm:px-8 py-16 space-y-32 sm:space-y-48">
         
         {/* Story Block (Text Left, Image Right) */}
-        <section ref={storyRef} className={`flex flex-col md:flex-row items-center gap-12 lg:gap-24 transition-all duration-1000 ease-out ${isStoryVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"}`}>
+        <section ref={storyRef} className={`flex flex-col md:flex-row items-center gap-12 lg:gap-24 transition-all duration-1000 ease-out opacity-100 translate-y-0`}>
           <div className="flex-1 space-y-6 text-center md:text-start">
             <div className="inline-flex items-center gap-2 text-[#6E4F1A] text-xs font-bold uppercase tracking-widest">
               <Medal size={18} weight="duotone" />
@@ -369,7 +369,7 @@ export default function Home() {
         </section>
 
         {/* Item 1: Adana Kebap (Image Left, Text Right) */}
-        <section ref={item1Ref} className={`flex flex-col-reverse md:flex-row items-center gap-12 lg:gap-24 transition-all duration-1000 ease-out ${isItem1Visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"}`}>
+        <section ref={item1Ref} className={`flex flex-col-reverse md:flex-row items-center gap-12 lg:gap-24 transition-all duration-1000 ease-out opacity-100 translate-y-0`}>
           <div className="flex-1 w-full aspect-[4/3] relative rounded-[2rem] overflow-hidden shadow-2xl">
             <Image src="/images/adana.webp" alt="Adana Kebap" fill style={{ objectFit: 'cover' }} className="hover:scale-105 transition-transform duration-1000" />
           </div>
@@ -388,7 +388,7 @@ export default function Home() {
         </section>
 
         {/* Item 2: Wood-fired Pide (Text Left, Image Right) */}
-        <section ref={item2Ref} className={`flex flex-col md:flex-row items-center gap-12 lg:gap-24 transition-all duration-1000 ease-out ${isItem2Visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"}`}>
+        <section ref={item2Ref} className={`flex flex-col md:flex-row items-center gap-12 lg:gap-24 transition-all duration-1000 ease-out opacity-100 translate-y-0`}>
           <div className="flex-1 space-y-6 text-center md:text-start">
             <div className="inline-flex items-center gap-2 text-[#6E4F1A] text-xs font-bold uppercase tracking-widest">
               <StoneOven size={18} />
@@ -407,7 +407,7 @@ export default function Home() {
         </section>
 
         {/* Item 3: Turkish Breakfast (Image Left, Text Right) */}
-        <section ref={item3Ref} className={`flex flex-col-reverse md:flex-row items-center gap-12 lg:gap-24 transition-all duration-1000 ease-out ${isItem3Visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"}`}>
+        <section ref={item3Ref} className={`flex flex-col-reverse md:flex-row items-center gap-12 lg:gap-24 transition-all duration-1000 ease-out opacity-100 translate-y-0`}>
           <div className="flex-1 w-full aspect-[4/3] relative rounded-[2rem] overflow-hidden shadow-2xl">
             <Image src="/images/menemen.webp" alt="Turkish Breakfast & Menemen" fill style={{ objectFit: 'cover' }} className="hover:scale-105 transition-transform duration-1000" />
           </div>
@@ -430,7 +430,7 @@ export default function Home() {
       {/* ═══════════════════════════════════════════
           3. ASYMMETRIC CINEMATIC GALLERY
           ═══════════════════════════════════════════ */}
-      <section ref={galleryRef} className={`py-24 px-4 max-w-7xl mx-auto transition-all duration-1000 ease-out ${isGalleryVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-16"}`}>
+      <section ref={galleryRef} className={`py-24 px-4 max-w-7xl mx-auto transition-all duration-1000 ease-out opacity-100 translate-y-0`}>
         <div className="text-center mb-16 space-y-4">
           <span className="text-[#6E4F1A] text-xs font-bold uppercase tracking-widest inline-flex items-center gap-2">
             <span className="w-12 h-px bg-[#9C7A3F]/50"></span>
@@ -464,7 +464,7 @@ export default function Home() {
       {/* ═══════════════════════════════════════════
           3.6. HERITAGE TIMELINE (1998 -> 2026)
           ═══════════════════════════════════════════ */}
-      <section ref={timelineRef} className={`py-24 px-4 max-w-5xl mx-auto transition-all duration-1000 ease-out ${isTimelineVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-16"}`}>
+      <section ref={timelineRef} className={`py-24 px-4 max-w-5xl mx-auto transition-all duration-1000 ease-out opacity-100 translate-y-0`}>
         <div className="text-center mb-20 space-y-4">
           <span className="text-[#6E4F1A] text-xs font-bold uppercase tracking-widest inline-flex items-center gap-2">
             <span className="w-12 h-px bg-[#9C7A3F]/50"></span>
@@ -567,14 +567,14 @@ export default function Home() {
       {/* ═══════════════════════════════════════════
           3.7. VERIFIED GOOGLE REVIEWS
           ═══════════════════════════════════════════ */}
-      <section ref={reviewsRef} className={`transition-all duration-1000 ease-out ${isReviewsVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-16"}`}>
+      <section ref={reviewsRef} className={`transition-all duration-1000 ease-out opacity-100 translate-y-0`}>
         <LandingVerifiedReviews currentLocale={lang} />
       </section>
 
       {/* ═══════════════════════════════════════════
           3.8. RESERVATION BAND
           ═══════════════════════════════════════════ */}
-      <section ref={reserveRef} className={`py-10 px-4 max-w-5xl mx-auto transition-all duration-1000 ease-out ${isReserveVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"}`}>
+      <section ref={reserveRef} className={`py-10 px-4 max-w-5xl mx-auto transition-all duration-1000 ease-out opacity-100 translate-y-0`}>
         <div className="relative overflow-hidden rounded-[2rem] bg-[#4E5F4C] px-6 py-12 sm:p-14 text-center shadow-xl">
           <div className="absolute -top-10 -end-10 w-44 h-44 rounded-full bg-[#9C7A3F]/20"></div>
           <div className="absolute -bottom-14 -start-8 w-52 h-52 rounded-full bg-[#9C7A3F]/15"></div>
@@ -603,7 +603,7 @@ export default function Home() {
       {/* ═══════════════════════════════════════════
           4. MINIMALIST LOCATION & CONTACT
           ═══════════════════════════════════════════ */}
-      <section ref={contactRef} className={`py-20 px-4 max-w-5xl mx-auto transition-all duration-1000 ease-out ${isContactVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"}`}>
+      <section ref={contactRef} className={`py-20 px-4 max-w-5xl mx-auto transition-all duration-1000 ease-out opacity-100 translate-y-0`}>
         <div className="bg-[#F7F2E7]/80 backdrop-blur-sm rounded-[2rem] p-8 sm:p-12 border border-[#9C7A3F]/10 shadow-sm flex flex-col md:flex-row gap-12">
           
           <div className="flex-1 flex flex-col justify-center space-y-10">

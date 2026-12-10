@@ -16,7 +16,7 @@ export default function HeroVideo() {
     const start = () => setLoadVideo(true);
     const events = ["pointerdown", "touchstart", "scroll", "keydown"];
     events.forEach((e) => window.addEventListener(e, start, { once: true, passive: true }));
-    const timer = setTimeout(start, 12000);
+    const timer = setTimeout(start, 2500);
     return () => {
       events.forEach((e) => window.removeEventListener(e, start));
       clearTimeout(timer);
