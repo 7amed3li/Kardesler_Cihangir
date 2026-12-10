@@ -18,14 +18,14 @@ export default function DeveloperProfile({ content, isRTL, lang }) {
       
       {/* 1. HERO SECTION */}
       <section className="text-center space-y-6 pt-4">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#9C7A3F] text-xs font-bold uppercase tracking-wider mx-auto">
-          <Code2 size={14} className="text-[#9C7A3F]" />
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#6E4F1A] text-xs font-bold uppercase tracking-wider mx-auto">
+          <Code2 size={14} className="text-[#6E4F1A]" />
           <span>{hero.role}</span>
         </div>
         <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-[#2B2620] tracking-tight leading-tight" style={{ fontFamily: "var(--font-cairo)" }}>
           {hero.name}
         </h1>
-        <p className="text-lg sm:text-xl text-[#7A7364] font-medium leading-relaxed max-w-3xl mx-auto">
+        <p className="text-lg sm:text-xl text-[#514A3C] font-medium leading-relaxed max-w-3xl mx-auto">
           {hero.headline}
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
@@ -43,7 +43,7 @@ export default function DeveloperProfile({ content, isRTL, lang }) {
             onClick={() => trackEvent("cta_portfolio_click")}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto px-8 py-3.5 bg-transparent border-2 border-[#9C7A3F] text-[#9C7A3F] hover:bg-[#9C7A3F] hover:text-white font-bold rounded-xl transition-all shadow-sm flex items-center justify-center gap-2"
+            className="w-full sm:w-auto px-8 py-3.5 bg-transparent border-2 border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white font-bold rounded-xl transition-all shadow-sm flex items-center justify-center gap-2"
           >
             <span>{hero.ctaWork}</span>
           </a>
@@ -81,11 +81,11 @@ export default function DeveloperProfile({ content, isRTL, lang }) {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           {services.items.map((item, index) => (
             <div key={index} className="bg-[#F7F2E7] p-6 rounded-2xl border border-[#9C7A3F]/20 shadow-sm hover:border-[#9C7A3F]/50 transition-colors">
-              <div className="text-[#9C7A3F] font-bold text-xl mb-3 border-b border-[#9C7A3F]/20 pb-2 inline-block">
+              <div className="text-[#6E4F1A] font-bold text-xl mb-3 border-b border-[#9C7A3F]/20 pb-2 inline-block">
                 0{index + 1}
               </div>
               <h3 className="text-lg font-bold text-[#2B2620] mb-2">{item.title}</h3>
-              <p className="text-[#7A7364] text-sm leading-relaxed font-medium">{item.desc}</p>
+              <p className="text-[#514A3C] text-sm leading-relaxed font-medium">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -121,7 +121,7 @@ export default function DeveloperProfile({ content, isRTL, lang }) {
                 {index + 1}
               </div>
               <h3 className="text-base font-bold text-[#2B2620]">{item.title}</h3>
-              <p className="text-xs text-[#7A7364] font-medium leading-relaxed">{item.desc}</p>
+              <p className="text-xs text-[#514A3C] font-medium leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -129,7 +129,7 @@ export default function DeveloperProfile({ content, isRTL, lang }) {
 
       {/* 6. SOCIAL PROOF (Placeholder) */}
       {/* TODO: add real testimonial or SEO result once available */}
-      {/* <section className="bg-white/50 p-8 rounded-2xl border border-dashed border-[#9C7A3F]/40 text-center text-[#7A7364]">
+      {/* <section className="bg-white/50 p-8 rounded-2xl border border-dashed border-[#9C7A3F]/40 text-center text-[#514A3C]">
         [Social Proof Area]
       </section> */}
 
@@ -164,7 +164,7 @@ export default function DeveloperProfile({ content, isRTL, lang }) {
             onClick={() => trackEvent("cta_portfolio_click")}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-sm text-[#9C7A3F] hover:text-white transition-colors underline underline-offset-4"
+            className="inline-flex items-center gap-1.5 text-sm text-[#6E4F1A] hover:text-white transition-colors underline underline-offset-4"
           >
             {cta.portfolio}
           </a>
@@ -175,7 +175,7 @@ export default function DeveloperProfile({ content, isRTL, lang }) {
       <div className="pt-8 flex justify-center">
         <Link
           href={`/${lang !== "tr" ? lang : ""}`}
-          className="text-sm text-[#7A7364] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 font-medium"
+          className="text-sm text-[#514A3C] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 font-medium"
         >
           {isRTL ? <ArrowRight size={16} /> : <ArrowRight size={16} className="rotate-180" />}
           <span style={{ fontFamily: "var(--font-cairo)" }}>

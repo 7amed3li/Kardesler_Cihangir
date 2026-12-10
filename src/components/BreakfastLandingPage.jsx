@@ -79,7 +79,7 @@ export default function BreakfastLandingPage({ locale = "en" }) {
         </div>
 
         <div className="max-w-4xl mx-auto text-center space-y-8 relative z-10 pt-20">
-          <div className="inline-flex items-center gap-3 px-5 py-2 border border-[#9C7A3F]/30 text-[#9C7A3F] text-xs font-bold uppercase tracking-[0.2em]">
+          <div className="inline-flex items-center gap-3 px-5 py-2 border border-[#9C7A3F]/30 text-[#6E4F1A] text-xs font-bold uppercase tracking-[0.2em]">
             <span>{t.badgeText || "MORNING RITUAL"}</span>
           </div>
 
@@ -148,7 +148,7 @@ export default function BreakfastLandingPage({ locale = "en" }) {
               <p className="text-[#2B2620]/70 text-sm sm:text-base leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
                 {t.serpmeDesc}
               </p>
-              <div className="text-2xl font-serif text-[#9C7A3F]">
+              <div className="text-2xl font-serif text-[#6E4F1A]">
                 {getCurrencySymbol()}{convertPrice(getLivePrice(featured))}
               </div>
             </div>
@@ -182,7 +182,7 @@ export default function BreakfastLandingPage({ locale = "en" }) {
                 <h4 className="font-bold text-[#2B2620] uppercase tracking-wider text-sm">
                   {TURKISH_DISH_NAMES[dish.id] || dish.id.replace(/_/g, ' ')}
                 </h4>
-                <span className="font-serif text-[#9C7A3F]">
+                <span className="font-serif text-[#6E4F1A]">
                   {getCurrencySymbol()}{convertPrice(getLivePrice(dish))}
                 </span>
               </div>
@@ -196,7 +196,7 @@ export default function BreakfastLandingPage({ locale = "en" }) {
         <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
           <div className="space-y-4 flex flex-col items-center">
             <div className="flex items-center justify-center gap-3">
-              <Clock size={32} className="text-[#9C7A3F] shrink-0" strokeWidth={1.5} />
+              <Clock size={32} className="text-[#6E4F1A] shrink-0" strokeWidth={1.5} />
               <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.breakfastHoursTitle}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed uppercase tracking-wider">
@@ -205,7 +205,7 @@ export default function BreakfastLandingPage({ locale = "en" }) {
             {t.lateNightLinkText && (
               <Link
                 href={`/${locale}/late-night-food-taksim`}
-                className="inline-flex items-center gap-2 text-[#9C7A3F] font-bold text-[10px] tracking-[0.2em] uppercase hover:text-[#2B2620] transition-colors"
+                className="inline-flex items-center gap-2 text-[#6E4F1A] font-bold text-[10px] tracking-[0.2em] uppercase hover:text-[#2B2620] transition-colors"
               >
                 <span className="underline underline-offset-4 decoration-[#9C7A3F]/50">{t.lateNightLinkText}</span>
               </Link>
@@ -213,7 +213,7 @@ export default function BreakfastLandingPage({ locale = "en" }) {
           </div>
           <div className="space-y-4 flex flex-col items-center md:border-l md:border-r border-[#9C7A3F]/20 px-4">
             <div className="flex items-center justify-center gap-3">
-              <MapPin size={32} className="text-[#9C7A3F] shrink-0" strokeWidth={1.5} />
+              <MapPin size={32} className="text-[#6E4F1A] shrink-0" strokeWidth={1.5} />
               <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.addressTitle}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed uppercase tracking-wider mb-4">
@@ -231,7 +231,7 @@ export default function BreakfastLandingPage({ locale = "en" }) {
           </div>
           <div className="space-y-4 flex flex-col items-center">
             <div className="flex items-center justify-center gap-3">
-              <Phone size={32} className="text-[#9C7A3F] shrink-0" strokeWidth={1.5} />
+              <Phone size={32} className="text-[#6E4F1A] shrink-0" strokeWidth={1.5} />
               <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.contactLinkText}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed uppercase tracking-wider mb-4">

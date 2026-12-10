@@ -143,14 +143,14 @@ export default function NotFound() {
 
         {/* 404 Badge & Language Selector */}
         <div className="flex items-center justify-between gap-2 flex-wrap">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#9C7A3F] text-xs font-bold tracking-widest uppercase">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#6E4F1A] text-xs font-bold tracking-widest uppercase">
             <Compass size={14} className="animate-spin" style={{ animationDuration: "12s" }} />
             <span>{t.badge}</span>
           </div>
 
           {/* Inline Language Selector */}
           <div className="inline-flex items-center gap-1 bg-[#EDE3CE] p-1 rounded-md border border-[#9C7A3F]/30">
-            <Globe size={13} className="text-[#9C7A3F] ms-1.5 me-0.5" />
+            <Globe size={13} className="text-[#6E4F1A] ms-1.5 me-0.5" />
             {languages.map((l) => (
               <button
                 key={l.code}
@@ -158,7 +158,7 @@ export default function NotFound() {
                 className={`px-2 py-0.5 rounded-md text-[11px] font-bold transition-colors ${
                   lang === l.code
                     ? "bg-[#4E5F4C] text-[#EAF0E6]"
-                    : "text-[#7A7364] hover:text-[#2B2620]"
+                    : "text-[#514A3C] hover:text-[#2B2620]"
                 }`}
               >
                 {l.label}
@@ -175,10 +175,10 @@ export default function NotFound() {
           >
             {t.title}
           </h1>
-          <p className="text-sm sm:text-base text-[#9C7A3F] font-bold">
+          <p className="text-sm sm:text-base text-[#6E4F1A] font-bold">
             {t.subtitle}
           </p>
-          <p className="text-xs sm:text-sm text-[#7A7364] leading-relaxed font-medium pt-2 max-w-md mx-auto">
+          <p className="text-xs sm:text-sm text-[#514A3C] leading-relaxed font-medium pt-2 max-w-md mx-auto">
             {t.desc}
           </p>
         </div>

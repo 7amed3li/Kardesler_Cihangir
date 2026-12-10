@@ -172,7 +172,7 @@ export default function DishModal({
             <button
               onClick={() => setIsOpen(false)}
               aria-label="Close modal"
-              className={`absolute top-4 ${isRTL ? "start-4" : "end-4"} z-50 w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#9C7A3F] transition-colors border border-[#9C7A3F]/20`}
+              className={`absolute top-4 ${isRTL ? "start-4" : "end-4"} z-50 w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#6E4F1A] transition-colors border border-[#9C7A3F]/20`}
             >
               <X size={18} weight="bold" />
             </button>
@@ -186,7 +186,7 @@ export default function DishModal({
                 <button
                   onClick={() => setIsFullscreenImage(true)}
                   aria-label="View fullscreen image"
-                  className={`absolute bottom-4 ${isRTL ? "start-4" : "end-4"} z-20 w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#9C7A3F] transition-all border border-[#9C7A3F]/30 shadow-md`}
+                  className={`absolute bottom-4 ${isRTL ? "start-4" : "end-4"} z-20 w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#6E4F1A] transition-all border border-[#9C7A3F]/30 shadow-md`}
                 >
                   <MagnifyingGlassPlus size={16} weight="bold" />
                 </button>
@@ -211,7 +211,7 @@ export default function DishModal({
               {tags && tags.length > 0 && (
                 <div className="flex flex-wrap gap-1.5">
                   {tags.includes("signature") && (
-                    <span className="px-2.5 py-0.5 bg-[#9C7A3F]/15 text-[#9C7A3F] border border-[#9C7A3F]/30 text-xs font-bold rounded-md uppercase tracking-wider">
+                    <span className="px-2.5 py-0.5 bg-[#9C7A3F]/15 text-[#6E4F1A] border border-[#9C7A3F]/30 text-xs font-bold rounded-md uppercase tracking-wider">
                       {t?.signature || "Signature"}
                     </span>
                   )}
@@ -240,10 +240,10 @@ export default function DishModal({
 
               {description && (
                 <div className="mt-1 text-start" dir={isRTL ? "rtl" : "ltr"}>
-                  <h4 className="text-xs font-bold text-[#9C7A3F] mb-1 uppercase tracking-widest text-start" style={{ fontFamily: isRTL ? "var(--font-cairo)" : "var(--font-inter)" }}>
+                  <h4 className="text-xs font-bold text-[#6E4F1A] mb-1 uppercase tracking-widest text-start" style={{ fontFamily: isRTL ? "var(--font-cairo)" : "var(--font-inter)" }}>
                     {t?.description || "Details"}
                   </h4>
-                  <p className="text-[#7A7364] leading-relaxed text-sm text-start" style={{ fontFamily: isRTL ? "var(--font-cairo)" : "var(--font-inter)" }}>
+                  <p className="text-[#514A3C] leading-relaxed text-sm text-start" style={{ fontFamily: isRTL ? "var(--font-cairo)" : "var(--font-inter)" }}>
                     {description}
                   </p>
                 </div>

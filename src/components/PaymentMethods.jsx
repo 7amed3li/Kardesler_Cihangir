@@ -163,8 +163,8 @@ export default function PaymentMethods({ variant = "default" }) {
   if (variant === "compact") {
     return (
       <div className="space-y-2">
-        <div className="flex items-center justify-center gap-2 text-xs font-bold text-[#9C7A3F]">
-          <CreditCard size={14} className="text-[#9C7A3F]" />
+        <div className="flex items-center justify-center gap-2 text-xs font-bold text-[#6E4F1A]">
+          <CreditCard size={14} className="text-[#6E4F1A]" />
           <span>{fc.paymentMethods || "Ödeme Seçenekleri"}</span>
         </div>
         <div className="grid grid-cols-3 sm:grid-cols-5 gap-2">
@@ -191,7 +191,7 @@ export default function PaymentMethods({ variant = "default" }) {
       <div className="inline-flex items-center justify-center gap-3 mb-1.5">
         <span className="h-px w-8 bg-[#9C7A3F]/40" />
         <p 
-          className="text-xs sm:text-sm font-black uppercase tracking-[0.28em] text-[#9C7A3F]" 
+          className="text-xs sm:text-sm font-black uppercase tracking-[0.28em] text-[#6E4F1A]" 
           style={{ fontFamily: "var(--font-inter)" }}
         >
           {fc.paymentMethods || "Kabul Edilen Ödeme Yöntemleri"}
@@ -199,7 +199,7 @@ export default function PaymentMethods({ variant = "default" }) {
         <span className="h-px w-8 bg-[#9C7A3F]/40" />
       </div>
 
-      <p className="text-xs text-[#7A7364] mb-5 font-medium" style={{ fontFamily: "var(--font-inter)" }}>
+      <p className="text-xs text-[#514A3C] mb-5 font-medium" style={{ fontFamily: "var(--font-inter)" }}>
         {fc.paymentSubtitle || "Tüm kredi kartları, temassız İstanbulkart ve kurumsal yemek kartları geçerlidir"}
       </p>
 
@@ -221,7 +221,7 @@ export default function PaymentMethods({ variant = "default" }) {
 
       {/* Note */}
       <div className="mt-5 pt-4 border-t border-[#9C7A3F]/20 max-w-2xl mx-auto">
-        <p className="text-xs text-[#7A7364] font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+        <p className="text-xs text-[#514A3C] font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
           {fc.paymentNote || "Masada nakit, kredi kartı, temassız İstanbulkart ve tüm kurumsal yemek kartları ile ödeme yapabilirsiniz."}
         </p>
       </div>

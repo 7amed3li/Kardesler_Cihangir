@@ -66,17 +66,17 @@ export default function Footer() {
             <h2 className="text-2xl sm:text-3xl font-black text-[#2B2620] mb-2 tracking-wide" style={{ fontFamily: "var(--font-cairo)" }}>
               {t.welcome || "Kardeşler"}
             </h2>
-            <p className="text-[#9C7A3F] text-xs font-semibold tracking-[0.3em] uppercase mb-3" style={{ fontFamily: "var(--font-inter)" }}>
+            <p className="text-[#6E4F1A] text-xs font-semibold tracking-[0.3em] uppercase mb-3" style={{ fontFamily: "var(--font-inter)" }}>
               {t.heroTagline || "Kebap & Pide • Est. 1998"}
             </p>
-            <p className="text-[#7A7364] text-xs sm:text-sm font-light leading-relaxed max-w-xs" style={{ fontFamily: "var(--font-inter)" }}>
+            <p className="text-[#514A3C] text-xs sm:text-sm font-light leading-relaxed max-w-xs" style={{ fontFamily: "var(--font-inter)" }}>
               {t.subtitle || "Where tradition meets authentic oak charcoal taste in the heart of Cihangir."}
             </p>
           </div>
 
           {/* 2. Quick Links */}
           <div className="flex flex-col items-start text-start w-full">
-            <h3 className="text-xs sm:text-sm font-bold text-[#9C7A3F] tracking-widest uppercase mb-4 sm:mb-6 flex items-center gap-2">
+            <h3 className="text-xs sm:text-sm font-bold text-[#6E4F1A] tracking-widest uppercase mb-4 sm:mb-6 flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#9C7A3F]"></span>
               <span>
                 {fc.quickLinks || (
@@ -95,9 +95,9 @@ export default function Footer() {
               <li>
                 <Link
                   href="/"
-                  className="text-[#7A7364] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
+                  className="text-[#514A3C] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
                 >
-                  <ArrowIcon size={13} className="text-[#9C7A3F]" />
+                  <ArrowIcon size={13} className="text-[#6E4F1A]" />
                   <span>
                     {fc.home || (
                       lang === "ar" ? "الرئيسية" :
@@ -115,9 +115,9 @@ export default function Footer() {
               <li>
                 <Link
                   href="/menu"
-                  className="text-[#7A7364] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
+                  className="text-[#514A3C] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
                 >
-                  <ArrowIcon size={13} className="text-[#9C7A3F]" />
+                  <ArrowIcon size={13} className="text-[#6E4F1A]" />
                   <span>
                     {fc.menu || (
                       lang === "ar" ? "القائمة الكاملة" :
@@ -135,9 +135,9 @@ export default function Footer() {
               <li>
                 <Link
                   href={guideHref}
-                  className="text-[#9C7A3F] font-bold hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
+                  className="text-[#6E4F1A] font-bold hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
                 >
-                  <ArrowIcon size={13} className="text-[#9C7A3F]" />
+                  <ArrowIcon size={13} className="text-[#6E4F1A]" />
                   <span className="underline underline-offset-4 decoration-[#9C7A3F]/50 group-hover:decoration-[#2B2620]">
                     {fc.taksimGuide || (
                       lang === "ar" ? "دليل أفضل كباب في تقسيم" :
@@ -157,9 +157,9 @@ export default function Footer() {
                   href={
                     { tr: "/tr/turkish-breakfast-cihangir", ar: "/ar/turkish-breakfast-cihangir", ru: "/ru/turkish-breakfast-cihangir", fa: "/fa/turkish-breakfast-cihangir", fr: "/fr/turkish-breakfast-cihangir", de: "/de/turkish-breakfast-cihangir", it: "/it/turkish-breakfast-cihangir", es: "/es/turkish-breakfast-cihangir", zh: "/zh/turkish-breakfast-cihangir", ko: "/ko/turkish-breakfast-cihangir", en: "/turkish-breakfast-cihangir" }[lang] || "/turkish-breakfast-cihangir"
                   }
-                  className="text-[#9C7A3F] font-bold hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
+                  className="text-[#6E4F1A] font-bold hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
                 >
-                  <ArrowIcon size={13} className="text-[#9C7A3F]" />
+                  <ArrowIcon size={13} className="text-[#6E4F1A]" />
                   <span className="underline underline-offset-4 decoration-[#9C7A3F]/50 group-hover:decoration-[#2B2620]">
                     {lang === "ar" ? "استكشف الإفطار التركي" :
                      lang === "tr" ? "Türk Kahvaltısını Keşfet" :
@@ -178,9 +178,9 @@ export default function Footer() {
               <li>
                 <Link
                   href={`/${lang}/delivery-areas`}
-                  className="text-[#7A7364] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
+                  className="text-[#514A3C] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
                 >
-                  <ArrowIcon size={13} className="text-[#9C7A3F]" />
+                  <ArrowIcon size={13} className="text-[#6E4F1A]" />
                   <span>
                     {(t.deliveryAreas && t.deliveryAreas.title) || "Teslimat Bölgelerimiz"}
                   </span>
@@ -189,9 +189,9 @@ export default function Footer() {
               <li>
                 <Link
                   href="/about"
-                  className="text-[#7A7364] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
+                  className="text-[#514A3C] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
                 >
-                  <ArrowIcon size={13} className="text-[#9C7A3F]" />
+                  <ArrowIcon size={13} className="text-[#6E4F1A]" />
                   <span>
                     {fc.about || (
                       lang === "ar" ? "من نحن" :
@@ -209,9 +209,9 @@ export default function Footer() {
               <li>
                 <Link
                   href="/contact"
-                  className="text-[#7A7364] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
+                  className="text-[#514A3C] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
                 >
-                  <ArrowIcon size={13} className="text-[#9C7A3F]" />
+                  <ArrowIcon size={13} className="text-[#6E4F1A]" />
                   <span>
                     {fc.contact || (
                       lang === "ar" ? "التواصل" :
@@ -229,9 +229,9 @@ export default function Footer() {
               <li>
                 <Link
                   href={kvkkHref}
-                  className="text-[#7A7364] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
+                  className="text-[#514A3C] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
                 >
-                  <ArrowIcon size={13} className="text-[#9C7A3F]" />
+                  <ArrowIcon size={13} className="text-[#6E4F1A]" />
                   <span>{fc.kvkk || "KVKK Aydınlatma Metni"}</span>
                 </Link>
               </li>
@@ -240,7 +240,7 @@ export default function Footer() {
                   href="/sitemap.xml"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#7A7364] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group text-xs"
+                  className="text-[#514A3C] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group text-xs"
                 >
                   <ArrowIcon size={11} className="text-[#4E5F4C]" />
                   <span>Sitemap.xml</span>
@@ -251,7 +251,7 @@ export default function Footer() {
                   href="/robots.txt"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#7A7364] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group text-xs"
+                  className="text-[#514A3C] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group text-xs"
                 >
                   <ArrowIcon size={11} className="text-[#4E5F4C]" />
                   <span>Robots.txt</span>
@@ -262,7 +262,7 @@ export default function Footer() {
 
           {/* 3. Contact Info */}
           <div className="flex flex-col items-start text-start w-full">
-            <h3 className="text-xs sm:text-sm font-bold text-[#9C7A3F] tracking-widest uppercase mb-4 sm:mb-6 flex items-center gap-2">
+            <h3 className="text-xs sm:text-sm font-bold text-[#6E4F1A] tracking-widest uppercase mb-4 sm:mb-6 flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#9C7A3F]"></span>
               <span>
                 {fc.contact || (
@@ -285,13 +285,13 @@ export default function Footer() {
             </a>
             <div className="flex items-center gap-2.5 mb-2.5">
               <Phone size={15} className="text-[#4E5F4C] shrink-0" />
-              <a href="tel:+905439233696" className="text-[#2B2620] text-xs sm:text-sm font-semibold hover:text-[#9C7A3F] transition-colors">
+              <a href="tel:+905439233696" className="text-[#2B2620] text-xs sm:text-sm font-semibold hover:text-[#6E4F1A] transition-colors">
                 +90 543 923 36 96
               </a>
             </div>
             <div className="flex items-center gap-2.5 mb-4">
               <Clock size={15} className="text-[#4E5F4C] shrink-0" />
-              <p className="text-[#7A7364] text-xs sm:text-sm font-medium" style={{ fontFamily: "var(--font-inter)" }}>
+              <p className="text-[#514A3C] text-xs sm:text-sm font-medium" style={{ fontFamily: "var(--font-inter)" }}>
                 {fc.hoursValue || fc.hours || (
                   lang === "ar" ? "يومياً: 09:00 - 02:00" :
                   lang === "zh" ? "每日营业：09:00 - 02:00" :
@@ -325,12 +325,12 @@ export default function Footer() {
 
           {/* 4. Socials */}
           <div className="flex flex-col items-start text-start w-full">
-            <h3 className="text-xs sm:text-sm font-bold text-[#9C7A3F] tracking-widest uppercase mb-4 sm:mb-6 flex items-center gap-2">
+            <h3 className="text-xs sm:text-sm font-bold text-[#6E4F1A] tracking-widest uppercase mb-4 sm:mb-6 flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#9C7A3F]"></span>
               <span>{fc.social || "Sosyal Medya"}</span>
             </h3>
             <div className="flex items-center gap-3 mb-5">
-              <a href="https://www.instagram.com/kardeslerkebapcihangir/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/30 flex items-center justify-center text-[#2B2620] hover:text-[#9C7A3F] hover:border-[#9C7A3F] transition-colors">
+              <a href="https://www.instagram.com/kardeslerkebapcihangir/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/30 flex items-center justify-center text-[#2B2620] hover:text-[#6E4F1A] hover:border-[#9C7A3F] transition-colors">
                 <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                   <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
@@ -353,10 +353,10 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="pt-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-start">
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-4 text-start">
-            <p className="text-[#7A7364] text-xs font-medium" style={{ fontFamily: "var(--font-inter)" }}>
+            <p className="text-[#514A3C] text-xs font-medium" style={{ fontFamily: "var(--font-inter)" }}>
               &copy; {currentYear} Kardeşler Kebap Cihangir. {fc.rights || "Tüm Hakları Saklıdır."}
             </p>
-            <div className="flex items-center gap-3 text-xs text-[#7A7364]">
+            <div className="flex items-center gap-3 text-xs text-[#514A3C]">
               <a
                 href="/sitemap.xml"
                 target="_blank"
@@ -376,11 +376,11 @@ export default function Footer() {
               </a>
             </div>
           </div>
-          <p className="text-[#7A7364] text-[10px] tracking-widest uppercase flex items-center gap-1">
+          <p className="text-[#514A3C] text-[10px] tracking-widest uppercase flex items-center gap-1">
             {fc.madeBy || "Tasarım & Geliştirme:"}
             <Link
               href={lang === "tr" ? "/tasarim-gelistirme" : `/${lang}/design-development`}
-              className="text-[#9C7A3F] hover:text-[#2B2620] transition-colors underline underline-offset-2 font-bold"
+              className="text-[#6E4F1A] hover:text-[#2B2620] transition-colors underline underline-offset-2 font-bold"
               title={lang === "ar" ? "تصميم وتطوير: حامد محمد" : "Tasarım ve Geliştirme: Hamed Mohamed"}
             >
               {lang === "ar" || lang === "fa" ? "حامد محمد" : lang === "ru" ? "Хамед Мохамед" : "Hamed Mohamed"}

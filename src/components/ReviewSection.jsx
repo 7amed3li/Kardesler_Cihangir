@@ -250,8 +250,8 @@ export default function ReviewSection() {
 
         {/* Section Header */}
         <div className="flex flex-col items-center text-center mb-8">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#9C7A3F] text-xs font-bold uppercase tracking-wider mb-3">
-            <Star size={13} className="text-[#9C7A3F] fill-[#9C7A3F]" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#6E4F1A] text-xs font-bold uppercase tracking-wider mb-3">
+            <Star size={13} className="text-[#6E4F1A] fill-[#9C7A3F]" />
             <span>{labels.badge[lang] || labels.badge.en}</span>
           </div>
           
@@ -259,7 +259,7 @@ export default function ReviewSection() {
             {t.reviewsTitle || "Misafirlerimiz Ne Diyor?"}
           </h3>
           
-          <p className="text-[#7A7364] text-sm max-w-xl mx-auto leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+          <p className="text-[#514A3C] text-sm max-w-xl mx-auto leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
             {labels.totalStats[lang] || labels.totalStats.en}
           </p>
         </div>
@@ -281,14 +281,14 @@ export default function ReviewSection() {
                 <div>
                   <div className="flex items-center gap-1">
                     <span className="font-black text-lg text-[#2B2620]">{p.rating}</span>
-                    <div className="flex text-[#9C7A3F]">
+                    <div className="flex text-[#6E4F1A]">
                       {[...Array(5)].map((_, i) => (
                         <Star key={i} size={11} className="fill-[#9C7A3F]" />
                       ))}
                     </div>
                   </div>
-                  <h4 className="text-sm font-bold text-[#2B2620] group-hover:text-[#9C7A3F] transition-colors">{p.name}</h4>
-                  <span className="text-[11px] text-[#7A7364] font-medium">{p.reviewsCount} {t.reviewsCountText || "reviews"}</span>
+                  <p className="text-sm font-bold text-[#2B2620] group-hover:text-[#6E4F1A] transition-colors">{p.name}</p>
+                  <span className="text-[11px] text-[#514A3C] font-medium">{p.reviewsCount} {t.reviewsCountText || "reviews"}</span>
                 </div>
               </div>
 
@@ -361,14 +361,14 @@ export default function ReviewSection() {
           <button
             onClick={() => handleScrollManual("left")}
             aria-label="Previous Reviews"
-            className="w-8 h-8 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 flex items-center justify-center text-[#2B2620] hover:text-[#9C7A3F] transition-colors"
+            className="w-8 h-8 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 flex items-center justify-center text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
           >
             <ChevronLeft size={16} />
           </button>
           <button
             onClick={() => handleScrollManual("right")}
             aria-label="Next Reviews"
-            className="w-8 h-8 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 flex items-center justify-center text-[#2B2620] hover:text-[#9C7A3F] transition-colors"
+            className="w-8 h-8 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 flex items-center justify-center text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
           >
             <ChevronRight size={16} />
           </button>
@@ -413,7 +413,7 @@ export default function ReviewSection() {
 
                     <div className="flex items-center gap-1">
                       {[...Array(item.rating)].map((_, i) => (
-                        <Star key={i} size={13} className="text-[#9C7A3F] fill-[#9C7A3F]" />
+                        <Star key={i} size={13} className="text-[#6E4F1A] fill-[#9C7A3F]" />
                       ))}
                     </div>
                   </div>
@@ -437,7 +437,7 @@ export default function ReviewSection() {
                           <span className="text-xs font-bold text-white flex items-center gap-1">
                             {photoCaptionText}
                           </span>
-                          <span className="text-[10px] px-2 py-0.5 rounded-md bg-[#2B2620]/80 text-[#9C7A3F] font-bold flex items-center gap-1">
+                          <span className="text-[10px] px-2 py-0.5 rounded-md bg-[#2B2620]/80 text-[#6E4F1A] font-bold flex items-center gap-1">
                             <Camera size={10} />
                             {labels.photoBadge[lang] || labels.photoBadge.en || "Photo"}
                           </span>
@@ -455,7 +455,7 @@ export default function ReviewSection() {
                 {/* Bottom Reviewer Info & Direct Platform Verification Link */}
                 <div className="pt-3 border-t border-[#9C7A3F]/20 flex items-center justify-between mt-auto">
                   <div className="flex items-center gap-2.5">
-                    <div className="w-8 h-8 rounded-md bg-[#EDE3CE] flex items-center justify-center text-[#9C7A3F] font-bold text-sm border border-[#9C7A3F]/30 shrink-0">
+                    <div className="w-8 h-8 rounded-md bg-[#EDE3CE] flex items-center justify-center text-[#6E4F1A] font-bold text-sm border border-[#9C7A3F]/30 shrink-0">
                       {item.initial}
                     </div>
                     <div>
@@ -463,8 +463,8 @@ export default function ReviewSection() {
                         <span className="text-xs sm:text-sm font-bold text-[#2B2620]">{item.author}</span>
                         <CheckCircle2 size={12} className="text-[#4E5F4C] shrink-0" title={labels.verifiedGuest[lang] || labels.verifiedGuest.en} />
                       </div>
-                      <div className="flex items-center gap-2 text-[10px] text-[#7A7364]">
-                        <span className="font-semibold text-[#9C7A3F]">{reviewTag}</span>
+                      <div className="flex items-center gap-2 text-[10px] text-[#514A3C]">
+                        <span className="font-semibold text-[#6E4F1A]">{reviewTag}</span>
                         <span>•</span>
                         <span>{reviewDate}</span>
                       </div>
@@ -476,7 +476,7 @@ export default function ReviewSection() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Verify ${item.author}'s review on ${currentPlatform?.name}`}
-                    className="p-1.5 rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#9C7A3F] transition-colors"
+                    className="p-1.5 rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
                     title={labels.verifyLink[lang] || labels.verifyLink.en}
                   >
                     <ExternalLink size={14} />
@@ -504,11 +504,11 @@ export default function ReviewSection() {
                 <PlatformIcon id={activePhotoModal.platform} size="md" />
                 <div>
                   <h4 className="text-sm font-bold text-[#2B2620]">{activePhotoModal.author}</h4>
-                  <div className="flex items-center gap-1 text-[11px] text-[#9C7A3F]">
+                  <div className="flex items-center gap-1 text-[11px] text-[#6E4F1A]">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} size={11} className="fill-[#9C7A3F]" />
                     ))}
-                    <span className="text-[#7A7364] ms-1">
+                    <span className="text-[#514A3C] ms-1">
                       {activePhotoModal.date[lang] || activePhotoModal.date.en || activePhotoModal.date.tr}
                     </span>
                   </div>
@@ -516,7 +516,7 @@ export default function ReviewSection() {
               </div>
               <button
                 onClick={() => setActivePhotoModal(null)}
-                className="w-8 h-8 rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#9C7A3F] flex items-center justify-center transition-colors"
+                className="w-8 h-8 rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#6E4F1A] flex items-center justify-center transition-colors"
               >
                 <X size={18} />
               </button>
@@ -538,13 +538,13 @@ export default function ReviewSection() {
               <p className="text-xs sm:text-sm text-[#2B2620] italic font-medium leading-relaxed mb-2">
                 &ldquo;{activePhotoModal.text[lang] || activePhotoModal.text.en || activePhotoModal.text.tr}&rdquo;
               </p>
-              <div className="flex items-center justify-between text-xs text-[#9C7A3F] font-bold pt-2 border-t border-[#9C7A3F]/20">
+              <div className="flex items-center justify-between text-xs text-[#6E4F1A] font-bold pt-2 border-t border-[#9C7A3F]/20">
                 <span>{activePhotoModal.photoCaption ? (activePhotoModal.photoCaption[lang] || activePhotoModal.photoCaption.en || activePhotoModal.photoCaption.tr) : activePhotoModal.dish}</span>
                 <a
                   href={activePhotoModal.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-1 text-xs text-[#7A7364] hover:text-[#2B2620] transition-colors"
+                  className="flex items-center gap-1 text-xs text-[#514A3C] hover:text-[#2B2620] transition-colors"
                 >
                   <span>{labels.verifyLink[lang] || labels.verifyLink.en}</span>
                   <ExternalLink size={12} />
@@ -558,7 +558,7 @@ export default function ReviewSection() {
       {/* Write a Review Callout Section */}
       <div className="max-w-4xl mx-auto px-4 mt-8 pt-6 border-t border-[#9C7A3F]/20 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-start">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 flex items-center justify-center text-[#9C7A3F] shrink-0">
+          <div className="w-10 h-10 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 flex items-center justify-center text-[#6E4F1A] shrink-0">
             <MessageSquarePlus size={18} />
           </div>
           <div>
@@ -577,7 +577,7 @@ export default function ReviewSection() {
                 "Bizi yakın zamanda ziyaret ettiniz mi?"
               }
             </h4>
-            <p className="text-xs text-[#7A7364]">
+            <p className="text-xs text-[#514A3C]">
               {
                 lang === "ar" ? "يسعدنا جداً مشاركتك لتجربتك على منصات التقييم Google أو Yemeksepeti أو Yandex" :
                 lang === "fa" ? "خوشحال می‌شویم تجربه خود را در گوگل، یمکسپتی یا یاندکس ثبت کنید" :

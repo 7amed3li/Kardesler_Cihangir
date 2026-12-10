@@ -139,7 +139,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
               {dishName(id)}
             </h3>
             {price != null && (
-              <span className="shrink-0 font-black text-[#9C7A3F] text-sm sm:text-base whitespace-nowrap">
+              <span className="shrink-0 font-black text-[#6E4F1A] text-sm sm:text-base whitespace-nowrap">
                 {formatPrice(price, lang)}
               </span>
             )}
@@ -170,7 +170,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
         <div className="absolute inset-0 border-b border-[#9C7A3F]/20"></div>
         <div className="max-w-4xl mx-auto text-center space-y-8 relative z-10">
           {t.badge && (
-            <div className="inline-flex items-center gap-3 px-5 py-2 border border-[#9C7A3F]/40 text-[#9C7A3F] text-xs font-bold uppercase tracking-[0.2em]">
+            <div className="inline-flex items-center gap-3 px-5 py-2 border border-[#9C7A3F]/40 text-[#6E4F1A] text-xs font-bold uppercase tracking-[0.2em]">
               <UtensilsCrossed size={14} />
               <span>{t.badge}</span>
             </div>
@@ -225,7 +225,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
                 return (
                   <div key={fact.label} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 p-5 space-y-2">
                     <div className="flex items-center gap-2">
-                      <Icon size={18} className="text-[#9C7A3F] shrink-0" />
+                      <Icon size={18} className="text-[#6E4F1A] shrink-0" />
                       <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-[11px]">{fact.label}</h3>
                     </div>
                     <p className="text-sm text-[#2B2620]/75 font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
@@ -258,7 +258,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
               <p>
                 <Link
                   href={`${prefix}/${section.link.slug}`}
-                  className="inline-flex items-center gap-2 text-[#9C7A3F] font-bold text-xs uppercase tracking-[0.15em] hover:text-[#2B2620] transition-colors"
+                  className="inline-flex items-center gap-2 text-[#6E4F1A] font-bold text-xs uppercase tracking-[0.15em] hover:text-[#2B2620] transition-colors"
                 >
                   <span className="underline underline-offset-4 decoration-[#9C7A3F]/50">{section.link.label}</span>
                 </Link>
@@ -280,7 +280,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
         <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
             <div className="flex items-center gap-2.5">
-              <MapPin size={22} className="text-[#9C7A3F] shrink-0" />
+              <MapPin size={22} className="text-[#6E4F1A] shrink-0" />
               <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{block.addressLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">
@@ -290,7 +290,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
 
           <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
             <div className="flex items-center gap-2.5">
-              <Clock size={22} className="text-[#9C7A3F] shrink-0" />
+              <Clock size={22} className="text-[#6E4F1A] shrink-0" />
               <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{block.hoursLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">{block.hoursText}</p>
@@ -298,7 +298,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
 
           <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
             <div className="flex items-center gap-2.5">
-              <UtensilsCrossed size={22} className="text-[#9C7A3F] shrink-0" />
+              <UtensilsCrossed size={22} className="text-[#6E4F1A] shrink-0" />
               <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{block.cuisineLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">
@@ -308,11 +308,11 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
 
           <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
             <div className="flex items-center gap-2.5">
-              <Star size={22} className="text-[#9C7A3F] shrink-0" />
+              <Star size={22} className="text-[#6E4F1A] shrink-0" />
               <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{block.ratingLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">{block.ratingText}</p>
-            <a href="tel:+905439233696" className="flex items-center gap-2 text-[#9C7A3F] font-bold text-xs uppercase tracking-[0.1em] hover:text-[#2B2620] transition-colors">
+            <a href="tel:+905439233696" className="flex items-center gap-2 text-[#6E4F1A] font-bold text-xs uppercase tracking-[0.1em] hover:text-[#2B2620] transition-colors">
               <Phone size={14} />
               <span>{RESTAURANT_INFO.phoneDisplay}</span>
             </a>
@@ -355,7 +355,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
                 <li key={rel.slug}>
                   <Link
                     href={`${prefix}/${rel.slug}`}
-                    className="inline-flex items-center gap-2 text-[#9C7A3F] font-bold text-sm hover:text-[#2B2620] transition-colors"
+                    className="inline-flex items-center gap-2 text-[#6E4F1A] font-bold text-sm hover:text-[#2B2620] transition-colors"
                   >
                     <span className="underline underline-offset-4 decoration-[#9C7A3F]/50">{rel.title}</span>
                   </Link>

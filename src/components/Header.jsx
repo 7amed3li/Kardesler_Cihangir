@@ -163,7 +163,7 @@ export default function Header() {
               <span className="text-base sm:text-lg font-black text-[#2B2620] leading-none" style={{ fontFamily: "var(--font-cairo)" }}>
                 Kardeşler
               </span>
-              <span className="text-[10px] font-bold text-[#9C7A3F] uppercase tracking-widest mt-0.5" style={{ fontFamily: "var(--font-inter)" }}>
+              <span className="text-[10px] font-bold text-[#6E4F1A] uppercase tracking-widest mt-0.5" style={{ fontFamily: "var(--font-inter)" }}>
                 Kebap & Pide
               </span>
             </div>
@@ -191,7 +191,7 @@ export default function Header() {
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
                 className={`w-10 h-10 flex items-center justify-center rounded-md border transition-colors ${
                   isMenuOpen 
-                    ? "bg-[#9C7A3F]/20 border-[#9C7A3F] text-[#9C7A3F]" 
+                    ? "bg-[#9C7A3F]/20 border-[#9C7A3F] text-[#6E4F1A]" 
                     : "bg-[#F7F2E7] border-[#9C7A3F]/30 text-[#2B2620] hover:border-[#9C7A3F]"
                 }`}
                 aria-label="Menu"
@@ -246,17 +246,17 @@ export default function Header() {
                     <Link 
                       href={guideHref} 
                       onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs text-[#9C7A3F] hover:bg-[#EDE3CE] transition-colors font-bold"
+                      className="px-4 py-2.5 flex items-center gap-3 text-xs text-[#6E4F1A] hover:bg-[#EDE3CE] transition-colors font-bold"
                     >
-                      <MapPin size={16} weight="fill" className="text-[#9C7A3F]" />
+                      <MapPin size={16} weight="fill" className="text-[#6E4F1A]" />
                       <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("taksimGuide")}</span>
                     </Link>
                     <Link 
                       href={breakfastHref} 
                       onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs text-[#9C7A3F] hover:bg-[#EDE3CE] transition-colors font-bold"
+                      className="px-4 py-2.5 flex items-center gap-3 text-xs text-[#6E4F1A] hover:bg-[#EDE3CE] transition-colors font-bold"
                     >
-                      <Coffee size={16} weight="fill" className="text-[#9C7A3F]" />
+                      <Coffee size={16} weight="fill" className="text-[#6E4F1A]" />
                       <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("breakfastGuide")}</span>
                     </Link>
                   </div>

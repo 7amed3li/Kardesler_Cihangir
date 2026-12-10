@@ -25,7 +25,7 @@ export default function KvkkPage() {
         >
           {c.title}
         </h1>
-        <p className="text-[#9C7A3F] text-xs sm:text-sm font-bold tracking-widest uppercase" style={{ fontFamily: "var(--font-inter)" }}>
+        <p className="text-[#6E4F1A] text-xs sm:text-sm font-bold tracking-widest uppercase" style={{ fontFamily: "var(--font-inter)" }}>
           Kardeşler Kebap Cihangir
         </p>
       </section>
@@ -39,7 +39,7 @@ export default function KvkkPage() {
             key={section.heading}
             className="bg-[#F7F2E7] border border-[#9C7A3F]/30 rounded-xl p-6 sm:p-8 shadow-sm"
           >
-            <h2 className="text-lg sm:text-xl font-bold text-[#9C7A3F] mb-4" style={{ fontFamily: "var(--font-cairo)" }}>
+            <h2 className="text-lg sm:text-xl font-bold text-[#6E4F1A] mb-4" style={{ fontFamily: "var(--font-cairo)" }}>
               {section.heading}
             </h2>
 
@@ -99,7 +99,7 @@ export default function KvkkPage() {
         ))}
 
         {c.prevailingNote && (
-          <p className="text-[#7A7364] text-xs sm:text-sm leading-relaxed px-2" style={{ fontFamily: "var(--font-inter)" }}>
+          <p className="text-[#514A3C] text-xs sm:text-sm leading-relaxed px-2" style={{ fontFamily: "var(--font-inter)" }}>
             {c.prevailingNote}
           </p>
         )}

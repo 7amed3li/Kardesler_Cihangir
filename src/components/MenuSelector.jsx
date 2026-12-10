@@ -37,7 +37,7 @@ export default function MenuSelector({ categories, activeCategory, setActiveCate
           aria-label="Scroll left"
           className="absolute start-0 top-0 bottom-0 z-10 w-10 flex items-center justify-center bg-gradient-to-r from-[#EDE3CE] via-[#EDE3CE]/80 to-transparent"
         >
-          <ChevronLeft size={18} className="text-[#7A7364]" />
+          <ChevronLeft size={18} className="text-[#514A3C]" />
         </button>
       )}
 
@@ -48,7 +48,7 @@ export default function MenuSelector({ categories, activeCategory, setActiveCate
           aria-label="Scroll right"
           className="absolute end-0 top-0 bottom-0 z-10 w-10 flex items-center justify-center bg-gradient-to-l from-[#EDE3CE] via-[#EDE3CE]/80 to-transparent"
         >
-          <ChevronRight size={18} className="text-[#7A7364]" />
+          <ChevronRight size={18} className="text-[#514A3C]" />
         </button>
       )}
 
@@ -65,7 +65,7 @@ export default function MenuSelector({ categories, activeCategory, setActiveCate
               className="relative shrink-0 px-3.5 py-2.5 my-1"
             >
               <span className={`relative z-10 block text-[11px] sm:text-xs font-bold tracking-wider uppercase whitespace-nowrap transition-colors ${
-                isActive ? "text-white" : "text-[#7A7364] hover:text-[#2B2620]"
+                isActive ? "text-white" : "text-[#514A3C] hover:text-[#2B2620]"
               }`}>
                 {menuT.categories[cat.id] || cat.category.en}
               </span>

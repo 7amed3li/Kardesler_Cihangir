@@ -111,7 +111,7 @@ export default function MobileStickyCTA() {
           }}
           className="flex-1 min-w-0 flex items-center justify-center gap-1 bg-transparent border-2 border-[#9C7A3F]/50 text-[#2B2620] py-3 px-2 rounded-xl font-bold text-[12px] whitespace-nowrap shadow-sm active:scale-95 transition-transform"
         >
-          <MapPin size={16} className="text-[#9C7A3F] shrink-0" />
+          <MapPin size={16} className="text-[#6E4F1A] shrink-0" />
           <span className="truncate">{t.directions || (lang === "ar" ? "الاتجاهات" : lang === "tr" ? "Yol Tarifi" : "Directions")}</span>
         </a>
       </div>

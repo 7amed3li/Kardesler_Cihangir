@@ -115,8 +115,8 @@ export default function LandingVerifiedReviews({ currentLocale = "ar" }) {
   return (
     <section className="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-10">
       <div className="text-center space-y-3 max-w-2xl mx-auto">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#9C7A3F] text-xs font-bold uppercase tracking-wider">
-          <Star size={13} className="text-[#9C7A3F] fill-[#9C7A3F]" />
+        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#6E4F1A] text-xs font-bold uppercase tracking-wider">
+          <Star size={13} className="text-[#6E4F1A] fill-[#9C7A3F]" />
           <span>{texts.badge}</span>
         </div>
         <h2
@@ -126,7 +126,7 @@ export default function LandingVerifiedReviews({ currentLocale = "ar" }) {
           {texts.title}
         </h2>
         <div className="h-0.5 w-20 bg-[#9C7A3F]/30 mx-auto"></div>
-        <p className="text-[#7A7364] text-xs sm:text-sm font-medium leading-relaxed">
+        <p className="text-[#514A3C] text-xs sm:text-sm font-medium leading-relaxed">
           {texts.subtitle}
         </p>
       </div>
@@ -144,7 +144,7 @@ export default function LandingVerifiedReviews({ currentLocale = "ar" }) {
             >
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-1 text-[#9C7A3F]">
+                  <div className="flex items-center gap-1 text-[#6E4F1A]">
                     {[...Array(review.rating)].map((_, i) => (
                       <Star key={i} size={14} className="fill-[#9C7A3F]" />
                     ))}
@@ -162,12 +162,12 @@ export default function LandingVerifiedReviews({ currentLocale = "ar" }) {
 
               <div className="pt-4 border-t border-[#9C7A3F]/20 flex items-center justify-between">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-8 h-8 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/30 text-[#9C7A3F] flex items-center justify-center font-bold text-xs">
+                  <div className="w-8 h-8 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/30 text-[#6E4F1A] flex items-center justify-center font-bold text-xs">
                     {review.initial}
                   </div>
                   <div>
                     <h4 className="text-[#2B2620] font-bold text-xs sm:text-sm">{review.author}</h4>
-                    <span className="text-[10px] text-[#7A7364] font-medium">
+                    <span className="text-[10px] text-[#514A3C] font-medium">
                       {reviewTag ? `${reviewTag} • ` : ""}{reviewDate}
                     </span>
                   </div>
@@ -177,7 +177,7 @@ export default function LandingVerifiedReviews({ currentLocale = "ar" }) {
                   href={googlePlatform.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[11px] text-[#9C7A3F] hover:text-[#2B2620] flex items-center gap-1 font-semibold group-hover:underline underline-offset-2 transition-colors"
+                  className="text-[11px] text-[#6E4F1A] hover:text-[#2B2620] flex items-center gap-1 font-semibold group-hover:underline underline-offset-2 transition-colors"
                 >
                   <span>{texts.verifyReview}</span>
                   <ExternalLink size={11} />

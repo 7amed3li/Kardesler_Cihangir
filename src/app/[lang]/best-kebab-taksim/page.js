@@ -74,7 +74,7 @@ export default async function BestKebabTaksimPage({ params }) {
         <div className="absolute inset-0 border-b border-[#9C7A3F]/20"></div>
         
         <div className="max-w-4xl mx-auto text-center space-y-8 relative z-10 pt-20">
-          <div className="inline-flex items-center gap-3 px-5 py-2 border border-[#9C7A3F]/40 text-[#9C7A3F] text-xs font-bold uppercase tracking-[0.2em]">
+          <div className="inline-flex items-center gap-3 px-5 py-2 border border-[#9C7A3F]/40 text-[#6E4F1A] text-xs font-bold uppercase tracking-[0.2em]">
             <span>{t.badge1}</span>
             <span className="w-1 h-1 rounded-full bg-[#9C7A3F]"></span>
             <span>{t.badge2}</span>
@@ -116,7 +116,7 @@ export default async function BestKebabTaksimPage({ params }) {
       <section className="border-y border-[#9C7A3F]/20 bg-[#F7F2E7] py-10 px-4">
         <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           <div className="space-y-2 border-r border-[#9C7A3F]/20">
-            <div className="text-3xl sm:text-4xl font-serif text-[#9C7A3F]">1998</div>
+            <div className="text-3xl sm:text-4xl font-serif text-[#6E4F1A]">1998</div>
             <div className="text-[10px] sm:text-xs text-[#2B2620]/60 font-bold uppercase tracking-[0.2em]">{t.stat1Label}</div>
           </div>
           <div className="space-y-2 border-r border-[#9C7A3F]/20">
@@ -124,7 +124,7 @@ export default async function BestKebabTaksimPage({ params }) {
             <div className="text-[10px] sm:text-xs text-[#2B2620]/60 font-bold uppercase tracking-[0.2em]">{t.stat2Label}</div>
           </div>
           <div className="space-y-2 border-r border-[#9C7A3F]/20">
-            <div className="text-3xl sm:text-4xl font-serif text-[#9C7A3F]">4.6</div>
+            <div className="text-3xl sm:text-4xl font-serif text-[#6E4F1A]">4.6</div>
             <div className="text-[10px] sm:text-xs text-[#2B2620]/60 font-bold uppercase tracking-[0.2em]">{t.stat3Label}</div>
           </div>
           <div className="space-y-2">
@@ -138,7 +138,7 @@ export default async function BestKebabTaksimPage({ params }) {
       <section className="py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row items-center gap-16">
           <div className="flex-1 space-y-8">
-            <div className="inline-flex items-center gap-3 text-[#9C7A3F] text-xs font-bold uppercase tracking-[0.2em]">
+            <div className="inline-flex items-center gap-3 text-[#6E4F1A] text-xs font-bold uppercase tracking-[0.2em]">
               <span className="w-8 h-px bg-[#9C7A3F]"></span>
               <span>{t.craftBadge}</span>
             </div>
@@ -151,11 +151,11 @@ export default async function BestKebabTaksimPage({ params }) {
             </div>
             <ul className="space-y-4 pt-4">
               <li className="flex items-center gap-4 text-sm text-[#2B2620]">
-                <ShieldCheck size={20} className="text-[#9C7A3F]" />
+                <ShieldCheck size={20} className="text-[#6E4F1A]" />
                 <span className="uppercase tracking-widest text-xs font-bold">{t.craftFeature1}</span>
               </li>
               <li className="flex items-center gap-4 text-sm text-[#2B2620]">
-                <ShieldCheck size={20} className="text-[#9C7A3F]" />
+                <ShieldCheck size={20} className="text-[#6E4F1A]" />
                 <span className="uppercase tracking-widest text-xs font-bold">{t.craftFeature2}</span>
               </li>
             </ul>
@@ -190,7 +190,7 @@ export default async function BestKebabTaksimPage({ params }) {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="p-8 border border-[#9C7A3F]/20 flex flex-col items-center text-center space-y-4 bg-[#EDE3CE]">
               <div className="flex items-center justify-center gap-2.5">
-                <MapPin size={24} className="text-[#9C7A3F] shrink-0" />
+                <MapPin size={24} className="text-[#6E4F1A] shrink-0" />
                 <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.addressLabel}</h3>
               </div>
               <p className="text-xs text-[#2B2620]/60 leading-relaxed">
@@ -200,7 +200,7 @@ export default async function BestKebabTaksimPage({ params }) {
             
             <div className="p-8 border border-[#9C7A3F]/20 flex flex-col items-center text-center space-y-4 bg-[#EDE3CE]">
               <div className="flex items-center justify-center gap-2.5">
-                <Clock size={24} className="text-[#9C7A3F] shrink-0" />
+                <Clock size={24} className="text-[#6E4F1A] shrink-0" />
                 <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.hoursLabel}</h3>
               </div>
               <p className="text-xs text-[#2B2620]/60 leading-relaxed">
@@ -210,13 +210,13 @@ export default async function BestKebabTaksimPage({ params }) {
 
             <div className="p-8 border border-[#9C7A3F]/20 flex flex-col items-center text-center space-y-4 bg-[#EDE3CE]">
               <div className="flex items-center justify-center gap-2.5">
-                <Phone size={24} className="text-[#9C7A3F] shrink-0" />
+                <Phone size={24} className="text-[#6E4F1A] shrink-0" />
                 <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.reservationsLabel}</h3>
               </div>
               <p className="text-xs text-[#2B2620]/60 leading-relaxed mb-4">
                 {t.reservationsText}
               </p>
-              <a href={phoneCallUrl} className="text-[#9C7A3F] font-bold text-xs uppercase tracking-[0.1em] hover:text-[#2B2620] transition-colors">
+              <a href={phoneCallUrl} className="text-[#6E4F1A] font-bold text-xs uppercase tracking-[0.1em] hover:text-[#2B2620] transition-colors">
                 +90 543 923 36 96
               </a>
             </div>

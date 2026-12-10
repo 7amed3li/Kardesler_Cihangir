@@ -12,7 +12,7 @@ function getIconDimensions(size, width, height, defaultSize = 24) {
 }
 
 // 1. OttomanSeal — Authentic circular seal ornament
-export function OttomanSeal({ className = "text-[#9C7A3F]", size = 24, width, height, ...props }) {
+export function OttomanSeal({ className = "text-[#6E4F1A]", size = 24, width, height, ...props }) {
   const dims = getIconDimensions(size, width, height, 24);
   return (
     <svg 
@@ -60,7 +60,7 @@ export function KebabSkewer({ className = "text-[#4E5F4C]", size = 20, width, he
 }
 
 // 3. StoneOven — Wood-fired stone oven symbol for Pide & Lahmacun
-export function StoneOven({ className = "text-[#9C7A3F]", size = 20, width, height, ...props }) {
+export function StoneOven({ className = "text-[#6E4F1A]", size = 20, width, height, ...props }) {
   const dims = getIconDimensions(size, width, height, 20);
   return (
     <svg 
@@ -84,7 +84,7 @@ export function StoneOven({ className = "text-[#9C7A3F]", size = 20, width, heig
 }
 
 // 4. OttomanStar — 8-point Ottoman star for rating & accents
-export function OttomanStar({ className = "text-[#9C7A3F]", size = 16, width, height, ...props }) {
+export function OttomanStar({ className = "text-[#6E4F1A]", size = 16, width, height, ...props }) {
   const dims = getIconDimensions(size, width, height, 16);
   return (
     <svg 

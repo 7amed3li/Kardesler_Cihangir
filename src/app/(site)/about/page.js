@@ -119,10 +119,10 @@ export default function AboutPage() {
         <h1 className="text-3xl sm:text-4xl font-bold text-[#2B2620] mb-3" style={{ fontFamily: "var(--font-cairo)" }}>
           {t.about}
         </h1>
-        <p className="text-[#9C7A3F] text-xs sm:text-sm font-bold tracking-widest uppercase mb-2" style={{ fontFamily: "var(--font-inter)" }}>
+        <p className="text-[#6E4F1A] text-xs sm:text-sm font-bold tracking-widest uppercase mb-2" style={{ fontFamily: "var(--font-inter)" }}>
           Kebap · Pide · Lahmacun
         </p>
-        <p className="text-[#7A7364] text-sm font-medium max-w-md mx-auto leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+        <p className="text-[#514A3C] text-sm font-medium max-w-md mx-auto leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
           {content.address}
         </p>
       </section>
@@ -133,7 +133,7 @@ export default function AboutPage() {
       <div className="max-w-3xl mx-auto px-4 space-y-6">
         {/* Our Story */}
         <section className="bg-[#F7F2E7] border border-[#9C7A3F]/30 rounded-xl p-6 sm:p-8 shadow-sm">
-          <h2 className="text-xl sm:text-2xl font-bold text-[#9C7A3F] mb-5" style={{ fontFamily: "var(--font-cairo)" }}>
+          <h2 className="text-xl sm:text-2xl font-bold text-[#6E4F1A] mb-5" style={{ fontFamily: "var(--font-cairo)" }}>
             {content.storyTitle}
           </h2>
           <p className="text-[#2B2620] leading-relaxed mb-4 text-sm sm:text-base font-medium" style={{ fontFamily: "var(--font-inter)" }}>
@@ -146,19 +146,19 @@ export default function AboutPage() {
 
         {/* Contact Info */}
         <section className="bg-[#F7F2E7] border border-[#9C7A3F]/30 rounded-xl p-6 sm:p-8 shadow-sm">
-          <h2 className="text-xl sm:text-2xl font-bold text-[#9C7A3F] mb-6" style={{ fontFamily: "var(--font-cairo)" }}>
+          <h2 className="text-xl sm:text-2xl font-bold text-[#6E4F1A] mb-6" style={{ fontFamily: "var(--font-cairo)" }}>
             {content.contactTitle}
           </h2>
           
           <div className="space-y-5">
             {/* Address */}
             <div className="flex items-start gap-4">
-              <div className="w-10 h-10 rounded-md bg-[#EDE3CE] text-[#9C7A3F] flex items-center justify-center shrink-0 border border-[#9C7A3F]/20">
+              <div className="w-10 h-10 rounded-md bg-[#EDE3CE] text-[#6E4F1A] flex items-center justify-center shrink-0 border border-[#9C7A3F]/20">
                 <MapPin size={18} />
               </div>
               <div>
                 <h3 className="font-bold text-[#2B2620] text-sm mb-1">Adres / Address</h3>
-                <p className="text-[#7A7364] text-sm font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+                <p className="text-[#514A3C] text-sm font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
                   {content.address}
                 </p>
               </div>
@@ -171,18 +171,18 @@ export default function AboutPage() {
               </div>
               <div>
                 <h3 className="font-bold text-[#2B2620] text-sm mb-1">{content.orderLine}</h3>
-                <a href="tel:+905439233696" className="text-[#7A7364] text-sm font-medium hover:text-[#2B2620] transition-colors">+90 543 923 36 96</a>
+                <a href="tel:+905439233696" className="text-[#514A3C] text-sm font-medium hover:text-[#2B2620] transition-colors">+90 543 923 36 96</a>
               </div>
             </div>
 
             {/* Hours */}
             <div className="flex items-start gap-4">
-              <div className="w-10 h-10 rounded-md bg-[#EDE3CE] text-[#9C7A3F] flex items-center justify-center shrink-0 border border-[#9C7A3F]/20">
+              <div className="w-10 h-10 rounded-md bg-[#EDE3CE] text-[#6E4F1A] flex items-center justify-center shrink-0 border border-[#9C7A3F]/20">
                 <Clock size={18} />
               </div>
               <div>
                 <h3 className="font-bold text-[#2B2620] text-sm mb-1">{content.workHoursLabel}</h3>
-                <p className="text-[#7A7364] text-sm font-medium">{content.workHours}</p>
+                <p className="text-[#514A3C] text-sm font-medium">{content.workHours}</p>
               </div>
             </div>
           </div>
@@ -201,7 +201,7 @@ export default function AboutPage() {
 
         {/* Map Section */}
         <section className="bg-[#F7F2E7] border border-[#9C7A3F]/30 rounded-xl p-6 sm:p-8 shadow-sm">
-          <h2 className="text-xl sm:text-2xl font-bold text-[#9C7A3F] mb-5" style={{ fontFamily: "var(--font-cairo)" }}>
+          <h2 className="text-xl sm:text-2xl font-bold text-[#6E4F1A] mb-5" style={{ fontFamily: "var(--font-cairo)" }}>
             {content.findUs}
           </h2>
           <RestaurantMap heightClass="h-56 sm:h-72" className="mb-0" showDirectionsButton={true} />
@@ -213,7 +213,7 @@ export default function AboutPage() {
             {content.followUs}
           </h3>
           <div className="flex justify-center gap-4 mb-8">
-            <a href="https://www.instagram.com/kardeslerkebapcihangir/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 flex items-center justify-center text-[#9C7A3F] hover:border-[#9C7A3F] transition-colors">
+            <a href="https://www.instagram.com/kardeslerkebapcihangir/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 flex items-center justify-center text-[#6E4F1A] hover:border-[#9C7A3F] transition-colors">
               <InstagramIcon size={20} />
             </a>
           </div>
@@ -221,7 +221,7 @@ export default function AboutPage() {
           {/* Ottoman Divider */}
           <div className="ottoman-divider max-w-xs mx-auto mb-6"></div>
 
-          <p className="text-[#7A7364] text-xs font-medium" style={{ fontFamily: "var(--font-inter)" }}>
+          <p className="text-[#514A3C] text-xs font-medium" style={{ fontFamily: "var(--font-inter)" }}>
             © {new Date().getFullYear()} Kardeşler Cihangir
           </p>
         </section>

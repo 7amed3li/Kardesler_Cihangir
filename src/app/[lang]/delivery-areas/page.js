@@ -92,7 +92,7 @@ export default async function DeliveryAreasPage({ params }) {
       <section className="relative flex items-center justify-center pt-32 pb-16 px-4 overflow-hidden bg-[#F7F2E7]">
         <div className="absolute inset-0 border-b border-[#9C7A3F]/20"></div>
         <div className="max-w-4xl mx-auto text-center space-y-8 relative z-10">
-          <div className="inline-flex items-center gap-3 px-5 py-2 border border-[#9C7A3F]/40 text-[#9C7A3F] text-xs font-bold uppercase tracking-[0.2em]">
+          <div className="inline-flex items-center gap-3 px-5 py-2 border border-[#9C7A3F]/40 text-[#6E4F1A] text-xs font-bold uppercase tracking-[0.2em]">
             <Truck size={14} />
             <span>{t.minOrderLabel}</span>
           </div>
@@ -139,7 +139,7 @@ export default async function DeliveryAreasPage({ params }) {
             {openByDistrict.map(({ district, neighborhoods }) => (
               <div key={district} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 p-7 sm:p-8">
                 <div className="flex items-center gap-2.5 mb-6">
-                  <MapPin size={20} className="text-[#9C7A3F] shrink-0" />
+                  <MapPin size={20} className="text-[#6E4F1A] shrink-0" />
                   <h2 className="text-xl sm:text-2xl font-black text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
                     {t.districtHeading.replace("{district}", district)}
                   </h2>
@@ -151,8 +151,8 @@ export default async function DeliveryAreasPage({ params }) {
                         {n.name}
                       </span>
                       <span className="shrink-0 text-right">
-                        <span className="block text-[10px] uppercase tracking-widest text-[#7A7364]">{t.minOrderLabel}</span>
-                        <span className="font-black text-[#9C7A3F] text-sm sm:text-base whitespace-nowrap">
+                        <span className="block text-[10px] uppercase tracking-widest text-[#514A3C]">{t.minOrderLabel}</span>
+                        <span className="font-black text-[#6E4F1A] text-sm sm:text-base whitespace-nowrap">
                           {formatPrice(n.minOrder, lang)}
                         </span>
                       </span>
@@ -169,14 +169,14 @@ export default async function DeliveryAreasPage({ params }) {
             {DISTRICT_ORDER.map((district) => (
               <div key={district} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 p-7 flex items-center justify-between gap-4">
                 <div className="flex items-center gap-2.5">
-                  <MapPin size={20} className="text-[#9C7A3F] shrink-0" />
+                  <MapPin size={20} className="text-[#6E4F1A] shrink-0" />
                   <h2 className="text-lg sm:text-xl font-black text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
                     {t.districtHeading.replace("{district}", district)}
                   </h2>
                 </div>
                 <span className="shrink-0 text-right">
-                  <span className="block text-[10px] uppercase tracking-widest text-[#7A7364]">{t.minOrderLabel}</span>
-                  <span className="font-black text-[#9C7A3F] text-base whitespace-nowrap">
+                  <span className="block text-[10px] uppercase tracking-widest text-[#514A3C]">{t.minOrderLabel}</span>
+                  <span className="font-black text-[#6E4F1A] text-base whitespace-nowrap">
                     {formatPrice(DISTRICT_FALLBACK_MINIMUMS[district], lang)}
                   </span>
                 </span>

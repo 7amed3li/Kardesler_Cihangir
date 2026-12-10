@@ -399,9 +399,9 @@ const reservationTranslations = {
 };
 
 const inputClass =
-  "w-full rounded-xl border border-[#9C7A3F]/30 bg-white/70 px-4 py-3 text-sm text-[#2B2620] placeholder:text-[#7A7364]/70 focus:outline-none focus:border-[#9C7A3F] focus:ring-2 focus:ring-[#9C7A3F]/25 transition";
+  "w-full rounded-xl border border-[#9C7A3F]/30 bg-white/70 px-4 py-3 text-sm text-[#2B2620] placeholder:text-[#514A3C]/70 focus:outline-none focus:border-[#9C7A3F] focus:ring-2 focus:ring-[#9C7A3F]/25 transition";
 const labelClass =
-  "flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#7A7364] mb-1.5";
+  "flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#514A3C] mb-1.5";
 const errorClass = "text-[#B3261E] text-xs font-semibold mt-1.5";
 
 export default function ReservationModal({ isOpen, onClose }) {
@@ -533,7 +533,7 @@ export default function ReservationModal({ isOpen, onClose }) {
         {/* Close Button */}
         <button
           onClick={onClose}
-          className="absolute top-4 end-4 w-9 h-9 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/20 flex items-center justify-center text-[#2B2620] hover:text-[#9C7A3F] transition-colors"
+          className="absolute top-4 end-4 w-9 h-9 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/20 flex items-center justify-center text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
           aria-label="Close"
         >
           <X size={18} />
@@ -541,14 +541,14 @@ export default function ReservationModal({ isOpen, onClose }) {
 
         {/* Header */}
         <div className="text-center mb-6">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#9C7A3F] text-xs font-bold uppercase tracking-wider mb-2">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#6E4F1A] text-xs font-bold uppercase tracking-wider mb-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#9C7A3F]"></span>
             <span>{appT?.vipBooking || "VIP & Table Booking"}</span>
           </div>
           <h3 className="text-2xl sm:text-3xl font-black text-[#2B2620] tracking-tight" style={{ fontFamily: "var(--font-cairo)" }}>
             {t.title}
           </h3>
-          <p className="text-[#7A7364] text-xs sm:text-sm mt-1" style={{ fontFamily: "var(--font-inter)" }}>
+          <p className="text-[#514A3C] text-xs sm:text-sm mt-1" style={{ fontFamily: "var(--font-inter)" }}>
             {t.subtitle}
           </p>
         </div>
@@ -566,7 +566,7 @@ export default function ReservationModal({ isOpen, onClose }) {
               <p>{formatDateLong(date)} • {effectiveTime}</p>
               <p>{t.guestsLabel}: {guests === "11+" ? t.guestsGroupOption : guests} • {name}</p>
             </div>
-            <p className="text-[#7A7364] text-xs sm:text-sm leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+            <p className="text-[#514A3C] text-xs sm:text-sm leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
               {t.sentBody}
             </p>
             <div className="space-y-2.5 pt-1">
@@ -593,7 +593,7 @@ export default function ReservationModal({ isOpen, onClose }) {
             {/* Guests */}
             <div>
               <label htmlFor="res-guests" className={labelClass}>
-                <Users size={14} className="text-[#9C7A3F]" />
+                <Users size={14} className="text-[#6E4F1A]" />
                 {t.guestsLabel}
               </label>
               <select
@@ -608,7 +608,7 @@ export default function ReservationModal({ isOpen, onClose }) {
                 <option value="11+">{t.guestsGroupOption}</option>
               </select>
               {(Number(guests) >= 9 || guests === "11+") && (
-                <p className="text-[#7A7364] text-xs mt-1.5" style={{ fontFamily: "var(--font-inter)" }}>
+                <p className="text-[#514A3C] text-xs mt-1.5" style={{ fontFamily: "var(--font-inter)" }}>
                   {t.groupNote}
                 </p>
               )}
@@ -618,7 +618,7 @@ export default function ReservationModal({ isOpen, onClose }) {
             <div className="grid grid-cols-2 gap-3">
               <div>
                 <label htmlFor="res-date" className={labelClass}>
-                  <Calendar size={14} className="text-[#9C7A3F]" />
+                  <Calendar size={14} className="text-[#6E4F1A]" />
                   {t.dateLabel}
                 </label>
                 <input
@@ -634,7 +634,7 @@ export default function ReservationModal({ isOpen, onClose }) {
               </div>
               <div>
                 <label htmlFor="res-time" className={labelClass}>
-                  <Clock size={14} className="text-[#9C7A3F]" />
+                  <Clock size={14} className="text-[#6E4F1A]" />
                   {t.timeLabel}
                 </label>
                 <select
@@ -655,7 +655,7 @@ export default function ReservationModal({ isOpen, onClose }) {
             {/* Name */}
             <div>
               <label htmlFor="res-name" className={labelClass}>
-                <User size={14} className="text-[#9C7A3F]" />
+                <User size={14} className="text-[#6E4F1A]" />
                 {t.nameLabel}
               </label>
               <input
@@ -673,7 +673,7 @@ export default function ReservationModal({ isOpen, onClose }) {
             {/* Phone */}
             <div>
               <label htmlFor="res-phone" className={labelClass}>
-                <Phone size={14} className="text-[#9C7A3F]" />
+                <Phone size={14} className="text-[#6E4F1A]" />
                 {t.phoneLabel}
               </label>
               <input
@@ -692,7 +692,7 @@ export default function ReservationModal({ isOpen, onClose }) {
             {/* Notes */}
             <div>
               <label htmlFor="res-notes" className={labelClass}>
-                <MessageCircle size={14} className="text-[#9C7A3F]" />
+                <MessageCircle size={14} className="text-[#6E4F1A]" />
                 {t.notesLabel}
               </label>
               <textarea
@@ -705,7 +705,7 @@ export default function ReservationModal({ isOpen, onClose }) {
               />
               {/* Sensitive-data hint: free-text notes must not be used
                   for health data (KVKK Art. 6). */}
-              <p className="text-[#7A7364] text-xs mt-1.5" style={{ fontFamily: "var(--font-inter)" }}>
+              <p className="text-[#514A3C] text-xs mt-1.5" style={{ fontFamily: "var(--font-inter)" }}>
                 {t.notesHint}
               </p>
             </div>
@@ -721,20 +721,20 @@ export default function ReservationModal({ isOpen, onClose }) {
               </button>
               {/* KVKK short notice (Art. 10) — information only, no
                   consent checkbox: reservation data rests on Art. 5/2-c. */}
-              <p className="text-start text-[11px] leading-relaxed text-[#7A7364]" style={{ fontFamily: "var(--font-inter)" }}>
+              <p className="text-start text-[11px] leading-relaxed text-[#514A3C]" style={{ fontFamily: "var(--font-inter)" }}>
                 {t.kvkkNotice}{" "}
                 <Link
                   href={lang === "en" ? "/kvkk" : `/${lang}/kvkk`}
-                  className="font-semibold text-[#9C7A3F] underline underline-offset-2 hover:text-[#2B2620] transition-colors"
+                  className="font-semibold text-[#6E4F1A] underline underline-offset-2 hover:text-[#2B2620] transition-colors"
                 >
                   {t.kvkkLinkLabel}
                 </Link>
               </p>
-              <p className="text-center text-xs text-[#7A7364] flex items-center justify-center gap-1.5">
+              <p className="text-center text-xs text-[#514A3C] flex items-center justify-center gap-1.5">
                 <CheckCircle size={13} className="text-[#4E5F4C]" />
                 {t.instantConfirmation}
                 <span aria-hidden="true">•</span>
-                <a href="tel:+905439233696" dir="ltr" className="font-semibold text-[#2B2620] hover:text-[#9C7A3F] transition-colors [unicode-bidi:isolate] whitespace-nowrap">
+                <a href="tel:+905439233696" dir="ltr" className="font-semibold text-[#2B2620] hover:text-[#6E4F1A] transition-colors [unicode-bidi:isolate] whitespace-nowrap">
                   {t.orCall}: {PHONE_DISPLAY}
                 </a>
               </p>
@@ -742,7 +742,7 @@ export default function ReservationModal({ isOpen, onClose }) {
           </form>
         )}
 
-        <p className="text-center text-[11px] text-[#7A7364] mt-4 flex items-center justify-center gap-1">
+        <p className="text-center text-[11px] text-[#514A3C] mt-4 flex items-center justify-center gap-1">
           <span>Firuzağa Mah., Cihangir, Beyoğlu • 09:00 - 02:00</span>
         </p>
       </div>

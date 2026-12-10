@@ -44,8 +44,8 @@ function BreakfastBanner() {
         href={breakfastHref}
         className="flex items-center justify-center gap-2.5 px-5 py-3 rounded-xl bg-[#F7F2E7] border border-[#9C7A3F]/25 hover:border-[#9C7A3F]/50 hover:bg-[#9C7A3F]/5 transition-all group"
       >
-        <Coffee size={16} weight="bold" className="text-[#9C7A3F]" />
-        <span className="text-sm font-semibold text-[#9C7A3F] group-hover:text-[#7A5F2E] transition-colors">
+        <Coffee size={16} weight="bold" className="text-[#6E4F1A]" />
+        <span className="text-sm font-semibold text-[#6E4F1A] group-hover:text-[#7A5F2E] transition-colors">
           {label}
         </span>
       </Link>
@@ -182,7 +182,7 @@ function FeaturedDishesShowcase({ onExplore, onSelectCategory }) {
       <div className="max-w-5xl mx-auto px-2.5 sm:px-5">
         <div className="bg-[#FAF7F0] border-2 border-[#9C7A3F]/35 rounded-xl p-3 sm:p-4 shadow-xs relative">
           <h2 className="text-base sm:text-lg font-black text-[#2B2620] mb-2.5 flex items-center gap-1.5" style={{ fontFamily: "var(--font-cairo)" }}>
-            <KebabSkewer size={16} className="text-[#9C7A3F]" />
+            <KebabSkewer size={16} className="text-[#6E4F1A]" />
             <span>{getBestSellersTitle()}</span>
           </h2>
           <div className="flex overflow-x-auto gap-2.5 sm:gap-4 no-scrollbar pb-1 px-0.5 snap-x snap-mandatory">
@@ -221,7 +221,7 @@ function FeaturedDishesShowcase({ onExplore, onSelectCategory }) {
 
                   {/* Title */}
                   <span 
-                     className="text-[10px] sm:text-[11px] text-center font-bold text-[#2B2620] leading-tight mt-0.5 group-hover:text-[#9C7A3F] transition-colors line-clamp-2 px-0.5"
+                     className="text-[10px] sm:text-[11px] text-center font-bold text-[#2B2620] leading-tight mt-0.5 group-hover:text-[#6E4F1A] transition-colors line-clamp-2 px-0.5"
                      style={{ fontFamily: "var(--font-cairo)" }}
                   >
                      {translatedName}
@@ -294,14 +294,14 @@ function MenuCategoryBar({ categories, activeCategory, setActiveCategory }) {
       {/* Ornamental Divider Line */}
       <div className="max-w-5xl mx-auto px-4 my-1 flex items-center justify-center gap-2">
         <div className="h-[1px] bg-gradient-to-r from-transparent via-[#9C7A3F]/30 to-transparent flex-grow max-w-[120px]" />
-        <OttomanStar size={10} className="text-[#9C7A3F]/40 shrink-0" />
+        <OttomanStar size={10} className="text-[#6E4F1A]/40 shrink-0" />
         <div className="h-[1px] bg-gradient-to-r from-transparent via-[#9C7A3F]/30 to-transparent flex-grow max-w-[120px]" />
       </div>
 
       <div className="max-w-5xl mx-auto px-2.5 sm:px-5">
         <div className="bg-[#FAF7F0] border-2 border-[#9C7A3F]/35 rounded-xl p-2.5 sm:p-3.5 shadow-xs relative">
           <div className="px-0.5 mb-2">
-            <h3 className="text-xs sm:text-sm font-bold text-[#7A7364] tracking-wide" style={{ fontFamily: "var(--font-cairo)" }}>
+            <h3 className="text-xs sm:text-sm font-bold text-[#514A3C] tracking-wide" style={{ fontFamily: "var(--font-cairo)" }}>
                {t?.exploreMenu || "Menüyü İncele"}
             </h3>
           </div>
@@ -360,7 +360,7 @@ function MenuCategoryBar({ categories, activeCategory, setActiveCategory }) {
                           className="transition-transform duration-300 group-hover:scale-105"
                         />
                       ) : (
-                        <div className="absolute inset-0 flex items-center justify-center text-[#9C7A3F]">
+                        <div className="absolute inset-0 flex items-center justify-center text-[#6E4F1A]">
                           {cat.id === "soguk_icecek" ? (
                             <CupSoda size={20} strokeWidth={1.5} />
                           ) : cat.id === "sicak_icecek" || cat.id.includes("kahve") ? (
@@ -373,7 +373,7 @@ function MenuCategoryBar({ categories, activeCategory, setActiveCategory }) {
                     </div>
 
                     <span className={`text-[9.5px] sm:text-[10.5px] font-bold text-center leading-tight px-0.5 transition-colors line-clamp-2 ${
-                      isActive ? "text-[#2B2620]" : "text-[#7A7364] group-hover:text-[#2B2620]"
+                      isActive ? "text-[#2B2620]" : "text-[#514A3C] group-hover:text-[#2B2620]"
                     }`}>
                       {menuT?.categories?.[cat.id] || cat.category.en}
                     </span>
@@ -530,7 +530,7 @@ export default function MenuPage() {
                 ))
               ) : (
                 <div className="col-span-full py-20 text-center">
-                  <p className="text-[#7A7364] font-medium tracking-wide">
+                  <p className="text-[#514A3C] font-medium tracking-wide">
                     {t?.noResults || "No dishes match the selected filter."}
                   </p>
                 </div>

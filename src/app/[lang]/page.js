@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
+import HeroVideo from "@/components/HeroVideo";
 import Image from "next/image";
 import Link from "next/link";
 import { useAppContext } from "@/context/AppContext";
@@ -194,17 +195,7 @@ export default function Home() {
       <section className="relative w-full min-h-[92vh] sm:min-h-screen flex flex-col items-center justify-center text-center px-4 pt-12 pb-24 overflow-hidden">
         
         {/* Cinematic Video Background */}
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          poster={mediaUrl("/images/hero-bg.webp")}
-          className="absolute inset-0 w-full h-full object-cover z-0"
-        >
-          <source src={mediaUrl("/videos/hero-promo-v2.mp4")} type="video/mp4" />
-        </video>
+        <HeroVideo />
         {/* Dark overlay for text readability */}
         <div className="absolute inset-0 bg-[#2B2620]/55 z-[1]"></div>
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#EDE3CE] z-[1]"></div>
@@ -257,7 +248,7 @@ export default function Home() {
             <div className="flex items-center gap-4 w-full max-w-xs mx-auto opacity-80">
               <div className="h-px bg-[#EDE3CE]/40 flex-1"></div>
               <p 
-                className="text-[#9C7A3F] text-sm sm:text-base md:text-lg font-bold tracking-[0.4em] uppercase whitespace-nowrap"
+                className="text-[#6E4F1A] text-sm sm:text-base md:text-lg font-bold tracking-[0.4em] uppercase whitespace-nowrap"
                 style={{ fontFamily: "var(--font-inter)" }}
               >
                 {timeBasedHero === "breakfast" 
@@ -307,15 +298,15 @@ export default function Home() {
             <div className="flex items-center justify-between divide-x divide-[#9C7A3F]/20">
               <div className="flex flex-col items-center flex-1 px-2">
                 <span className="text-3xl font-black text-[#2B2620] mb-1">106</span>
-                <span className="text-[10px] font-bold text-[#7A7364] uppercase tracking-widest">{t.statsDishes || t.dishesCountText || "ÇEŞİT"}</span>
+                <span className="text-[10px] font-bold text-[#514A3C] uppercase tracking-widest">{t.statsDishes || t.dishesCountText || "ÇEŞİT"}</span>
               </div>
               <div className="flex flex-col items-center flex-1 px-2">
                 <span className="text-3xl font-black text-[#2B2620] mb-1">11</span>
-                <span className="text-[10px] font-bold text-[#7A7364] uppercase tracking-widest">{t.statsCategories || t.categories || "KATEGORİ"}</span>
+                <span className="text-[10px] font-bold text-[#514A3C] uppercase tracking-widest">{t.statsCategories || t.categories || "KATEGORİ"}</span>
               </div>
               <div className="flex flex-col items-center flex-1 px-2">
                 <span className="text-3xl font-black text-[#2B2620] mb-1">28</span>
-                <span className="text-[10px] font-bold text-[#7A7364] uppercase tracking-widest">{t.statsYears || "YILLIK GELENEK"}</span>
+                <span className="text-[10px] font-bold text-[#514A3C] uppercase tracking-widest">{t.statsYears || "YILLIK GELENEK"}</span>
               </div>
             </div>
           </div>
@@ -345,7 +336,7 @@ export default function Home() {
 
         {/* Scroll Indicator */}
         <div className={`absolute bottom-8 start-1/2 -translate-x-1/2 z-10 transition-opacity duration-1000 delay-500 ${heroVisible ? "opacity-100" : "opacity-0"}`}>
-          <div className="flex flex-col items-center gap-2 text-[#9C7A3F]/70 animate-bounce">
+          <div className="flex flex-col items-center gap-2 text-[#6E4F1A]/70 animate-bounce">
             <CaretDown size={24} weight="thin" />
           </div>
         </div>
@@ -359,14 +350,14 @@ export default function Home() {
         {/* Story Block (Text Left, Image Right) */}
         <section ref={storyRef} className={`flex flex-col md:flex-row items-center gap-12 lg:gap-24 transition-all duration-1000 ease-out ${isStoryVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"}`}>
           <div className="flex-1 space-y-6 text-center md:text-start">
-            <div className="inline-flex items-center gap-2 text-[#9C7A3F] text-xs font-bold uppercase tracking-widest">
+            <div className="inline-flex items-center gap-2 text-[#6E4F1A] text-xs font-bold uppercase tracking-widest">
               <Medal size={18} weight="duotone" />
               <span>{t.storyBadge || "Our Heritage"}</span>
             </div>
             <h2 className="text-4xl sm:text-5xl font-black text-[#2B2620] leading-tight" style={{ fontFamily: "var(--font-cairo)" }}>
               {t.ourStoryTitle || "Our Kardeşler Kebap Cihangir Story"}
             </h2>
-            <p className="text-[#7A7364] text-sm sm:text-base leading-loose max-w-lg mx-auto md:mx-0" style={{ fontFamily: "var(--font-inter)" }}>
+            <p className="text-[#514A3C] text-sm sm:text-base leading-loose max-w-lg mx-auto md:mx-0" style={{ fontFamily: "var(--font-inter)" }}>
               {t.ourStoryDesc || "For over 28 years in the heart of Cihangir, we have been serving authentic Turkish flavors—from hand-minced Adana kebab to wood-fired baked pide."}
             </p>
           </div>
@@ -389,7 +380,7 @@ export default function Home() {
             <h2 className="text-4xl sm:text-5xl font-black text-[#2B2620] leading-tight" style={{ fontFamily: "var(--font-cairo)" }}>
               {t.adanaTitle || "Authentic Adana Kebap"}
             </h2>
-            <p className="text-[#7A7364] text-sm sm:text-base leading-loose max-w-lg mx-auto md:mx-0" style={{ fontFamily: "var(--font-inter)" }}>
+            <p className="text-[#514A3C] text-sm sm:text-base leading-loose max-w-lg mx-auto md:mx-0" style={{ fontFamily: "var(--font-inter)" }}>
               {t.adanaDesc || "Hand-minced using traditional zırh knives and slow-roasted over pure oak charcoal, ensuring a juicy texture and deep smoky flavor."}
             </p>
           </div>
@@ -398,14 +389,14 @@ export default function Home() {
         {/* Item 2: Wood-fired Pide (Text Left, Image Right) */}
         <section ref={item2Ref} className={`flex flex-col md:flex-row items-center gap-12 lg:gap-24 transition-all duration-1000 ease-out ${isItem2Visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"}`}>
           <div className="flex-1 space-y-6 text-center md:text-start">
-            <div className="inline-flex items-center gap-2 text-[#9C7A3F] text-xs font-bold uppercase tracking-widest">
+            <div className="inline-flex items-center gap-2 text-[#6E4F1A] text-xs font-bold uppercase tracking-widest">
               <StoneOven size={18} />
               <span>{t.pideBadge || "Wood-Fired Stone Oven"}</span>
             </div>
             <h2 className="text-4xl sm:text-5xl font-black text-[#2B2620] leading-tight" style={{ fontFamily: "var(--font-cairo)" }}>
               {t.pideTitle || "Wood-Fired Pide"}
             </h2>
-            <p className="text-[#7A7364] text-sm sm:text-base leading-loose max-w-lg mx-auto md:mx-0" style={{ fontFamily: "var(--font-inter)" }}>
+            <p className="text-[#514A3C] text-sm sm:text-base leading-loose max-w-lg mx-auto md:mx-0" style={{ fontFamily: "var(--font-inter)" }}>
               {t.pideDesc || "Baked daily in our stone wood-fired oven. Crispy, thin crust meets fresh meats and regional cheeses for the ultimate Turkish flatbread."}
             </p>
           </div>
@@ -427,7 +418,7 @@ export default function Home() {
             <h2 className="text-4xl sm:text-5xl font-black text-[#2B2620] leading-tight" style={{ fontFamily: "var(--font-cairo)" }}>
               {t.breakfastTitle || "Breakfast & Menemen"}
             </h2>
-            <p className="text-[#7A7364] text-sm sm:text-base leading-loose max-w-lg mx-auto md:mx-0" style={{ fontFamily: "var(--font-inter)" }}>
+            <p className="text-[#514A3C] text-sm sm:text-base leading-loose max-w-lg mx-auto md:mx-0" style={{ fontFamily: "var(--font-inter)" }}>
               {t.breakfastDesc || "Start your day with our rich Serpme Kahvaltı spread and sizzling copper pans of Menemen made with fresh tomatoes and eggs."}
             </p>
           </div>
@@ -440,7 +431,7 @@ export default function Home() {
           ═══════════════════════════════════════════ */}
       <section ref={galleryRef} className={`py-24 px-4 max-w-7xl mx-auto transition-all duration-1000 ease-out ${isGalleryVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-16"}`}>
         <div className="text-center mb-16 space-y-4">
-          <span className="text-[#9C7A3F] text-xs font-bold uppercase tracking-widest inline-flex items-center gap-2">
+          <span className="text-[#6E4F1A] text-xs font-bold uppercase tracking-widest inline-flex items-center gap-2">
             <span className="w-12 h-px bg-[#9C7A3F]/50"></span>
             <span>{t.galleryBadge || "Atmosphere & Flavors"}</span>
             <span className="w-12 h-px bg-[#9C7A3F]/50"></span>
@@ -474,7 +465,7 @@ export default function Home() {
           ═══════════════════════════════════════════ */}
       <section ref={timelineRef} className={`py-24 px-4 max-w-5xl mx-auto transition-all duration-1000 ease-out ${isTimelineVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-16"}`}>
         <div className="text-center mb-20 space-y-4">
-          <span className="text-[#9C7A3F] text-xs font-bold uppercase tracking-widest inline-flex items-center gap-2">
+          <span className="text-[#6E4F1A] text-xs font-bold uppercase tracking-widest inline-flex items-center gap-2">
             <span className="w-12 h-px bg-[#9C7A3F]/50"></span>
             <span>{timelineContent.badge[lang] || timelineContent.badge.en}</span>
             <span className="w-12 h-px bg-[#9C7A3F]/50"></span>
@@ -514,7 +505,7 @@ export default function Home() {
             {/* 2005 */}
             <div className="relative flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-0">
               <div className="ps-20 sm:ps-0 sm:w-1/2 sm:pe-12 sm:text-end">
-                <h3 className="text-xl font-black text-[#9C7A3F]" style={{ fontFamily: "var(--font-cairo)" }}>2005</h3>
+                <h3 className="text-xl font-black text-[#6E4F1A]" style={{ fontFamily: "var(--font-cairo)" }}>2005</h3>
                 <p className="text-[#2B2620] text-sm font-medium leading-relaxed mt-1 sm:hidden">
                   {timelineContent.e2005[lang] || timelineContent.e2005.en}
                 </p>
@@ -553,7 +544,7 @@ export default function Home() {
             {/* 2026 */}
             <div className="relative flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-0">
               <div className="ps-20 sm:ps-0 sm:w-1/2 sm:pe-12 sm:text-end">
-                <h3 className="text-xl font-black text-[#9C7A3F]" style={{ fontFamily: "var(--font-cairo)" }}>2026</h3>
+                <h3 className="text-xl font-black text-[#6E4F1A]" style={{ fontFamily: "var(--font-cairo)" }}>2026</h3>
                 <p className="text-[#2B2620] text-sm font-medium leading-relaxed mt-1 sm:hidden">
                   {timelineContent.e2026[lang] || timelineContent.e2026.en}
                 </p>
@@ -619,7 +610,7 @@ export default function Home() {
               <h3 className="text-3xl sm:text-4xl font-black text-[#2B2620] mb-2" style={{ fontFamily: "var(--font-cairo)" }}>
                 {t.locationTitle || "Location & Contact"}
               </h3>
-              <p className="text-sm text-[#7A7364] font-medium uppercase tracking-widest mt-1">
+              <p className="text-sm text-[#514A3C] font-medium uppercase tracking-widest mt-1">
                 {t.locationSubtitle || "5 Minutes from Taksim Square"}
               </p>
             </div>
@@ -630,7 +621,7 @@ export default function Home() {
                   <MapPin size={20} />
                 </div>
                 <div className="pt-1">
-                  <p className="text-[#2B2620] text-sm sm:text-base font-medium leading-relaxed max-w-sm group-hover:text-[#9C7A3F] transition-colors" style={{ fontFamily: "var(--font-inter)" }}>
+                  <p className="text-[#2B2620] text-sm sm:text-base font-medium leading-relaxed max-w-sm group-hover:text-[#6E4F1A] transition-colors" style={{ fontFamily: "var(--font-inter)" }}>
                     Firuzağa Camii Sok. No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, İstanbul
                   </p>
                 </div>
@@ -640,16 +631,16 @@ export default function Home() {
                 <div className="w-10 h-10 rounded-full bg-[#EDE3CE] flex items-center justify-center shrink-0 group-hover:bg-[#4E5F4C] group-hover:text-[#EDE3CE] transition-colors">
                   <Phone size={20} />
                 </div>
-                <p className="text-[#2B2620] text-sm sm:text-base font-semibold group-hover:text-[#9C7A3F] transition-colors">
+                <p className="text-[#2B2620] text-sm sm:text-base font-semibold group-hover:text-[#6E4F1A] transition-colors">
                   +90 543 923 36 96
                 </p>
               </a>
 
               <div className="flex items-center gap-4">
-                <div className="w-10 h-10 rounded-full bg-[#EDE3CE] flex items-center justify-center shrink-0 text-[#7A7364]">
+                <div className="w-10 h-10 rounded-full bg-[#EDE3CE] flex items-center justify-center shrink-0 text-[#514A3C]">
                   <Clock size={20} />
                 </div>
-                <p className="text-[#7A7364] text-sm sm:text-base font-medium" style={{ fontFamily: "var(--font-inter)" }}>
+                <p className="text-[#514A3C] text-sm sm:text-base font-medium" style={{ fontFamily: "var(--font-inter)" }}>
                   {t.locationHours || "Everyday: 09:00 AM – 02:00 AM"}
                 </p>
               </div>
@@ -661,7 +652,7 @@ export default function Home() {
                   </p>
                   <Link
                     href={`/${lang}/late-night-food-taksim`}
-                    className="inline-flex items-center gap-2 text-[#9C7A3F] font-bold text-xs uppercase tracking-widest hover:text-[#2B2620] transition-colors"
+                    className="inline-flex items-center gap-2 text-[#6E4F1A] font-bold text-xs uppercase tracking-widest hover:text-[#2B2620] transition-colors"
                   >
                     <span>{t.locationLateNightLink}</span>
                     <ArrowRight size={14} />

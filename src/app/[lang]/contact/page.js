@@ -80,7 +80,7 @@ export default function ContactPage() {
           {c.title}
         </h1>
         <div className="ottoman-divider max-w-xs mx-auto my-6"></div>
-        <p className="text-[#7A7364] text-sm sm:text-base font-medium max-w-md mx-auto leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+        <p className="text-[#514A3C] text-sm sm:text-base font-medium max-w-md mx-auto leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
           {c.subtitle}
         </p>
       </section>
@@ -95,12 +95,12 @@ export default function ContactPage() {
             rel="noopener noreferrer"
             className="bg-[#F7F2E7] border border-[#9C7A3F]/30 rounded-xl p-6 flex items-start gap-4 hover:border-[#9C7A3F] transition-colors shadow-sm group"
           >
-            <div className="w-12 h-12 rounded-md bg-[#EDE3CE] text-[#9C7A3F] flex items-center justify-center shrink-0 border border-[#9C7A3F]/20">
+            <div className="w-12 h-12 rounded-md bg-[#EDE3CE] text-[#6E4F1A] flex items-center justify-center shrink-0 border border-[#9C7A3F]/20">
               <MapPin size={20} />
             </div>
             <div>
               <h3 className="font-bold text-[#2B2620] text-sm mb-1">{c.addressLabel}</h3>
-              <p className="text-[#7A7364] text-sm font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+              <p className="text-[#514A3C] text-sm font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
                 {c.address}
               </p>
             </div>
@@ -116,7 +116,7 @@ export default function ContactPage() {
             </div>
             <div>
               <h3 className="font-bold text-[#2B2620] text-sm mb-1">{c.phoneLabel}</h3>
-              <p className="text-[#7A7364] text-sm font-medium" style={{ fontFamily: "var(--font-inter)" }}>
+              <p className="text-[#514A3C] text-sm font-medium" style={{ fontFamily: "var(--font-inter)" }}>
                 +90 543 923 36 96
               </p>
             </div>
@@ -126,12 +126,12 @@ export default function ContactPage() {
           <div
             className="bg-[#F7F2E7] border border-[#9C7A3F]/30 rounded-xl p-6 flex items-start gap-4 shadow-sm"
           >
-            <div className="w-12 h-12 rounded-md bg-[#EDE3CE] text-[#9C7A3F] flex items-center justify-center shrink-0 border border-[#9C7A3F]/20">
+            <div className="w-12 h-12 rounded-md bg-[#EDE3CE] text-[#6E4F1A] flex items-center justify-center shrink-0 border border-[#9C7A3F]/20">
               <Clock size={20} />
             </div>
             <div>
               <h3 className="font-bold text-[#2B2620] text-sm mb-1">{c.hoursLabel}</h3>
-              <p className="text-[#7A7364] text-sm font-medium" style={{ fontFamily: "var(--font-inter)" }}>
+              <p className="text-[#514A3C] text-sm font-medium" style={{ fontFamily: "var(--font-inter)" }}>
                 {c.hours}
               </p>
             </div>

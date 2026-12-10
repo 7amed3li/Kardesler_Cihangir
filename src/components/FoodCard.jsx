@@ -35,7 +35,7 @@ function CartCounter({ item, compact = false, portion = "full", footer = false }
       <button
         onClick={handleAdd}
         aria-label="Add to list"
-        className={`flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#9C7A3F] hover:bg-[#9C7A3F] hover:text-white transition-colors ${footer ? "w-11 shrink-0 self-stretch" : compact ? "w-8 h-8" : "w-10 h-10"}`}
+        className={`flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors ${footer ? "w-11 shrink-0 self-stretch" : compact ? "w-8 h-8" : "w-10 h-10"}`}
       >
         <Plus size={compact ? 16 : 20} weight="bold" />
       </button>
@@ -183,16 +183,16 @@ export default function FoodCard({ item, index, isVertical = false }) {
             onClick={() => setIsModalOpen(true)}
           >
             <div className="flex items-start justify-between gap-2 mb-1">
-              <h3 className="font-bold text-base md:text-lg text-[#2B2620] leading-tight truncate md:whitespace-normal group-hover:text-[#9C7A3F] transition-colors text-start" style={{ fontFamily: "var(--font-cairo)" }}>
+              <h3 className="font-bold text-base md:text-lg text-[#2B2620] leading-tight truncate md:whitespace-normal group-hover:text-[#6E4F1A] transition-colors text-start" style={{ fontFamily: "var(--font-cairo)" }}>
                 {name}
               </h3>
               {/* Click Affordance Chevron */}
-              <div className="shrink-0 w-6 h-6 rounded-full bg-[#9C7A3F]/10 flex items-center justify-center text-[#9C7A3F] group-hover:bg-[#9C7A3F] group-hover:text-white transition-colors">
+              <div className="shrink-0 w-6 h-6 rounded-full bg-[#9C7A3F]/10 flex items-center justify-center text-[#6E4F1A] group-hover:bg-[#9C7A3F] group-hover:text-white transition-colors">
                 <CaretRight size={14} weight="bold" className={`transition-transform ${isRTL ? "-scale-x-100" : ""}`} />
               </div>
             </div>
             {description && (
-              <p className="text-xs md:text-sm text-[#7A7364] mt-1 line-clamp-2 leading-relaxed font-medium text-start" style={{ fontFamily: isRTL ? "var(--font-cairo)" : "var(--font-inter)" }}>
+              <p className="text-xs md:text-sm text-[#514A3C] mt-1 line-clamp-2 leading-relaxed font-medium text-start" style={{ fontFamily: isRTL ? "var(--font-cairo)" : "var(--font-inter)" }}>
                 {description}
               </p>
             )}
@@ -203,7 +203,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
             <PortionSelector itemId={item.id} value={portion} onChange={setPortion} />
             <div className="flex items-center justify-between">
               {!item.image && (
-                <span className="text-[#9C7A3F] font-bold text-sm" style={{ fontFamily: "var(--font-inter)" }}>
+                <span className="text-[#6E4F1A] font-bold text-sm" style={{ fontFamily: "var(--font-inter)" }}>
                   {pricesLoading ? (
                     <span className="animate-pulse">...</span>
                   ) : displayPrice == null ? (
@@ -243,7 +243,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
               <button
                 onClick={handleCopyLink}
                 aria-label="Copy link to dish"
-                className="w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#9C7A3F] hover:bg-[#F7F2E7] transition-all border border-[#9C7A3F]/20 shadow-sm"
+                className="w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#6E4F1A] hover:bg-[#F7F2E7] transition-all border border-[#9C7A3F]/20 shadow-sm"
               >
                 {isCopied ? <Check size={16} weight="bold" className="text-green-600" /> : <ShareNetwork size={16} weight="regular" />}
               </button>
@@ -251,7 +251,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
               <button
                 onClick={() => setIsModalOpen(false)}
                 aria-label="Close modal"
-                className="w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#9C7A3F] hover:bg-[#F7F2E7] transition-all border border-[#9C7A3F]/20 shadow-sm"
+                className="w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#6E4F1A] hover:bg-[#F7F2E7] transition-all border border-[#9C7A3F]/20 shadow-sm"
               >
                 <X size={18} weight="bold" />
               </button>
@@ -276,7 +276,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
             <div className="p-6 overflow-y-auto no-scrollbar flex flex-col gap-4">
               <div className="flex justify-between items-start gap-4">
                 <h2 className="text-2xl font-bold text-[#2B2620]">{name}</h2>
-                <span className="shrink-0 text-lg font-bold text-[#9C7A3F] bg-[#EDE3CE] px-3 py-1 rounded-md border border-[#9C7A3F]/30" style={{ fontFamily: "var(--font-inter)" }}>
+                <span className="shrink-0 text-lg font-bold text-[#6E4F1A] bg-[#EDE3CE] px-3 py-1 rounded-md border border-[#9C7A3F]/30" style={{ fontFamily: "var(--font-inter)" }}>
                   {pricesLoading ? (
                     <span className="animate-pulse">...</span>
                   ) : displayPrice == null ? (

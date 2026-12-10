@@ -703,7 +703,7 @@ export default function LandingDishesSection({ currentLocale = "ar" }) {
       <div className="max-w-5xl mx-auto space-y-10 sm:space-y-12">
         {/* Header */}
         <div className="text-center space-y-3 max-w-2xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#9C7A3F] text-xs font-bold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#6E4F1A] text-xs font-bold uppercase tracking-wider">
             <ForkKnife size={16} weight="duotone" />
             <span>{labels.badge}</span>
           </div>
@@ -714,24 +714,24 @@ export default function LandingDishesSection({ currentLocale = "ar" }) {
             {labels.title}
           </h2>
           <div className="h-0.5 w-20 bg-[#9C7A3F]/40 mx-auto"></div>
-          <p className="text-[#7A7364] text-xs sm:text-sm md:text-base font-medium">
+          <p className="text-[#514A3C] text-xs sm:text-sm md:text-base font-medium">
             {labels.subtitle}
           </p>
         </div>
 
         {/* Currency Switcher Pill Bar */}
         <div className="max-w-xl mx-auto p-2 sm:p-2.5 rounded-xl bg-[#F7F2E7] border border-[#9C7A3F]/30 shadow-sm">
-          <div className="flex items-center justify-between gap-2 px-2 pb-2 text-[11px] sm:text-xs text-[#9C7A3F] font-bold">
+          <div className="flex items-center justify-between gap-2 px-2 pb-2 text-[11px] sm:text-xs text-[#6E4F1A] font-bold">
             <span className="flex items-center gap-1.5">
               <Coins size={13} />
               <span>{labels.currencyHint}</span>
             </span>
-            <span className="text-[#7A7364] text-[10px] flex items-center gap-1">
+            <span className="text-[#514A3C] text-[10px] flex items-center gap-1">
               <span>{currency}</span>
               <span>
                 (
                 {currency === "SAR" ? (
-                  <SaudiRiyalIcon className="h-3 w-auto inline-block text-[#9C7A3F] fill-current" />
+                  <SaudiRiyalIcon className="h-3 w-auto inline-block text-[#6E4F1A] fill-current" />
                 ) : (
                   getCurrencySymbol()
                 )}
@@ -829,16 +829,16 @@ export default function LandingDishesSection({ currentLocale = "ar" }) {
                     className="cursor-pointer"
                     onClick={() => setModalDish(dish)}
                   >
-                    <h3 className="text-base sm:text-lg font-bold text-[#2B2620] group-hover:text-[#9C7A3F] transition-colors">
+                    <h3 className="text-base sm:text-lg font-bold text-[#2B2620] group-hover:text-[#6E4F1A] transition-colors">
                       {dish.name}
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#7A7364] font-medium leading-relaxed mt-1">
+                    <p className="text-xs sm:text-sm text-[#514A3C] font-medium leading-relaxed mt-1">
                       {dish.desc}
                     </p>
                   </div>
 
                   <div className="pt-3 border-t border-[#9C7A3F]/20 flex items-center justify-between gap-2">
-                    <span className="text-xs text-[#9C7A3F] font-semibold flex items-center gap-1">
+                    <span className="text-xs text-[#6E4F1A] font-semibold flex items-center gap-1">
                       <Fire size={16} weight="duotone" /> {labels.woodFired}
                     </span>
                     <a

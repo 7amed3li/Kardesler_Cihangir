@@ -153,7 +153,7 @@ export default async function DishPage({ params }) {
       <div className="max-w-3xl mx-auto p-4 sm:p-6 lg:p-8 pt-24">
         <Link 
           href={lang === "en" ? `/menu#${id}` : `/${lang}/menu#${id}`}
-          className="inline-flex items-center gap-2 text-[#9C7A3F] font-bold mb-6 hover:text-[#2B2620] transition-colors"
+          className="inline-flex items-center gap-2 text-[#6E4F1A] font-bold mb-6 hover:text-[#2B2620] transition-colors"
         >
           <ChevronLeft size={20} className={isRTL ? "rotate-180" : ""} />
           <span>{uiLocale.backToMenu || (lang === "tr" ? "Menüye Dön" : lang === "ar" ? "العودة للمنيو" : "Back to Menu")}</span>
@@ -177,14 +177,14 @@ export default async function DishPage({ params }) {
               <h1 className="text-3xl font-black text-[#2B2620] leading-tight" style={{ fontFamily: "var(--font-cairo)" }}>
                 {itemName}
               </h1>
-              <span className="shrink-0 text-xl font-bold text-[#9C7A3F] bg-[#EDE3CE] px-3 py-1 rounded-md border border-[#9C7A3F]/30" style={{ fontFamily: "var(--font-inter)" }}>
+              <span className="shrink-0 text-xl font-bold text-[#6E4F1A] bg-[#EDE3CE] px-3 py-1 rounded-md border border-[#9C7A3F]/30" style={{ fontFamily: "var(--font-inter)" }}>
                 {displayPrice} ₺
               </span>
             </div>
             
             <div className="flex flex-wrap gap-2 mb-6">
               {itemData.tags?.includes("signature") && (
-                <span className="px-3 py-1 bg-[#9C7A3F]/15 text-[#9C7A3F] border border-[#9C7A3F]/30 text-xs font-bold rounded-full uppercase tracking-wider">
+                <span className="px-3 py-1 bg-[#9C7A3F]/15 text-[#6E4F1A] border border-[#9C7A3F]/30 text-xs font-bold rounded-full uppercase tracking-wider">
                   {uiLocale.signature || "Signature"}
                 </span>
               )}
@@ -201,7 +201,7 @@ export default async function DishPage({ params }) {
             </div>
 
             {itemDesc && (
-              <p className="text-[#7A7364] text-lg leading-relaxed mb-8" style={{ fontFamily: isRTL ? "var(--font-cairo)" : "var(--font-inter)" }}>
+              <p className="text-[#514A3C] text-lg leading-relaxed mb-8" style={{ fontFamily: isRTL ? "var(--font-cairo)" : "var(--font-inter)" }}>
                 {itemDesc}
               </p>
             )}

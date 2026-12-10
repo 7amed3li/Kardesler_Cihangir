@@ -6,16 +6,15 @@ import OrderFlowWrapper from "@/components/OrderFlowWrapper";
 import ReservationModalWrapper from "@/components/ReservationModalWrapper";
 import MobileStickyCTA from "@/components/MobileStickyCTA";
 import { Analytics } from "@vercel/analytics/next";
-import { GoogleTagManager } from '@next/third-parties/google';
-import Script from "next/script";
+import DeferredAnalytics from "@/components/DeferredAnalytics";
 import "@/app/globals.css";
 
 const cairo = Cairo({
   subsets: ["latin", "arabic"],
-  weight: ["400", "500", "600", "700", "800", "900"],
+  weight: ["400", "700", "800"],
   display: "swap",
   variable: "--font-cairo",
-  preload: true,
+  preload: false,
 });
 
 // Korean only: Cairo and Inter carry no Hangul glyphs, so the ko locale
@@ -23,7 +22,7 @@ const cairo = Cairo({
 // font files download only when Korean text is rendered).
 const notoSansKr = Noto_Sans_KR({
   subsets: ["latin"],
-  weight: ["400", "500", "700", "900"],
+  weight: ["400", "700"],
   display: "swap",
   variable: "--font-noto-kr",
   preload: false,
@@ -31,7 +30,7 @@ const notoSansKr = Noto_Sans_KR({
 
 const inter = Inter({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800", "900"],
+  weight: ["400", "600", "700", "800"],
   display: "swap",
   variable: "--font-inter",
   preload: true,
@@ -340,30 +339,10 @@ export default function RootShell({ locale = 'en', children }) {
       lang={locale}
       dir={dir}
       suppressHydrationWarning
-      className={`h-full antialiased ${cairo.variable} ${inter.variable} ${notoSansKr.variable}`}
+      className={`h-full antialiased ${inter.variable} ${locale === 'ar' || locale === 'fa' ? cairo.variable : ''} ${locale === 'ko' ? notoSansKr.variable : ''}`}
       data-scroll-behavior="smooth"
     >
       <head>
-      {/* ── Google Tag Manager
-           Set NEXT_PUBLIC_GTM_ID in your .env.local or hosting env vars
-           Example: NEXT_PUBLIC_GTM_ID=GTM-XXXXXXX
-      ── */}
-      {/* ── Google Ads & GA4 gtag.js ── */}
-      <Script
-        strategy="afterInteractive"
-        src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA4_ID || "AW-17852480798"}`}
-      />
-      <Script
-        id="gtag-init"
-        strategy="afterInteractive"
-        dangerouslySetInnerHTML={{
-          __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-17852480798');${
-            process.env.NEXT_PUBLIC_GA4_ID
-              ? `gtag('config','${process.env.NEXT_PUBLIC_GA4_ID}');`
-              : ""
-          }`,
-        }}
-      />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -372,7 +351,7 @@ export default function RootShell({ locale = 'en', children }) {
         />
       </head>
       <body className="min-h-full flex flex-col bg-[#EDE3CE] text-[#2B2620] font-[var(--font-inter)]" suppressHydrationWarning>
-        <GoogleTagManager gtmId="GTM-PRHLP84Z" />
+        <DeferredAnalytics />
 
         <AppProvider>
           <SmartSplash />

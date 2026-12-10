@@ -36,7 +36,7 @@ export default function RestaurantMap({
         }
       },
       { 
-        rootMargin: "400px",
+        rootMargin: "100px",
         threshold: 0
       }
     );
@@ -45,15 +45,9 @@ export default function RestaurantMap({
       observer.observe(mapRef.current);
     }
 
-    // Fallback: if IntersectionObserver doesn't fire within 3s, force-show the map
-    // This handles mobile browsers where IO can be unreliable
-    const fallbackTimer = setTimeout(() => {
-      setIsMapVisible(true);
-    }, 3000);
 
     return () => {
       observer.disconnect();
-      clearTimeout(fallbackTimer);
     };
   }, []);
 
@@ -177,7 +171,6 @@ export default function RestaurantMap({
         rel="noopener noreferrer"
         ref={mapRef}
         className={`block w-full ${heightClass} rounded-xl relative bg-[#EDE3CE] overflow-hidden group cursor-pointer border border-[#9C7A3F]/30 hover:border-[#9C7A3F] transition-colors shadow-sm`}
-        aria-label="Google Maps Location for Kardeşler Kebap Cihangir"
         style={{ WebkitTapHighlightColor: 'transparent', touchAction: 'manipulation' }}
       >
         {!isMapVisible ? (
@@ -207,8 +200,8 @@ export default function RestaurantMap({
           <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#EDE3CE]">
             <MapPin className="w-10 h-10 mb-2 text-[#4E5F4C]" />
             <span className="text-sm font-bold text-[#2B2620]">{currentLabels.restaurantName}</span>
-            <span className="text-xs text-[#7A7364] mt-1">{currentLabels.address}</span>
-            <span className="text-xs text-[#9C7A3F] mt-2 font-medium">{currentLabels.tapToOpen}</span>
+            <span className="text-xs text-[#514A3C] mt-1">{currentLabels.address}</span>
+            <span className="text-xs text-[#6E4F1A] mt-2 font-medium">{currentLabels.tapToOpen}</span>
           </div>
         )}
 
@@ -224,7 +217,7 @@ export default function RestaurantMap({
               <span className="text-xs font-bold text-[#2B2620] tracking-tight whitespace-nowrap">
                 {currentLabels.restaurantName}
               </span>
-              <span className="text-[10px] text-[#9C7A3F] font-semibold hidden sm:inline-block">
+              <span className="text-[10px] text-[#6E4F1A] font-semibold hidden sm:inline-block">
                 (1998)
               </span>
             </div>
@@ -242,13 +235,13 @@ export default function RestaurantMap({
         <div className="absolute top-3 end-3 z-10">
           <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 text-[#2B2620] text-xs font-bold shadow-sm">
             <span>{currentLabels.openMaps}</span>
-            <ExternalLink size={12} className="text-[#9C7A3F]" />
+            <ExternalLink size={12} className="text-[#6E4F1A]" />
           </div>
         </div>
 
         {/* ── Bottom Floating Tag: Distance from Taksim ── */}
         <div className="absolute bottom-3 start-3 z-10">
-          <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 text-[#7A7364] text-[11px] font-semibold shadow-sm">
+          <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 text-[#514A3C] text-[11px] font-semibold shadow-sm">
             <Navigation size={11} className="text-[#4E5F4C]" />
             <span>{currentLabels.nearTaksim}</span>
           </div>

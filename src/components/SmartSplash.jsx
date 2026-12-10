@@ -22,12 +22,12 @@ export default function SmartSplash() {
     // Fast, ultra-smooth fade out after 800ms
     const fadeOutTimer = setTimeout(() => {
       setIsFadingOut(true);
-    }, 850);
+    }, 300);
 
     // Unmount after 1.1s
     const unmountTimer = setTimeout(() => {
       setShow(false);
-    }, 1100);
+    }, 550);
 
     return () => {
       clearTimeout(fadeOutTimer);
@@ -251,7 +251,6 @@ export default function SmartSplash() {
           src="/logo.webp"
           alt="Kardeşler Logo"
           fill
-          priority
           sizes="(max-width: 380px) 100vw, 380px"
         />
         <div className="shine" />

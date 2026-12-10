@@ -88,30 +88,30 @@ export default function LanguageSwitcher() {
     <div className="relative" ref={dropdownRef}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        aria-label={`Selected Language: ${currentLangObj.name}`}
+        aria-label={`${currentLangObj.short} Selected Language: ${currentLangObj.name}`}
         className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md border transition-colors h-9 text-xs font-semibold ${
           isOpen
-            ? "bg-[#9C7A3F]/20 border-[#9C7A3F] text-[#9C7A3F]"
+            ? "bg-[#9C7A3F]/20 border-[#9C7A3F] text-[#6E4F1A]"
             : "bg-[#F7F2E7] border-[#9C7A3F]/30 text-[#2B2620] hover:border-[#9C7A3F]"
         }`}
       >
-        <span className="text-sm leading-none" role="img" aria-label={currentLangObj.name}>
+        <span className="text-sm leading-none" aria-hidden="true">
           {currentLangObj.flag}
         </span>
         <span className="tracking-wider">{currentLangObj.short}</span>
         <ChevronDown
           size={12}
-          className={`text-[#7A7364] transition-transform duration-200 ${
-            isOpen ? "rotate-180 text-[#9C7A3F]" : ""
+          className={`text-[#514A3C] transition-transform duration-200 ${
+            isOpen ? "rotate-180 text-[#6E4F1A]" : ""
           }`}
         />
       </button>
 
       {isOpen && (
         <div className="absolute mt-2 end-0 w-48 bg-[#F7F2E7] border border-[#9C7A3F]/30 rounded-md shadow-lg overflow-hidden z-50 p-1.5 animate-fadeIn">
-          <div className="px-3 py-1.5 flex items-center justify-between text-[10px] uppercase tracking-wider text-[#9C7A3F] font-bold border-b border-[#9C7A3F]/20">
+          <div className="px-3 py-1.5 flex items-center justify-between text-[10px] uppercase tracking-wider text-[#6E4F1A] font-bold border-b border-[#9C7A3F]/20">
             <span className="flex items-center gap-1">
-              <Globe size={11} className="text-[#9C7A3F]" />
+              <Globe size={11} className="text-[#6E4F1A]" />
               Dil / Language
             </span>
           </div>

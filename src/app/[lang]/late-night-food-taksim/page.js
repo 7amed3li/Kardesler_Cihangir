@@ -194,7 +194,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
       <section className="relative flex items-center justify-center pt-32 pb-20 px-4 overflow-hidden bg-[#F7F2E7]">
         <div className="absolute inset-0 border-b border-[#9C7A3F]/20"></div>
         <div className="max-w-4xl mx-auto text-center space-y-8 relative z-10">
-          <div className="inline-flex items-center gap-3 px-5 py-2 border border-[#9C7A3F]/40 text-[#9C7A3F] text-xs font-bold uppercase tracking-[0.2em]">
+          <div className="inline-flex items-center gap-3 px-5 py-2 border border-[#9C7A3F]/40 text-[#6E4F1A] text-xs font-bold uppercase tracking-[0.2em]">
             <Clock size={14} />
             <span>{t.badge}</span>
           </div>
@@ -245,7 +245,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
               return (
                 <div key={fact.label} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 p-5 space-y-2">
                   <div className="flex items-center gap-2">
-                    <Icon size={18} className="text-[#9C7A3F] shrink-0" />
+                    <Icon size={18} className="text-[#6E4F1A] shrink-0" />
                     <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-[11px]">{fact.label}</h3>
                   </div>
                   <p className="text-sm text-[#2B2620]/75 font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
@@ -273,7 +273,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
           {DISH_GROUPS.map((groupIds, gi) => (
             <div key={gi} className="mb-14 last:mb-0">
               <div className="flex items-center gap-3 mb-2">
-                <UtensilsCrossed size={20} className="text-[#9C7A3F] shrink-0" />
+                <UtensilsCrossed size={20} className="text-[#6E4F1A] shrink-0" />
                 <h3 className="text-xl sm:text-2xl font-black text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
                   {t.dishGroups[gi].title}
                 </h3>
@@ -306,7 +306,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
                             {dishName(id)}
                           </h4>
                           {price != null && (
-                            <span className="shrink-0 font-black text-[#9C7A3F] text-sm sm:text-base whitespace-nowrap">
+                            <span className="shrink-0 font-black text-[#6E4F1A] text-sm sm:text-base whitespace-nowrap">
                               {formatPrice(price, lang)}
                             </span>
                           )}
@@ -356,7 +356,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
               return (
                 <div key={route.title} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 p-7 space-y-3">
                   <div className="flex items-center gap-2.5">
-                    <Icon size={20} className="text-[#9C7A3F] shrink-0" />
+                    <Icon size={20} className="text-[#6E4F1A] shrink-0" />
                     <h3 className="font-bold text-[#2B2620] text-base" style={{ fontFamily: "var(--font-inter)" }}>
                       {route.title}
                     </h3>
@@ -376,7 +376,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
         <div className="max-w-4xl mx-auto bg-[#F7F2E7] border border-[#9C7A3F]/20 p-8 sm:p-10 flex flex-col sm:flex-row items-start gap-6">
           <div className="flex-1 space-y-4">
             <div className="flex items-center gap-3">
-              <Truck size={24} className="text-[#9C7A3F] shrink-0" />
+              <Truck size={24} className="text-[#6E4F1A] shrink-0" />
               <h2 className="text-xl sm:text-2xl font-black text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
                 {t.deliveryTitle}
               </h2>
@@ -399,7 +399,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
         <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
             <div className="flex items-center gap-2.5">
-              <MapPin size={22} className="text-[#9C7A3F] shrink-0" />
+              <MapPin size={22} className="text-[#6E4F1A] shrink-0" />
               <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.addressLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">
@@ -409,7 +409,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
 
           <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
             <div className="flex items-center gap-2.5">
-              <Clock size={22} className="text-[#9C7A3F] shrink-0" />
+              <Clock size={22} className="text-[#6E4F1A] shrink-0" />
               <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.hoursLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">{t.hoursText}</p>
@@ -417,7 +417,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
 
           <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
             <div className="flex items-center gap-2.5">
-              <UtensilsCrossed size={22} className="text-[#9C7A3F] shrink-0" />
+              <UtensilsCrossed size={22} className="text-[#6E4F1A] shrink-0" />
               <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.cuisineLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">
@@ -427,11 +427,11 @@ export default async function LateNightFoodTaksimPage({ params }) {
 
           <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
             <div className="flex items-center gap-2.5">
-              <Star size={22} className="text-[#9C7A3F] shrink-0" />
+              <Star size={22} className="text-[#6E4F1A] shrink-0" />
               <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{t.ratingLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">{t.ratingText}</p>
-            <a href="tel:+905439233696" className="flex items-center gap-2 text-[#9C7A3F] font-bold text-xs uppercase tracking-[0.1em] hover:text-[#2B2620] transition-colors">
+            <a href="tel:+905439233696" className="flex items-center gap-2 text-[#6E4F1A] font-bold text-xs uppercase tracking-[0.1em] hover:text-[#2B2620] transition-colors">
               <Phone size={14} />
               <span>{RESTAURANT_INFO.phoneDisplay}</span>
             </a>
@@ -461,7 +461,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
           <div className="text-center mt-14">
             <Link
               href={`${prefix}/turkish-breakfast-cihangir`}
-              className="inline-flex items-center gap-2 text-[#9C7A3F] font-bold text-xs uppercase tracking-[0.15em] hover:text-[#2B2620] transition-colors"
+              className="inline-flex items-center gap-2 text-[#6E4F1A] font-bold text-xs uppercase tracking-[0.15em] hover:text-[#2B2620] transition-colors"
             >
               <span className="underline underline-offset-4 decoration-[#9C7A3F]/50">{t.breakfastLinkText}</span>
             </Link>

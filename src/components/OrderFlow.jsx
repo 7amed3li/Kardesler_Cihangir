@@ -874,7 +874,7 @@ export default function OrderFlow() {
             <div className="flex items-center gap-2.5 px-4 py-2.5 border-b border-[#9C7A3F]/20 shrink-0 bg-[#F7F2E7]">
               <div className="flex items-center gap-2 shrink-0 whitespace-nowrap">
                 <span className="flex items-center justify-center rounded-lg bg-[#9C7A3F]/[0.12] p-1.5 shrink-0">
-                  <ClipboardList size={17} className="text-[#9C7A3F]" />
+                  <ClipboardList size={17} className="text-[#6E4F1A]" />
                 </span>
                 <h2 className="flex items-center text-[15px] font-semibold text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
                   {listTitle}
@@ -942,7 +942,7 @@ export default function OrderFlow() {
                 {addressComplete ? (
                   <CheckCircle size={16} className="text-[#EDE3CE] shrink-0" />
                 ) : (
-                  <MapPin size={16} className="text-[#9C7A3F] shrink-0" />
+                  <MapPin size={16} className="text-[#6E4F1A] shrink-0" />
                 )}
                 {addressComplete ? (
                   <>
@@ -958,7 +958,7 @@ export default function OrderFlow() {
                     <span className="flex-1 min-w-0 text-[13px] font-bold text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
                       {labels.deliveryBarAdd || labels.addAddress || "Add your delivery address"}
                     </span>
-                    <Plus size={16} className="text-[#9C7A3F] shrink-0" />
+                    <Plus size={16} className="text-[#6E4F1A] shrink-0" />
                   </>
                 )}
               </button>
@@ -972,9 +972,9 @@ export default function OrderFlow() {
               {cart.length === 0 ? (
                 <div className="flex flex-col items-center justify-center py-16 text-center">
                   <div className="w-20 h-20 rounded-full bg-[#9C7A3F]/10 flex items-center justify-center mb-5">
-                    <ClipboardList size={32} className="text-[#9C7A3F]/40" />
+                    <ClipboardList size={32} className="text-[#6E4F1A]/40" />
                   </div>
-                  <p className="text-[#7A7364] font-medium mb-1">{labels.empty || "Your list is empty"}</p>
+                  <p className="text-[#514A3C] font-medium mb-1">{labels.empty || "Your list is empty"}</p>
                 </div>
               ) : (
                 <div className="space-y-3">
@@ -1003,7 +1003,7 @@ export default function OrderFlow() {
                           </div>
                         ) : (
                           <div className="w-14 h-14 rounded-lg bg-[#EDE3CE] flex items-center justify-center shrink-0">
-                            <ClipboardList size={18} className="text-[#9C7A3F]" />
+                            <ClipboardList size={18} className="text-[#6E4F1A]" />
                           </div>
                         )}
 
@@ -1012,17 +1012,17 @@ export default function OrderFlow() {
                           <p className="text-sm font-bold text-[#2B2620] truncate" style={{ fontFamily: "var(--font-cairo)" }}>
                             {name}
                             {portionLabel && (
-                              <span className="ms-1.5 inline-block align-middle px-1.5 py-0.5 rounded-[4px] bg-[#9C7A3F]/15 text-[#9C7A3F] text-[10px] font-bold" style={{ fontFamily: "var(--font-inter)" }}>
+                              <span className="ms-1.5 inline-block align-middle px-1.5 py-0.5 rounded-[4px] bg-[#9C7A3F]/15 text-[#6E4F1A] text-[10px] font-bold" style={{ fontFamily: "var(--font-inter)" }}>
                                 {portionLabel}
                               </span>
                             )}
                           </p>
                           {pricesLoading ? (
-                            <p className="text-[11px] text-[#9C7A3F] mt-0.5 animate-pulse" style={{ fontFamily: "var(--font-inter)" }}>{labels.loading || "Loading..."}</p>
+                            <p className="text-[11px] text-[#6E4F1A] mt-0.5 animate-pulse" style={{ fontFamily: "var(--font-inter)" }}>{labels.loading || "Loading..."}</p>
                           ) : itemSubtotal == null ? (
                             <p className="text-[11px] text-[#A0422E] mt-0.5" style={{ fontFamily: "var(--font-inter)" }}>{labels.unavailable || "Unavailable"}</p>
                           ) : (
-                            <p className="text-[11px] text-[#7A7364] mt-0.5" style={{ fontFamily: "var(--font-inter)" }}>
+                            <p className="text-[11px] text-[#514A3C] mt-0.5" style={{ fontFamily: "var(--font-inter)" }}>
                               {item.qty} × {convertPrice(unitPrice)} {symbol} = {convertPrice(itemSubtotal)} {symbol}
                             </p>
                           )}
@@ -1099,7 +1099,7 @@ export default function OrderFlow() {
                     <div className="p-4 space-y-3">
                       <div className="flex items-start gap-3">
                         <div className="w-9 h-9 rounded-full bg-[#9C7A3F]/15 flex items-center justify-center shrink-0">
-                          <MapPin size={18} className="text-[#9C7A3F]" />
+                          <MapPin size={18} className="text-[#6E4F1A]" />
                         </div>
                         <div className="flex-1 min-w-0">
                           <p className="text-sm font-bold text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
@@ -1108,7 +1108,7 @@ export default function OrderFlow() {
                           <p className="text-[13px] font-semibold text-[#2B2620] truncate" style={{ fontFamily: "var(--font-inter)" }}>
                             {savedAddress.fields.name}
                           </p>
-                          <p className="text-[12px] text-[#7A7364] leading-snug" style={{ fontFamily: "var(--font-inter)" }}>
+                          <p className="text-[12px] text-[#514A3C] leading-snug" style={{ fontFamily: "var(--font-inter)" }}>
                             {[
                               savedAddress.fields.district,
                               savedAddress.fields.neighborhood.trim(),
@@ -1134,7 +1134,7 @@ export default function OrderFlow() {
                         <button
                           type="button"
                           onClick={editSavedAddress}
-                          className="px-3.5 py-2 rounded-full text-[13px] font-bold border border-[#9C7A3F] text-[#9C7A3F] bg-[#FAF7F0] hover:bg-[#9C7A3F]/10 transition-colors"
+                          className="px-3.5 py-2 rounded-full text-[13px] font-bold border border-[#9C7A3F] text-[#6E4F1A] bg-[#FAF7F0] hover:bg-[#9C7A3F]/10 transition-colors"
                           style={{ fontFamily: "var(--font-inter)" }}
                         >
                           {labels.editAddress || "Edit"}
@@ -1166,7 +1166,7 @@ export default function OrderFlow() {
                     aria-expanded={addressOpen}
                   >
                     <div className="w-9 h-9 rounded-full bg-[#9C7A3F]/15 flex items-center justify-center shrink-0">
-                      <MapPin size={18} className="text-[#9C7A3F]" />
+                      <MapPin size={18} className="text-[#6E4F1A]" />
                     </div>
                     <div className="flex-1 min-w-0">
                       <p className="text-sm font-bold text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
@@ -1178,7 +1178,7 @@ export default function OrderFlow() {
                         <p className="text-[11px] text-[#4E5F4C] font-medium flex items-center gap-1" style={{ fontFamily: "var(--font-inter)" }}>
                           <CheckCircle size={12} />
                           {labels.addressSaved || "Address saved"}
-                          <span className="text-[#7A7364] truncate">
+                          <span className="text-[#514A3C] truncate">
                             , {address.district} / {address.neighborhood.trim()}
                           </span>
                         </p>
@@ -1186,7 +1186,7 @@ export default function OrderFlow() {
                     </div>
                     <ChevronDown
                       size={18}
-                      className={`text-[#7A7364] shrink-0 transition-transform ${addressOpen ? "rotate-180" : ""}`}
+                      className={`text-[#514A3C] shrink-0 transition-transform ${addressOpen ? "rotate-180" : ""}`}
                     />
                   </button>
 
@@ -1219,12 +1219,12 @@ export default function OrderFlow() {
                           </p>
                         )}
                         {locationNote === "denied" && (
-                          <p className="text-[12px] text-[#7A7364] mt-1.5" style={{ fontFamily: "var(--font-inter)" }}>
+                          <p className="text-[12px] text-[#514A3C] mt-1.5" style={{ fontFamily: "var(--font-inter)" }}>
                             {labels.locationDenied || "Location permission is off, please type your address"}
                           </p>
                         )}
                         {locationNote === "failed" && (
-                          <p className="text-[12px] text-[#7A7364] mt-1.5" style={{ fontFamily: "var(--font-inter)" }}>
+                          <p className="text-[12px] text-[#514A3C] mt-1.5" style={{ fontFamily: "var(--font-inter)" }}>
                             {labels.locationFailed || "Couldn't get your location — please type your address"}
                           </p>
                         )}
@@ -1271,7 +1271,7 @@ export default function OrderFlow() {
                           dropdown: every option visible, one tap, no
                           picker friction on mobile. */}
                       <div>
-                        <label className="block text-[11px] font-bold text-[#7A7364] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
+                        <label className="block text-[11px] font-bold text-[#514A3C] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
                           {labels.districtLabel || "District"}
                         </label>
                         <div className={`flex flex-wrap gap-2 ${orderAttempted && addressErrors.district ? "rounded-lg ring-2 ring-[#A0422E]/50 p-1 -m-1" : filledFields.district ? "rounded-lg ring-2 ring-[#4E5F4C]/40 p-1 -m-1" : ""}`}>
@@ -1302,7 +1302,7 @@ export default function OrderFlow() {
                           </p>
                         )}
                         {zoneMinimum !== null ? (
-                          <p className="text-[11px] text-[#7A7364] mt-1" style={{ fontFamily: "var(--font-inter)" }}>
+                          <p className="text-[11px] text-[#514A3C] mt-1" style={{ fontFamily: "var(--font-inter)" }}>
                             {fillTokens(daLabels.mahalleMinimum || "Minimum order for {mahalle}: {amount}", {
                               mahalle: (address.neighborhood || "").trim(),
                               amount: fillMoney(zoneMinimum),
@@ -1310,7 +1310,7 @@ export default function OrderFlow() {
                           </p>
                         ) : (
                           districtMinimum !== null && (
-                            <p className="text-[11px] text-[#7A7364] mt-1" style={{ fontFamily: "var(--font-inter)" }}>
+                            <p className="text-[11px] text-[#514A3C] mt-1" style={{ fontFamily: "var(--font-inter)" }}>
                               {fillTokens(labels.districtMinimum || "Minimum order for this district: {amount}", {
                                 amount: fillMoney(districtMinimum),
                               })}
@@ -1321,7 +1321,7 @@ export default function OrderFlow() {
 
                       {/* Name */}
                       <div>
-                        <label className="block text-[11px] font-bold text-[#7A7364] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
+                        <label className="block text-[11px] font-bold text-[#514A3C] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
                           {labels.nameLabel || "Name"}
                         </label>
                         <input
@@ -1355,7 +1355,7 @@ export default function OrderFlow() {
                           Without a district, the plain text input
                           as before. */}
                       <div>
-                        <label className="block text-[11px] font-bold text-[#7A7364] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
+                        <label className="block text-[11px] font-bold text-[#514A3C] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
                           {labels.neighborhoodLabel || "Neighborhood"}
                         </label>
                         {address.district && !mahalleOther ? (
@@ -1380,14 +1380,14 @@ export default function OrderFlow() {
                               className={`flex-1 min-w-0 truncate text-start ${
                                 mahalleList.includes(address.neighborhood)
                                   ? "text-[#2B2620]"
-                                  : "text-[#7A7364]"
+                                  : "text-[#514A3C]"
                               }`}
                             >
                               {mahalleList.includes(address.neighborhood)
                                 ? address.neighborhood
                                 : labels.neighborhoodPlaceholder || ""}
                             </span>
-                            <ChevronDown size={16} className="shrink-0 text-[#7A7364]" />
+                            <ChevronDown size={16} className="shrink-0 text-[#514A3C]" />
                           </button>
                         ) : (
                           <div className="relative">
@@ -1433,7 +1433,7 @@ export default function OrderFlow() {
                                   setMahalleQuery("");
                                   setMahallePickerOpen(true);
                                 }}
-                                className="absolute end-1.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-lg flex items-center justify-center text-[#7A7364] hover:bg-[#9C7A3F]/15 hover:text-[#2B2620] active:scale-95 transition-all duration-200"
+                                className="absolute end-1.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-lg flex items-center justify-center text-[#514A3C] hover:bg-[#9C7A3F]/15 hover:text-[#2B2620] active:scale-95 transition-all duration-200"
                               >
                                 <ChevronDown size={16} />
                               </button>
@@ -1456,7 +1456,7 @@ export default function OrderFlow() {
 
                       {/* Address details */}
                       <div>
-                        <label className="block text-[11px] font-bold text-[#7A7364] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
+                        <label className="block text-[11px] font-bold text-[#514A3C] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
                           {labels.detailsLabel || "Address Details"}
                         </label>
                         <textarea
@@ -1499,7 +1499,7 @@ export default function OrderFlow() {
                           { key: "apartment", text: labels.apartmentLabel || "Daire" },
                         ].map((f) => (
                           <div key={f.key}>
-                            <label className="block text-[11px] font-bold text-[#7A7364] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
+                            <label className="block text-[11px] font-bold text-[#514A3C] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
                               {f.text}
                             </label>
                             <input
@@ -1517,7 +1517,7 @@ export default function OrderFlow() {
 
                       {/* Note — optional */}
                       <div>
-                        <label className="block text-[11px] font-bold text-[#7A7364] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
+                        <label className="block text-[11px] font-bold text-[#514A3C] mb-1" style={{ fontFamily: "var(--font-inter)" }}>
                           {labels.noteLabel || "Note (optional)"}
                         </label>
                         <textarea
@@ -1532,7 +1532,7 @@ export default function OrderFlow() {
                         />
                         {/* Sensitive-data hint: the free-text note must not be
                             used for health data (KVKK Art. 6). */}
-                        <p className="text-[11px] text-[#7A7364] mt-1" style={{ fontFamily: "var(--font-inter)" }}>
+                        <p className="text-[11px] text-[#514A3C] mt-1" style={{ fontFamily: "var(--font-inter)" }}>
                           {labels.noteHint || "Please do not enter health information (allergies, etc.) in this field."}
                         </p>
                       </div>
@@ -1622,7 +1622,7 @@ export default function OrderFlow() {
                   <div className="relative">
                     <Search
                       size={16}
-                      className="pointer-events-none absolute start-3 top-1/2 -translate-y-1/2 text-[#7A7364]"
+                      className="pointer-events-none absolute start-3 top-1/2 -translate-y-1/2 text-[#514A3C]"
                     />
                     <input
                       type="text"
@@ -1642,7 +1642,7 @@ export default function OrderFlow() {
                 <div className="flex-1 min-h-0 overflow-y-auto px-2 pb-2">
                   {filteredMahalles.length === 0 ? (
                     <p
-                      className="px-3 py-6 text-center text-[13px] text-[#7A7364]"
+                      className="px-3 py-6 text-center text-[13px] text-[#514A3C]"
                       style={{ fontFamily: "var(--font-inter)" }}
                     >
                       {labels.noMahalleResults || "No results"}
@@ -1704,7 +1704,7 @@ export default function OrderFlow() {
               <div className="relative z-10 px-5 py-3 border-t border-[#9C7A3F]/20 bg-[#FAF7F0] space-y-3 shrink-0">
                 
                 {/* Total (Subtle) */}
-                <div className="flex items-center justify-center gap-2 text-[#7A7364] text-xs font-medium" style={{ fontFamily: "var(--font-inter)" }}>
+                <div className="flex items-center justify-center gap-2 text-[#514A3C] text-xs font-medium" style={{ fontFamily: "var(--font-inter)" }}>
                   <span>{t.estimatedTotal || labels.total || "Estimated Total:"}</span>
                   {pricesLoading ? (
                     <span className="animate-pulse">...</span>
@@ -1907,13 +1907,13 @@ export default function OrderFlow() {
                     collapses it again. The /kvkk link stays visible
                     in the collapsed line and inside the expanded
                     text, so it is reachable in both states. */}
-                <div className="px-1 text-[11px] leading-relaxed text-[#7A7364]" style={{ fontFamily: "var(--font-inter)" }}>
+                <div className="px-1 text-[11px] leading-relaxed text-[#514A3C]" style={{ fontFamily: "var(--font-inter)" }}>
                   {kvkkOpen ? (
                     <p>
                       {labels.kvkkNotice || "Your order details are processed so that we can fulfil your request. When you send your order, it is transmitted to us via WhatsApp; as WhatsApp's infrastructure is located abroad, your details are transferred abroad through this channel. For details, see:"}{" "}
                       <Link
                         href={lang === "en" ? "/kvkk" : `/${lang}/kvkk`}
-                        className="font-semibold text-[#9C7A3F] underline underline-offset-2 hover:text-[#2B2620] transition-colors"
+                        className="font-semibold text-[#6E4F1A] underline underline-offset-2 hover:text-[#2B2620] transition-colors"
                       >
                         {labels.kvkkLinkLabel || "Information Notice"}
                       </Link>{" "}
@@ -1922,7 +1922,7 @@ export default function OrderFlow() {
                         onClick={() => setKvkkOpen(false)}
                         aria-expanded={true}
                         aria-label={labels.kvkkLinkLabel || "Information Notice"}
-                        className="inline-flex align-[-2px] text-[#9C7A3F] hover:text-[#2B2620] transition-colors"
+                        className="inline-flex align-[-2px] text-[#6E4F1A] hover:text-[#2B2620] transition-colors"
                       >
                         <ChevronUp size={13} />
                       </button>
@@ -1938,11 +1938,11 @@ export default function OrderFlow() {
                         <span className="truncate">
                           {labels.kvkkNotice || "Your order details are processed so that we can fulfil your request. When you send your order, it is transmitted to us via WhatsApp; as WhatsApp's infrastructure is located abroad, your details are transferred abroad through this channel. For details, see:"}
                         </span>
-                        <ChevronDown size={13} className="shrink-0 text-[#9C7A3F]" />
+                        <ChevronDown size={13} className="shrink-0 text-[#6E4F1A]" />
                       </button>
                       <Link
                         href={lang === "en" ? "/kvkk" : `/${lang}/kvkk`}
-                        className="shrink-0 font-semibold text-[#9C7A3F] underline underline-offset-2 hover:text-[#2B2620] transition-colors"
+                        className="shrink-0 font-semibold text-[#6E4F1A] underline underline-offset-2 hover:text-[#2B2620] transition-colors"
                       >
                         {labels.kvkkLinkLabel || "Information Notice"}
                       </Link>
