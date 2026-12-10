@@ -160,7 +160,7 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
     }
 
     // Then fetch fresh rates from the server
-    const initialFetchTimer = setTimeout(fetchRates, 0);
+    const initialFetchTimer = setTimeout(fetchRates, 4000);
 
     // Refresh every 5 minutes
     const interval = setInterval(fetchRates, REFRESH_INTERVAL_MS);

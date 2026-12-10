@@ -5,7 +5,6 @@ import dynamic from "next/dynamic";
 const OrderFlowWrapper = dynamic(() => import("@/components/OrderFlowWrapper"));
 const ReservationModalWrapper = dynamic(() => import("@/components/ReservationModalWrapper"));
 const MobileStickyCTA = dynamic(() => import("@/components/MobileStickyCTA"));
-import { Analytics } from "@vercel/analytics/next";
 import DeferredAnalytics from "@/components/DeferredAnalytics";
 import { translations, menuTranslations } from "@/i18n/translations";
 import "@/app/globals.css";
@@ -356,7 +355,6 @@ export default function RootShell({ locale = 'en', appLocale, children }) {
         <DeferredAnalytics />
 
         <AppProvider initialLang={initialLang} initialTranslations={translations[initialLang] || translations.en} initialMenuTranslations={menuTranslations[initialLang] || menuTranslations.en} fallbackTranslations={translations.en} fallbackMenuTranslations={menuTranslations.en}>
-          <Analytics />
           <Header />
           <main className="flex-grow w-full max-w-5xl mx-auto flex flex-col relative">
             {children}
