@@ -13,8 +13,15 @@ const nextConfig = {
   experimental: {
     optimizePackageImports: ['@phosphor-icons/react', 'lucide-react'],
   },
-  // Image optimization
+  // Images are served from Cloudflare R2 via a custom loader so Vercel
+  // Image Optimization Transformations are not consumed.
   images: {
+    loader: "custom",
+    loaderFile: "./src/lib/mediaLoader.js",
+    remotePatterns: [
+      { protocol: "https", hostname: "pub-2c65725fdf114185b904043a2571a089.r2.dev" },
+      { protocol: "https", hostname: "media.kardeslercihangir.com" },
+    ],
     formats: ["image/avif", "image/webp"],
     qualities: [60, 70, 75, 80, 85, 90, 100],
     deviceSizes: [375, 640, 750, 828, 1080, 1200],

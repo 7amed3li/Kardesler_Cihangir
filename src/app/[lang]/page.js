@@ -8,6 +8,7 @@ import { MapPin, CaretDown, ArrowRight, Medal, Phone, Clock, Star } from "@phosp
 import LandingVerifiedReviews from "@/components/LandingVerifiedReviews";
 import { OttomanStar, OttomanSeal, KebabSkewer, StoneOven } from "@/components/BrandIcons";
 import RestaurantMap from "@/components/RestaurantMap";
+import { mediaUrl } from "@/lib/media";
 
 // Hook: Intersection Observer for cinematic scroll-reveal animations
 function useReveal(threshold = 0.15) {
@@ -199,10 +200,10 @@ export default function Home() {
           loop
           playsInline
           preload="auto"
-          poster="/images/hero-bg.webp"
+          poster={mediaUrl("/images/hero-bg.webp")}
           className="absolute inset-0 w-full h-full object-cover z-0"
         >
-          <source src="/videos/hero-promo-v2.mp4" type="video/mp4" />
+          <source src={mediaUrl("/videos/hero-promo-v2.mp4")} type="video/mp4" />
         </video>
         {/* Dark overlay for text readability */}
         <div className="absolute inset-0 bg-[#2B2620]/55 z-[1]"></div>
