@@ -31,9 +31,9 @@ export default function DeferredAnalytics() {
       document.head.appendChild(gtagScript);
     };
 
-    const events = ["pointerdown", "touchstart", "keydown", "scroll"];
+    const events = ["pointerdown", "touchstart", "keydown"];
     events.forEach((e) => window.addEventListener(e, load, { once: true, passive: true }));
-    const timer = setTimeout(load, 10000);
+    const timer = setTimeout(load, 30000);
     return () => {
       events.forEach((e) => window.removeEventListener(e, load));
       clearTimeout(timer);

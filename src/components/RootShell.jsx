@@ -1,36 +1,19 @@
-import { Cairo, Inter, Noto_Sans_KR } from "next/font/google";
+import { Inter } from "next/font/google";
 import { AppProvider } from "@/context/AppContext";
 import Header from "@/components/Header";
 import dynamic from "next/dynamic";
 const OrderFlowWrapper = dynamic(() => import("@/components/OrderFlowWrapper"));
 const ReservationModalWrapper = dynamic(() => import("@/components/ReservationModalWrapper"));
 const MobileStickyCTA = dynamic(() => import("@/components/MobileStickyCTA"));
+const CairoWrap = dynamic(() => import("@/components/CairoWrap"));
 import DeferredAnalytics from "@/components/DeferredAnalytics";
 import { translations, menuTranslations } from "@/i18n/translations";
 import "@/app/globals.css";
 
-const cairo = Cairo({
-  subsets: ["latin", "arabic"],
-  weight: ["400", "700", "800"],
-  display: "swap",
-  variable: "--font-cairo",
-  preload: false,
-});
 
-// Korean only: Cairo and Inter carry no Hangul glyphs, so the ko locale
-// renders in Noto Sans KR (loaded with the same next/font pattern; the
-// font files download only when Korean text is rendered).
-const notoSansKr = Noto_Sans_KR({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  display: "swap",
-  variable: "--font-noto-kr",
-  preload: false,
-});
 
 const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "600", "700", "800"],
+  subsets: ["latin", "latin-ext"],
   display: "swap",
   variable: "--font-inter",
   preload: true,
@@ -340,10 +323,17 @@ export default function RootShell({ locale = 'en', appLocale, children }) {
       lang={locale}
       dir={dir}
       suppressHydrationWarning
-      className={`h-full antialiased ${inter.variable} ${locale === 'ar' || locale === 'fa' ? cairo.variable : ''} ${locale === 'ko' ? notoSansKr.variable : ''}`}
+      className={`h-full antialiased ${inter.variable}`}
       data-scroll-behavior="smooth"
     >
       <head>
+        {locale === 'ko' && (
+          <>
+            <link rel="preconnect" href="https://fonts.googleapis.com" />
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap" />
+          </>
+        )}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -354,16 +344,22 @@ export default function RootShell({ locale = 'en', appLocale, children }) {
       <body className="min-h-full flex flex-col bg-[#EDE3CE] text-[#2B2620] font-[var(--font-inter)]" suppressHydrationWarning>
         <DeferredAnalytics />
 
-        <AppProvider initialLang={initialLang} initialTranslations={translations[initialLang] || translations.en} initialMenuTranslations={menuTranslations[initialLang] || menuTranslations.en} fallbackTranslations={translations.en} fallbackMenuTranslations={menuTranslations.en}>
-          <Header />
-          <main className="flex-grow w-full max-w-5xl mx-auto flex flex-col relative">
-            {children}
-          </main>
-          <Footer />
-          <MobileStickyCTA />
-          <OrderFlowWrapper />
-          <ReservationModalWrapper />
-        </AppProvider>
+        {(() => {
+          const inner = (
+            <AppProvider initialLang={initialLang} initialTranslations={translations[initialLang] || translations.en} initialMenuTranslations={menuTranslations[initialLang] || menuTranslations.en} fallbackTranslations={translations.en} fallbackMenuTranslations={menuTranslations.en}>
+              <Header />
+              <main className="flex-grow w-full max-w-5xl mx-auto flex flex-col relative">
+                {children}
+              </main>
+              <Footer />
+              <MobileStickyCTA />
+              <OrderFlowWrapper />
+              <ReservationModalWrapper />
+            </AppProvider>
+          );
+          if (locale === 'ar' || locale === 'fa') return <CairoWrap>{inner}</CairoWrap>;
+          return inner;
+        })()}
       </body>
     </html>
   );

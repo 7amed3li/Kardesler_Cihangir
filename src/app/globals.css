@@ -76,6 +76,7 @@ body {
 /* Korean locale: Cairo and Inter have no Hangul coverage, so both font
    variables resolve to Noto Sans KR on ko pages only. */
 html[lang="ko"] {
+  --font-noto-kr: "Noto Sans KR", sans-serif;
   --font-cairo: var(--font-noto-kr);
   --font-inter: var(--font-noto-kr);
 }
