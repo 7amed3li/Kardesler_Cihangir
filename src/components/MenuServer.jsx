@@ -397,28 +397,6 @@ export default async function MenuServer({ lang = "tr" }) {
             </div>
           ))}
         </section>
-        <script
-          type="application/json"
-          data-menu-json
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(
-              Object.fromEntries(
-                menuData.map((category) => [
-                  category.id,
-                  category.items.filter((i) => i && i.id).map((item) => ({
-                    id: item.id,
-                    image: item.image || "",
-                    tags: item.tags || [],
-                    trending: !!item.trending,
-                    price: prices[item.id] !== undefined ? prices[item.id] : item.price ?? null,
-                    name: menuT.items?.[item.id]?.name || item?.name?.en || "Yeni Ürün",
-                    desc: menuT.items?.[item.id]?.desc || item?.description?.en || "",
-                  })),
-                ])
-              )
-            ).replace(/</g, "\\u003c"),
-          }}
-        />
       <MenuInteractive firstCategory={firstCategory} lang={lang} labels={{ signature: t.signature, spicy: t.spicy, vegetarian: t.vegetarian, noResults: t.noResults, portions: t.portions || {} }} />
 
       <ReviewSectionLazy />

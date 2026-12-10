@@ -46,14 +46,23 @@ export default function MenuInteractive({ firstCategory, lang = "tr", labels = {
   stateRef.current = { activeCategory, activeFilter };
 
 
-  const buildSection = useCallback((section, categoryId) => {
-    if (section.dataset.built === "true") return;
-    const root = rootRef.current;
-    const jsonEl = root?.querySelector("[data-menu-json]");
-    if (!jsonEl) return;
-    let data;
-    try { data = JSON.parse(jsonEl.textContent); } catch (_) { return; }
+  const menuDataPromiseRef = useRef(null);
+  const loadMenuData = useCallback(() => {
+    if (!menuDataPromiseRef.current) {
+      menuDataPromiseRef.current = fetch(`/api/menu-data/${lang}`)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((j) => j?.data || {})
+        .catch(() => ({}));
+    }
+    return menuDataPromiseRef.current;
+  }, [lang]);
+
+  const buildSection = useCallback(async (section, categoryId) => {
+    if (section.dataset.built === "true" || section.dataset.building === "true") return;
+    section.dataset.building = "true";
+    const data = await loadMenuData();
     const items = data[categoryId] || [];
+    if (!items.length) { section.dataset.building = "false"; return; }
     const isRTL = lang === "ar" || lang === "fa";
     const esc = (v) => String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
     const portionFallback = { half: "Yarım", full: "1 Porsiyon", oneHalf: "1,5 Porsiyon", double: "Duble" };
@@ -95,7 +104,8 @@ export default function MenuInteractive({ firstCategory, lang = "tr", labels = {
     }).join("");
     section.innerHTML = `<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3.5 sm:gap-4 animate-fadeIn">${cards}<div data-no-results class="hidden col-span-full py-20 text-center"><p class="text-[#514A3C] font-medium tracking-wide">${esc(labels.noResults || "No dishes match the selected filter.")}</p></div></div>`;
     section.dataset.built = "true";
-  }, [lang, labels]);
+    section.dataset.building = "false";
+  }, [lang, labels, loadMenuData]);
 
   const scrollToMenu = useCallback(() => {
     rootRef.current?.querySelector("[data-menu-anchor]")?.scrollIntoView({ behavior: "smooth" });
@@ -122,67 +132,12 @@ export default function MenuInteractive({ firstCategory, lang = "tr", labels = {
     window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}#${hash}`);
   }, [activeCategory, activeFilter, buildSection]);
 
-  // Apply category/filter visibility + active styles to server markup.
-  useEffect(() => {
-    const root = rootRef.current;
-    if (!root) return;
-    root.querySelectorAll("[data-cat-section]").forEach((section) => {
-      const isActive = section.dataset.catSection === activeCategory;
-      if (isActive) buildSection(section, activeCategory);
-      section.classList.toggle("hidden", !isActive);
-      if (isActive) {
-        let visible = 0;
-        section.querySelectorAll("[data-dish-card]").forEach((card) => {
-          const tags = (card.dataset.tags || "").split(" ").filter(Boolean);
-          const show = !activeFilter || tags.includes(activeFilter);
-          card.classList.toggle("hidden", !show);
-          if (show) visible++;
-        });
-        const empty = section.querySelector("[data-no-results]");
-        if (empty) empty.classList.toggle("hidden", visible > 0);
-      }
-    });
-    root.querySelectorAll("[data-cat-btn]").forEach((btn) => {
-      const isActive = btn.dataset.catBtn === activeCategory;
-      ACTIVE_CAT.forEach((c) => btn.classList.toggle(c, isActive));
-      const thumb = btn.querySelector("[data-cat-thumb]");
-      if (thumb) {
-        thumb.classList.toggle("border-2", isActive);
-        thumb.classList.toggle("border-[#4E5F4C]", isActive);
-        thumb.classList.toggle("shadow-xs", isActive);
-        thumb.classList.toggle("border", !isActive);
-        thumb.classList.toggle("border-[#9C7A3F]/30", !isActive);
-      }
-      const label = btn.querySelector("[data-cat-label]");
-      if (label) {
-        label.classList.toggle("text-[#2B2620]", isActive);
-        label.classList.toggle("text-[#514A3C]", !isActive);
-      }
-      if (isActive) btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-    });
-    root.querySelectorAll("[data-filter-btn]").forEach((btn) => {
-      const isActive = btn.dataset.filterBtn === activeFilter;
-      ACTIVE_FILTER.forEach((c) => btn.classList.toggle(c, isActive));
-      IDLE_FILTER.forEach((c) => btn.classList.toggle(c, !isActive));
-    });
-    // Analytics: view_item_list for the visible category.
-    const section = root.querySelector(`[data-cat-section="${activeCategory}"]`);
-    if (section) {
-      const items = [...section.querySelectorAll("[data-dish-card]:not(.hidden)")].map((card) => ({
-        id: card.dataset.id,
-        price: Number(card.dataset.price) || undefined,
-        category: activeCategory,
-      }));
-      if (items.length) trackViewItemList(items, activeCategory);
-    }
-  }, [activeCategory, activeFilter]);
-
   // Sync prices, counters and quantity badges from cart/currency state.
-  useEffect(() => {
+  const syncCards = useCallback(function syncCards() {
     const root = rootRef.current;
     if (!root) return;
     const symbol = currency === "SAR" ? "ر.س" : (exchangeRates[currency]?.symbol || "₺");
-    root.querySelectorAll("[data-dish-card]").forEach((card) => {
+    root.querySelectorAll("[data-cat-section]:not(.hidden) [data-dish-card]").forEach((card) => {
       const id = card.dataset.id;
       const portion = normalizePortion(id, card.dataset.portion || "full");
       const base = getLivePrice({ id, price: Number(card.dataset.price) || null });
@@ -206,6 +161,75 @@ export default function MenuInteractive({ firstCategory, lang = "tr", labels = {
       }
     });
   }, [cart, currency, exchangeRates, getLivePrice, convertPrice, pricesLoading]);
+  useEffect(() => { syncCards(); }, [syncCards]);
+
+  // Apply category/filter visibility + active styles to server markup.
+  useEffect(() => {
+    const root = rootRef.current;
+    if (!root) return;
+    const applyFilter = (section) => {
+      let visible = 0;
+      section.querySelectorAll("[data-dish-card]").forEach((card) => {
+        const tags = (card.dataset.tags || "").split(" ").filter(Boolean);
+        const show = !activeFilter || tags.includes(activeFilter);
+        card.classList.toggle("hidden", !show);
+        if (show) visible++;
+      });
+      const empty = section.querySelector("[data-no-results]");
+      if (empty) empty.classList.toggle("hidden", visible > 0);
+    };
+    root.querySelectorAll("[data-cat-section]").forEach((section) => {
+      const isActive = section.dataset.catSection === activeCategory;
+      section.classList.toggle("hidden", !isActive);
+      if (isActive) {
+        if (section.dataset.built === "true") {
+          applyFilter(section);
+        } else {
+          // Cards arrive async from /api/menu-data; the compact
+          // crawlable list stays visible until they replace it.
+          buildSection(section, activeCategory).then(() => {
+            if (stateRef.current.activeCategory !== activeCategory) return;
+            applyFilter(section);
+            syncCards();
+          });
+        }
+      }
+    });
+    root.querySelectorAll("[data-cat-btn]").forEach((btn) => {
+      const isActive = btn.dataset.catBtn === activeCategory;
+      ACTIVE_CAT.forEach((c) => btn.classList.toggle(c, isActive));
+      const thumb = btn.querySelector("[data-cat-thumb]");
+      if (thumb) {
+        thumb.classList.toggle("border-2", isActive);
+        thumb.classList.toggle("border-[#4E5F4C]", isActive);
+        thumb.classList.toggle("shadow-xs", isActive);
+        thumb.classList.toggle("border", !isActive);
+        thumb.classList.toggle("border-[#9C7A3F]/30", !isActive);
+      }
+      const label = btn.querySelector("[data-cat-label]");
+      if (label) {
+        label.classList.toggle("text-[#2B2620]", isActive);
+        label.classList.toggle("text-[#514A3C]", !isActive);
+      }
+      if (isActive && stateRef.current.mounted) btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+    });
+    root.querySelectorAll("[data-filter-btn]").forEach((btn) => {
+      const isActive = btn.dataset.filterBtn === activeFilter;
+      ACTIVE_FILTER.forEach((c) => btn.classList.toggle(c, isActive));
+      IDLE_FILTER.forEach((c) => btn.classList.toggle(c, !isActive));
+    });
+    stateRef.current.mounted = true;
+    // Analytics: view_item_list for the visible category.
+    const section = root.querySelector(`[data-cat-section="${activeCategory}"]`);
+    if (section) {
+      const items = [...section.querySelectorAll("[data-dish-card]:not(.hidden)")].map((card) => ({
+        id: card.dataset.id,
+        price: Number(card.dataset.price) || undefined,
+        category: activeCategory,
+      }));
+      if (items.length) trackViewItemList(items, activeCategory);
+    }
+  }, [activeCategory, activeFilter, buildSection, syncCards]);
 
   const openModal = useCallback((card) => {
     setModalItem({

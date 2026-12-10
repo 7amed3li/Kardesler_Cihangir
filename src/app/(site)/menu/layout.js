@@ -1,6 +1,5 @@
 import React from "react";
 import { menuData } from "@/data/menuData";
-import arMenu from "@/i18n/menu/ar.json";
 import trMenu from "@/i18n/menu/tr.json";
 
 export const metadata = {
@@ -66,73 +65,32 @@ export default async function MenuLayout({ children }) {
   // Fetch live prices from Supabase on the server
   const livePrices = await getLivePricesMap();
 
-  // Build dynamic Menu Schema with all sections and items
-  const menuSections = menuData.map((cat) => {
-    const catNameTr = trMenu.categories?.[cat.id] || cat.id;
-    const catNameAr = arMenu.categories?.[cat.id] || cat.id;
-
-    return {
-      "@type": "MenuSection",
-      name: `${catNameTr} / ${catNameAr}`,
-      hasMenuItem: (cat.items || []).map((item) => {
-        const trItem = trMenu.items?.[item.id] || {};
-        const arItem = arMenu.items?.[item.id] || {};
-        const itemName = `${trItem.name || item.id} - ${arItem.desc || ""}`;
-        
-        // Use live price from Supabase or default to 0 if not found
-        const itemPrice = livePrices[item.id] || 0;
-
-        return {
-          "@type": "MenuItem",
-          name: itemName,
-          description: `${trItem.name || ""} - ${arItem.desc || ""}. Freshly prepared with traditional Turkish ingredients.`,
-          image: [
-            item.image ? (item.image.startsWith('http') ? item.image : `${siteUrl}${item.image}`) : `${siteUrl}/logo.webp`
-          ],
-          brand: {
-            "@type": "Brand",
-            name: "Kardeşler Cihangir"
-          },
+  // Build dynamic Menu Schema with all sections and items. Kept lean:
+  // repeated brand/shipping/return blocks per item added ~150KB to
+  // every menu page and hurt mobile parsing without SEO value.
+  const menuSections = menuData.map((cat) => ({
+    "@type": "MenuSection",
+    name: trMenu.categories?.[cat.id] || cat.id,
+    hasMenuItem: (cat.items || []).map((item) => {
+      const trItem = trMenu.items?.[item.id] || {};
+      const price = livePrices[item.id] ?? item.price ?? null;
+      return {
+        "@type": "MenuItem",
+        name: trItem.name || item.id,
+        ...(trItem.desc ? { description: trItem.desc } : {}),
+        ...(item.image ? { image: item.image.startsWith('http') ? item.image : `${siteUrl}${item.image}` } : {}),
+        ...(price ? {
           offers: {
             "@type": "Offer",
-            price: itemPrice,
+            price,
             priceCurrency: "TRY",
             availability: "https://schema.org/InStock",
             url: `${siteUrl}/menu#${cat.id}`,
-            validFrom: "2024-01-01T00:00:00Z",
-            hasMerchantReturnPolicy: {
-              "@type": "MerchantReturnPolicy",
-              returnPolicyCategory: "https://schema.org/MerchantReturnNotPermitted"
-            },
-            shippingDetails: {
-              "@type": "OfferShippingDetails",
-              shippingRate: {
-                "@type": "MonetaryAmount",
-                value: 0,
-                currency: "TRY"
-              },
-              deliveryTime: {
-                "@type": "ShippingDeliveryTime",
-                handlingTime: {
-                  "@type": "QuantitativeValue",
-                  minValue: 0,
-                  maxValue: 1,
-                  unitCode: "d"
-                },
-                transitTime: {
-                  "@type": "QuantitativeValue",
-                  minValue: 0,
-                  maxValue: 1,
-                  unitCode: "d"
-                }
-              }
-            }
           },
-          suitableForDiet: "https://schema.org/HalalDiet",
-        };
-      }),
-    };
-  });
+        } : {}),
+      };
+    }),
+  }));
 
   const menuSchema = {
     "@context": "https://schema.org",
@@ -140,7 +98,7 @@ export default async function MenuLayout({ children }) {
     name: "Kardeşler Cihangir Full Digital Menu",
     url: `${siteUrl}/menu`,
     mainEntityOfPage: `${siteUrl}/menu`,
-    inLanguage: ["tr", "ar", "en", "ru", "fa", "fr"],
+    inLanguage: ["tr", "ar"],
     hasMenuSection: menuSections,
   };
 

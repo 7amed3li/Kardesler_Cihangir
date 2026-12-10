@@ -110,9 +110,13 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
   }, []);
 
   useEffect(() => {
-    // URL Locale > LocalStorage Locale
-    const locales = ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh', 'ko'];
     localStorage.setItem("app_lang", initialLang);
+    // Restore saved currency/cart/rates on idle so hydration and first
+    // paint are not blocked by localStorage parsing and re-renders.
+    const idle = window.requestIdleCallback
+      ? window.requestIdleCallback(() => restoreSavedState(), { timeout: 2500 })
+      : setTimeout(restoreSavedState, 1200);
+    function restoreSavedState() {
     
     const savedCurrency = localStorage.getItem("app_currency");
     if (savedCurrency && ["TRY", "USD", "EUR", "GBP", "RUB", "SAR"].includes(savedCurrency)) {
@@ -156,6 +160,7 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
       });
     }
 
+    }
     // Network refresh is deferred until first interaction or 20s idle so
     // hydration never competes with first paint. Server-rendered prices
     // (initialLivePrices, ISR-cached from the database) cover first paint.
@@ -209,6 +214,8 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
       } catch (_) { /* ignore: district minimums remain in effect */ }
     }
     return () => {
+      if (window.cancelIdleCallback) window.cancelIdleCallback(idle);
+      clearTimeout(idle);
       interactionEvents.forEach((e) => window.removeEventListener(e, startDeferred));
       clearTimeout(initialFetchTimer);
       clearInterval(interval);

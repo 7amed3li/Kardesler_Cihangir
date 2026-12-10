@@ -327,7 +327,6 @@ export default async function RootShell({ locale = 'en', appLocale, children }) 
     >
       <head>
         <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-        <link rel="preload" href="/fonts/inter-latin-ext.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         {(locale === 'ar' || locale === 'fa') && (
           <link rel="preload" href="/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         )}
@@ -350,7 +349,7 @@ export default async function RootShell({ locale = 'en', appLocale, children }) 
 
         {(() => {
           const inner = (
-            <AppProvider initialLang={initialLang} initialTranslations={t} initialMenuTranslations={menuT} initialLivePrices={initialLivePrices}>
+            <AppProvider initialLang={initialLang} initialTranslations={t} initialMenuTranslations={{ categories: menuT.categories, items: Object.fromEntries(Object.entries(menuT.items || {}).map(([id, v]) => [id, { name: v?.name }])) }} initialLivePrices={initialLivePrices}>
               <Header lang={initialLang} t={t} />
               <main className="flex-grow w-full max-w-5xl mx-auto flex flex-col relative">
                 {children}
