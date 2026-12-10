@@ -166,7 +166,7 @@ export default function LandingVerifiedReviews({ currentLocale = "ar" }) {
                     {review.initial}
                   </div>
                   <div>
-                    <h4 className="text-[#2B2620] font-bold text-xs sm:text-sm">{review.author}</h4>
+                    <p className="text-[#2B2620] font-bold text-xs sm:text-sm">{review.author}</p>
                     <span className="text-[10px] text-[#514A3C] font-medium">
                       {reviewTag ? `${reviewTag} • ` : ""}{reviewDate}
                     </span>

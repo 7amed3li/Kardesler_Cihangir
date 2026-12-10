@@ -6,9 +6,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { useAppContext } from "@/context/AppContext";
 import { MapPin, CaretDown, ArrowRight, Medal, Phone, Clock, Star } from "@phosphor-icons/react";
-import LandingVerifiedReviews from "@/components/LandingVerifiedReviews";
+import dynamic from "next/dynamic";
+const LandingVerifiedReviews = dynamic(() => import("@/components/LandingVerifiedReviews"));
 import { OttomanStar, OttomanSeal, KebabSkewer, StoneOven } from "@/components/BrandIcons";
-import RestaurantMap from "@/components/RestaurantMap";
+const RestaurantMap = dynamic(() => import("@/components/RestaurantMap"));
 import { mediaUrl } from "@/lib/media";
 
 // Hook: Intersection Observer for cinematic scroll-reveal animations

@@ -290,3 +290,10 @@ html[lang="ko"] .font-sans {
   font-weight: 700;
   color: var(--accent);
 }
+
+/* Skip rendering work for below-the-fold menu sections until near view */
+.localized-menu-wrapper section,
+main section.px-3 {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}

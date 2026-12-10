@@ -15,7 +15,7 @@ const cairo = Cairo({
   weight: ["400", "700", "800"],
   display: "swap",
   variable: "--font-cairo",
-  preload: true,
+  preload: false,
 });
 
 // Korean only: Cairo and Inter carry no Hangul glyphs, so the ko locale
