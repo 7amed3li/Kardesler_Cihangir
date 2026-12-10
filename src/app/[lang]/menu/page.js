@@ -1,4 +1,4 @@
-import MenuPage from "@/app/(site)/menu/page";
+import MenuServer from "@/components/MenuServer";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 
 const siteUrl = RESTAURANT_INFO.siteUrl;
@@ -69,7 +69,7 @@ export default async function LocalizedMenuPage({ params }) {
   return (
     <>
             <div data-locale={lang} className="localized-menu-wrapper">
-        <MenuPage />
+        <MenuServer lang={lang} />
       </div>
     </>
   );

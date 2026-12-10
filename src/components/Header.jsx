@@ -1,17 +1,8 @@
-"use client";
-
-import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import LanguageSwitcher from "./LanguageSwitcher";
-import CurrencySwitcher from "./CurrencySwitcher";
-import { useAppContext } from "../context/AppContext";
-import { List, House, BookOpen, Info, Phone, MapPin, Coffee, CalendarBlank } from "@phosphor-icons/react";
+import HeaderActions from "./HeaderActions";
 
-export default function Header() {
-  const { t, lang, setIsReservationOpen } = useAppContext();
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const menuRef = useRef(null);
+export default function Header({ lang = "tr", t = {} }) {
 
   const guideHref = {
     en: "/en/best-kebab-taksim",
@@ -131,141 +122,43 @@ export default function Header() {
     return "";
   };
 
-  // Close menu when clicking outside
-  useEffect(() => {
-    function handleClickOutside(event) {
-      if (menuRef.current && !menuRef.current.contains(event.target)) {
-        setIsMenuOpen(false);
-      }
-    }
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, []);
+
+  const labels = {
+    home: getNavLabel("home"),
+    menu: getNavLabel("menu"),
+    about: getNavLabel("about"),
+    contact: getNavLabel("contact"),
+    reserve: getNavLabel("reserve"),
+    taksimGuide: getNavLabel("taksimGuide"),
+    breakfastGuide: getNavLabel("breakfastGuide"),
+  };
 
   return (
-    <>
-      <header className="sticky top-0 z-40 w-full bg-[#F7F2E7] border-b-2 border-[#9C7A3F]/35 shadow-xs overflow-visible animate-fadeIn">
-        <div className="max-w-5xl mx-auto px-3 sm:px-4 h-15 flex items-center justify-between">
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-2.5 hover:opacity-90 transition-opacity shrink-0 group">
-            <div className="relative w-12 h-12 sm:w-14 sm:h-14 shrink-0 flex items-center justify-center">
-              <Image 
-                src="/logo.webp" 
-                alt="Kardeşler Cihangir Logo" 
-                fill 
-                priority 
-                sizes="56px"
-                style={{ objectFit: 'contain' }} 
-                className="transition-transform group-hover:scale-105" 
-              />
-            </div>
-            <div className="flex flex-col">
-              <span className="text-base sm:text-lg font-black text-[#2B2620] leading-none" style={{ fontFamily: "var(--font-cairo)" }}>
-                Kardeşler
-              </span>
-              <span className="text-[10px] font-bold text-[#6E4F1A] uppercase tracking-widest mt-0.5" style={{ fontFamily: "var(--font-inter)" }}>
-                Kebap & Pide
-              </span>
-            </div>
-          </Link>
-
-          {/* Right Side Actions */}
-          <div className="flex items-center gap-1.5 sm:gap-2">
-            {/* Reserve — desktop only (md+); mobile uses the dropdown menu item instead */}
-            <button
-              onClick={() => setIsReservationOpen(true)}
-              className="hidden md:inline-flex items-center gap-1.5 h-10 px-2.5 sm:px-4 rounded-md bg-[#4E5F4C] hover:bg-[#3D4B3B] text-[#EAF0E6] border border-[#4E5F4C] transition-colors shadow-sm"
-              aria-label={getNavLabel("reserve")}
-            >
-              <CalendarBlank size={17} weight="bold" />
-              <span className="hidden sm:inline text-xs font-bold uppercase tracking-wider" style={{ fontFamily: "var(--font-cairo)" }}>
-                {getNavLabel("reserve")}
-              </span>
-            </button>
-            <CurrencySwitcher />
-            <LanguageSwitcher />
-
-            {/* Navigation Menu */}
-            <div className="relative" ref={menuRef}>
-              <button
-                onClick={() => setIsMenuOpen(!isMenuOpen)}
-                className={`w-10 h-10 flex items-center justify-center rounded-md border transition-colors ${
-                  isMenuOpen 
-                    ? "bg-[#9C7A3F]/20 border-[#9C7A3F] text-[#6E4F1A]" 
-                    : "bg-[#F7F2E7] border-[#9C7A3F]/30 text-[#2B2620] hover:border-[#9C7A3F]"
-                }`}
-                aria-label="Menu"
-              >
-                <List size={20} weight="bold" />
-              </button>
-
-              {/* Dropdown */}
-              {isMenuOpen && (
-                <div className="absolute end-0 mt-2 w-56 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 shadow-lg overflow-hidden z-50 animate-fadeIn">
-                  <div className="py-2 flex flex-col">                    <Link 
-                      href="/" 
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-semibold text-[#2B2620] hover:bg-[#EDE3CE] transition-colors"
-                    >
-                      <House size={18} weight="duotone" className="text-[#4E5F4C]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("home")}</span>
-                    </Link>
-                    <Link 
-                      href="/menu" 
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-semibold text-[#2B2620] hover:bg-[#EDE3CE] transition-colors"
-                    >
-                      <BookOpen size={18} weight="duotone" className="text-[#4E5F4C]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("menu")}</span>
-                    </Link>
-                    <Link 
-                      href="/about" 
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-semibold text-[#2B2620] hover:bg-[#EDE3CE] transition-colors"
-                    >
-                      <Info size={18} weight="duotone" className="text-[#4E5F4C]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("about")}</span>
-                    </Link>
-                    <Link 
-                      href="/contact" 
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-semibold text-[#2B2620] hover:bg-[#EDE3CE] transition-colors"
-                    >
-                      <Phone size={18} weight="duotone" className="text-[#4E5F4C]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("contact")}</span>
-                    </Link>
-                    {/* Reserve — mobile only (below md); desktop uses the header pill instead */}
-                    <button
-                      onClick={() => { setIsMenuOpen(false); setIsReservationOpen(true); }}
-                      className="px-4 py-2.5 flex md:hidden items-center gap-3 text-xs font-semibold text-[#2B2620] hover:bg-[#EDE3CE] transition-colors text-start w-full"
-                    >
-                      <CalendarBlank size={18} weight="duotone" className="text-[#4E5F4C]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("reserve")}</span>
-                    </button>
-                    <div className="h-px bg-[#9C7A3F]/20 my-1"></div>
-                    <Link 
-                      href={guideHref} 
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs text-[#6E4F1A] hover:bg-[#EDE3CE] transition-colors font-bold"
-                    >
-                      <MapPin size={16} weight="fill" className="text-[#6E4F1A]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("taksimGuide")}</span>
-                    </Link>
-                    <Link 
-                      href={breakfastHref} 
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs text-[#6E4F1A] hover:bg-[#EDE3CE] transition-colors font-bold"
-                    >
-                      <Coffee size={16} weight="fill" className="text-[#6E4F1A]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("breakfastGuide")}</span>
-                    </Link>
-                  </div>
-                </div>
-              )}
-            </div>
+    <header className="sticky top-0 z-40 w-full bg-[#F7F2E7] border-b-2 border-[#9C7A3F]/35 shadow-xs overflow-visible animate-fadeIn">
+      <div className="max-w-5xl mx-auto px-3 sm:px-4 h-15 flex items-center justify-between">
+        <Link prefetch={false} href="/" className="flex items-center gap-2.5 hover:opacity-90 transition-opacity shrink-0 group">
+          <div className="relative w-12 h-12 sm:w-14 sm:h-14 shrink-0 flex items-center justify-center">
+            <Image
+              src="/logo.webp"
+              alt="Kardeşler Cihangir Logo"
+              fill
+              priority
+              sizes="56px"
+              style={{ objectFit: 'contain' }}
+              className="transition-transform group-hover:scale-105"
+            />
           </div>
-        </div>
-      </header>
-    </>
+          <div className="flex flex-col">
+            <span className="text-base sm:text-lg font-black text-[#2B2620] leading-none" style={{ fontFamily: "var(--font-cairo)" }}>
+              Kardeşler
+            </span>
+            <span className="text-[10px] font-bold text-[#6E4F1A] uppercase tracking-widest mt-0.5" style={{ fontFamily: "var(--font-inter)" }}>
+              Kebap & Pide
+            </span>
+          </div>
+        </Link>
+        <HeaderActions labels={labels} guideHref={guideHref} breakfastHref={breakfastHref} lang={lang} />
+      </div>
+    </header>
   );
 }

@@ -1,7 +1,4 @@
-"use client";
-
 import React from "react";
-import { useAppContext } from "../context/AppContext";
 import { Banknote, CreditCard } from "lucide-react";
 
 export const PAYMENT_METHODS = [
@@ -156,8 +153,7 @@ export const PAYMENT_METHODS = [
   }
 ];
 
-export default function PaymentMethods({ variant = "default" }) {
-  const { t } = useAppContext();
+export default function PaymentMethods({ variant = "default", t = {} }) {
   const fc = t?.footer || {};
 
   if (variant === "compact") {

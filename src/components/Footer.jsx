@@ -1,37 +1,12 @@
-"use client";
-
-import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import { useAppContext } from "../context/AppContext";
 import { MapPin, Phone, Clock, MessageCircle, ChevronRight, ChevronLeft, Flame } from "lucide-react";
 import PaymentMethods from "./PaymentMethods";
 import RestaurantMap from "./RestaurantMap";
 
-export default function Footer() {
-  const { t, lang } = useAppContext();
+export default function Footer({ lang = "tr", t = {} }) {
   const currentYear = new Date().getFullYear();
   const fc = t.footer || {};
 
-  const [isMapVisible, setIsMapVisible] = useState(false);
-  const mapRef = useRef(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsMapVisible(true);
-          observer.disconnect();
-        }
-      },
-      { rootMargin: "200px" } // Load slightly before it comes into view
-    );
-
-    if (mapRef.current) {
-      observer.observe(mapRef.current);
-    }
-
-    return () => observer.disconnect();
-  }, []);
 
   const kvkkHref = lang === "en" ? "/kvkk" : `/${lang}/kvkk`;
 
@@ -345,7 +320,7 @@ export default function Footer() {
         <RestaurantMap heightClass="h-48 sm:h-56" className="mb-8" />
 
         {/* ── Accepted Payment Methods Section ── */}
-        <PaymentMethods />
+        <PaymentMethods t={t} />
 
         {/* Ottoman Divider */}
         <div className="ottoman-divider max-w-sm mx-auto mb-6"></div>

@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import { Star, ExternalLink, ShieldCheck } from "lucide-react";
 import { reviewsList, platforms } from "../data/reviewsData";
@@ -195,8 +193,8 @@ export default function LandingVerifiedReviews({ currentLocale = "ar" }) {
           rel="noopener noreferrer"
           className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3.5 rounded-xl bg-ink/90 border border-gold/30 text-cream hover:border-gold hover:text-gold text-xs sm:text-sm font-bold transition-all shadow-lg hover:scale-[1.01]"
         >
-          <div className="flex items-center gap-1 text-gold">
-            <Star size={14} className="fill-gold" />
+          <div className="flex items-center gap-1 text-[#6E4F1A]">
+            <Star size={14} className="fill-[#6E4F1A]" />
             <span>4.6</span>
           </div>
           <span>•</span>

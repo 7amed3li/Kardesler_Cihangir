@@ -3,7 +3,6 @@
 import React, { createContext, useContext, useState, useEffect, useCallback, useRef } from "react";
 // WhatsApp functionality removed based on user request (phone calls only)
 import SaudiRiyalIcon from "../components/SaudiRiyalIcon";
-import { menuData } from "../data/menuData";
 import {
   DEFAULT_PORTION,
   getPortionOptions,
@@ -17,8 +16,6 @@ import {
   trackGoogleAdsWhatsAppConversion,
 } from "../lib/trackingUtils";
 
-// Flat lookup for menuData items by id (used only for images/names, NOT prices)
-const allMenuItems = menuData.flatMap(cat => cat.items || []);
 
 const AppContext = createContext();
 
@@ -62,7 +59,7 @@ function saveRatesToStorage(rates, source, lastUpdated) {
   } catch (_) { /* ignore storage errors */ }
 }
 
-export function AppProvider({ children, initialLang = "tr", initialTranslations, initialMenuTranslations, fallbackTranslations, fallbackMenuTranslations }) {
+export function AppProvider({ children, initialLang = "tr", initialTranslations, initialMenuTranslations, fallbackTranslations, fallbackMenuTranslations, initialLivePrices }) {
   const [lang, setLang] = useState(initialLang);
   const [localeData, setLocaleData] = useState(initialTranslations);
   const [menuLocaleData, setMenuLocaleData] = useState(initialMenuTranslations);
@@ -70,8 +67,8 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
   const [exchangeRates, setExchangeRates] = useState(HARDCODED_FALLBACK);
   const [ratesSource, setRatesSource] = useState("fallback");
   const [ratesLastUpdated, setRatesLastUpdated] = useState(null);
-  const [livePrices, setLivePrices] = useState({});
-  const [pricesLoading, setPricesLoading] = useState(true);
+  const [livePrices, setLivePrices] = useState(initialLivePrices || {});
+  const [pricesLoading, setPricesLoading] = useState(!initialLivePrices);
   const [pricesError, setPricesError] = useState(null);
   // Per-neighborhood delivery zones from the delivery_zones table.
   // Empty until loaded (and stays empty when the table has no rows):
@@ -159,15 +156,27 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
       });
     }
 
-    // Then fetch fresh rates from the server
-    const initialFetchTimer = setTimeout(fetchRates, 4000);
+    // Network refresh is deferred until first interaction or 20s idle so
+    // hydration never competes with first paint. Server-rendered prices
+    // (initialLivePrices, ISR-cached from the database) cover first paint.
+    let deferredStarted = false;
+    const startDeferred = () => {
+      if (deferredStarted) return;
+      deferredStarted = true;
+      fetchRates();
+      fetchPrices();
+      fetchZones();
+    };
+    const interactionEvents = ["pointerdown", "touchstart", "keydown"];
+    interactionEvents.forEach((e) => window.addEventListener(e, startDeferred, { once: true, passive: true }));
+    const initialFetchTimer = setTimeout(startDeferred, 20000);
 
     // Refresh every 5 minutes
     const interval = setInterval(fetchRates, REFRESH_INTERVAL_MS);
 
     // Fetch live prices from unified API
     async function fetchPrices() {
-      setPricesLoading(true);
+      if (!initialLivePrices) setPricesLoading(true);
       setPricesError(null);
       try {
         const res = await fetch('/api/prices');
@@ -186,8 +195,6 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
         setPricesLoading(false);
       }
     }
-    fetchPrices();
-
     // Fetch delivery zones alongside prices. A failure here is not
     // surfaced: zones only refine the minimum check, and without them
     // the cart uses the district minimums as before.
@@ -201,9 +208,8 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
         }
       } catch (_) { /* ignore: district minimums remain in effect */ }
     }
-    fetchZones();
-
     return () => {
+      interactionEvents.forEach((e) => window.removeEventListener(e, startDeferred));
       clearTimeout(initialFetchTimer);
       clearInterval(interval);
       // Cleanup cart-related timeouts

@@ -1,14 +1,15 @@
 "use client";
 
 import React from "react";
+import dynamic from "next/dynamic";
 import { useAppContext } from "@/context/AppContext";
-import ReservationModal from "./ReservationModal";
 
-// Global mount point for the reservation modal — open state lives in
-// AppContext (same pattern as the cart drawer), so the header, the mobile
-// sticky bar and page sections can all open it.
+// The reservation modal chunk only downloads when first opened.
+const ReservationModal = dynamic(() => import("./ReservationModal"), { ssr: false });
+
 export default function ReservationModalWrapper() {
   const { isReservationOpen, setIsReservationOpen } = useAppContext();
+  if (!isReservationOpen) return null;
   return (
     <ReservationModal
       isOpen={isReservationOpen}

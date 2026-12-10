@@ -3,10 +3,11 @@ import Header from "@/components/Header";
 import dynamic from "next/dynamic";
 const OrderFlowWrapper = dynamic(() => import("@/components/OrderFlowWrapper"));
 const ReservationModalWrapper = dynamic(() => import("@/components/ReservationModalWrapper"));
-const MobileStickyCTA = dynamic(() => import("@/components/MobileStickyCTA"));
+const MobileStickyCTA = dynamic(() => import("@/components/MobileStickyCTAWrapper"));
 const CairoWrap = dynamic(() => import("@/components/CairoWrap"));
 import DeferredAnalytics from "@/components/DeferredAnalytics";
-import { translations, menuTranslations } from "@/i18n/translations";
+import { getLocaleData } from "@/lib/serverLocale";
+import { getLivePricesMap } from "@/lib/services/priceService";
 import "@/app/globals.css";
 
 
@@ -307,8 +308,13 @@ const globalSchemaGraph = {
 
 import Footer from "@/components/Footer";
 
-export default function RootShell({ locale = 'en', appLocale, children }) {
+export default async function RootShell({ locale = 'en', appLocale, children }) {
   const initialLang = appLocale || locale;
+  const { t, menuT } = getLocaleData(initialLang);
+  // Database prices rendered on the server (ISR, 60s) so first paint
+  // already shows live prices with zero client fetch.
+  let initialLivePrices = {};
+  try { initialLivePrices = await getLivePricesMap(); } catch (_) { initialLivePrices = {}; }
   const dir = locale === 'ar' || locale === 'fa' ? 'rtl' : 'ltr';
   
   return (
@@ -344,12 +350,12 @@ export default function RootShell({ locale = 'en', appLocale, children }) {
 
         {(() => {
           const inner = (
-            <AppProvider initialLang={initialLang} initialTranslations={translations[initialLang] || translations.en} initialMenuTranslations={menuTranslations[initialLang] || menuTranslations.en} fallbackTranslations={translations.en} fallbackMenuTranslations={menuTranslations.en}>
-              <Header />
+            <AppProvider initialLang={initialLang} initialTranslations={t} initialMenuTranslations={menuT} initialLivePrices={initialLivePrices}>
+              <Header lang={initialLang} t={t} />
               <main className="flex-grow w-full max-w-5xl mx-auto flex flex-col relative">
                 {children}
               </main>
-              <Footer />
+              <Footer lang={initialLang} t={t} />
               <MobileStickyCTA />
               <OrderFlowWrapper />
               <ReservationModalWrapper />
