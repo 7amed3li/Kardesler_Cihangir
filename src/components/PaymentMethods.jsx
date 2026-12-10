@@ -14,7 +14,7 @@ export const PAYMENT_METHODS = [
         <Banknote className="w-5 h-5 text-teal shrink-0" />
         <div className="flex flex-col text-start leading-none">
           <span className="text-[11px] font-black text-cream tracking-tight">NAKİT</span>
-          <span className="text-[8px] text-[#514A3C] font-semibold uppercase">Cash / كاش</span>
+          <span className="text-[8px] text-[#EDE3CE] font-semibold uppercase">Cash / كاش</span>
         </div>
       </div>
     ),
@@ -115,7 +115,7 @@ export const PAYMENT_METHODS = [
     category: "mealcard",
     logo: (
       <div className="flex items-center justify-center w-full h-full">
-        <span className="font-black text-xs text-[#E6332A] tracking-wider">
+        <span className="font-black text-xs text-[#B91C1C] tracking-wider">
           SET<span className="text-[#1A1A1A]">CARD</span>
         </span>
       </div>
@@ -131,7 +131,7 @@ export const PAYMENT_METHODS = [
         <span className="w-2 h-2 rounded-full bg-[#00EB5E] animate-pulse shrink-0"></span>
         <div className="flex flex-col text-start leading-none">
           <span className="font-black text-xs text-[#00EB5E] tracking-tight">pluxee</span>
-          <span className="text-[7px] text-[#514A3C] font-semibold">(SODEXO)</span>
+          <span className="text-[7px] text-[#EDE3CE] font-semibold">(SODEXO)</span>
         </div>
       </div>
     ),
@@ -147,7 +147,7 @@ export const PAYMENT_METHODS = [
           E
         </div>
         <div className="flex flex-col text-start leading-tight">
-          <span className="font-black text-[11px] text-[#ED1C24] leading-none">Ticket</span>
+          <span className="font-black text-[11px] text-[#B91C1C] leading-none">Ticket</span>
           <span className="text-[7px] text-slate-500 font-bold uppercase tracking-tight">Restaurant</span>
         </div>
       </div>

@@ -60,8 +60,8 @@ export default function PortionSelector({ itemId, value, onChange, size = "md", 
               isSmall ? "px-2 py-1 text-[10px]" : "px-2.5 py-1.5 text-[11px]"
             } ${
               active
-                ? "bg-[#9C7A3F] text-white shadow-sm"
-                : "text-[#2B2620]/60 hover:text-[#2B2620] hover:bg-[#9C7A3F]/10"
+                ? "bg-[#6E4F1A] text-white shadow-sm"
+                : "text-[#514A3C] hover:text-[#2B2620] hover:bg-[#9C7A3F]/10"
             }`}
             style={{ fontFamily: "var(--font-inter)" }}
           >

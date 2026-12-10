@@ -1,7 +1,6 @@
 "use client";
 
 import React, { createContext, useContext, useState, useEffect, useCallback, useRef } from "react";
-import { translations, menuTranslations } from "../i18n/translations";
 // WhatsApp functionality removed based on user request (phone calls only)
 import SaudiRiyalIcon from "../components/SaudiRiyalIcon";
 import { menuData } from "../data/menuData";
@@ -63,8 +62,10 @@ function saveRatesToStorage(rates, source, lastUpdated) {
   } catch (_) { /* ignore storage errors */ }
 }
 
-export function AppProvider({ children }) {
-  const [lang, setLang] = useState("tr");
+export function AppProvider({ children, initialLang = "tr", initialTranslations, initialMenuTranslations, fallbackTranslations, fallbackMenuTranslations }) {
+  const [lang, setLang] = useState(initialLang);
+  const [localeData, setLocaleData] = useState(initialTranslations);
+  const [menuLocaleData, setMenuLocaleData] = useState(initialMenuTranslations);
   const [currency, setCurrency] = useState("TRY");
   const [exchangeRates, setExchangeRates] = useState(HARDCODED_FALLBACK);
   const [ratesSource, setRatesSource] = useState("fallback");
@@ -114,10 +115,7 @@ export function AppProvider({ children }) {
   useEffect(() => {
     // URL Locale > LocalStorage Locale
     const locales = ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh', 'ko'];
-    const pathLocale = window.location.pathname.split('/')[1];
-    const initialLang = locales.includes(pathLocale) ? pathLocale : "tr";
     localStorage.setItem("app_lang", initialLang);
-    requestAnimationFrame(() => setLang(initialLang));
     
     const savedCurrency = localStorage.getItem("app_currency");
     if (savedCurrency && ["TRY", "USD", "EUR", "GBP", "RUB", "SAR"].includes(savedCurrency)) {
@@ -214,9 +212,19 @@ export function AppProvider({ children }) {
     };
   }, [fetchRates]);
 
-  const changeLang = (newLang) => {
-    setLang(newLang);
+  const changeLang = async (newLang) => {
     localStorage.setItem("app_lang", newLang);
+    if (newLang !== lang) {
+      try {
+        const [loc, menu] = await Promise.all([
+          import(`../i18n/locales/${newLang}.json`),
+          import(`../i18n/menu/${newLang}.json`),
+        ]);
+        setLocaleData(loc.default);
+        setMenuLocaleData(menu.default);
+      } catch (_) { /* keep current data; navigation reloads with server data */ }
+    }
+    setLang(newLang);
   };
 
   const changeCurrency = (newCurrency) => {
@@ -412,8 +420,8 @@ export function AppProvider({ children }) {
     });
   };
 
-  const t = createDeepProxy(translations[lang], translations["en"]);
-  const menuT = createDeepProxy(menuTranslations[lang], menuTranslations["en"]);
+  const t = createDeepProxy(localeData, fallbackTranslations);
+  const menuT = createDeepProxy(menuLocaleData, fallbackMenuTranslations);
   const isRtl = lang === "ar" || lang === "fa";
 
   // Context Value

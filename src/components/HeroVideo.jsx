@@ -13,19 +13,13 @@ export default function HeroVideo() {
   const [videoReady, setVideoReady] = useState(false);
 
   useEffect(() => {
-    let idleId;
     const start = () => setLoadVideo(true);
     const events = ["pointerdown", "touchstart", "scroll", "keydown"];
     events.forEach((e) => window.addEventListener(e, start, { once: true, passive: true }));
-    if ("requestIdleCallback" in window) {
-      idleId = window.requestIdleCallback(start, { timeout: 3500 });
-    } else {
-      idleId = setTimeout(start, 3500);
-    }
+    const timer = setTimeout(start, 12000);
     return () => {
       events.forEach((e) => window.removeEventListener(e, start));
-      if ("cancelIdleCallback" in window) window.cancelIdleCallback(idleId);
-      else clearTimeout(idleId);
+      clearTimeout(timer);
     };
   }, []);
 

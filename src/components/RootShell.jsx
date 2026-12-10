@@ -1,13 +1,13 @@
 import { Cairo, Inter, Noto_Sans_KR } from "next/font/google";
 import { AppProvider } from "@/context/AppContext";
 import Header from "@/components/Header";
-import SmartSplash from "@/components/SmartSplash";
 import dynamic from "next/dynamic";
 const OrderFlowWrapper = dynamic(() => import("@/components/OrderFlowWrapper"));
 const ReservationModalWrapper = dynamic(() => import("@/components/ReservationModalWrapper"));
 const MobileStickyCTA = dynamic(() => import("@/components/MobileStickyCTA"));
 import { Analytics } from "@vercel/analytics/next";
 import DeferredAnalytics from "@/components/DeferredAnalytics";
+import { translations, menuTranslations } from "@/i18n/translations";
 import "@/app/globals.css";
 
 const cairo = Cairo({
@@ -332,7 +332,8 @@ const globalSchemaGraph = {
 
 import Footer from "@/components/Footer";
 
-export default function RootShell({ locale = 'en', children }) {
+export default function RootShell({ locale = 'en', appLocale, children }) {
+  const initialLang = appLocale || locale;
   const dir = locale === 'ar' || locale === 'fa' ? 'rtl' : 'ltr';
   
   return (
@@ -354,8 +355,7 @@ export default function RootShell({ locale = 'en', children }) {
       <body className="min-h-full flex flex-col bg-[#EDE3CE] text-[#2B2620] font-[var(--font-inter)]" suppressHydrationWarning>
         <DeferredAnalytics />
 
-        <AppProvider>
-          <SmartSplash />
+        <AppProvider initialLang={initialLang} initialTranslations={translations[initialLang] || translations.en} initialMenuTranslations={menuTranslations[initialLang] || menuTranslations.en} fallbackTranslations={translations.en} fallbackMenuTranslations={menuTranslations.en}>
           <Analytics />
           <Header />
           <main className="flex-grow w-full max-w-5xl mx-auto flex flex-col relative">

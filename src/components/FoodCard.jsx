@@ -154,7 +154,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
             {/* Text Badges */}
             <div className="absolute bottom-2 start-2 z-20 flex flex-wrap gap-1 pointer-events-none">
               {item.tags?.includes("signature") && (
-                <span className="px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-[#EAF0E6] bg-[#9C7A3F] rounded-[3px] font-bold">
+                <span className="px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-[#FFFFFF] bg-[#6E4F1A] rounded-[3px] font-bold">
                   {t.signature || "Signature"}
                 </span>
               )}
