@@ -4,6 +4,7 @@ import React, { useState, useEffect } from "react";
 import { createPortal } from "react-dom";
 import { useAppContext } from "../context/AppContext";
 import PortionSelector from "./PortionSelector";
+import AskAiButton from "./AskAiButton";
 import { useMounted } from "../hooks/useMounted";
 import { X, MagnifyingGlassPlus, Plus, Minus, ShareNetwork, Check, CaretRight } from "@phosphor-icons/react";
 import Image from "next/image";
@@ -201,22 +202,20 @@ export default function FoodCard({ item, index, isVertical = false }) {
           {/* Bottom part — portion selector + cart controls */}
           <div className={`flex flex-col gap-2 ${isVertical ? "mt-3" : "mt-2"}`}>
             <PortionSelector itemId={item.id} value={portion} onChange={setPortion} />
-            <div className="flex items-center justify-between">
-              {!item.image && (
-                <span className="text-[#6E4F1A] font-bold text-sm" style={{ fontFamily: "var(--font-inter)" }}>
-                  {pricesLoading ? (
-                    <span className="animate-pulse">...</span>
-                  ) : displayPrice == null ? (
-                    <span className="text-[#A0422E]">-</span>
-                  ) : (
-                    <>{displayPrice} {symbol}</>
-                  )}
-                </span>
-              )}
-              {item.image && <div />}
-
+            {!item.image && (
+              <span className="text-[#6E4F1A] font-bold text-sm" style={{ fontFamily: "var(--font-inter)" }}>
+                {pricesLoading ? (
+                  <span className="animate-pulse">...</span>
+                ) : displayPrice == null ? (
+                  <span className="text-[#A0422E]">-</span>
+                ) : (
+                  <>{displayPrice} {symbol}</>
+                )}
+              </span>
+            )}
+            <AskAiButton itemId={item.id} dishName={name} lang={lang}>
               <CartCounter item={item} compact={!isVertical} portion={portion} />
-            </div>
+            </AskAiButton>
           </div>
         </div>
 

@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { useAppContext } from "@/context/AppContext";
 import { portionUnitPrice, normalizePortion, getPortionOptions } from "@/lib/portions";
 import { trackViewItemList } from "@/lib/analytics";
+import { ASK_AI_TEXT, ASK_AI_PROVIDERS, askAiQuestion, askAiLinks } from "@/lib/askAi";
 
 // Dish modal chunk downloads only when a dish is first opened.
 const DishModal = dynamic(() => import("@/components/DishModal"), { ssr: false });
@@ -75,6 +76,9 @@ export default function MenuInteractive({ firstCategory, lang = "tr", labels = {
         item.tags.includes("spicy") ? `<span class="px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-[#EAF0E6] bg-[#A0422E] rounded-[3px] font-bold">${esc(labels.spicy || "Spicy")}</span>` : "",
         item.tags.includes("vegetarian") ? `<span class="px-1.5 py-0.5 text-[9px] uppercase tracking-wider text-[#EAF0E6] bg-[#4E5F4C] rounded-[3px] font-bold">${esc(labels.vegetarian || "Veg")}</span>` : "",
       ].join("");
+      const askText = ASK_AI_TEXT[lang] || ASK_AI_TEXT.en;
+      const askLinks = askAiLinks(askAiQuestion(lang, item.name, item.id));
+      const askPanel = ASK_AI_PROVIDERS.map((p, i) => `<a role="menuitem" href="${esc(askLinks[p.id])}" target="_blank" rel="noopener noreferrer" ${p.id === "gemini" ? "data-ask-gemini" : ""} class="flex items-center gap-2.5 px-3 py-2.5 text-sm font-semibold text-[#2B2620] transition-colors hover:bg-[#F7F2E7] ${i > 0 ? "border-t border-[#F0E6D2]" : ""}"><span aria-hidden="true" class="flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-[11px] font-extrabold text-white" style="background-color:${p.color}">${p.mark}</span>${p.name}<span data-ask-note class="ms-auto ps-3 text-[11px] font-medium text-[#9A8A70]">${esc(p.id === "gemini" ? askText.copiedNote : askText.ready)}</span></a>`).join("");
       const imgSrc = item.image ? `/img/384${item.image}` : "";
       const imgSrcSet = item.image ? `/img/192${item.image} 192w, /img/384${item.image} 384w` : "";
       return `<div id="${esc(item.id)}" dir="${isRTL ? "rtl" : "ltr"}" data-dish-card data-id="${esc(item.id)}" data-tags="${esc(item.tags.join(" "))}" data-image="${esc(item.image)}" data-price="${price ?? ""}" data-name="${esc(item.name)}" data-desc="${esc(item.desc)}" data-portion="full" class="group relative rounded-xl bg-[#F7F2E7] ${isFeatured ? "border border-[#9C7A3F]/60 shadow-xs" : "border border-[#9C7A3F]/20 hover:border-[#9C7A3F]/50"} overflow-hidden transition-all duration-200 flex flex-row items-stretch min-h-[9rem] sm:min-h-[10rem] text-start">
@@ -93,10 +97,12 @@ export default function MenuInteractive({ firstCategory, lang = "tr", labels = {
           </div>
           <div class="flex flex-col gap-2 mt-2">
             ${options.length ? `<div role="radiogroup" aria-label="${esc(labels.portions?.label || "Porsiyon")}" class="inline-flex items-center rounded-lg border border-[#9C7A3F]/30 bg-[#EDE3CE] p-0.5 gap-0.5 self-start">${options.map((opt) => `<button type="button" role="radio" aria-checked="${opt.key === "full"}" data-portion-btn="${opt.key}" class="rounded-md font-bold whitespace-nowrap transition-colors px-2.5 py-1.5 text-[11px] ${opt.key === "full" ? "bg-[#6E4F1A] text-white shadow-sm" : "text-[#514A3C] hover:text-[#2B2620] hover:bg-[#9C7A3F]/10"}" style="font-family:var(--font-inter)">${esc(labels.portions?.[opt.key] || portionFallback[opt.key])}</button>`).join("")}</div>` : ""}
-            <div class="flex items-center justify-between">
-              ${item.image ? "<div></div>" : `<span data-price-badge class="text-[#6E4F1A] font-bold text-sm" style="font-family:var(--font-inter)">${price === null ? "-" : `${Number(price).toFixed(2)} ₺`}</span>`}
+            ${item.image ? "" : `<span data-price-badge class="text-[#6E4F1A] font-bold text-sm" style="font-family:var(--font-inter)">${price === null ? "-" : `${Number(price).toFixed(2)} ₺`}</span>`}
+            <div class="flex items-center justify-between gap-2">
+              <button type="button" data-ask-ai aria-haspopup="menu" aria-expanded="false" class="inline-flex items-center gap-1.5 rounded-full border border-[#D8C9AE] bg-white/70 px-3 py-2 text-xs font-bold text-[#5C4A2E] transition-colors hover:border-[#9C7A3F] hover:bg-white"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="shrink-0"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/><path d="M19 15l.9 3.1L23 19l-3.1.9L19 23l-.9-3.1L15 19l3.1-.9z"/></svg><span class="whitespace-nowrap">${esc(askText.label)}</span><svg data-ask-chevron width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 transition-transform duration-200"><path d="m6 9 6 6 6-6"/></svg></button>
               <div data-counter><button data-add aria-label="Add to list" class="flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors w-8 h-8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div>
             </div>
+            <div role="menu" data-ask-panel class="hidden overflow-hidden rounded-xl border border-[#E6DAC4] bg-[#FFFDF8]">${askPanel}</div>
           </div>
         </div>
         ${item.image ? `<div data-qty-badge class="hidden absolute top-3 end-3 z-20 w-6 h-6 rounded-full bg-[#4E5F4C] text-[#EAF0E6] text-xs font-bold flex items-center justify-center border-2 border-[#F7F2E7] pointer-events-none">0</div>` : ""}
@@ -258,6 +264,39 @@ export default function MenuInteractive({ firstCategory, lang = "tr", labels = {
       scrollToMenu();
       return;
     }
+    const askBtn = e.target.closest("[data-ask-ai]");
+    if (askBtn) {
+      const card = askBtn.closest("[data-dish-card]");
+      const panel = card?.querySelector("[data-ask-panel]");
+      if (panel) {
+        const willOpen = panel.classList.contains("hidden");
+        panel.classList.toggle("hidden", !willOpen);
+        askBtn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+        const chevron = askBtn.querySelector("[data-ask-chevron]");
+        if (chevron) chevron.style.transform = willOpen ? "rotate(180deg)" : "";
+      }
+      return;
+    }
+    const geminiLink = e.target.closest("[data-ask-gemini]");
+    if (geminiLink) {
+      e.preventDefault();
+      const card = geminiLink.closest("[data-dish-card]");
+      const question = askAiQuestion(lang, card?.dataset.name || "", card?.dataset.id || "");
+      const note = geminiLink.querySelector("[data-ask-note]");
+      const askText = ASK_AI_TEXT[lang] || ASK_AI_TEXT.en;
+      const openGemini = () => window.open("https://gemini.google.com/app", "_blank", "noopener,noreferrer");
+      if (navigator.clipboard?.writeText) {
+        navigator.clipboard.writeText(question).then(() => {
+          if (note) {
+            note.textContent = askText.copied;
+            setTimeout(() => { note.textContent = askText.copiedNote; }, 3000);
+          }
+        }).catch(() => {}).finally(openGemini);
+      } else {
+        openGemini();
+      }
+      return;
+    }
     const portionBtn = e.target.closest("[data-portion-btn]");
     if (portionBtn) {
       const card = portionBtn.closest("[data-dish-card]");
@@ -320,7 +359,7 @@ export default function MenuInteractive({ firstCategory, lang = "tr", labels = {
       const card = opener.closest("[data-dish-card]");
       if (card) openModal(card);
     }
-  }, [addToCart, removeFromCart, cart, currency, exchangeRates, getLivePrice, convertPrice, openModal, scrollToMenu]);
+  }, [addToCart, removeFromCart, cart, currency, exchangeRates, getLivePrice, convertPrice, openModal, scrollToMenu, lang]);
 
   const onClickRef = useRef(onClick);
   onClickRef.current = onClick;

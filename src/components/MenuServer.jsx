@@ -10,6 +10,7 @@ import MenuInteractive from "@/components/MenuInteractive";
 import ReviewSectionLazy from "@/components/ReviewSectionLazy";
 import FaqAccordion from "@/components/FaqAccordion";
 import menuFaqTranslations from "@/i18n/menuFaqTranslations";
+import { ASK_AI_TEXT, ASK_AI_PROVIDERS, askAiQuestion, askAiLinks } from "@/lib/askAi";
 
 const featuredDishes = [
   { id: "karisik_kebap_2", image: "/images/28-Karisik-Kebap_2.webp", badgeKey: "signature", defaultBadge: "ŞEFİN SEÇİMİ" },
@@ -48,6 +49,8 @@ function DishCard({ item, lang, t, menuT, prices, priority = false }) {
   const portionOptions = getPortionOptions(item.id);
   const portionLabels = t.portions || {};
   const portionFallback = { half: "Yarım", full: "1 Porsiyon", oneHalf: "1,5 Porsiyon", double: "Duble" };
+  const askText = ASK_AI_TEXT[lang] || ASK_AI_TEXT.en;
+  const askLinks = askAiLinks(askAiQuestion(lang, name, item.id));
 
   return (
     <div
@@ -150,18 +153,43 @@ function DishCard({ item, lang, t, menuT, prices, priority = false }) {
               ))}
             </div>
           )}
-          <div className="flex items-center justify-between">
-            {!item.image && (
-              <span data-price-badge className="text-[#6E4F1A] font-bold text-sm" style={{ fontFamily: "var(--font-inter)" }}>
-                {price === null ? "-" : `${Number(price).toFixed(2)} ₺`}
-              </span>
-            )}
-            {item.image && <div />}
+          {!item.image && (
+            <span data-price-badge className="text-[#6E4F1A] font-bold text-sm" style={{ fontFamily: "var(--font-inter)" }}>
+              {price === null ? "-" : `${Number(price).toFixed(2)} ₺`}
+            </span>
+          )}
+          <div className="flex items-center justify-between gap-2">
+            <button type="button" data-ask-ai aria-haspopup="menu" aria-expanded="false" className="inline-flex items-center gap-1.5 rounded-full border border-[#D8C9AE] bg-white/70 px-3 py-2 text-xs font-bold text-[#5C4A2E] transition-colors hover:border-[#9C7A3F] hover:bg-white">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="shrink-0"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z" /><path d="M19 15l.9 3.1L23 19l-3.1.9L19 23l-.9-3.1L15 19l3.1-.9z" /></svg>
+              <span className="whitespace-nowrap">{askText.label}</span>
+              <svg data-ask-chevron width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 transition-transform duration-200"><path d="m6 9 6 6 6-6" /></svg>
+            </button>
             <div data-counter>
               <button data-add aria-label="Add to list" className="flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors w-8 h-8">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M12 5v14M5 12h14" /></svg>
               </button>
             </div>
+          </div>
+          <div role="menu" data-ask-panel className="hidden overflow-hidden rounded-xl border border-[#E6DAC4] bg-[#FFFDF8]">
+            {ASK_AI_PROVIDERS.map((provider, i) => (
+              <a
+                key={provider.id}
+                role="menuitem"
+                href={askLinks[provider.id]}
+                target="_blank"
+                rel="noopener noreferrer"
+                {...(provider.id === "gemini" ? { "data-ask-gemini": "" } : {})}
+                className={`flex items-center gap-2.5 px-3 py-2.5 text-sm font-semibold text-[#2B2620] transition-colors hover:bg-[#F7F2E7] ${i > 0 ? "border-t border-[#F0E6D2]" : ""}`}
+              >
+                <span aria-hidden="true" className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-[11px] font-extrabold text-white" style={{ backgroundColor: provider.color }}>
+                  {provider.mark}
+                </span>
+                {provider.name}
+                <span data-ask-note className="ms-auto ps-3 text-[11px] font-medium text-[#9A8A70]">
+                  {provider.id === "gemini" ? askText.copiedNote : askText.ready}
+                </span>
+              </a>
+            ))}
           </div>
         </div>
       </div>
