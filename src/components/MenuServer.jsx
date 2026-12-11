@@ -8,6 +8,8 @@ import { getPortionOptions } from "@/lib/portions";
 import { OttomanStar, KebabSkewer } from "@/components/BrandIcons";
 import MenuInteractive from "@/components/MenuInteractive";
 import ReviewSectionLazy from "@/components/ReviewSectionLazy";
+import FaqAccordion from "@/components/FaqAccordion";
+import menuFaqTranslations from "@/i18n/menuFaqTranslations";
 
 const featuredDishes = [
   { id: "karisik_kebap_2", image: "/images/28-Karisik-Kebap_2.webp", badgeKey: "signature", defaultBadge: "ŞEFİN SEÇİMİ" },
@@ -400,6 +402,28 @@ export default async function MenuServer({ lang = "tr" }) {
       <MenuInteractive firstCategory={firstCategory} lang={lang} labels={{ signature: t.signature, spicy: t.spicy, vegetarian: t.vegetarian, noResults: t.noResults, portions: t.portions || {} }} />
 
       <ReviewSectionLazy />
+
+      {/* FAQ: visible accordion plus matching FAQPage schema, per locale */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: (menuFaqTranslations[lang] || menuFaqTranslations.en).faq.map((f) => ({
+              "@type": "Question",
+              name: f.q,
+              acceptedAnswer: { "@type": "Answer", text: f.a },
+            })),
+          }),
+        }}
+      />
+      <div dir={lang === "ar" || lang === "fa" ? "rtl" : "ltr"}>
+        <FaqAccordion
+          title={(menuFaqTranslations[lang] || menuFaqTranslations.en).faqTitle}
+          items={(menuFaqTranslations[lang] || menuFaqTranslations.en).faq}
+        />
+      </div>
     </div>
   );
 }

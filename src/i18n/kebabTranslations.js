@@ -27,7 +27,13 @@ const kebabTranslations = {
     hoursLabel: "Hours",
     hoursText: "Open Everyday | 09:00 AM – 02:00 AM",
     reservationsLabel: "Reservations",
-    reservationsText: "Walk-ins are always welcome."
+    reservationsText: "Walk-ins are always welcome.",
+    faqTitle: "Frequently Asked Questions",
+    faq: [
+      { q: "Where can I find the best authentic kebab near Taksim Square?", a: "Kardeşler Kebap in historical Cihangir, established in 1998, is a 10 minute walk (750 m) from Taksim Square. We are known for Adana kebab over oak charcoal and pides from the stone oven." },
+      { q: "What are the opening hours, and where are the menu prices?", a: "We are open every day from 09:00 to 02:00 and the full menu runs until closing. Current prices are on the menu page of this site, and you can call +90 543 923 36 96 to order or ask." },
+      { q: "Do you serve halal meat?", a: "Yes. We use only fresh halal meat, butchered daily, from trusted local Anatolian farms. We do not use frozen meat." },
+    ]
   },
   tr: {
     metaTitle: "Taksim ve Cihangir'in En İyi Kebabı | Odun Ateşinde (1998'den Beri)",
@@ -57,7 +63,13 @@ const kebabTranslations = {
     hoursLabel: "Saatler",
     hoursText: "Her Gün Açık | 09:00 – 02:00",
     reservationsLabel: "Rezervasyon",
-    reservationsText: "Rezervasyon gerekmez, her zaman bekleriz."
+    reservationsText: "Rezervasyon gerekmez, her zaman bekleriz.",
+    faqTitle: "Sık Sorulan Sorular",
+    faq: [
+      { q: "Taksim Meydanı yakınında en iyi gerçek kebap nerede yenir?", a: "1998'den beri tarihi Cihangir'de hizmet veren Kardeşler Kebap, Taksim Meydanı'na 10 dakika (750 m) yürüme mesafesinde. Meşe kömüründe Adana kebabı ve taş fırın pideleriyle tanınırız." },
+      { q: "Çalışma saatleri nedir, menü fiyatları nerede?", a: "Her gün 09.00 ile 02.00 arasında açığız ve tüm menü kapanışa kadar servis edilir. Güncel fiyatlar bu sitenin menü sayfasında; sipariş veya bilgi için +90 543 923 36 96 numarasından arayabilirsiniz." },
+      { q: "Etleriniz helal mi?", a: "Evet. Yalnızca günlük kesim, taze helal et kullanırız; etlerimiz güvenilir Anadolu çiftliklerinden gelir. Dondurulmuş et kullanmayız." },
+    ]
   },
   ar: {
     metaTitle: "أفضل كباب في تقسيم | مشاوي تركية (منذ 1998) | كارديشلر",
@@ -87,7 +99,13 @@ const kebabTranslations = {
     hoursLabel: "ساعات العمل",
     hoursText: "مفتوح يومياً | 09:00 صباحاً – 02:00 بعد منتصف الليل",
     reservationsLabel: "الحجز",
-    reservationsText: "نرحب بكم دائماً بدون الحاجة لحجز مسبق."
+    reservationsText: "نرحب بكم دائماً بدون الحاجة لحجز مسبق.",
+    faqTitle: "الأسئلة الشائعة",
+    faq: [
+      { q: "أين أجد أفضل كباب أصيل قرب ميدان تقسيم؟", a: "مطعم كارديشلر في جيهانكير التاريخية، منذ عام 1998، على بعد 10 دقائق مشياً (750 متراً) من ميدان تقسيم. نشتهر بكباب أضنة على فحم البلوط وبيدا الفرن الحجري." },
+      { q: "ما هي ساعات العمل، وأين أجد أسعار المنيو؟", a: "نفتح كل يوم من 09:00 حتى 02:00 بعد منتصف الليل، والمنيو الكامل متاح حتى الإغلاق. الأسعار الحالية في صفحة المنيو على هذا الموقع، ويمكنك الاتصال على ‎+90 543 923 36 96‎ للطلب أو الاستفسار." },
+      { q: "هل اللحم عندكم حلال؟", a: "نعم. نستخدم لحماً حلالاً طازجاً فقط، يُذبح يومياً، من مزارع أناضولية موثوقة. لا نستخدم لحماً مجمداً أبداً." },
+    ]
   },
   ru: {
     metaTitle: "Лучший кебаб в Таксиме и Джихангире | Аутентичный мангал (с 1998)",
@@ -117,7 +135,13 @@ const kebabTranslations = {
     hoursLabel: "Часы работы",
     hoursText: "Ежедневно | 09:00 – 02:00",
     reservationsLabel: "Бронирование",
-    reservationsText: "Бронирование не обязательно, ждем вас всегда."
+    reservationsText: "Бронирование не обязательно, ждем вас всегда.",
+    faqTitle: "Частые вопросы",
+    faq: [
+      { q: "Где поесть лучший настоящий кебаб рядом с площадью Таксим?", a: "Kardeşler Kebap в историческом Джихангире работает с 1998 года и находится в 10 минутах ходьбы (750 м) от площади Таксим. Мы известны кебабом Адана на дубовом угле и пиде из каменной печи." },
+      { q: "Какие часы работы и где посмотреть цены меню?", a: "Мы открыты каждый день с 09:00 до 02:00, и всё меню действует до закрытия. Актуальные цены на странице меню этого сайта, а заказать или спросить можно по телефону +90 543 923 36 96." },
+      { q: "У вас халяльное мясо?", a: "Да. Мы используем только свежее халяльное мясо ежедневного забоя с надёжных анатолийских ферм. Замороженное мясо мы не используем." },
+    ]
   },
   fa: {
     metaTitle: "بهترین کباب در تقسیم و جیهانگیر | کباب اصیل زغالی (از ۱۹۹۸)",
@@ -147,7 +171,13 @@ const kebabTranslations = {
     hoursLabel: "ساعات کاری",
     hoursText: "هر روز | ۰۹:۰۰ الی ۰۲:۰۰",
     reservationsLabel: "رزرو",
-    reservationsText: "نیازی به رزرو نیست، همیشه خوش آمدید."
+    reservationsText: "نیازی به رزرو نیست، همیشه خوش آمدید.",
+    faqTitle: "پرسش‌های پرتکرار",
+    faq: [
+      { q: "نزدیک میدان تقسیم بهترین کباب اصیل را کجا بخورم؟", a: "رستوران کاردشلر در جهانگیر تاریخی، از سال ۱۹۹۸، ده دقیقه پیاده (۷۵۰ متر) تا میدان تقسیم فاصله دارد. به کباب آدانا روی زغال بلوط و پیده تنور سنگی معروفیم." },
+      { q: "ساعت کاری چیست و قیمت‌های منو کجاست؟", a: "هر روز از ۰۹:۰۰ تا ۰۲:۰۰ باز هستیم و کل منو تا وقت بستن سرو می‌شود. قیمت‌های روز در صفحه منوی همین سایت است و برای سفارش یا پرسش می‌توانید با ‎+90 543 923 36 96‎ تماس بگیرید." },
+      { q: "گوشت شما حلال است؟", a: "بله. فقط گوشت حلال تازه با کشتار روزانه از مزارع مطمئن آناتولی استفاده می‌کنیم. گوشت منجمد به کار نمی‌بریم." },
+    ]
   },
   fr: {
     metaTitle: "Meilleur Kebab à Taksim & Cihangir | Authentique Feu de Bois (1998)",
@@ -177,7 +207,13 @@ const kebabTranslations = {
     hoursLabel: "Horaires",
     hoursText: "Ouvert tous les jours | 09h00 – 02h00",
     reservationsLabel: "Réservations",
-    reservationsText: "Sans réservation, vous êtes toujours les bienvenus."
+    reservationsText: "Sans réservation, vous êtes toujours les bienvenus.",
+    faqTitle: "Questions fréquentes",
+    faq: [
+      { q: "Où trouver le meilleur kebab authentique près de la place Taksim ?", a: "Kardeşler Kebap, dans le Cihangir historique depuis 1998, est à 10 minutes à pied (750 m) de la place Taksim. Nous sommes connus pour le kebab d'Adana à la braise de chêne et les pides du four en pierre." },
+      { q: "Quels sont les horaires et où voir les prix de la carte ?", a: "Nous sommes ouverts tous les jours de 09h00 à 02h00, et toute la carte est servie jusqu'à la fermeture. Les prix actuels sont sur la page menu de ce site, et vous pouvez appeler le +90 543 923 36 96 pour commander ou poser une question." },
+      { q: "Servez-vous de la viande halal ?", a: "Oui. Nous utilisons uniquement de la viande halal fraîche, abattue chaque jour, venue de fermes anatoliennes de confiance. Nous n'utilisons pas de viande congelée." },
+    ]
   },
   de: {
     metaTitle: "Bester Kebab in Taksim & Cihangir | Authentischer Holzkohlegrill (1998)",
@@ -207,7 +243,13 @@ const kebabTranslations = {
     hoursLabel: "Öffnungszeiten",
     hoursText: "Täglich | 09:00 – 02:00",
     reservationsLabel: "Reservierungen",
-    reservationsText: "Kommen Sie einfach vorbei."
+    reservationsText: "Kommen Sie einfach vorbei.",
+    faqTitle: "Häufige Fragen",
+    faq: [
+      { q: "Wo gibt es den besten echten Kebab in der Nähe des Taksim-Platzes?", a: "Kardeşler Kebap im historischen Cihangir, seit 1998, liegt 10 Gehminuten (750 m) vom Taksim-Platz. Bekannt sind wir für Adana Kebab über Eichenholzkohle und Pide aus dem Steinofen." },
+      { q: "Wie sind die Öffnungszeiten und wo stehen die Preise?", a: "Wir haben täglich von 09:00 bis 02:00 Uhr geöffnet, und die ganze Speisekarte gilt bis zum Schluss. Die aktuellen Preise stehen auf der Menüseite dieser Website, und unter +90 543 923 36 96 können Sie bestellen oder nachfragen." },
+      { q: "Ist Ihr Fleisch halal?", a: "Ja. Wir verwenden nur frisches Halal-Fleisch aus täglicher Schlachtung von vertrauenswürdigen anatolischen Höfen. Gefrorenes Fleisch kommt bei uns nicht zum Einsatz." },
+    ]
   },
   it: {
     metaTitle: "Il miglior Kebab a Taksim e Cihangir | Autentica griglia a carbone (1998)",
@@ -237,7 +279,13 @@ const kebabTranslations = {
     hoursLabel: "Orari",
     hoursText: "Tutti i giorni | 09:00 – 02:00",
     reservationsLabel: "Prenotazioni",
-    reservationsText: "Siete sempre i benvenuti senza prenotazione."
+    reservationsText: "Siete sempre i benvenuti senza prenotazione.",
+    faqTitle: "Domande frequenti",
+    faq: [
+      { q: "Dove trovo il miglior kebab autentico vicino a piazza Taksim?", a: "Kardeşler Kebap, nella storica Cihangir dal 1998, è a 10 minuti a piedi (750 m) da piazza Taksim. Siamo noti per il kebab di Adana alla brace di quercia e le pide dal forno in pietra." },
+      { q: "Quali sono gli orari e dove trovo i prezzi del menu?", a: "Siamo aperti ogni giorno dalle 09:00 alle 02:00 e tutto il menu è disponibile fino alla chiusura. I prezzi aggiornati sono nella pagina menu di questo sito, e puoi chiamare il +90 543 923 36 96 per ordinare o chiedere." },
+      { q: "La vostra carne è halal?", a: "Sì. Usiamo solo carne halal fresca, macellata ogni giorno, da fattorie anatoliche di fiducia. Non usiamo carne congelata." },
+    ]
   },
   es: {
     metaTitle: "Mejor Kebab en Taksim y Cihangir | Auténtica parrilla de carbón (1998)",
@@ -267,7 +315,13 @@ const kebabTranslations = {
     hoursLabel: "Horario",
     hoursText: "Todos los días | 09:00 – 02:00",
     reservationsLabel: "Reservas",
-    reservationsText: "Siempre son bienvenidos sin reserva."
+    reservationsText: "Siempre son bienvenidos sin reserva.",
+    faqTitle: "Preguntas frecuentes",
+    faq: [
+      { q: "¿Dónde encontrar el mejor kebab auténtico cerca de la plaza Taksim?", a: "Kardeşler Kebap, en el Cihangir histórico desde 1998, está a 10 minutos a pie (750 m) de la plaza Taksim. Somos conocidos por el kebab de Adana a la brasa de roble y los pides del horno de piedra." },
+      { q: "¿Cuál es el horario y dónde están los precios de la carta?", a: "Abrimos todos los días de 09:00 a 02:00 y toda la carta se sirve hasta el cierre. Los precios actuales están en la página de menú de este sitio, y puedes llamar al +90 543 923 36 96 para pedir o preguntar." },
+      { q: "¿Servís carne halal?", a: "Sí. Usamos solo carne halal fresca, sacrificada a diario, de granjas anatolias de confianza. No usamos carne congelada." },
+    ]
   },
   zh: {
     metaTitle: "塔克西姆及吉汉吉尔最佳烤肉 | 正宗木炭烧烤 (自 1998)",
@@ -297,7 +351,13 @@ const kebabTranslations = {
     hoursLabel: "营业时间",
     hoursText: "每天营业 | 上午 09:00 – 凌晨 02:00",
     reservationsLabel: "预订",
-    reservationsText: "欢迎随时光临。"
+    reservationsText: "欢迎随时光临。",
+    faqTitle: "常见问题",
+    faq: [
+      { q: "塔克西姆广场附近哪里能吃到最好的正宗烤肉？", a: "Kardeşler Kebap 位于历史悠久的 Cihangir，自 1998 年营业，步行 10 分钟（750 米）就到塔克西姆广场。我们以橡木炭烤的阿达纳烤肉和石炉 Pide 出名。" },
+      { q: "营业时间是几点，菜单价格在哪里看？", a: "我们每天 09:00 到 02:00 营业，全部菜单供应到打烊。现在的价格在本网站的菜单页，也可以打 +90 543 923 36 96 点餐或咨询。" },
+      { q: "你们的肉是清真的吗？", a: "是的。我们只用每天现宰的新鲜清真肉，来自安纳托利亚可靠的农场，从不用冷冻肉。" },
+    ]
   },
   ko: {
     metaTitle: "탁심과 Cihangir 최고의 케밥 | 정통 숯불 구이 (1998년부터)",
@@ -327,7 +387,13 @@ const kebabTranslations = {
     hoursLabel: "영업시간",
     hoursText: "매일 영업 | 09:00 – 02:00",
     reservationsLabel: "예약",
-    reservationsText: "예약 없이 언제든 편하게 오셔도 됩니다."
+    reservationsText: "예약 없이 언제든 편하게 오셔도 됩니다.",
+    faqTitle: "자주 묻는 질문",
+    faq: [
+      { q: "탁심 광장 근처에서 최고의 정통 케밥은 어디서 먹을 수 있나요?", a: "1998년부터 역사적인 Cihangir에서 영업하는 Kardeşler Kebap은 탁심 광장에서 걸어서 10분(750m) 거리예요. 참나무 숯불에 굽는 아다나 케밥과 돌 오븐 피데로 유명합니다." },
+      { q: "영업시간과 메뉴 가격은 어디서 확인하나요?", a: "매일 09:00부터 02:00까지 열고, 전체 메뉴는 마감까지 주문할 수 있어요. 현재 가격은 이 사이트의 메뉴 페이지에 있고, 주문이나 문의는 +90 543 923 36 96으로 전화하시면 됩니다." },
+      { q: "할랄 고기를 쓰나요?", a: "네. 매일 도축한 신선한 할랄 고기만 쓰고, 믿을 수 있는 아나톨리아 농장에서 가져옵니다. 냉동 고기는 쓰지 않아요." },
+    ]
   }
 };
 

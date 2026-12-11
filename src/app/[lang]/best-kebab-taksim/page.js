@@ -5,6 +5,7 @@ import { MapPin, Clock, Phone, Navigation, ShieldCheck } from "lucide-react";
 import LandingDishesSection from "@/components/LandingDishesSection";
 import LandingVerifiedReviews from "@/components/LandingVerifiedReviews";
 import kebabTranslations from "@/i18n/kebabTranslations";
+import FaqAccordion from "@/components/FaqAccordion";
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -31,36 +32,17 @@ export async function generateMetadata({ params }) {
   };
 }
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
+function buildFaqSchema(t) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: (t.faq || []).map((f) => ({
       "@type": "Question",
-      name: "Where can I find the best authentic kebab near Taksim Square?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Kardeşler Kebap in historical Cihangir, established in 1998, is located just a 10-minute walk (750m) from Taksim Square. Renowned for authentic oak-charcoal Adana kebab and stone-oven pides.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What are the opening hours and where are the menu prices?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Kardeşler Kebap is open every day from 09:00 to 02:00 and the full menu runs until closing. Current menu prices are on the menu page of this site, and you can call +90 543 923 36 96 to order or ask.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Do you serve Halal meat?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes, we exclusively use 100% fresh, daily butchered Halal meat from trusted local Anatolian farms. We do not use any frozen meats.",
-      },
-    },
-  ],
-};
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+}
 
 export default async function BestKebabTaksimPage({ params }) {
   const resolvedParams = await params;
@@ -74,7 +56,7 @@ export default async function BestKebabTaksimPage({ params }) {
       {/* Schema Injection */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqSchema(t)) }}
       />
 
       {/* ── 1. PREMIUM HERO SECTION ── */}
@@ -231,6 +213,9 @@ export default async function BestKebabTaksimPage({ params }) {
           </div>
         </div>
       </section>
+
+      {/* ── 6. FAQ ── */}
+      {t.faq && <FaqAccordion title={t.faqTitle} items={t.faq} />}
 
     </article>
   );

@@ -13,6 +13,7 @@ import {
   RESTAURANT_INFO,
 } from "@/data/breakfastConfig";
 import { trackEvent, captureUTMParams } from "@/lib/trackingUtils";
+import FaqAccordion from "@/components/FaqAccordion";
 
 // ─── Helper: get breakfast items from menuData ───
 
@@ -247,6 +248,9 @@ export default function BreakfastLandingPage({ locale = "en" }) {
           </div>
         </div>
       </section>
+
+      {/* ── 4. FAQ (same entries as the FAQPage schema) ── */}
+      {t.faq && <FaqAccordion title={t.faqTitle} items={t.faq} />}
 
     </article>
   );

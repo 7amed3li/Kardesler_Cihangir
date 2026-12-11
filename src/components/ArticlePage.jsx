@@ -15,6 +15,7 @@ import lateNightTranslations from "@/i18n/lateNightTranslations";
 import { menuTranslations } from "@/i18n/translations";
 import { menuData } from "@/data/menuData";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
+import FaqAccordion from "@/components/FaqAccordion";
 
 /**
  * Shared renderer for the story and guide pages (dish stories, first-visit
@@ -321,27 +322,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
       </section>
 
       {/* ── FAQ ── */}
-      {t.faq && (
-        <section className="py-20 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl font-black text-[#2B2620] text-center mb-12" style={{ fontFamily: "var(--font-cairo)" }}>
-              {t.faqTitle}
-            </h2>
-            <div className="space-y-8">
-              {t.faq.map((f) => (
-                <div key={f.q} className="border-b border-[#9C7A3F]/20 pb-8">
-                  <h3 className="font-bold text-[#2B2620] text-base sm:text-lg mb-2" style={{ fontFamily: "var(--font-inter)" }}>
-                    {f.q}
-                  </h3>
-                  <p className="text-[#2B2620]/70 text-sm sm:text-base leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
-                    {f.a}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
+      {t.faq && <FaqAccordion title={t.faqTitle} items={t.faq} />}
 
       {/* ── RELATED ── */}
       {t.related && (

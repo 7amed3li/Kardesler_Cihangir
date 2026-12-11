@@ -102,46 +102,14 @@ export default async function MenuLayout({ children }) {
     hasMenuSection: menuSections,
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Where can I eat the best authentic Lahmacun (لحم بعجين) near Taksim Square?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Kardeşler Kebap Cihangir serves crispy, stone-oven baked Lahmacun prepared with fresh minced lamb & beef, herbs, and served with sumac onions and fresh lemon. Located at Firuzağa Camii Sok. No:1/A, Firuzağa Mah., Cihangir, just a 5-minute walk from Taksim Square.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "أين أجد أفضل لحم بعجين (لحم معجون) وكباب مشوي في تقسيم؟",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "يقدم مطعم كارديشلر جيهانكير (Kardeşler Cihangir) أشهى لحم بعجين مقرمش على الحطب وكباب أضنة ومشاوي تركية أصيلة بلحوم حلال طازجة يومياً منذ عام 1998، على بعد 5 دقائق مشياً من ميدان تقسيم.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What are the signature dishes at Kardeşler Kebap Cihangir?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Our signature dishes include the Grand Mixed Kebab Feast (Karışık Kebap), Adana Kebab, Wood-Fired Sucuk & Kashar Pide, Crispy Lahmacun, Mardin Kebab, and the traditional 2-person Turkish Breakfast spread.",
-        },
-      },
-    ],
-  };
+  // FAQPage schema lives in MenuServer, next to the visible accordion,
+  // so it matches the page language on every menu URL.
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(menuSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       {children}
     </>

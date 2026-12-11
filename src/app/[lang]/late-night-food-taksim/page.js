@@ -19,6 +19,7 @@ import { menuTranslations } from "@/i18n/translations";
 import { menuData } from "@/data/menuData";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 import { getLivePricesMap } from "@/lib/services/priceService";
+import FaqAccordion from "@/components/FaqAccordion";
 
 const slug = "late-night-food-taksim";
 const siteUrl = RESTAURANT_INFO.siteUrl;
@@ -440,25 +441,11 @@ export default async function LateNightFoodTaksimPage({ params }) {
       </section>
 
       {/* ── 8. FAQ ── */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8">
+      <FaqAccordion title={t.faqTitle} items={t.faq} />
+      <section className="pb-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-3xl sm:text-4xl font-black text-[#2B2620] text-center mb-12" style={{ fontFamily: "var(--font-cairo)" }}>
-            {t.faqTitle}
-          </h2>
-          <div className="space-y-8">
-            {t.faq.map((f) => (
-              <div key={f.q} className="border-b border-[#9C7A3F]/20 pb-8">
-                <h3 className="font-bold text-[#2B2620] text-base sm:text-lg mb-2" style={{ fontFamily: "var(--font-inter)" }}>
-                  {f.q}
-                </h3>
-                <p className="text-[#2B2620]/70 text-sm sm:text-base leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
-                  {f.a}
-                </p>
-              </div>
-            ))}
-          </div>
 
-          <div className="text-center mt-14">
+          <div className="text-center">
             <Link
               href={`${prefix}/turkish-breakfast-cihangir`}
               className="inline-flex items-center gap-2 text-[#6E4F1A] font-bold text-xs uppercase tracking-[0.15em] hover:text-[#2B2620] transition-colors"
