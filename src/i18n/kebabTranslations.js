@@ -95,7 +95,7 @@ const kebabTranslations = {
     locationTitle: "موقعنا في جيهانكير",
     locationSubtitle: "يبعد 10 دقائق سيراً على الأقدام من ميدان تقسيم",
     addressLabel: "العنوان",
-    addressText: "دفتاردار يوكوشو رقم: 1/A، محلة فيروز آغا، جيهانكير، بيوغلو، إسطنبول",
+    addressText: "شارع فيروز آغا جامي رقم: 1/A، محلة فيروز آغا، جيهانكير، بيوغلو، إسطنبول",
     hoursLabel: "ساعات العمل",
     hoursText: "مفتوح يومياً | 09:00 صباحاً – 02:00 بعد منتصف الليل",
     reservationsLabel: "الحجز",
