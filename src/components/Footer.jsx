@@ -362,15 +362,22 @@ export default function Footer({ lang = "tr", t = {} }) {
               </a>
             </div>
           </div>
-          <p className="text-[#514A3C] text-[10px] tracking-widest uppercase flex items-center gap-1">
-            {fc.madeBy || "Tasarım & Geliştirme:"}
-            <Link
-              href={lang === "tr" ? "/tasarim-gelistirme" : `/${lang}/design-development`}
-              className="text-[#6E4F1A] hover:text-[#2B2620] transition-colors underline underline-offset-2 font-bold"
-              title={lang === "ar" ? "تصميم وتطوير: حامد محمد" : "Tasarım ve Geliştirme: Hamed Mohamed"}
+          <p className="text-[#514A3C] text-[10px] tracking-widest uppercase">
+            <a
+              href={
+                lang === "tr"
+                  ? "https://www.hamedmohamed.dev/tr"
+                  : lang === "ar"
+                    ? "https://www.hamedmohamed.dev/ar"
+                    : "https://www.hamedmohamed.dev/en"
+              }
+              target="_blank"
+              rel="noopener"
+              className="text-[#514A3C] hover:text-[#2B2620] transition-colors underline underline-offset-2"
             >
+              {fc.madeBy || "Tasarım ve Geliştirme:"}{" "}
               {lang === "ar" || lang === "fa" ? "حامد محمد" : lang === "ru" ? "Хамед Мохамед" : "Hamed Mohamed"}
-            </Link>
+            </a>
           </p>
         </div>
 
