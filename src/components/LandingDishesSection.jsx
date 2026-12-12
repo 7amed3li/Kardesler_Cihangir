@@ -8,6 +8,7 @@ import { useAppContext } from "../context/AppContext";
 import SaudiRiyalIcon from "./SaudiRiyalIcon";
 import DishModal from "./DishModal";
 import { menuData } from "../data/menuData";
+import { ariaLabels, fillLabel } from "../lib/ariaLabels";
 
 // Helper: find a menu item by id from menuData (used to resolve live prices from Supabase)
 const allMenuItems = menuData.flatMap(cat => cat.items || []);
@@ -779,7 +780,7 @@ export default function LandingDishesSection({ currentLocale = "ar" }) {
                   className="relative h-48 sm:h-52 w-full overflow-hidden cursor-pointer bg-[#EDE3CE]"
                   onClick={() => setModalDish(dish)}
                   role="button"
-                  aria-label={`View details for ${dish.name}`}
+                  aria-label={fillLabel(ariaLabels(currentLocale).viewDetailsFor, { dish: dish.name })}
                 >
                   <Image
                     src={dish.image}

@@ -6,6 +6,7 @@ import { useAppContext } from "../context/AppContext";
 import PortionSelector from "./PortionSelector";
 import AskAiButton from "./AskAiButton";
 import { useMounted } from "../hooks/useMounted";
+import { ariaLabels } from "../lib/ariaLabels";
 import { X, MagnifyingGlassPlus, Plus, Minus, ShareNetwork, Check, CaretRight } from "@phosphor-icons/react";
 import Image from "next/image";
 
@@ -18,7 +19,8 @@ import Image from "next/image";
  * `portion` selects which (dish + portion) cart line the counter drives.
  */
 function CartCounter({ item, compact = false, portion = "full", footer = false }) {
-  const { addToCart, removeFromCart, getPortionQuantity } = useAppContext();
+  const { addToCart, removeFromCart, getPortionQuantity, lang } = useAppContext();
+  const a = ariaLabels(lang);
   const qty = getPortionQuantity(item.id, portion);
 
   const handleAdd = (e) => {
@@ -35,7 +37,7 @@ function CartCounter({ item, compact = false, portion = "full", footer = false }
     return (
       <button
         onClick={handleAdd}
-        aria-label="Add to list"
+        aria-label={a.addToList}
         className={`flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors ${footer ? "w-11 shrink-0 self-stretch" : compact ? "w-8 h-8" : "w-10 h-10"}`}
       >
         <Plus size={compact ? 16 : 20} weight="bold" />
@@ -50,7 +52,7 @@ function CartCounter({ item, compact = false, portion = "full", footer = false }
     >
       <button
         onClick={handleRemove}
-        aria-label="Decrease quantity"
+        aria-label={a.decreaseQty}
         className="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-md text-[#2B2620] hover:text-[#A0422E] transition-colors"
       >
         <Minus size={14} weight="bold" />
@@ -63,7 +65,7 @@ function CartCounter({ item, compact = false, portion = "full", footer = false }
       </span>
       <button
         onClick={handleAdd}
-        aria-label="Increase quantity"
+        aria-label={a.increaseQty}
         className="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-md text-[#2B2620] hover:text-[#4E5F4C] transition-colors"
       >
         <Plus size={14} weight="bold" />
@@ -75,6 +77,7 @@ function CartCounter({ item, compact = false, portion = "full", footer = false }
 export default function FoodCard({ item, index, isVertical = false }) {
   const { menuT, t, convertPrice, getLivePrice, getPortionUnitPrice, getCurrencySymbol, getItemQuantity, lang, pricesLoading, pricesError } = useAppContext();
   const isRTL = lang === "ar" || lang === "fa";
+  const a = ariaLabels(lang);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isFullscreenImage, setIsFullscreenImage] = useState(false);
   const isMounted = useMounted();
@@ -241,7 +244,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
             <div className="absolute top-4 end-4 z-50 flex items-center gap-2">
               <button
                 onClick={handleCopyLink}
-                aria-label="Copy link to dish"
+                aria-label={a.copyDishLink}
                 className="w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#6E4F1A] hover:bg-[#F7F2E7] transition-all border border-[#9C7A3F]/20 shadow-sm"
               >
                 {isCopied ? <Check size={16} weight="bold" className="text-green-600" /> : <ShareNetwork size={16} weight="regular" />}
@@ -249,7 +252,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
               
               <button
                 onClick={() => setIsModalOpen(false)}
-                aria-label="Close modal"
+                aria-label={a.closeModal}
                 className="w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#6E4F1A] hover:bg-[#F7F2E7] transition-all border border-[#9C7A3F]/20 shadow-sm"
               >
                 <X size={18} weight="bold" />
@@ -263,7 +266,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
                 
                 <button
                   onClick={() => setIsFullscreenImage(true)}
-                  aria-label="View fullscreen image"
+                  aria-label={a.viewFullscreen}
                   className="absolute bottom-4 end-4 z-20 w-9 h-9 flex items-center justify-center rounded-md bg-[#2B2620] text-white hover:bg-[#9C7A3F] transition-colors shadow-md"
                 >
                   <MagnifyingGlassPlus size={16} weight="bold" />
@@ -329,7 +332,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
               <div className="mt-2 flex items-stretch gap-2">
                 <button
                   onClick={() => setIsModalOpen(false)}
-                  aria-label="Close modal"
+                  aria-label={a.closeModal}
                   className="flex-1 py-3 rounded-xl bg-teal-dim/20 text-cream font-bold hover:bg-teal hover:text-ink transition-colors duration-300 border border-teal-dim/50 text-sm"
                 >
                   {t.close || "Close"}
@@ -351,7 +354,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
           {/* Close Fullscreen Button */}
           <button
             onClick={() => setIsFullscreenImage(false)}
-            aria-label="Close fullscreen image"
+            aria-label={a.closeFullscreen}
             className="absolute top-6 end-6 z-[9999999] w-12 h-12 flex items-center justify-center rounded-full bg-cream text-ink hover:bg-gold hover:scale-110 transition-all shadow-[0_0_20px_rgba(250,243,231,0.3)]"
           >
             <X size={28} weight="bold" />

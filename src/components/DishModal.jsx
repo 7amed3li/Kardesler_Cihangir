@@ -9,6 +9,7 @@ import { useAppContext } from "../context/AppContext";
 import PortionSelector from "./PortionSelector";
 import { portionUnitPrice, normalizePortion } from "../lib/portions";
 import { trackViewItem } from "@/lib/analytics";
+import { ariaLabels } from "../lib/ariaLabels";
 
 /**
  * Inline cart counter — shows (+) when qty is 0, or (- N +) when qty > 0.
@@ -16,7 +17,8 @@ import { trackViewItem } from "@/lib/analytics";
  * `portion` selects which (dish + portion) cart line the counter drives.
  */
 function CartCounter({ item, compact = false, portion = "full" }) {
-  const { addToCart, removeFromCart, getPortionQuantity, t } = useAppContext();
+  const { addToCart, removeFromCart, getPortionQuantity, t, lang } = useAppContext();
+  const a = ariaLabels(lang);
   const qty = getPortionQuantity(item.id, portion);
 
   const handleAdd = (e) => {
@@ -33,7 +35,7 @@ function CartCounter({ item, compact = false, portion = "full" }) {
     return (
       <button
         onClick={handleAdd}
-        aria-label="Add to cart"
+        aria-label={a.addToCart}
         className={`flex items-center justify-center bg-copper/90 hover:bg-copper text-cream transition-all duration-200 hover:scale-105 active:scale-95 ${
           compact ? "w-8 h-8 rounded-full" : "w-11 shrink-0 self-stretch rounded-md"
         }`}
@@ -52,7 +54,7 @@ function CartCounter({ item, compact = false, portion = "full" }) {
     >
       <button
         onClick={handleRemove}
-        aria-label="Decrease quantity"
+        aria-label={a.decreaseQty}
         className={`flex items-center justify-center rounded-full text-cream-dim hover:text-brick hover:bg-brick/10 transition-colors ${
           compact ? "w-6 h-6" : "w-10 h-10"
         }`}
@@ -69,7 +71,7 @@ function CartCounter({ item, compact = false, portion = "full" }) {
       </span>
       <button
         onClick={handleAdd}
-        aria-label="Increase quantity"
+        aria-label={a.increaseQty}
         className={`flex items-center justify-center rounded-full text-cream-dim hover:text-teal hover:bg-teal/10 transition-colors ${
           compact ? "w-6 h-6" : "w-10 h-10"
         }`}
@@ -93,6 +95,7 @@ export default function DishModal({
 }) {
   const { menuT, t, convertPrice, getLivePrice, getCurrencySymbol, lang, pricesLoading, pricesError } = useAppContext();
   const isRTL = lang === "ar" || lang === "fa";
+  const a = ariaLabels(lang);
   const [isFullscreenImage, setIsFullscreenImage] = useState(false);
   const isMounted = useMounted();
   // Selected portion — reset whenever a different dish is shown
@@ -171,7 +174,7 @@ export default function DishModal({
             {/* Close Button */}
             <button
               onClick={() => setIsOpen(false)}
-              aria-label="Close modal"
+              aria-label={a.closeModal}
               className={`absolute top-4 ${isRTL ? "start-4" : "end-4"} z-50 w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#6E4F1A] transition-colors border border-[#9C7A3F]/20`}
             >
               <X size={18} weight="bold" />
@@ -185,7 +188,7 @@ export default function DishModal({
                 {/* Zoom Button */}
                 <button
                   onClick={() => setIsFullscreenImage(true)}
-                  aria-label="View fullscreen image"
+                  aria-label={a.viewFullscreen}
                   className={`absolute bottom-4 ${isRTL ? "start-4" : "end-4"} z-20 w-9 h-9 flex items-center justify-center rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#6E4F1A] transition-all border border-[#9C7A3F]/30 shadow-md`}
                 >
                   <MagnifyingGlassPlus size={16} weight="bold" />
@@ -264,7 +267,7 @@ export default function DishModal({
               <div className="mt-2 flex items-stretch gap-2">
                 <button
                   onClick={() => setIsOpen(false)}
-                  aria-label="Close modal"
+                  aria-label={a.closeModal}
                   className={`${hideCart || !item ? "w-full" : "flex-1"} py-2.5 rounded-md bg-[#EDE3CE] text-[#2B2620] font-bold hover:bg-[#9C7A3F] hover:text-white transition-colors border border-[#9C7A3F]/30 text-xs uppercase tracking-wider`}
                 >
                   {t?.close || "Close"}
@@ -287,7 +290,7 @@ export default function DishModal({
         >
           <button
             onClick={() => setIsFullscreenImage(false)}
-            aria-label="Close fullscreen image"
+            aria-label={a.closeFullscreen}
             className="absolute top-6 end-6 z-[9999999] w-12 h-12 flex items-center justify-center rounded-full bg-cream text-ink hover:bg-gold hover:scale-110 transition-all shadow-[0_0_20px_rgba(250,243,231,0.3)]"
           >
             <X size={28} weight="bold" />

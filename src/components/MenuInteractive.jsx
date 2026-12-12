@@ -6,6 +6,7 @@ import { useAppContext } from "@/context/AppContext";
 import { portionUnitPrice, normalizePortion, getPortionOptions } from "@/lib/portions";
 import { trackViewItemList } from "@/lib/analytics";
 import { ASK_AI_TEXT, ASK_AI_PROVIDERS, askAiQuestion, askAiLinks } from "@/lib/askAi";
+import { ariaLabels } from "@/lib/ariaLabels";
 
 // Dish modal chunk downloads only when a dish is first opened.
 const DishModal = dynamic(() => import("@/components/DishModal"), { ssr: false });
@@ -25,6 +26,7 @@ const IDLE_PORTION = ["text-[#514A3C]"];
  * server-rendered sections instead of re-rendering 130 cards in React.
  */
 export default function MenuInteractive({ firstCategory, lang = "tr", labels = {} }) {
+  const a = ariaLabels(lang);
   const rootRef = useRef(null);
   // Server markup lives outside this client boundary (no flight
   // duplication); the island finds it by data-menu-root on mount.
@@ -100,7 +102,7 @@ export default function MenuInteractive({ firstCategory, lang = "tr", labels = {
             ${item.image ? "" : `<span data-price-badge class="text-[#6E4F1A] font-bold text-sm" style="font-family:var(--font-inter)">${price === null ? "-" : `${Number(price).toFixed(2)} ₺`}</span>`}
             <div class="flex items-center justify-between gap-2">
               <button type="button" data-ask-ai aria-haspopup="menu" aria-expanded="false" class="inline-flex items-center gap-1.5 rounded-full border border-[#D8C9AE] bg-white/70 px-3 py-2 text-xs font-bold text-[#5C4A2E] transition-colors hover:border-[#9C7A3F] hover:bg-white"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="shrink-0"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/><path d="M19 15l.9 3.1L23 19l-3.1.9L19 23l-.9-3.1L15 19l3.1-.9z"/></svg><span class="whitespace-nowrap">${esc(askText.label)}</span><svg data-ask-chevron width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 transition-transform duration-200"><path d="m6 9 6 6 6-6"/></svg></button>
-              <div data-counter><button data-add aria-label="Add to list" class="flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors w-8 h-8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div>
+              <div data-counter><button data-add aria-label="${a.addToList}" class="flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors w-8 h-8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div>
             </div>
             <div role="menu" data-ask-panel class="hidden overflow-hidden rounded-xl border border-[#E6DAC4] bg-[#FFFDF8]">${askPanel}</div>
           </div>
@@ -162,8 +164,8 @@ export default function MenuInteractive({ firstCategory, lang = "tr", labels = {
       const counter = card.querySelector("[data-counter]");
       if (counter) {
         counter.innerHTML = qty === 0
-          ? `<button data-add aria-label="Add to list" class="flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors w-8 h-8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>`
-          : `<div class="flex items-center min-h-[44px] rounded-lg border border-[#9C7A3F]/30 bg-[#EDE3CE] px-1.5 py-1 gap-1 shrink-0"><button data-remove aria-label="Decrease quantity" class="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-md text-[#2B2620] hover:text-[#A0422E] transition-colors"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14"/></svg></button><span class="text-center font-bold text-[#2B2620] w-5 text-xs">${qty}</span><button data-add aria-label="Increase quantity" class="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-md text-[#2B2620] hover:text-[#4E5F4C] transition-colors"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div>`;
+          ? `<button data-add aria-label="${a.addToList}" class="flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors w-8 h-8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>`
+          : `<div class="flex items-center min-h-[44px] rounded-lg border border-[#9C7A3F]/30 bg-[#EDE3CE] px-1.5 py-1 gap-1 shrink-0"><button data-remove aria-label="${a.decreaseQty}" class="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-md text-[#2B2620] hover:text-[#A0422E] transition-colors"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14"/></svg></button><span class="text-center font-bold text-[#2B2620] w-5 text-xs">${qty}</span><button data-add aria-label="${a.increaseQty}" class="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-md text-[#2B2620] hover:text-[#4E5F4C] transition-colors"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div>`;
       }
     });
   }, [cart, currency, exchangeRates, getLivePrice, convertPrice, pricesLoading]);
@@ -326,8 +328,8 @@ export default function MenuInteractive({ firstCategory, lang = "tr", labels = {
         const counter = card.querySelector("[data-counter]");
         if (counter) {
           counter.innerHTML = qty === 0
-            ? `<button data-add aria-label="Add to list" class="flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors w-8 h-8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>`
-            : `<div class="flex items-center min-h-[44px] rounded-lg border border-[#9C7A3F]/30 bg-[#EDE3CE] px-1.5 py-1 gap-1 shrink-0"><button data-remove aria-label="Decrease quantity" class="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-md text-[#2B2620] hover:text-[#A0422E] transition-colors"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14"/></svg></button><span class="text-center font-bold text-[#2B2620] w-5 text-xs">${qty}</span><button data-add aria-label="Increase quantity" class="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-md text-[#2B2620] hover:text-[#4E5F4C] transition-colors"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div>`;
+            ? `<button data-add aria-label="${a.addToList}" class="flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors w-8 h-8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>`
+            : `<div class="flex items-center min-h-[44px] rounded-lg border border-[#9C7A3F]/30 bg-[#EDE3CE] px-1.5 py-1 gap-1 shrink-0"><button data-remove aria-label="${a.decreaseQty}" class="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-md text-[#2B2620] hover:text-[#A0422E] transition-colors"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14"/></svg></button><span class="text-center font-bold text-[#2B2620] w-5 text-xs">${qty}</span><button data-add aria-label="${a.increaseQty}" class="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-md text-[#2B2620] hover:text-[#4E5F4C] transition-colors"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div>`;
         }
       }
       return;

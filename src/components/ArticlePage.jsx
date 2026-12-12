@@ -15,6 +15,7 @@ import lateNightTranslations from "@/i18n/lateNightTranslations";
 import { menuTranslations } from "@/i18n/translations";
 import { menuData } from "@/data/menuData";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
+import { platforms } from "@/data/reviewsData";
 import FaqAccordion from "@/components/FaqAccordion";
 
 /**
@@ -109,7 +110,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "4.6",
-      reviewCount: "1743",
+      reviewCount: String(platforms[0].totalCountNumber),
     },
     sameAs: [
       RESTAURANT_INFO.instagram,

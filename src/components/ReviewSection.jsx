@@ -15,6 +15,7 @@ import {
   Flame
 } from "lucide-react";
 import { platforms as fallbackPlatforms, reviewsList as fallbackReviews } from "../data/reviewsData";
+import { ariaLabels, fillLabel } from "../lib/ariaLabels";
 
 // Platform brand icons
 const PlatformIcon = ({ id, size = "md" }) => {
@@ -360,14 +361,14 @@ export default function ReviewSection() {
         <div className="flex items-center justify-end gap-2 mb-3 px-2">
           <button
             onClick={() => handleScrollManual("left")}
-            aria-label="Previous Reviews"
+            aria-label={ariaLabels(lang).previousReviews}
             className="w-8 h-8 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 flex items-center justify-center text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
           >
             <ChevronLeft size={16} />
           </button>
           <button
             onClick={() => handleScrollManual("right")}
-            aria-label="Next Reviews"
+            aria-label={ariaLabels(lang).nextReviews}
             className="w-8 h-8 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 flex items-center justify-center text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
           >
             <ChevronRight size={16} />
@@ -475,7 +476,7 @@ export default function ReviewSection() {
                     href={item.link || currentPlatform?.writeReviewUrl || currentPlatform?.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`Verify ${item.author}'s review on ${currentPlatform?.name}`}
+                    aria-label={fillLabel(ariaLabels(lang).verifyReview, { author: item.author, platform: currentPlatform?.name })}
                     className="p-1.5 rounded-md bg-[#EDE3CE] text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
                     title={labels.verifyLink[lang] || labels.verifyLink.en}
                   >

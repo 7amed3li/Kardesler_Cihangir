@@ -8,6 +8,7 @@ const LanguageSwitcher = dynamic(() => import("./LanguageSwitcher"), { ssr: fals
 const CurrencySwitcher = dynamic(() => import("./CurrencySwitcher"), { ssr: false });
 import { useAppContext } from "../context/AppContext";
 import { Menu, House, BookOpen, Info, Phone, MapPin, Coffee, CalendarDays } from "lucide-react";
+import { ariaLabels } from "../lib/ariaLabels";
 
 // Interactive island of the header: reserve button, language/currency
 // switchers and the nav dropdown. Logo and labels render on the server.
@@ -56,7 +57,7 @@ export default function HeaderActions({ labels, guideHref, breakfastHref, lang =
             onPointerDown={loadSwitchers}
             onPointerEnter={loadSwitchers}
             onFocus={loadSwitchers}
-            aria-label="TRY Selected Currency: Türk Lirası"
+            aria-label={`TRY ${ariaLabels(lang).selectedCurrency}: Türk Lirası`}
             className="flex items-center gap-1.5 px-3 py-1.5 rounded-md border transition-colors h-9 text-xs font-semibold bg-[#F7F2E7] border-[#9C7A3F]/30 text-[#2B2620] hover:border-[#9C7A3F]"
           >
             <span>₺</span><span className="tracking-wider">TRY</span>
@@ -65,7 +66,7 @@ export default function HeaderActions({ labels, guideHref, breakfastHref, lang =
             onPointerDown={loadSwitchers}
             onPointerEnter={loadSwitchers}
             onFocus={loadSwitchers}
-            aria-label={`${langShort} Selected Language`}
+            aria-label={`${langShort} ${ariaLabels(lang).selectedLanguage}`}
             className="flex items-center gap-1.5 px-3 py-1.5 rounded-md border transition-colors h-9 text-xs font-semibold bg-[#F7F2E7] border-[#9C7A3F]/30 text-[#2B2620] hover:border-[#9C7A3F]"
           >
             <span className="text-sm leading-none" aria-hidden="true">{langFlag}</span>
@@ -77,7 +78,7 @@ export default function HeaderActions({ labels, guideHref, breakfastHref, lang =
         <button
           onClick={() => setIsMenuOpen(!isMenuOpen)}
           className={`w-10 h-10 flex items-center justify-center rounded-md border transition-colors ${isMenuOpen ? "bg-[#9C7A3F]/20 border-[#9C7A3F] text-[#6E4F1A]" : "bg-[#F7F2E7] border-[#9C7A3F]/30 text-[#2B2620] hover:border-[#9C7A3F]"}`}
-          aria-label="Menu"
+          aria-label={ariaLabels(lang).navigationMenu}
         >
           <Menu size={20} />
         </button>

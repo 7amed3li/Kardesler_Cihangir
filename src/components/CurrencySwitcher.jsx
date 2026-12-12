@@ -4,10 +4,11 @@ import React, { useState, useRef, useEffect } from "react";
 import { ChevronDown, Check } from "lucide-react";
 import { useAppContext } from "../context/AppContext";
 import SaudiRiyalIcon from "./SaudiRiyalIcon";
+import { ariaLabels } from "../lib/ariaLabels";
 export { SaudiRiyalIcon };
 
 export default function CurrencySwitcher() {
-  const { currency, changeCurrency } = useAppContext();
+  const { currency, changeCurrency, lang } = useAppContext();
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef(null);
 
@@ -38,7 +39,7 @@ export default function CurrencySwitcher() {
     <div className="relative" ref={dropdownRef}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        aria-label={`Current Currency: ${currency}`}
+        aria-label={`${ariaLabels(lang).currentCurrency}: ${currency}`}
         className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md border transition-colors h-9 text-xs font-semibold ${
           isOpen
             ? "bg-[#9C7A3F]/20 border-[#9C7A3F] text-[#6E4F1A]"

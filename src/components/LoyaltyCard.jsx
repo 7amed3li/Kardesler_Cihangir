@@ -3,9 +3,10 @@
 import React, { useState, useEffect } from "react";
 import { Gift, X } from "lucide-react";
 import { useAppContext } from "../context/AppContext";
+import { ariaLabels } from "../lib/ariaLabels";
 
 export default function LoyaltyCard() {
-  const { t } = useAppContext();
+  const { t, lang } = useAppContext();
   const [isOpen, setIsOpen] = useState(false);
   const [visits, setVisits] = useState(0);
 
@@ -27,7 +28,7 @@ export default function LoyaltyCard() {
     <>
       <button
         onClick={() => setIsOpen(true)}
-        aria-label="Loyalty Card"
+        aria-label={ariaLabels(lang).loyaltyCard}
         className="flex items-center gap-2 p-2 rounded-full bg-white/10 hover:bg-white/20 transition-all border border-white/10 backdrop-blur-md"
       >
         <Gift size={20} className="text-[#D4AF37]" />
@@ -48,7 +49,7 @@ export default function LoyaltyCard() {
             {/* Close Button - Top Right */}
             <button
               onClick={closeModal}
-              aria-label="Close modal"
+              aria-label={ariaLabels(lang).closeModal}
               className="absolute top-4 end-4 w-8 h-8 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 text-gray-400 hover:text-white transition-all z-10"
             >
               <X size={18} />

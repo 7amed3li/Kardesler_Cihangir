@@ -3,9 +3,10 @@
 import React, { useRef, useState, useEffect } from "react";
 import { useAppContext } from "../context/AppContext";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ariaLabels } from "../lib/ariaLabels";
 
 export default function MenuSelector({ categories, activeCategory, setActiveCategory }) {
-  const { menuT } = useAppContext();
+  const { menuT, lang } = useAppContext();
   const scrollRef = useRef(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(false);
@@ -34,7 +35,7 @@ export default function MenuSelector({ categories, activeCategory, setActiveCate
       {canScrollLeft && (
         <button 
           onClick={() => scroll(-1)} 
-          aria-label="Scroll left"
+          aria-label={ariaLabels(lang).scrollLeft}
           className="absolute start-0 top-0 bottom-0 z-10 w-10 flex items-center justify-center bg-gradient-to-r from-[#EDE3CE] via-[#EDE3CE]/80 to-transparent"
         >
           <ChevronLeft size={18} className="text-[#514A3C]" />
@@ -45,7 +46,7 @@ export default function MenuSelector({ categories, activeCategory, setActiveCate
       {canScrollRight && (
         <button 
           onClick={() => scroll(1)} 
-          aria-label="Scroll right"
+          aria-label={ariaLabels(lang).scrollRight}
           className="absolute end-0 top-0 bottom-0 z-10 w-10 flex items-center justify-center bg-gradient-to-l from-[#EDE3CE] via-[#EDE3CE]/80 to-transparent"
         >
           <ChevronRight size={18} className="text-[#514A3C]" />

@@ -4,6 +4,7 @@ import React, { useState, useRef, useEffect } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { ChevronDown, Check, Globe } from "lucide-react";
 import { useAppContext } from "../context/AppContext";
+import { ariaLabels } from "../lib/ariaLabels";
 
 const languagesConfig = [
   { code: "tr", name: "Türkçe", short: "TR", flag: "🇹🇷" },
@@ -88,7 +89,7 @@ export default function LanguageSwitcher() {
     <div className="relative" ref={dropdownRef}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        aria-label={`${currentLangObj.short} Selected Language: ${currentLangObj.name}`}
+        aria-label={`${currentLangObj.short} ${ariaLabels(lang).selectedLanguage}: ${currentLangObj.name}`}
         className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md border transition-colors h-9 text-xs font-semibold ${
           isOpen
             ? "bg-[#9C7A3F]/20 border-[#9C7A3F] text-[#6E4F1A]"

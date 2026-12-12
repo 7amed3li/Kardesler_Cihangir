@@ -11,6 +11,7 @@ import ReviewSectionLazy from "@/components/ReviewSectionLazy";
 import FaqAccordion from "@/components/FaqAccordion";
 import menuFaqTranslations from "@/i18n/menuFaqTranslations";
 import { ASK_AI_TEXT, ASK_AI_PROVIDERS, askAiQuestion, askAiLinks } from "@/lib/askAi";
+import { ariaLabels } from "@/lib/ariaLabels";
 
 const featuredDishes = [
   { id: "karisik_kebap_2", image: "/images/28-Karisik-Kebap_2.webp", badgeKey: "signature", defaultBadge: "ŞEFİN SEÇİMİ" },
@@ -165,7 +166,7 @@ function DishCard({ item, lang, t, menuT, prices, priority = false }) {
               <svg data-ask-chevron width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 transition-transform duration-200"><path d="m6 9 6 6 6-6" /></svg>
             </button>
             <div data-counter>
-              <button data-add aria-label="Add to list" className="flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors w-8 h-8">
+              <button data-add aria-label={ariaLabels(lang).addToList} className="flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors w-8 h-8">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M12 5v14M5 12h14" /></svg>
               </button>
             </div>

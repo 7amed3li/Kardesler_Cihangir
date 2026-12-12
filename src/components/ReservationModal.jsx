@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useMemo } from "react";
 import Link from "next/link";
 import { useAppContext } from "@/context/AppContext";
+import { ariaLabels } from "@/lib/ariaLabels";
 import { X, Calendar, Clock, Users, User, MessageCircle, Phone, CheckCircle } from "lucide-react";
 
 // Restaurant WhatsApp number — the same wa.me number used across the site
@@ -534,7 +535,7 @@ export default function ReservationModal({ isOpen, onClose }) {
         <button
           onClick={onClose}
           className="absolute top-4 end-4 w-9 h-9 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/20 flex items-center justify-center text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
-          aria-label="Close"
+          aria-label={ariaLabels(lang).close}
         >
           <X size={18} />
         </button>
