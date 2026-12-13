@@ -2,6 +2,7 @@ import Link from "next/link";
 import { MapPin, Phone, Clock, MessageCircle, ChevronRight, ChevronLeft, Flame } from "lucide-react";
 import PaymentMethods from "./PaymentMethods";
 import RestaurantMap from "./RestaurantMap";
+import FooterStories from "./FooterStories";
 
 export default function Footer({ lang = "tr", t = {} }) {
   const currentYear = new Date().getFullYear();
@@ -326,6 +327,8 @@ export default function Footer({ lang = "tr", t = {} }) {
             </div>
           </div>
         </div>
+
+        <FooterStories lang={lang} />
 
         {/* Dark-themed Google Maps Embed */}
         <RestaurantMap heightClass="h-48 sm:h-56" className="mb-8" />
