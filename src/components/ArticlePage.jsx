@@ -17,6 +17,7 @@ import { menuData } from "@/data/menuData";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 import { platforms } from "@/data/reviewsData";
 import FaqAccordion from "@/components/FaqAccordion";
+import ArticleImage from "@/components/ArticleImage";
 
 /**
  * Shared renderer for the story and guide pages (dish stories, first-visit
@@ -211,6 +212,10 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
               <span>{t.btnDirections}</span>
             </a>
           </div>
+
+          {t.heroImage && (
+            <ArticleImage image={t.heroImage} priority className="mx-auto max-w-3xl pt-4" />
+          )}
         </div>
       </section>
 
@@ -256,6 +261,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
                 {para}
               </p>
             ))}
+            {section.image && <ArticleImage image={section.image} className="pt-4" />}
             {section.link && (
               <p>
                 <Link

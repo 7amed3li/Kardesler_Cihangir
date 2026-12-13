@@ -18,6 +18,21 @@ export default {
           "There is a second reason to ask, and it is not money. A study carried out in ten restaurants in Gaziantep in December 2019 weighed what came back from serpme tables and found 0.39 kilos of food thrown away per person in a single breakfast, with bread and pastries making up the largest share. A mountain of plates nobody touches is not generosity. It is food cooked to be photographed, then binned.",
           "A table sized to what will actually be eaten beats a table sized for show. Smaller plates that get topped up when you ask, hot dishes ordered after you have seen the spread rather than all at once, and bread that arrives warm in rounds instead of in one cold pile: that is how a serpme stays generous without the waste. Ask what can be refilled and whether refills are charged, then order the extras once you know how hungry you really are. Ask us the same three questions before you sit down in Cihangir. A kitchen that answers them plainly has nothing to hide."
         ]
+      },
+      {
+        title: "How a real serpme unfolds, plate by plate",
+        paras: [
+          "Nothing arrives in strict courses, yet a good serpme still has a rhythm. It starts cold: cheeses with different tempers, black and green olives, jams, and honey poured over kaymak, all picked at with torn bread and simit while the table settles. Then the hot pan lands in the middle, eggs or menemen cooked to order, and the meal changes gear. You mop, you dip, you go back to the cheese. The sweet plates are not dessert at the end; they run through the whole breakfast, a bite of bal kaymak between two savoury ones.",
+          "Tea is not a side drink here, it is the metronome. Turkish tea brews strong in the upper pot of the çaydanlık and is diluted to taste in the tulip glass, so one person can drink it dark, tavşan kanı, the colour of rabbit blood, while the other takes it light. Glasses are small on purpose. They empty, they are refilled hot, and nobody is in a hurry to finish, because the refill is the conversation continuing. A serpme without tea going round is just a lot of small plates."
+        ]
+      },
+      {
+        title: "Ordering for two, and the manners of the shared table",
+        paras: [
+          "Our spread is built for two people and served every day from 09:00 to 13:00, so order one serpme for the pair of you, then look at the table before adding anything hot. That pause matters. Menemen, sucuklu yumurta or a gözleme ordered after you have seen the spread is a pleasure; the same dishes ordered blind at the start are how breakfast turns into waste. Come near 09:00 for a quiet, unhurried table, or late in the morning and let breakfast slide towards lunch, which is exactly what the 13:00 finish allows.",
+          "Sharing has its own etiquette, and it is simple. Eat from the middle, take a little, and leave the last piece of anything for the other person to offer back to you. Tear bread rather than cutting it, use it to scoop menemen straight from the pan, and never claim a whole plate as yours. If one of you wants the final spoon of bal kaymak, the polite move is to push it across and watch it come back. That small back and forth is the whole point of the table."
+        ],
+        image: { src: "/images/gozleme_cesitleri.webp", alt: "Gözleme varieties at Kardeşler, thin flatbreads folded and cooked on the griddle", caption: "Gözleme is the hot extra people add once they have seen how full the table already is." }
       }
     ],
     faq: [
@@ -28,6 +43,14 @@ export default {
       {
         q: "Can one person order serpme kahvaltı, and is tea included?",
         a: "It depends on the place, which is exactly why you ask before sitting down. Many kitchens set a minimum of two people for a spread and offer a single breakfast plate instead if you are alone. Tea is included in some places and charged by the glass in others. Ask about the minimum, the tea, and which hot dishes are extras, and you will know the real cost before the first plate arrives."
+      },
+      {
+        q: "In what order should we eat a serpme kahvaltı?",
+        a: "There is no strict order, but the natural rhythm is cold plates first, cheeses, olives, jams and honey with kaymak, then the hot eggs or menemen when the pan arrives, with tea refilled throughout. Go back and forth between savoury and sweet; that is how the table is meant to be eaten."
+      },
+      {
+        q: "We are two people. Should we add menemen or gözleme to the serpme?",
+        a: "Order the serpme for two first and see the table, then decide. It already holds more than 15 items, so many couples add just one hot dish to share, a menemen or a gözleme, rather than ordering everything at once. Breakfast runs from 09:00 to 13:00, so there is time to order in rounds."
       }
     ]
   },
@@ -50,6 +73,21 @@ export default {
           "Sormak için ikinci bir sebep daha var ve o para değil. Aralık 2019'da Gaziantep'te on restoranda yapılan bir çalışma, serpme masalarından geri dönenleri tartmış ve tek bir kahvaltıda kişi başına 0,39 kilo yiyeceğin çöpe gittiğini bulmuş, en büyük payı da ekmek ve hamur işleri almış. Kimsenin dokunmadığı tabak dağı cömertlik değildir. Fotoğrafı çekilmek için pişirilip sonra çöpe atılan yemektir.",
           "Gerçekten yenecek kadar hazırlanan masa, gösteri için hazırlanan masayı her zaman yener. İstediğinizde tazelenen küçük tabaklar, serpme önünüze geldikten sonra sipariş edilen sıcaklar ve tek seferde soğuk bir yığın yerine turlar halinde sıcak gelen ekmek: serpme böyle hem cömert kalır hem israf etmez. Neyin tazelenebildiğini ve tazelemenin ücretli olup olmadığını sorun, ekstraları da ne kadar aç olduğunuzu gördükten sonra söyleyin. Cihangir'de oturmadan önce aynı üç soruyu bize de sorun. Bunlara net cevap veren mutfağın saklayacak bir şeyi yoktur."
         ]
+      },
+      {
+        title: "Gerçek bir serpme tabak tabak nasıl ilerler",
+        paras: [
+          "Hiçbir şey katı bir sırayla gelmez ama iyi bir serpmenin yine de bir ritmi vardır. Soğuklarla başlanır: her biri başka karakterde peynirler, siyah ve yeşil zeytinler, reçeller ve kaymağın üstüne dökülmüş bal; masa yerleşirken koparılmış ekmek ve simitle azar azar yenir. Sonra sıcak tava ortada yerini alır, sipariş üstüne pişmiş yumurta ya da menemen, ve yemek vites değiştirir. Bandırırsınız, daldırırsınız, peynire geri dönersiniz. Tatlı tabaklar sonda gelen tatlı değildir; kahvaltının tamamına yayılır, iki tuzlu lokma arasında bir lokma bal kaymak.",
+          "Çay burada yan içecek değildir, metronomdur. Çay çaydanlığın üstünde koyu demlenir, ince belli bardakta zevke göre açılır; biri tavşan kanı koyu içerken diğeri açık içebilir. Bardaklar bilerek küçüktür. Biter, sıcak tazelenir ve kimsenin bitirmek için acelesi yoktur, çünkü tazelenen çay sohbetin devamıdır. Çayın dönmediği bir serpme, sadece bir sürü küçük tabaktır."
+        ]
+      },
+      {
+        title: "İki kişi sipariş vermek ve paylaşılan masanın adabı",
+        paras: [
+          "Serpmemiz 2 kişilik hazırlanır ve her gün 09.00 ile 13.00 arasında servis edilir; yani ikiniz için bir serpme söyleyin, sonra sıcak bir şey eklemeden önce masaya bakın. O duraklama önemlidir. Masayı gördükten sonra söylenen menemen, sucuklu yumurta ya da gözleme keyiftir; başta körlemesine söylenen aynı tabaklar kahvaltıyı israfa çevirir. Sakin ve acelesiz bir masa için 09.00'a yakın gelin ya da sabah geç gelip kahvaltının öğlene kaymasına izin verin; 13.00 bitişi tam bunu sağlar.",
+          "Paylaşmanın da kendi adabı vardır ve basittir. Ortadan yiyin, azar azar alın ve her şeyin son parçasını, karşınızdakinin size geri ikram etmesi için bırakın. Ekmeği kesmek yerine koparın, menemene doğrudan tavadan bandırın ve hiçbir tabağı tamamen kendinize ayırmayın. İkinizden biri son kaşık bal kaymağı istiyorsa nazik hareket onu karşıya itmek ve geri gelişini izlemektir. O küçük gidip gelme, masanın bütün maksadıdır."
+        ],
+        image: { src: "/images/gozleme_cesitleri.webp", alt: "Kardeşler'de gözleme çeşitleri, sacda pişmiş incecik katlanmış gözlemeler", caption: "Gözleme, masanın ne kadar dolu olduğunu gördükten sonra eklenen sıcak çeşittir." }
       }
     ],
     faq: [
@@ -60,6 +98,14 @@ export default {
       {
         q: "Tek kişi serpme kahvaltı söyleyebilir mi, çay dahil mi?",
         a: "Mekâna göre değişir, oturmadan önce sormanızın sebebi de tam budur. Birçok mutfak serpme için en az iki kişi şartı koyar, yalnızsanız onun yerine tek kişilik kahvaltı tabağı önerir. Çay bazı yerlerde dahildir, bazılarında bardak başına yazılır. En az kaç kişilik olduğunu, çayı ve hangi sıcakların ekstra olduğunu sorun, ilk tabak gelmeden gerçek hesabı bilin."
+      },
+      {
+        q: "Serpme kahvaltıyı hangi sırayla yemeliyiz?",
+        a: "Katı bir sıra yoktur ama doğal ritim şöyledir: önce soğuk tabaklar, peynirler, zeytinler, reçeller ve bal kaymak; sonra tava geldiğinde sıcak yumurta ya da menemen; çay da baştan sona tazelenir. Tuzlu ile tatlı arasında gidip gelin; masa böyle yenmek için kurulur."
+      },
+      {
+        q: "İki kişiyiz. Serpmeye menemen ya da gözleme eklemeli miyiz?",
+        a: "Önce 2 kişilik serpmeyi söyleyip masayı görün, sonra karar verin. Zaten 15'ten fazla çeşit vardır, bu yüzden birçok çift her şeyi bir anda söylemek yerine paylaşacak tek bir sıcak ekler: bir menemen ya da bir gözleme. Kahvaltı 09.00 ile 13.00 arasında olduğu için tur tur söyleyecek vakit vardır."
       }
     ]
   },
@@ -82,6 +128,21 @@ export default {
           "وهناك سبب ثان للسؤال، وليس المال. دراسة أجريت في عشرة مطاعم في غازي عنتاب في ديسمبر 2019 وزنت ما يعود من سفرات السربمه، فوجدت أن 0.39 كيلو من الطعام يرمى عن كل شخص في فطور واحد، وأن الخبز والمعجنات تأخذ النصيب الأكبر من هذا الهدر. جبل الأطباق الذي لا يلمسه أحد ليس كرما، بل طعام طبخ ليصور ثم يرمى.",
           "السفرة المضبوطة على قدر ما سيؤكل فعلا تتفوق دائما على سفرة العرض. أطباق صغيرة تجدد حين تطلب، وأطباق ساخنة تطلبها بعد أن ترى السفرة لا كلها دفعة واحدة، وخبز يأتي ساخنا على دفعات بدل كومة باردة واحدة: هكذا يبقى السربمه كريما بلا هدر. اسأل عما يمكن تجديده وهل التجديد بحساب إضافي، ثم اطلب الإضافات بعد أن تعرف جوعك الحقيقي. واسألنا الأسئلة الثلاثة نفسها قبل أن تجلس في جيهانغير، فالمطبخ الذي يجيب بوضوح ليس عنده ما يخفيه."
         ]
+      },
+      {
+        title: "كيف تسير السربمه الحقيقية طبقًا بعد طبق",
+        paras: [
+          "لا شيء يصل بترتيب صارم، لكن للسربمه الجيدة إيقاعها. تبدأ بالبارد: أجبان لكل منها طبع مختلف، وزيتون أسود وأخضر، ومربيات، وعسل ينسكب فوق القشطة، تؤكل قليلًا قليلًا مع خبز ممزق وسميت بينما تستقر الطاولة. ثم تحط المقلاة الساخنة في الوسط، بيض أو مينيمين يُطهى عند الطلب، فيتغير إيقاع الأكل. تغمس، وتغرف، وتعود إلى الجبن. والأطباق الحلوة ليست تحلية في النهاية، بل تسري في الإفطار كله، لقمة بال قيمق بين لقمتين مالحتين.",
+          "الشاي هنا ليس مشروبًا جانبيًا، بل هو ضابط الإيقاع. يُخمر الشاي التركي مركزًا في الإبريق العلوي من الشايدانليك ويُخفف في الكوب الرفيع حسب الذوق، فيشربه واحد غامقًا بلون دم الأرنب كما يقول الأتراك، ويشربه الآخر فاتحًا. الأكواب صغيرة عن قصد. تفرغ فتُجدد ساخنة، ولا أحد مستعجل على الانتهاء، لأن التجديد هو استمرار الحديث. سربمه لا يدور فيها الشاي ليست سوى أطباق صغيرة كثيرة."
+        ]
+      },
+      {
+        title: "الطلب لشخصين وآداب الطاولة المشتركة",
+        paras: [
+          "سربمه عندنا تُحضر لشخصين وتُقدم كل يوم من التاسعة صباحًا حتى الواحدة ظهرًا، فاطلبا سربمه واحدة لكليكما، ثم انظرا إلى الطاولة قبل إضافة أي طبق ساخن. هذه الوقفة مهمة. المينيمين أو بيض السجق أو الجوزلمه بعد رؤية السفرة متعة، أما طلبها كلها على العمياء في البداية فيحول الإفطار إلى هدر. تعاليا قرب التاسعة لطاولة هادئة بلا عجلة، أو في آخر الصباح ودعا الإفطار ينزلق نحو الغداء، فهذا بالضبط ما يتيحه الانتهاء في الواحدة.",
+          "للمشاركة آدابها وهي بسيطة. كلا من الوسط، وخذا قليلًا، واتركا آخر قطعة من كل شيء ليعرضها عليكما الطرف الآخر من جديد. مزقا الخبز بدل قطعه، واغمساه في المينيمين من المقلاة مباشرة، ولا تستأثرا بطبق كامل. إن أراد أحدكما آخر ملعقة بال قيمق، فالحركة المهذبة أن يدفعها إلى الطرف الآخر ويراها تعود إليه. هذا الذهاب والإياب الصغير هو مقصد الطاولة كله."
+        ],
+        image: { src: "/images/gozleme_cesitleri.webp", alt: "أنواع الجوزلمه عند كارديشلر، فطائر رقيقة مطوية مطهوة على الصاج", caption: "الجوزلمه هي الإضافة الساخنة التي يطلبها الناس بعد أن يروا كم امتلأت الطاولة." }
       }
     ],
     faq: [
@@ -92,6 +153,14 @@ export default {
       {
         q: "هل يستطيع شخص واحد طلب السربمه، وهل الشاي مشمول؟",
         a: "يختلف الأمر من مكان لآخر، وهذا بالضبط سبب السؤال قبل الجلوس. مطابخ كثيرة تشترط شخصين على الأقل للسربمه وتقترح طبق فطور فردي إن كنت وحدك. والشاي مشمول في أماكن ويحسب بالكوب في أماكن أخرى. اسأل عن الحد الأدنى والشاي والأطباق الساخنة الإضافية، وستعرف الحساب الحقيقي قبل وصول أول طبق."
+      },
+      {
+        q: "بأي ترتيب نأكل سربمه كهفالتي؟",
+        a: "لا ترتيب صارم، لكن الإيقاع الطبيعي هو الأطباق الباردة أولًا، الأجبان والزيتون والمربيات والعسل مع القشطة، ثم البيض الساخن أو المينيمين حين تصل المقلاة، والشاي يُجدد طوال الوقت. تنقلا بين المالح والحلو، فهكذا تُؤكل هذه الطاولة."
+      },
+      {
+        q: "نحن شخصان، هل نضيف مينيمين أو جوزلمه إلى السربمه؟",
+        a: "اطلبا السربمه لشخصين أولًا وانظرا إلى الطاولة ثم قررا. فيها أصلًا أكثر من 15 صنفًا، لذلك يضيف كثيرون طبقًا ساخنًا واحدًا للمشاركة، مينيمين أو جوزلمه، بدل طلب كل شيء دفعة واحدة. والإفطار من التاسعة حتى الواحدة، فهناك وقت للطلب على دفعات."
       }
     ]
   },
@@ -114,6 +183,21 @@ export default {
           "Есть вторая причина спрашивать, и дело не в деньгах. Исследование, проведённое в декабре 2019 года в десяти ресторанах Газиантепа, взвесило то, что возвращалось со столов серпме, и нашло 0,39 килограмма еды, выброшенной на одного человека за один завтрак, причём большую часть составили хлеб и выпечка. Гора тарелок, к которым никто не притронулся, это не щедрость. Это еда, приготовленная для фотографии, а потом отправленная в мусор.",
           "Стол, рассчитанный на то, что реально съедят, всегда лучше стола напоказ. Маленькие тарелки, которые пополняют по вашей просьбе, горячие блюда, заказанные после того, как вы увидели завтрак, а не все сразу, и хлеб, который приносят тёплым порциями вместо одной холодной кучи: так серпме остаётся щедрым без отходов. Спросите, что можно пополнить и платное ли пополнение, а добавки заказывайте, когда поймёте, насколько вы на самом деле голодны. Задайте те же три вопроса нам, прежде чем садиться в Джихангире. Кухне, которая отвечает прямо, скрывать нечего."
         ]
+      },
+      {
+        title: "Как настоящий серпме разворачивается тарелка за тарелкой",
+        paras: [
+          "Ничего не подают в строгом порядке, но у хорошего серпме всё равно есть ритм. Начинается с холодного: сыры с разным характером, чёрные и зелёные оливки, джемы и мёд, налитый поверх каймака, всё это пробуют понемногу с отломленным хлебом и симитом, пока стол усаживается. Потом в середину встаёт горячая сковорода, яйца или менемен под заказ, и завтрак переключает скорость. Макаете, зачерпываете, возвращаетесь к сыру. Сладкие тарелки здесь не десерт в конце, они проходят через весь завтрак: кусочек бал каймака между двумя солёными.",
+          "Чай здесь не напиток вприкуску, а метроном. Турецкий чай заваривают крепким в верхнем чайнике чайданлыка и разбавляют по вкусу в стакане-тюльпане, поэтому один пьёт его тёмным, тавшан каны, цвета заячьей крови, а другой светлым. Стаканы маленькие специально. Они пустеют, их снова наливают горячими, и никто не торопится закончить, потому что подлитый чай это продолжение разговора. Серпме, где чай не ходит по кругу, это просто много маленьких тарелок."
+        ]
+      },
+      {
+        title: "Заказ на двоих и манеры общего стола",
+        paras: [
+          "Наш серпме готовят на двоих и подают каждый день с 09:00 до 13:00, поэтому закажите один серпме на вас двоих, а потом посмотрите на стол, прежде чем добавлять что-то горячее. Эта пауза важна. Менемен, яйца с суджуком или гёзлеме, заказанные после того, как вы увидели стол, это удовольствие; те же блюда, заказанные вслепую в начале, превращают завтрак в отходы. Приходите ближе к 09:00 ради тихого стола без спешки или поздно утром, и пусть завтрак перетекает в обед: именно это и позволяет подача до 13:00.",
+          "У совместного стола есть свои манеры, и они простые. Ешьте из середины, берите понемногу и оставляйте последний кусочек каждого блюда, чтобы другой предложил его вам обратно. Хлеб ломайте, а не режьте, макайте его в менемен прямо из сковороды и никогда не присваивайте целую тарелку себе. Если кто-то из вас хочет последнюю ложку бал каймака, вежливый ход: подтолкнуть её через стол и смотреть, как она возвращается. Это маленькое движение туда и обратно и есть весь смысл стола."
+        ],
+        image: { src: "/images/gozleme_cesitleri.webp", alt: "Виды гёзлеме в Kardeşler, тонкие лепёшки, сложенные и испечённые на садже", caption: "Гёзлеме это горячая добавка, которую заказывают, уже увидев, насколько полон стол." }
       }
     ],
     faq: [
@@ -124,6 +208,14 @@ export default {
       {
         q: "Можно ли заказать серпме на одного, и включён ли чай?",
         a: "Зависит от места, и именно поэтому спрашивают до того, как сесть. Многие кухни ставят минимум в два человека для такого завтрака и предлагают вместо него тарелку завтрака на одного, если вы пришли в одиночку. Чай где-то включён, а где-то считается по стаканам. Спросите про минимум, чай и горячие добавки, и вы будете знать настоящий счёт до первой тарелки."
+      },
+      {
+        q: "В каком порядке есть серпме кахвалты?",
+        a: "Строгого порядка нет, но естественный ритм такой: сначала холодные тарелки, сыры, оливки, джемы и мёд с каймаком, потом горячие яйца или менемен, когда приходит сковорода, а чай подливают всё время. Ходите между солёным и сладким: так этот стол и едят."
+      },
+      {
+        q: "Нас двое. Стоит ли добавлять к серпме менемен или гёзлеме?",
+        a: "Сначала закажите серпме на двоих и посмотрите на стол, потом решайте. В нём уже больше 15 позиций, поэтому многие пары добавляют только одно горячее блюдо на двоих, менемен или гёзлеме, вместо того чтобы заказывать всё сразу. Завтрак идёт с 09:00 до 13:00, так что время заказывать по кругу есть."
       }
     ]
   },
@@ -146,6 +238,21 @@ export default {
           "دلیل دومی هم برای پرسیدن هست و پول نیست. پژوهشی که در دسامبر ۲۰۱۹ در ده رستوران غازی‌آنتپ انجام شد، آنچه از سفره‌های سرپمه برمی‌گشت را وزن کرد و به این نتیجه رسید که در یک صبحانه به ازای هر نفر ۰٫۳۹ کیلو غذا دور ریخته می‌شود و بزرگ‌ترین سهم را نان و شیرینی‌ها دارند. کوه بشقاب‌هایی که هیچ‌کس دستشان نزده سخاوت نیست. غذایی است که برای عکس پخته شده و بعد به سطل زباله رفته است.",
           "سفره‌ای که به اندازه آنچه واقعاً خورده می‌شود چیده شود، همیشه از سفره نمایشی بهتر است. بشقاب‌های کوچکی که با درخواست شما پر می‌شوند، غذاهای گرمی که بعد از دیدن سفره سفارش می‌دهید نه همه را یکجا، و نانی که به جای یک توده سرد، گرم و در چند نوبت می‌رسد: سرپمه این‌طور هم سخاوتمند می‌ماند هم دورریز ندارد. بپرسید چه چیزهایی دوباره پر می‌شوند و پر کردن دوباره هزینه دارد یا نه، و اضافه‌ها را وقتی سفارش دهید که فهمیدید واقعاً چقدر گرسنه‌اید. پیش از نشستن در جهانگیر همین سه سؤال را از ما هم بپرسید. آشپزخانه‌ای که روشن جواب می‌دهد چیزی برای پنهان کردن ندارد."
         ]
+      },
+      {
+        title: "سرپمه اصل بشقاب به بشقاب چطور پیش می‌رود",
+        paras: [
+          "هیچ‌چیز با ترتیب سختگیرانه نمی‌آید، اما سرپمه خوب باز هم ریتم خودش را دارد. با سردها شروع می‌شود: پنیرهایی با خلق‌وخوی متفاوت، زیتون سیاه و سبز، مرباها و عسلی که روی قیماق ریخته شده، همه با نان پاره‌شده و سمیت کم‌کم چشیده می‌شوند تا میز جا بیفتد. بعد تابه گرم وسط می‌نشیند، تخم‌مرغ یا منمن به سفارش پخته، و صبحانه دنده عوض می‌کند. لقمه می‌گیرید، فرو می‌برید، به پنیر برمی‌گردید. بشقاب‌های شیرین دسر پایان کار نیستند؛ در تمام صبحانه جاری‌اند، یک لقمه بال قیماق میان دو لقمه شور.",
+          "چای اینجا نوشیدنی کنار غذا نیست، مترونوم است. چای ترکی در قوری بالای چایدانلیک غلیظ دم می‌شود و در استکان کمرباریک به سلیقه هر کس باز می‌شود؛ یکی آن را تیره می‌خورد، تاوشان کانی، به رنگ خون خرگوش، و دیگری کمرنگ. استکان‌ها عمداً کوچک‌اند. خالی می‌شوند، داغ دوباره پر می‌شوند و هیچ‌کس برای تمام کردن عجله ندارد، چون چای تازه ادامه گفت‌وگوست. سرپمه‌ای که چای در آن نمی‌چرخد فقط یک مشت بشقاب کوچک است."
+        ]
+      },
+      {
+        title: "سفارش برای دو نفر و آداب میز مشترک",
+        paras: [
+          "سرپمه ما برای دو نفر آماده می‌شود و هر روز از ساعت ۹ تا ۱۳ سرو می‌شود، پس یک سرپمه برای هر دوی‌تان سفارش دهید و پیش از افزودن هر غذای گرمی به میز نگاه کنید. آن مکث مهم است. منمن، تخم‌مرغ با سوجوک یا گوزلمه‌ای که بعد از دیدن سفره سفارش داده شود لذت است؛ همان غذاها اگر اول کار کورکورانه سفارش داده شوند صبحانه را به دورریز تبدیل می‌کنند. نزدیک ساعت ۹ برای میزی آرام و بی‌عجله بیایید یا دیرتر در صبح، و بگذارید صبحانه به سوی ناهار بلغزد؛ پایان ساعت ۱۳ دقیقاً همین را ممکن می‌کند.",
+          "شریک شدن آداب خودش را دارد و ساده است. از وسط بخورید، کم‌کم بردارید و آخرین تکه هر چیز را بگذارید تا طرف مقابل دوباره به شما تعارفش کند. نان را به جای بریدن پاره کنید، آن را مستقیم از تابه در منمن فرو ببرید و هیچ بشقابی را کامل مال خودتان نکنید. اگر یکی از شما آخرین قاشق بال قیماق را می‌خواهد، حرکت مؤدبانه این است که آن را به آن سوی میز هل بدهید و برگشتنش را تماشا کنید. همین رفت‌وبرگشت کوچک تمام مقصود این میز است."
+        ],
+        image: { src: "/images/gozleme_cesitleri.webp", alt: "انواع گوزلمه در کاردشلر، نان‌های نازک تاشده که روی ساج پخته شده‌اند", caption: "گوزلمه همان افزوده گرمی است که مردم بعد از دیدن پر بودن میز سفارش می‌دهند." }
       }
     ],
     faq: [
@@ -156,6 +263,14 @@ export default {
       {
         q: "یک نفر می‌تواند سرپمه سفارش دهد و چای جزو قیمت هست؟",
         a: "به هر جا بستگی دارد و دلیل پرسیدن پیش از نشستن دقیقاً همین است. بسیاری از آشپزخانه‌ها برای سرپمه حداقل دو نفر شرط می‌گذارند و اگر تنها باشید به جایش بشقاب صبحانه تک‌نفره پیشنهاد می‌دهند. چای در بعضی جاها جزو قیمت است و در بعضی جاها استکانی حساب می‌شود. حداقل نفرات، چای و غذاهای گرم اضافه را بپرسید تا پیش از رسیدن اولین بشقاب صورتحساب واقعی را بدانید."
+      },
+      {
+        q: "سرپمه کهوالتی را با چه ترتیبی بخوریم؟",
+        a: "ترتیب سختگیرانه‌ای نیست، اما ریتم طبیعی این است: اول بشقاب‌های سرد، پنیرها، زیتون‌ها، مرباها و عسل با قیماق، بعد وقتی تابه رسید تخم‌مرغ گرم یا منمن، و چای در تمام مدت تازه می‌شود. میان شور و شیرین رفت‌وآمد کنید؛ این میز همین‌طور خورده می‌شود."
+      },
+      {
+        q: "ما دو نفریم. به سرپمه منمن یا گوزلمه اضافه کنیم؟",
+        a: "اول سرپمه دو نفره را سفارش دهید و میز را ببینید، بعد تصمیم بگیرید. خودش بیش از ۱۵ مورد دارد، برای همین بسیاری از زوج‌ها به جای سفارش همه‌چیز یکجا فقط یک غذای گرم برای شریک شدن اضافه می‌کنند، یک منمن یا یک گوزلمه. صبحانه از ساعت ۹ تا ۱۳ است، پس برای سفارش در چند نوبت وقت هست."
       }
     ]
   },
@@ -178,6 +293,21 @@ export default {
           "Il y a une deuxième raison de demander, et ce n'est pas l'argent. Une étude menée en décembre 2019 dans dix restaurants de Gaziantep a pesé ce qui revenait des tables de serpme et a trouvé 0,39 kilo de nourriture jetée par personne en un seul petit déjeuner, le pain et les viennoiseries représentant la plus grande part. Une montagne d'assiettes que personne ne touche n'est pas de la générosité. C'est de la nourriture cuisinée pour être photographiée, puis jetée.",
           "Une table dimensionnée pour ce qui sera vraiment mangé vaut toujours mieux qu'une table faite pour le spectacle. De petites assiettes que l'on remplit quand vous le demandez, des plats chauds commandés après avoir vu la table plutôt que tous d'un coup, et du pain qui arrive chaud en plusieurs fois au lieu d'un seul tas froid : voilà comment un serpme reste généreux sans gaspillage. Demandez ce qui peut être resservi et si les resservices sont facturés, puis commandez les suppléments une fois que vous savez à quel point vous avez vraiment faim. Posez-nous les mêmes trois questions avant de vous asseoir à Cihangir. Une cuisine qui y répond clairement n'a rien à cacher."
         ]
+      },
+      {
+        title: "Comment un vrai serpme se déroule, assiette après assiette",
+        paras: [
+          "Rien n'arrive en services stricts, et pourtant un bon serpme a son rythme. Il commence par le froid : des fromages aux caractères différents, olives noires et vertes, confitures, et du miel versé sur le kaymak, picorés avec du pain déchiré et du simit pendant que la table s'installe. Puis la poêle chaude se pose au milieu, œufs ou menemen cuisinés à la commande, et le repas change de vitesse. On trempe, on ramasse, on revient au fromage. Les assiettes sucrées ne sont pas le dessert de la fin ; elles traversent tout le petit-déjeuner, une bouchée de bal kaymak entre deux bouchées salées.",
+          "Le thé n'est pas une boisson d'accompagnement, c'est le métronome. Le thé turc infuse fort dans la théière du haut du çaydanlık et se dilue au goût dans le verre tulipe, si bien que l'un le boit foncé, tavşan kanı, couleur sang de lapin, pendant que l'autre le prend léger. Les verres sont petits exprès. Ils se vident, on les remplit chauds, et personne n'est pressé de finir, parce que le verre resservi, c'est la conversation qui continue. Un serpme où le thé ne circule pas n'est qu'un tas de petites assiettes."
+        ]
+      },
+      {
+        title: "Commander pour deux, et les manières de la table partagée",
+        paras: [
+          "Notre serpme est préparé pour deux personnes et servi tous les jours de 9 h à 13 h : commandez donc un serpme pour vous deux, puis regardez la table avant d'ajouter quoi que ce soit de chaud. Cette pause compte. Un menemen, des œufs au sucuk ou un gözleme commandés après avoir vu la table sont un plaisir ; les mêmes plats commandés à l'aveugle au début transforment le petit-déjeuner en gaspillage. Venez vers 9 h pour une table calme et sans hâte, ou tard dans la matinée et laissez le petit-déjeuner glisser vers le déjeuner, ce que la fin à 13 h permet justement.",
+          "Le partage a ses manières, et elles sont simples. Mangez depuis le milieu, prenez peu à la fois, et laissez le dernier morceau de chaque plat pour que l'autre vous le propose à nouveau. Déchirez le pain au lieu de le couper, trempez-le dans le menemen directement dans la poêle, et ne vous appropriez jamais une assiette entière. Si l'un de vous veut la dernière cuillère de bal kaymak, le geste poli est de la pousser vers l'autre et de la regarder revenir. Ce petit aller-retour est tout le sens de la table."
+        ],
+        image: { src: "/images/gozleme_cesitleri.webp", alt: "Variétés de gözleme chez Kardeşler, galettes fines pliées et cuites sur la plaque", caption: "Le gözleme est le supplément chaud que l'on commande après avoir vu la table déjà pleine." }
       }
     ],
     faq: [
@@ -188,6 +318,14 @@ export default {
       {
         q: "Une seule personne peut-elle commander un serpme, et le thé est-il inclus ?",
         a: "Cela dépend de l'endroit, et c'est exactement pour cela qu'on demande avant de s'asseoir. Beaucoup de cuisines exigent deux personnes au minimum pour un serpme et proposent à la place une assiette de petit déjeuner individuelle si vous êtes seul. Le thé est inclus ici, facturé au verre là. Demandez le minimum, le thé et les plats chauds en supplément, et vous connaîtrez la vraie addition avant la première assiette."
+      },
+      {
+        q: "Dans quel ordre manger un serpme kahvaltı ?",
+        a: "Il n'y a pas d'ordre strict, mais le rythme naturel est le suivant : d'abord les assiettes froides, fromages, olives, confitures et miel avec kaymak, puis les œufs chauds ou le menemen quand la poêle arrive, avec du thé resservi tout du long. Alternez salé et sucré ; c'est ainsi que cette table se mange."
+      },
+      {
+        q: "Nous sommes deux. Faut-il ajouter un menemen ou un gözleme au serpme ?",
+        a: "Commandez d'abord le serpme pour deux et regardez la table, puis décidez. Il compte déjà plus de 15 plats, alors beaucoup de couples ajoutent un seul plat chaud à partager, un menemen ou un gözleme, au lieu de tout commander d'un coup. Le petit-déjeuner dure de 9 h à 13 h, il y a donc le temps de commander en plusieurs fois."
       }
     ]
   },
@@ -210,6 +348,21 @@ export default {
           "Es gibt einen zweiten Grund zu fragen, und der ist nicht das Geld. Eine Studie, die im Dezember 2019 in zehn Restaurants in Gaziantep durchgeführt wurde, wog, was von Serpme-Tischen zurückkam, und fand 0,39 Kilo weggeworfenes Essen pro Person bei einem einzigen Frühstück, den größten Anteil davon Brot und Gebäck. Ein Berg von Tellern, die niemand anrührt, ist keine Großzügigkeit. Das ist Essen, das zum Fotografieren gekocht und dann weggeworfen wird.",
           "Ein Tisch, der auf das bemessen ist, was wirklich gegessen wird, schlägt immer einen Tisch für die Show. Kleine Teller, die auf Ihre Bitte nachgefüllt werden, warme Gerichte, die Sie bestellen, nachdem Sie den Tisch gesehen haben, statt alle auf einmal, und Brot, das in Runden warm kommt statt als ein kalter Haufen: So bleibt ein Serpme großzügig, ohne zu verschwenden. Fragen Sie, was nachgefüllt werden kann und ob Nachfüllen berechnet wird, und bestellen Sie die Extras erst, wenn Sie wissen, wie hungrig Sie wirklich sind. Stellen Sie uns dieselben drei Fragen, bevor Sie sich in Cihangir setzen. Eine Küche, die klar antwortet, hat nichts zu verbergen."
         ]
+      },
+      {
+        title: "Wie ein echtes Serpme Teller für Teller abläuft",
+        paras: [
+          "Nichts kommt in strengen Gängen, und doch hat ein gutes Serpme seinen Rhythmus. Es beginnt kalt: Käse mit unterschiedlichem Charakter, schwarze und grüne Oliven, Marmeladen und Honig, der über Kaymak gegossen wird, alles mit gerissenem Brot und Simit genascht, während sich der Tisch einrichtet. Dann landet die heiße Pfanne in der Mitte, Eier oder Menemen auf Bestellung gekocht, und das Essen schaltet einen Gang höher. Man tunkt, man schöpft, man kehrt zum Käse zurück. Die süßen Teller sind kein Dessert am Ende; sie ziehen sich durch das ganze Frühstück, ein Bissen Bal Kaymak zwischen zwei herzhaften.",
+          "Tee ist hier kein Getränk nebenbei, er ist das Metronom. Türkischer Tee zieht stark in der oberen Kanne des Çaydanlık und wird im Tulpenglas nach Geschmack verdünnt, sodass einer ihn dunkel trinkt, tavşan kanı, hasenblutrot, während der andere ihn leicht nimmt. Die Gläser sind absichtlich klein. Sie leeren sich, sie werden heiß nachgefüllt, und niemand hat es eilig, fertig zu werden, denn das Nachfüllen ist das Weitergehen des Gesprächs. Ein Serpme, bei dem der Tee nicht die Runde macht, ist nur ein Haufen kleiner Teller."
+        ]
+      },
+      {
+        title: "Für zwei bestellen und die Manieren des gemeinsamen Tisches",
+        paras: [
+          "Unser Serpme wird für zwei Personen zubereitet und jeden Tag von 09:00 bis 13:00 Uhr serviert. Bestellen Sie also ein Serpme für Sie beide und schauen Sie sich dann den Tisch an, bevor Sie etwas Warmes hinzufügen. Diese Pause zählt. Menemen, Eier mit Sucuk oder ein Gözleme, bestellt nachdem man den Tisch gesehen hat, sind ein Vergnügen; dieselben Gerichte blind am Anfang bestellt machen aus dem Frühstück Verschwendung. Kommen Sie gegen 09:00 Uhr für einen ruhigen Tisch ohne Eile oder spät am Vormittag und lassen Sie das Frühstück ins Mittagessen hinübergleiten; genau das erlaubt das Ende um 13:00 Uhr.",
+          "Teilen hat seine Manieren, und sie sind einfach. Essen Sie aus der Mitte, nehmen Sie wenig auf einmal und lassen Sie das letzte Stück von allem liegen, damit der andere es Ihnen zurück anbieten kann. Reißen Sie Brot, statt es zu schneiden, tunken Sie es direkt aus der Pfanne ins Menemen und beanspruchen Sie nie einen ganzen Teller für sich. Will einer von Ihnen den letzten Löffel Bal Kaymak, ist die höfliche Geste, ihn hinüberzuschieben und zuzusehen, wie er zurückkommt. Dieses kleine Hin und Her ist der ganze Sinn des Tisches."
+        ],
+        image: { src: "/images/gozleme_cesitleri.webp", alt: "Gözleme-Sorten bei Kardeşler, dünne gefaltete Fladenbrote, auf der Platte gebacken", caption: "Gözleme ist die warme Ergänzung, die man bestellt, wenn man gesehen hat, wie voll der Tisch schon ist." }
       }
     ],
     faq: [
@@ -220,6 +373,14 @@ export default {
       {
         q: "Kann eine Person allein Serpme bestellen, und ist der Tee inbegriffen?",
         a: "Das hängt vom Lokal ab, und genau deshalb fragt man, bevor man sich setzt. Viele Küchen verlangen für ein Serpme mindestens zwei Personen und bieten stattdessen einen Frühstücksteller für eine Person an, wenn Sie allein sind. Tee ist mancherorts inbegriffen, anderswo wird er pro Glas berechnet. Fragen Sie nach Mindestpersonenzahl, Tee und den warmen Extras, dann kennen Sie die echte Rechnung vor dem ersten Teller."
+      },
+      {
+        q: "In welcher Reihenfolge isst man ein Serpme Kahvaltı?",
+        a: "Es gibt keine strenge Reihenfolge, aber der natürliche Rhythmus ist: zuerst die kalten Teller, Käse, Oliven, Marmeladen und Honig mit Kaymak, dann die heißen Eier oder das Menemen, wenn die Pfanne kommt, und Tee wird die ganze Zeit nachgeschenkt. Wechseln Sie zwischen herzhaft und süß; so isst man diesen Tisch."
+      },
+      {
+        q: "Wir sind zu zweit. Sollen wir Menemen oder Gözleme zum Serpme dazubestellen?",
+        a: "Bestellen Sie zuerst das Serpme für zwei und sehen Sie sich den Tisch an, dann entscheiden Sie. Es hat schon über 15 Gerichte, deshalb fügen viele Paare nur ein warmes Gericht zum Teilen hinzu, ein Menemen oder ein Gözleme, statt alles auf einmal zu bestellen. Frühstück gibt es von 09:00 bis 13:00 Uhr, also ist Zeit, in Runden zu bestellen."
       }
     ]
   },
@@ -242,6 +403,21 @@ export default {
           "C'è una seconda ragione per chiedere, e non sono i soldi. Uno studio condotto nel dicembre 2019 in dieci ristoranti di Gaziantep ha pesato ciò che tornava indietro dai tavoli serpme e ha trovato 0,39 chili di cibo buttato a persona in una sola colazione, con pane e prodotti da forno a fare la parte più grande. Una montagna di piatti che nessuno tocca non è generosità. È cibo cucinato per essere fotografato e poi buttato.",
           "Un tavolo dimensionato su ciò che verrà davvero mangiato batte sempre un tavolo fatto per lo spettacolo. Piattini che vengono riempiti quando lo chiedete, piatti caldi ordinati dopo aver visto il tavolo invece che tutti insieme, e pane che arriva caldo a giri invece che in un unico mucchio freddo: così un serpme resta generoso senza sprechi. Chiedete cosa può essere riempito di nuovo e se i rifornimenti si pagano, poi ordinate gli extra quando sapete quanta fame avete davvero. Fate a noi le stesse tre domande prima di sedervi a Cihangir. Una cucina che risponde chiaramente non ha niente da nascondere."
         ]
+      },
+      {
+        title: "Come si svolge un vero serpme, piattino dopo piattino",
+        paras: [
+          "Niente arriva in portate rigide, eppure un buon serpme ha il suo ritmo. Comincia dal freddo: formaggi dal carattere diverso, olive nere e verdi, marmellate e miele versato sul kaymak, assaggiati un po' alla volta con pane strappato e simit mentre il tavolo si assesta. Poi la padella calda si posa al centro, uova o menemen cucinati su ordinazione, e il pasto cambia marcia. Si intinge, si raccoglie, si torna al formaggio. I piattini dolci non sono il dessert finale; attraversano tutta la colazione, un boccone di bal kaymak tra due bocconi salati.",
+          "Il tè qui non è una bevanda di accompagnamento, è il metronomo. Il tè turco si prepara forte nella teiera superiore del çaydanlık e si diluisce a piacere nel bicchiere a tulipano, così uno lo beve scuro, tavşan kanı, color sangue di coniglio, mentre l'altro lo prende leggero. I bicchieri sono piccoli apposta. Si svuotano, vengono riempiti caldi di nuovo e nessuno ha fretta di finire, perché il bicchiere riempito è la conversazione che continua. Un serpme dove il tè non gira è solo un mucchio di piattini."
+        ]
+      },
+      {
+        title: "Ordinare per due e le maniere del tavolo condiviso",
+        paras: [
+          "Il nostro serpme è preparato per due persone e servito ogni giorno dalle 09:00 alle 13:00, quindi ordinate un serpme per voi due, poi guardate il tavolo prima di aggiungere qualcosa di caldo. Quella pausa conta. Menemen, uova con sucuk o un gözleme ordinati dopo aver visto il tavolo sono un piacere; gli stessi piatti ordinati alla cieca all'inizio trasformano la colazione in spreco. Venite verso le 09:00 per un tavolo tranquillo e senza fretta, oppure tardi in mattinata e lasciate che la colazione scivoli verso il pranzo: è esattamente ciò che permette la chiusura alle 13:00.",
+          "Condividere ha le sue maniere, e sono semplici. Mangiate dal centro, prendete poco alla volta e lasciate l'ultimo pezzo di ogni cosa perché l'altro ve lo offra di nuovo. Strappate il pane invece di tagliarlo, intingetelo nel menemen direttamente dalla padella e non prendete mai un piattino intero per voi. Se uno di voi vuole l'ultimo cucchiaio di bal kaymak, il gesto gentile è spingerlo verso l'altro e guardarlo tornare. Quel piccolo andare e tornare è tutto il senso del tavolo."
+        ],
+        image: { src: "/images/gozleme_cesitleri.webp", alt: "Varietà di gözleme da Kardeşler, sfoglie sottili piegate e cotte sulla piastra", caption: "Il gözleme è l'aggiunta calda che si ordina dopo aver visto quanto è già pieno il tavolo." }
       }
     ],
     faq: [
@@ -252,6 +428,14 @@ export default {
       {
         q: "Una persona sola può ordinare il serpme, e il tè è incluso?",
         a: "Dipende dal posto, ed è esattamente per questo che si chiede prima di sedersi. Molte cucine chiedono un minimo di due persone per il serpme e propongono invece un piatto di colazione singolo se siete soli. Il tè in alcuni posti è incluso, in altri si paga a bicchiere. Chiedete il minimo, il tè e i piatti caldi extra, e conoscerete il conto vero prima del primo piatto."
+      },
+      {
+        q: "In che ordine si mangia un serpme kahvaltı?",
+        a: "Non c'è un ordine rigido, ma il ritmo naturale è questo: prima i piattini freddi, formaggi, olive, marmellate e miele con kaymak, poi le uova calde o il menemen quando arriva la padella, con il tè riempito per tutto il tempo. Alternate salato e dolce; così si mangia questo tavolo."
+      },
+      {
+        q: "Siamo in due. Dobbiamo aggiungere menemen o gözleme al serpme?",
+        a: "Ordinate prima il serpme per due e guardate il tavolo, poi decidete. Ha già oltre 15 portate, perciò molte coppie aggiungono un solo piatto caldo da condividere, un menemen o un gözleme, invece di ordinare tutto insieme. La colazione va dalle 09:00 alle 13:00, quindi c'è tempo per ordinare a giri."
       }
     ]
   },
@@ -274,6 +458,21 @@ export default {
           "Hay una segunda razón para preguntar, y no es el dinero. Un estudio realizado en diciembre de 2019 en diez restaurantes de Gaziantep pesó lo que volvía de las mesas serpme y encontró 0,39 kilos de comida tirada por persona en un solo desayuno, con el pan y la bollería como la parte mayor. Una montaña de platos que nadie toca no es generosidad. Es comida cocinada para fotografiarla y luego tirarla.",
           "Una mesa ajustada a lo que de verdad se va a comer siempre gana a una mesa hecha para el espectáculo. Platitos que se rellenan cuando lo piden, platos calientes pedidos después de ver la mesa en vez de todos a la vez, y pan que llega caliente por rondas en lugar de un solo montón frío: así un serpme sigue siendo generoso sin desperdicio. Pregunten qué se puede rellenar y si los rellenos se cobran, y pidan los extras cuando sepan cuánta hambre tienen de verdad. Háganos las mismas tres preguntas antes de sentarse en Cihangir. Una cocina que responde con claridad no tiene nada que esconder."
         ]
+      },
+      {
+        title: "Cómo se despliega un serpme de verdad, platito a platito",
+        paras: [
+          "Nada llega en tiempos estrictos, y sin embargo un buen serpme tiene su ritmo. Empieza en frío: quesos de caracteres distintos, aceitunas negras y verdes, mermeladas y miel vertida sobre el kaymak, picados poco a poco con pan desgarrado y simit mientras la mesa se asienta. Luego la sartén caliente se posa en el centro, huevos o menemen cocinados al pedirlos, y la comida cambia de marcha. Se moja, se recoge, se vuelve al queso. Los platitos dulces no son el postre del final; recorren todo el desayuno, un bocado de bal kaymak entre dos bocados salados.",
+          "El té aquí no es una bebida de acompañamiento, es el metrónomo. El té turco se prepara fuerte en la tetera superior del çaydanlık y se diluye al gusto en el vaso tulipán, así uno lo bebe oscuro, tavşan kanı, color sangre de conejo, mientras el otro lo toma ligero. Los vasos son pequeños a propósito. Se vacían, se rellenan calientes y nadie tiene prisa por terminar, porque el vaso rellenado es la conversación que sigue. Un serpme donde el té no da la vuelta es solo un montón de platitos."
+        ]
+      },
+      {
+        title: "Pedir para dos y las maneras de la mesa compartida",
+        paras: [
+          "Nuestro serpme se prepara para dos personas y se sirve todos los días de 09:00 a 13:00, así que pidan un serpme para los dos y luego miren la mesa antes de añadir nada caliente. Esa pausa importa. Un menemen, huevos con sucuk o un gözleme pedidos después de ver la mesa son un placer; los mismos platos pedidos a ciegas al principio convierten el desayuno en desperdicio. Vengan cerca de las 09:00 para una mesa tranquila y sin prisas, o tarde en la mañana y dejen que el desayuno se deslice hacia el almuerzo, que es justo lo que permite terminar a las 13:00.",
+          "Compartir tiene sus maneras, y son sencillas. Coman desde el centro, tomen poco cada vez y dejen el último trozo de cada cosa para que el otro se lo ofrezca de vuelta. Desgarren el pan en vez de cortarlo, mójenlo en el menemen directamente de la sartén y nunca se queden un platito entero. Si uno de los dos quiere la última cucharada de bal kaymak, el gesto amable es empujarla hacia el otro y ver cómo vuelve. Ese pequeño ir y venir es todo el sentido de la mesa."
+        ],
+        image: { src: "/images/gozleme_cesitleri.webp", alt: "Variedades de gözleme en Kardeşler, masas finas dobladas y cocidas en la plancha", caption: "El gözleme es el extra caliente que se pide después de ver lo llena que ya está la mesa." }
       }
     ],
     faq: [
@@ -284,6 +483,14 @@ export default {
       {
         q: "¿Puede una sola persona pedir serpme, y el té está incluido?",
         a: "Depende del lugar, y por eso mismo se pregunta antes de sentarse. Muchas cocinas piden un mínimo de dos personas para el serpme y ofrecen en su lugar un plato de desayuno individual si van solos. El té en unos sitios está incluido y en otros se cobra por vaso. Pregunten el mínimo, el té y los platos calientes extra, y sabrán la cuenta real antes del primer plato."
+      },
+      {
+        q: "¿En qué orden se come un serpme kahvaltı?",
+        a: "No hay un orden estricto, pero el ritmo natural es este: primero los platitos fríos, quesos, aceitunas, mermeladas y miel con kaymak, luego los huevos calientes o el menemen cuando llega la sartén, con té rellenado todo el tiempo. Alternen salado y dulce; así se come esta mesa."
+      },
+      {
+        q: "Somos dos. ¿Añadimos menemen o gözleme al serpme?",
+        a: "Pidan primero el serpme para dos y miren la mesa, luego decidan. Ya trae más de 15 platos, así que muchas parejas añaden un solo plato caliente para compartir, un menemen o un gözleme, en vez de pedirlo todo a la vez. El desayuno va de 09:00 a 13:00, así que hay tiempo de pedir por rondas."
       }
     ]
   },
@@ -306,6 +513,21 @@ export default {
           "问清楚还有第二个理由，与钱无关。2019年12月在加济安泰普十家餐厅做的一项研究，称了 serpme 餐桌上退回来的食物，发现一顿早餐平均每人扔掉0.39公斤食物，其中面包和糕点占的比例最大。一桌没人动过的碟子堆成山，那不是大方。那是做来拍照、然后倒掉的食物。",
           "按真正能吃完的量来摆的一桌，永远胜过摆给人看的一桌。小碟子吃完可以续，热菜等看清整桌之后再点，而不是一口气全点，面包一轮一轮热着上，而不是一堆冷面包一次上齐：这样 serpme 既大方又不浪费。先问哪些可以续、续加是否收费，等知道自己到底有多饿，再点额外菜。在 Cihangir 坐下之前，也用同样三个问题问我们。能把话说清楚的厨房，没什么好藏的。"
         ]
+      },
+      {
+        title: "真正的 serpme 怎样一碟一碟展开",
+        paras: [
+          "没有哪道菜按严格顺序上，但好的 serpme 自有节奏。先从冷的开始：性格各异的奶酪、黑橄榄和绿橄榄、果酱，还有浇在卡伊马克上的蜂蜜，配着撕开的面包和西米特一点点吃，等桌子安顿下来。接着热锅落到中间，现做的鸡蛋或 menemen，整顿饭换了档。蘸一蘸，舀一舀，再回到奶酪。甜碟不是最后的甜点，它们贯穿整个早餐，两口咸的之间夹一口蜂蜜卡伊马克。",
+          "茶在这里不是佐餐饮料，而是节拍器。土耳其茶在 çaydanlık 上层壶里泡得浓，再在郁金香杯里按口味冲淡，所以一个人可以喝深色的 tavşan kanı，也就是兔血色，另一个人喝淡的。杯子小是故意的。喝空了就续上热的，没人急着结束，因为续上的茶就是谈话在继续。一桌 serpme 如果茶不转起来，就只是一堆小碟。"
+        ]
+      },
+      {
+        title: "两个人怎么点，以及共享一桌的礼数",
+        paras: [
+          "我们的 serpme 是两人份，每天 09:00 到 13:00 供应，所以先为两个人点一份 serpme，看清桌子再决定加不加热菜。这个停顿很重要。看过桌子再点的 menemen、sucuklu yumurta 或 gözleme 是享受；一开始闭眼全点，同样的菜会把早餐变成浪费。想安静不赶，就在 09:00 前后来；想睡个懒觉就晚点来，让早餐滑向午餐，13:00 结束正是为此留的余地。",
+          "分享有自己的礼数，而且很简单。从中间吃，每次少拿一点，每样东西的最后一块留着，让对方再递回给你。面包用撕不用切，直接伸进锅里蘸 menemen，永远不要把一整碟占为己有。谁想要最后一勺蜂蜜卡伊马克，礼貌的做法是把它推给对方，再看着它被推回来。这一来一回，就是这张桌子的全部意义。"
+        ],
+        image: { src: "/images/gozleme_cesitleri.webp", alt: "Kardeşler 的 gözleme 种类，薄饼对折后在铁板上煎熟", caption: "Gözleme 是人们看清桌子有多满之后才加的热菜。" }
       }
     ],
     faq: [
@@ -316,6 +538,14 @@ export default {
       {
         q: "一个人可以点 serpme 吗？茶包含在内吗？",
         a: "每家店不一样，这正是坐下之前要问的原因。很多厨房要求 serpme 至少两个人，独自一人时则推荐单人早餐盘。茶在有些店包含在内，在有些店按杯收费。把最低人数、茶和额外热菜都问清楚，第一碟上桌之前你就知道真正的账单是多少。"
+      },
+      {
+        q: "Serpme kahvaltı 应该按什么顺序吃？",
+        a: "没有严格顺序，但自然的节奏是先吃冷碟，奶酪、橄榄、果酱和蜂蜜配卡伊马克，锅到了再吃热鸡蛋或 menemen，茶全程续着。咸甜交替着吃，这张桌子就是这样吃的。"
+      },
+      {
+        q: "我们两个人，要给 serpme 加 menemen 或 gözleme 吗？",
+        a: "先点两人份 serpme，看清桌子再决定。它本身已有 15 多道，所以很多情侣只加一道热菜分享，一份 menemen 或 gözleme，而不是一次全点。早餐从 09:00 到 13:00，有时间一轮一轮点。"
       }
     ]
   },
@@ -338,6 +568,21 @@ export default {
           "물어봐야 할 두 번째 이유도 있고, 그건 돈이 아닙니다. 2019년 12월 가지안테프의 식당 열 곳에서 진행된 연구는 serpme 식탁에서 돌아온 음식을 달아 보았고, 아침 식사 한 번에 한 사람당 0.39킬로그램의 음식이 버려지며 그중 가장 큰 몫이 빵과 페이스트리라는 사실을 찾았습니다. 아무도 손대지 않은 접시 산은 넉넉함이 아닙니다. 사진 찍으려고 만들어졌다가 버려지는 음식입니다.",
           "실제로 먹을 만큼 차린 식탁이 보여 주기 위해 차린 식탁을 언제나 이깁니다. 달라고 할 때 채워 주는 작은 접시, 식탁을 본 뒤에 주문하는 따뜻한 요리, 한 번에 쌓인 차가운 빵 더미 대신 차례차례 따뜻하게 나오는 빵. 이렇게 해야 serpme가 넉넉하면서도 낭비가 없습니다. 무엇이 리필되고 리필에 요금이 붙는지 묻고, 추가 요리는 자신이 실제로 얼마나 배고픈지 안 뒤에 주문하세요. Cihangir에서 앉기 전에 같은 세 가지 질문을 저희에게도 하세요. 분명하게 답하는 주방은 숨길 것이 없습니다."
         ]
+      },
+      {
+        title: "진짜 serpme가 접시마다 어떻게 흘러가는지",
+        paras: [
+          "엄격한 순서로 나오는 음식은 없지만, 좋은 serpme에는 나름의 리듬이 있어요. 차가운 것부터 시작해요. 저마다 성격이 다른 치즈, 검은 올리브와 녹색 올리브, 잼, 그리고 카이막 위에 부은 꿀을 찢은 빵과 시미트로 조금씩 먹으며 탁자가 자리 잡아요. 그다음 주문받아 만든 계란이나 menemen이 담긴 뜨거운 팬이 가운데 놓이고, 식사의 속도가 바뀌어요. 찍어 먹고, 떠먹고, 다시 치즈로 돌아가요. 단 접시는 마지막 디저트가 아니에요. 아침식사 내내 이어져서, 짠맛 두 입 사이에 꿀 카이막 한 입이 들어가요.",
+          "여기서 차는 곁들임 음료가 아니라 메트로놈이에요. 터키식 차는 çaydanlık 위쪽 주전자에서 진하게 우려 튤립 모양 잔에서 취향대로 옅게 타요. 그래서 한 사람은 토끼 피 색이라는 tavşan kanı처럼 진하게, 다른 사람은 연하게 마실 수 있어요. 잔이 작은 것은 일부러 그런 거예요. 비면 뜨겁게 다시 채워 주고, 아무도 끝내려고 서두르지 않아요. 다시 채워 주는 차가 곧 이야기가 이어진다는 뜻이니까요. 차가 돌지 않는 serpme는 그저 작은 접시 더미일 뿐이에요."
+        ]
+      },
+      {
+        title: "두 사람이 주문하는 법과 함께 먹는 탁자의 예절",
+        paras: [
+          "저희 serpme는 2인분으로 준비해 매일 09:00부터 13:00까지 내요. 그러니 두 분이 serpme 하나를 주문한 뒤, 따뜻한 음식을 더하기 전에 탁자를 먼저 보세요. 그 멈춤이 중요해요. 탁자를 본 뒤 주문하는 menemen, sucuklu yumurta, gözleme은 즐거움이지만, 처음부터 보지 않고 주문한 같은 음식은 아침식사를 낭비로 만들어요. 조용하고 서두르지 않는 탁자를 원하면 09:00 무렵에 오고, 늦은 아침에 와서 아침식사가 점심으로 이어지게 해도 좋아요. 13:00까지 내는 이유가 바로 그거예요.",
+          "나눠 먹는 데도 예절이 있고, 그건 단순해요. 가운데서 먹고, 조금씩 가져가고, 모든 음식의 마지막 한 조각은 상대가 다시 권할 수 있게 남겨 두세요. 빵은 자르지 말고 찢고, 팬에서 바로 menemen에 찍어 먹고, 접시 하나를 통째로 자기 것으로 삼지 마세요. 둘 중 한 사람이 마지막 숟가락 꿀 카이막을 원하면, 정중한 방법은 그것을 상대 쪽으로 밀어 주고 돌아오는 것을 지켜보는 거예요. 그 작은 오고 감이 이 탁자의 전부예요."
+        ],
+        image: { src: "/images/gozleme_cesitleri.webp", alt: "Kardeşler의 gözleme 종류, 얇은 반죽을 접어 철판에 구운 것", caption: "Gözleme은 탁자가 얼마나 가득한지 본 뒤에 더하는 따뜻한 음식이에요." }
       }
     ],
     faq: [
@@ -348,6 +593,14 @@ export default {
       {
         q: "혼자서 serpme를 주문할 수 있나요? 차는 포함인가요?",
         a: "가게마다 다르고, 앉기 전에 물어봐야 하는 이유가 바로 그것입니다. 많은 주방이 serpme에 최소 두 명을 요구하고, 혼자일 때는 대신 1인 아침 식사 접시를 권합니다. 차는 어떤 곳에서는 포함이고 어떤 곳에서는 잔마다 계산됩니다. 최소 인원, 차, 추가 따뜻한 요리를 물어보면 첫 접시가 나오기 전에 실제 계산서를 알 수 있습니다."
+      },
+      {
+        q: "Serpme kahvaltı는 어떤 순서로 먹어야 하나요?",
+        a: "엄격한 순서는 없지만 자연스러운 리듬은 이래요. 먼저 차가운 접시, 치즈와 올리브, 잼, 카이막을 곁들인 꿀을 먹고, 팬이 오면 따뜻한 계란이나 menemen을 먹으며, 차는 내내 다시 채워 마셔요. 짠맛과 단맛을 오가며 먹는 것이 이 탁자를 먹는 법이에요."
+      },
+      {
+        q: "두 사람인데 serpme에 menemen이나 gözleme을 더해야 할까요?",
+        a: "먼저 2인분 serpme를 주문하고 탁자를 본 뒤 결정하세요. 이미 15가지가 넘게 들어 있어, 많은 커플이 한 번에 다 주문하지 않고 나눠 먹을 따뜻한 음식 하나, menemen이나 gözleme만 더해요. 아침식사는 09:00부터 13:00까지라 차례로 주문할 시간이 있어요."
       }
     ]
   }

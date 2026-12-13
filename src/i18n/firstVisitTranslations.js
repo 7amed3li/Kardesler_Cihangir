@@ -8,10 +8,11 @@
 const firstVisitTranslations = {
   // ENGLISH
   en: {
-    metaTitle: "What to Order on Your First Visit to a Turkish Kebab Restaurant | Kardeşler Guide",
+    metaTitle: "First Time at a Turkish Kebab House? What to Order in Cihangir | Kardeşler",
     metaDescription: "A course-by-course path for your first Turkish kebab meal: ezogelin soup, mezes, the Adana or Urfa decision, lahmacun and pide from the stone oven, künefe, ayran and Turkish tea, all from the real menu at Kardeşler in Cihangir.",
     badge: "FIRST-VISIT GUIDE",
-    h1: "Your First Kebab Meal, Course by Course",
+    h1: "Your First Kebab in Istanbul, Ordered Like a Local",
+    heroImage: { src: "/images/27-Karisik-Kebap_1.webp", alt: "Mixed kebab plate with grilled meats, bulgur pilaf, tomato and onion salad and flatbread at Kardeşler in Cihangir", caption: "Karışık kebab: several grills on one plate, the fastest way for a first table to taste its way around the ocak." },
     lead: "A Turkish kebab menu can run to a hundred dishes, and a first-timer's fear is ordering wrong. The good news: the meal has a shape, and once you know it, the menu reads itself. Soup opens, mezes gather, the kebab is the decision, the stone oven is the joy, and künefe closes, if you left room.",
     second: "This is the path we would walk a friend through at Kardeşler, using only dishes this kitchen actually serves. Follow it in order, share everything, and argue about the pepper question like you were born here.",
     btnMenu: "Explore Menu",
@@ -36,6 +37,7 @@ const firstVisitTranslations = {
       },
       {
         title: "The decision: your kebab",
+        image: { src: "/images/adana.webp", alt: "Adana kebab on flatbread with bulgur pilaf, tomato and onion salad and a grilled green pepper", caption: "Adana, with the red pepper kneaded into the meat. Unsure about the heat? Say az acılı, or take the Urfa side." },
         paras: [
           "This is the centre of the meal, and the first question is the pepper question: Adana, hot with red pepper, or Urfa, mild with isot's dark sweetness. At Kardeşler both live on one plate, the Adana-Urfa kebab, so a first-timer can take both and settle a national argument at one table.",
           "Around it: beyti, minced meat wrapped in lavash with yoghurt and tomato sauce, for those who want their kebab dressed; lamb shish, cubed and charred at the edges, for purists; and hünkar beğendi, sautéed meat over smoked aubergine purée, when you want the palace instead of the grill. One kebab per person is the standard unit; sharing a second between the table is the standard upgrade.",
@@ -54,6 +56,7 @@ const firstVisitTranslations = {
       },
       {
         title: "Dessert: the künefe rule",
+        image: { src: "/images/kunefe.webp", alt: "Künefe in a round metal pan, topped with crushed pistachio", caption: "Künefe, ordered as the mains are cleared and eaten the moment it lands, while the cheese still stretches." },
         paras: [
           "The rule is simple: if the table can still move, order künefe. It is baked to order, shredded kadayıf over melting unsalted cheese under syrup, so order it when the mains are cleared and take tea while it bakes. When it lands, stop talking and eat; it does not wait.",
           "The gentler closing is fırın sütlaç, baked rice pudding with its bronzed skin, the dessert of a thousand childhoods. There is no wrong answer, only a full one.",
@@ -111,10 +114,11 @@ const firstVisitTranslations = {
 
   // TURKISH
   tr: {
-    metaTitle: "Bir Türk Kebapçısında İlk Ziyarette Ne Söylenir? | Kardeşler Rehberi",
+    metaTitle: "Kebapçıda İlk Kez mi? Cihangir'de Ne Söylenir, Nasıl Söylenir | Kardeşler",
     metaDescription: "İlk Türk kebap yemeğiniz için sırasıyla bir yol: ezogelin çorbası, mezeler, Adana mı Urfa mı kararı, taş fırından lahmacun ve pide, künefe, ayran ve çay; hepsi Kardeşler'in gerçek menüsünden.",
     badge: "İLK ZİYARET REHBERİ",
-    h1: "İlk Kebap Yemeğiniz, Sırasıyla",
+    h1: "İlk Kebabınızı Yerlisi Gibi Söyleyin",
+    heroImage: { src: "/images/27-Karisik-Kebap_1.webp", alt: "Kardeşler Cihangir'de bulgur pilavı, domatesli soğan salatası ve pideyle servis edilen karışık kebap tabağı", caption: "Karışık kebap: tek tabakta birkaç ızgara, ilk masanın ocağı tanımasının en hızlı yolu." },
     lead: "Bir Türk kebap menüsü yüz yemeğe koşabilir ve ilk gelenin korkusu yanlış söylemektir. İyi haber: yemeğin bir şekli var ve onu bilince menü kendini okur. Çorba açar, mezeler toplanır, kebap karardır, taş fırın keyiftir ve yer bıraktıysanız künefe kapatır.",
     second: "Bu, bir arkadaşımızı Kardeşler'de gezdireceğimiz yol; sadece bu mutfağın gerçekten verdiği yemeklerle. Sırayla izleyin, her şeyi paylaşın ve biber meselesini burada doğmuş gibi tartışın.",
     btnMenu: "Menüyü Keşfet",
@@ -139,6 +143,7 @@ const firstVisitTranslations = {
       },
       {
         title: "Karar: kebabınız",
+        image: { src: "/images/adana.webp", alt: "Lavaş üstünde Adana kebabı, yanında bulgur pilavı, domatesli soğan salatası ve közlenmiş yeşil biber", caption: "Adana'da kırmızı biber etin içine yoğrulur. Acıdan emin değilseniz az acılı deyin ya da Urfa yanını alın." },
         paras: [
           "Yemeğin merkezi burası ve ilk soru biber sorusu: kırmızı biberle acı Adana mı, isot'un koyu tatlılığıyla sakin Urfa mı? Kardeşler'de ikisi tek tabakta yaşar, Adana-Urfa kebabı; ilk gelen ikisini de alıp millî bir tartışmayı tek masada bitirebilir.",
           "Çevresinde: beyti, kıymanın lavaşa sarılmış, yoğurt ve domates soslu hâli, kebabını giyinik isteyenlere; kuzu şiş, kuşbaşı ve kenarları közlenmiş, sade sevenlere; hünkâr beğendi, köz patlıcan püresi üstünde sote et, ızgara yerine sarayı istediğinizde. Kişi başı bir kebap standart birimdir; masaya ikinci bir kebap paylaşmak standart yükseltmedir.",
@@ -157,6 +162,7 @@ const firstVisitTranslations = {
       },
       {
         title: "Tatlı: künefe kuralı",
+        image: { src: "/images/kunefe.webp", alt: "Yuvarlak metal tepside, üstü Antep fıstığıyla kaplı künefe", caption: "Künefe ana yemekler kalkarken söylenir ve indiği anda yenir; peyniri hâlâ uzarken." },
         paras: [
           "Kural basit: masa hâlâ kıpırdayabiliyorsa künefe söyleyin. Sipariş üstüne pişer: eriyen tuzsuz peynirin üstünde tel kadayıf, üstünde şerbet. Ana yemekler kalkarken söyleyin, pişerken çay için. İndiğinde konuşmayı bırakıp yiyin; o beklemez.",
           "Daha sakin kapanış fırın sütlaçtır: üstü kızarmış kabuğuyla, binlerce çocukluğun tatlısı. Yanlış cevap yok, sadece dolu cevap var.",
@@ -214,10 +220,11 @@ const firstVisitTranslations = {
 
   // ARABIC
   ar: {
-    metaTitle: "ماذا تطلب في أول زيارة لمطعم كباب تركي؟ | دليل كارديشلر",
+    metaTitle: "أول مرة في مطعم كباب تركي؟ ماذا تطلب في جيهانكير وكيف تطلبه | كارديشلر",
     metaDescription: "طريق طبقًا طبقًا لأول وجبة كباب تركية: شوربة إيزوغلين، المقبلات، قرار أضنة أم أورفا، لحم بعجين وبيدا من الفرن الحجري، الكنافة، العيران والشاي التركي، كلها من منيو كارديشلر الحقيقي في جيهانكير.",
     badge: "دليل الزيارة الأولى",
-    h1: "أول وجبة كباب لك، طبقًا طبقًا",
+    h1: "أول كباب لك في إسطنبول، اطلبه كأهل البلد",
+    heroImage: { src: "/images/27-Karisik-Kebap_1.webp", alt: "طبق كباب مشكل مع مشويات وبرغل وسلطة طماطم وبصل وخبز في كارديشلر بجيهانكير", caption: "الكباب المشكل: عدة مشويات في صحن واحد، أسرع طريقة لطاولة أولى تتذوق بها المشواة كلها." },
     lead: "منيو الكباب التركي قد يصل إلى مئة طبق، وخوف الزائر الأول أن يطلب خطأ. الخبر الجيد: للوجبة شكل، وحين تعرفه يقرأ المنيو نفسه. الشوربة تفتح، والمقبلات تتجمع، والكباب هو القرار، والفرن الحجري هو المتعة، والكنافة تختم إن تركت مكانًا.",
     second: "هذا هو الطريق الذي نمشي فيه صديقًا عند كارديشلر، بأطباق يخدمها هذا المطبخ فعلًا فقط. اتبعه بالترتيب، شارك كل شيء، وتجادل في مسألة الفلفل كأنك وُلدت هنا.",
     btnMenu: "اكتشف المنيو",
@@ -242,6 +249,7 @@ const firstVisitTranslations = {
       },
       {
         title: "القرار: كبابك",
+        image: { src: "/images/adana.webp", alt: "كباب أضنة على خبز مع برغل وسلطة طماطم وبصل وفلفل أخضر مشوي", caption: "الأضنة وفلفله الأحمر معجون في اللحم. غير متأكد من الحرارة؟ قل az acılı أو خذ جانب أورفا." },
         paras: [
           "هذا مركز الوجبة، والسؤال الأول هو سؤال الفلفل: أضنة الحار بالفلفل الأحمر أم أورفا الهادئ بحلاوة الإيسوت الداكنة. عند كارديشلر يعيش الاثنان في صحن واحد، كباب أضنة أورفا، فيأخذ الزائر الأول الاثنين ويحسم جدلًا وطنيًا على طاولة واحدة.",
           "وحوله: البيتِي، لحم مفروم ملفوف في اللافاش مع الزبادي وصلصة الطماطم، لمن يريد كبابه ملبّسًا؛ وشيش الضأن، مكعبات متفحمة الحواف، للأصوليين؛ وهونكار بيندي، لحم مقلي فوق مهروس باذنجان مشوي، حين تريد القصر بدل المشواة. كباب واحد لكل شخص هو الوحدة القياسية، ومشاركة ثانٍ على الطاولة هي الترقية القياسية.",
@@ -260,6 +268,7 @@ const firstVisitTranslations = {
       },
       {
         title: "الحلوى: قاعدة الكنافة",
+        image: { src: "/images/kunefe.webp", alt: "كنافة في صينية معدنية مستديرة يعلوها فستق مطحون", caption: "الكنافة تُطلب حين تُرفع الأطباق الرئيسية وتؤكل لحظة وصولها والجبن ما زال يتمدد." },
         paras: [
           "القاعدة بسيطة: إن كانت الطاولة ما زالت تتحرك، اطلب الكنافة. تُخبز عند الطلب، عجينة قطائف مبشورة فوق جبن غير مملح ذائب تحت القطر، فاطلبها حين تُرفع الأطباق الرئيسية وخذ الشاي وهي تُخبز. وحين تنزل، توقف عن الكلام وكُل؛ إنها لا تنتظر.",
           "والخاتمة الألطف هي سوتلاج الفرن، أرز بالحليب مخبوز بقشرته المبرنزة، حلوى آلاف الطفولات. لا توجد إجابة خاطئة، توجد إجابة ممتلئة فقط.",
@@ -317,10 +326,11 @@ const firstVisitTranslations = {
 
   // RUSSIAN
   ru: {
-    metaTitle: "Что заказать при первом визите в турецкий кебабный дом | Гид Kardeşler",
+    metaTitle: "Первый раз в турецкой кебабной? Что заказать в Джихангире | Kardeşler",
     metaDescription: "Путь по блюдам для первой турецкой кебабной трапезы: суп эзогелин, мезе, решение Адана или Урфа, лахмаджун и пиде из каменной печи, кюнефе, айран и турецкий чай, всё из настоящего меню Kardeşler в Джихангире.",
     badge: "ГИД ПЕРВОГО ВИЗИТА",
-    h1: "Ваша первая кебабная трапеза, блюдо за блюдом",
+    h1: "Ваш первый кебаб в Стамбуле: закажите как местный",
+    heroImage: { src: "/images/27-Karisik-Kebap_1.webp", alt: "Тарелка ассорти кебабов с мясом на гриле, булгуром, салатом из томатов и лука и лепёшкой в Kardeşler в Джихангире", caption: "Karışık kebab: несколько видов гриля на одной тарелке, самый быстрый способ для первого стола познакомиться с очагом." },
     lead: "Турецкое кебабное меню может дойти до сотни блюд, и страх новичка: заказать неправильно. Хорошая новость: у трапезы есть форма, и когда её знаешь, меню читается само. Суп открывает, мезе собираются, кебаб: решение, каменная печь: радость, а кюнефе закрывает, если вы оставили место.",
     second: "Это путь, которым мы провели бы друга в Kardeşler, только по блюдам, которые эта кухня действительно подаёт. Идите по порядку, делите всё и спорьте о перечном вопросе так, будто родились здесь.",
     btnMenu: "Смотреть меню",
@@ -345,6 +355,7 @@ const firstVisitTranslations = {
       },
       {
         title: "Решение: ваш кебаб",
+        image: { src: "/images/adana.webp", alt: "Кебаб Адана на лепёшке с булгуром, салатом из томатов и лука и печёным зелёным перцем", caption: "Адана, где красный перец вмешан прямо в мясо. Не уверены в остроте, скажите az acılı или возьмите сторону Урфа." },
         paras: [
           "Это центр трапезы, и первый вопрос: перечный вопрос: Адана, горячий с красным перцем, или Урфа, мягкий с тёмной сладостью исота. В Kardeşler оба живут на одной тарелке, кебаб Адана-Урфа, так что новичок может взять оба и завершить национальный спор за одним столом.",
           "Вокруг него: бейти, фарш, завёрнутый в лаваш с йогуртом и томатным соусом, для тех, кто хочет кебаб одетым; бараний шиш, кубиками и обугленный по краям, для пуристов; и хюнкар бегенди, обжаренное мясо на пюре из дымного баклажана, когда хотите дворец вместо гриля. Один кебаб на человека: стандартная единица; второй на стол в складчину: стандартное улучшение.",
@@ -363,6 +374,7 @@ const firstVisitTranslations = {
       },
       {
         title: "Десерт: правило кюнефе",
+        image: { src: "/images/kunefe.webp", alt: "Кюнефе в круглой металлической форме, посыпанный измельчённой фисташкой", caption: "Кюнефе заказывают, когда уносят основные блюда, и едят сразу, пока сыр ещё тянется." },
         paras: [
           "Правило простое: если стол ещё может двигаться, закажите кюнефе. Его пекут под заказ, измельчённый кадаиф над тающим несолёным сыром под сиропом, поэтому закажите его, когда унесут основные блюда, и пейте чай, пока он печётся. Когда он приземлится, перестаньте разговаривать и ешьте; он не ждёт.",
           "Более мягкое закрытие: фырын сютлач, запечённый рисовый пудинг с бронзовой корочкой, десерт тысячи детств. Неправильного ответа нет, есть только полный.",
@@ -420,10 +432,11 @@ const firstVisitTranslations = {
 
   // PERSIAN
   fa: {
-    metaTitle: "در اولین بازدید از کباب‌خانه ترکی چه سفارش بدهیم؟ | راهنمای کاردشلر",
+    metaTitle: "اولین بار در کباب‌خانه ترکی؟ در جهانگیر چه سفارش بدهیم | کاردشلر",
     metaDescription: "مسیری دوره به دوره برای اولین غذای کباب ترکی: سوپ ازوگلین، مزه‌ها، تصمیم آدانا یا اورفا، لاهماجون و پیده از تنور سنگی، کنافه، دوغ و چای ترکی، همه از منوی واقعی کاردشلر در جهانگیر.",
     badge: "راهنمای بازدید اول",
-    h1: "اولین غذای کباب شما، دوره به دوره",
+    h1: "اولین کبابتان در استانبول را مثل اهل محل سفارش دهید",
+    heroImage: { src: "/images/27-Karisik-Kebap_1.webp", alt: "بشقاب کباب مخلوط با گوشت‌های کبابی، بلغور، سالاد گوجه و پیاز و نان در کاردشلر جهانگیر", caption: "کباب مخلوط: چند نوع کبابی در یک بشقاب، سریع‌ترین راه برای میز اول تا با اجاق آشنا شود." },
     lead: "منوی کباب ترکی می‌تواند به صد غذا برسد و ترس تازه‌وارد این است که اشتباه سفارش بدهد. خبر خوب این است: غذا شکلی دارد و وقتی آن را بدانید منو خودش خوانده می‌شود. سوپ باز می‌کند، مزه‌ها جمع می‌شوند، کباب تصمیم است، تنور سنگی لذت است و کنافه می‌بندد، اگر جا گذاشته باشید.",
     second: "این مسیری است که یک دوست را در کاردشلر از آن می‌بریم، فقط با غذاهایی که این آشپزخانه واقعاً سرو می‌کند. به ترتیب دنبالش کنید، همه‌چیز را شریک شوید و سر مسئله فلفل طوری بحث کنید که انگار همین‌جا به دنیا آمده‌اید.",
     btnMenu: "دیدن منو",
@@ -448,6 +461,7 @@ const firstVisitTranslations = {
       },
       {
         title: "تصمیم: کباب شما",
+        image: { src: "/images/adana.webp", alt: "کباب آدانا روی نان با بلغور، سالاد گوجه و پیاز و فلفل سبز کبابی", caption: "در آدانا فلفل قرمز داخل خود گوشت ورز داده می‌شود. از تندی مطمئن نیستید؟ بگویید az acılı یا طرف اورفا را بگیرید." },
         paras: [
           "این مرکز غذاست و سؤال اول سؤال فلفل است: آدانا، تند با فلفل قرمز، یا اورفا، ملایم با شیرینی تیره ایسوت. در کاردشلر هر دو در یک بشقاب زندگی می‌کنند، کباب آدانا اورفا، پس تازه‌وارد می‌تواند هر دو را بگیرد و دعوایی ملی را سر یک میز تمام کند.",
           "دورش: بیتی، گوشت چرخ‌کرده پیچیده در لواش با ماست و سس گوجه، برای کسانی که کبابشان را پوشیده می‌خواهند؛ شیش بره، مکعبی و لبه‌سوخته، برای خالص‌گراها؛ و هونکار بَیَندی، گوشت تفت‌داده روی پوره بادمجان دودی، وقتی به جای گریل قصر را می‌خواهید. یک کباب برای هر نفر واحد استاندارد است؛ شریک شدن دومی سر میز ارتقای استاندارد.",
@@ -466,6 +480,7 @@ const firstVisitTranslations = {
       },
       {
         title: "دسر: قانون کنافه",
+        image: { src: "/images/kunefe.webp", alt: "کنافه در ظرف فلزی گرد با پسته خردشده روی آن", caption: "کنافه را وقتی غذاهای اصلی جمع می‌شوند سفارش می‌دهند و همان لحظه می‌خورند، تا پنیر هنوز کش می‌آید." },
         paras: [
           "قانون ساده است: اگر میز هنوز می‌تواند تکان بخورد، کنافه سفارش بدهید. به سفارش پخته می‌شود، کاداییف رشته‌ای روی پنیر بی‌نمک ذوب‌شونده زیر شربت، پس وقتی غذاهای اصلی جمع شدند سفارشش بدهید و تا می‌پزد چای بخورید. وقتی نشست، حرف را قطع کنید و بخورید؛ صبر نمی‌کند.",
           "بستن ملایم‌تر فیرین سوتلاچ است، پودینگ برنج تنوری با پوست برنزه‌اش، دسر هزار کودکی. پاسخ اشتباهی نیست، فقط پاسخ پر هست.",
@@ -523,10 +538,11 @@ const firstVisitTranslations = {
 
   // FRENCH
   fr: {
-    metaTitle: "Que commander lors d'une première visite dans un restaurant de kebab turc | Guide Kardeşler",
+    metaTitle: "Première fois dans un kebab turc ? Que commander à Cihangir | Kardeşler",
     metaDescription: "Un parcours plat par plat pour un premier repas de kebab turc : soupe ezogelin, mezzés, la décision Adana ou Urfa, lahmacun et pide du four en pierre, künefe, ayran et thé turc, le tout tiré de la vraie carte de Kardeşler à Cihangir.",
     badge: "GUIDE DE PREMIÈRE VISITE",
-    h1: "Votre premier repas de kebab, plat par plat",
+    h1: "Votre premier kebab à Istanbul, commandé comme un habitué",
+    heroImage: { src: "/images/27-Karisik-Kebap_1.webp", alt: "Assiette de kebab mixte avec viandes grillées, boulgour, salade de tomates et oignons et pain plat chez Kardeşler à Cihangir", caption: "Le karışık kebab : plusieurs grillades sur une assiette, le moyen le plus rapide pour une première table de découvrir le foyer." },
     lead: "Une carte de kebab turque peut courir à cent plats, et la peur du nouveau venu est de mal commander. La bonne nouvelle : le repas a une forme, et quand on la connaît, la carte se lit toute seule. La soupe ouvre, les mezzés se rassemblent, le kebab est la décision, le four en pierre est la joie, et le künefe ferme, si vous avez gardé de la place.",
     second: "C'est le parcours que nous ferions suivre à un ami chez Kardeşler, avec uniquement des plats que cette cuisine sert vraiment. Suivez-le dans l'ordre, partagez tout, et débattez de la question du piment comme si vous étiez né ici.",
     btnMenu: "Découvrir le menu",
@@ -551,6 +567,7 @@ const firstVisitTranslations = {
       },
       {
         title: "La décision : votre kebab",
+        image: { src: "/images/adana.webp", alt: "Kebab Adana sur pain plat avec boulgour, salade de tomates et oignons et poivron vert grillé", caption: "L'Adana, piment rouge malaxé dans la viande. Un doute sur le feu ? Dites az acılı, ou prenez le côté Urfa." },
         paras: [
           "C'est le centre du repas, et la première question est la question du piment : Adana, fort au poivron rouge, ou Urfa, doux avec la douceur sombre de l'isot. Chez Kardeşler, les deux vivent sur une même assiette, le kebab Adana-Urfa : un nouveau venu peut prendre les deux et régler un débat national à une seule table.",
           "Autour : le beyti, viande hachée roulée dans le lavash avec yaourt et sauce tomate, pour ceux qui veulent leur kebab habillé ; le shish d'agneau, en dés et grillé aux bords, pour les puristes ; et le hünkar beğendi, viande sautée sur purée d'aubergine fumée, quand vous voulez le palais plutôt que le gril. Un kebab par personne est l'unité standard ; un second à partager pour la table est l'amélioration standard.",
@@ -569,6 +586,7 @@ const firstVisitTranslations = {
       },
       {
         title: "Le dessert : la règle du künefe",
+        image: { src: "/images/kunefe.webp", alt: "Künefe dans un plat métallique rond, couvert de pistache concassée", caption: "Le künefe se commande quand on débarrasse les plats et se mange dès son arrivée, pendant que le fromage file encore." },
         paras: [
           "La règle est simple : si la table peut encore bouger, commandez un künefe. Il est cuit à la commande, kadayıf effiloché sur fromage non salé fondant sous le sirop : commandez-le quand les plats principaux sont débarrassés et prenez un thé pendant qu'il cuit. Quand il arrive, arrêtez de parler et mangez ; il n'attend pas.",
           "La fermeture plus douce est le fırın sütlaç, le riz au lait cuit au four avec sa peau bronzée, le dessert de mille enfances. Il n'y a pas de mauvaise réponse, seulement une réponse pleine.",
@@ -626,10 +644,11 @@ const firstVisitTranslations = {
 
   // GERMAN
   de: {
-    metaTitle: "Was bestellt man beim ersten Besuch in einem türkischen Kebabhaus? | Kardeşler Ratgeber",
+    metaTitle: "Zum ersten Mal im türkischen Kebaphaus? Was man in Cihangir bestellt | Kardeşler",
     metaDescription: "Ein Weg Gang für Gang für Ihr erstes türkisches Kebabessen: Ezogelin-Suppe, Vorspeisen, die Entscheidung Adana oder Urfa, Lahmacun und Pide aus dem Steinofen, Künefe, Ayran und türkischer Tee, alles von der echten Karte von Kardeşler in Cihangir.",
     badge: "RATGEBER FÜR DEN ERSTEN BESUCH",
-    h1: "Ihr erstes Kebabessen, Gang für Gang",
+    h1: "Ihr erster Kebap in Istanbul, bestellt wie ein Einheimischer",
+    heroImage: { src: "/images/27-Karisik-Kebap_1.webp", alt: "Gemischte Kebapplatte mit Grillfleisch, Bulgur, Tomaten-Zwiebel-Salat und Fladenbrot bei Kardeşler in Cihangir", caption: "Karışık Kebap: mehrere Grillsachen auf einem Teller, der schnellste Weg für einen ersten Tisch, den Herd kennenzulernen." },
     lead: "Eine türkische Kebabkarte kann auf hundert Gerichte laufen, und die Angst des Neulings ist, falsch zu bestellen. Die gute Nachricht: Das Essen hat eine Form, und wer sie kennt, dem liest sich die Karte von selbst. Suppe eröffnet, Vorspeisen sammeln sich, der Kebab ist die Entscheidung, der Steinofen ist die Freude, und Künefe schließt, wenn Sie Platz gelassen haben.",
     second: "Dies ist der Weg, auf dem wir einen Freund bei Kardeşler führen würden, nur mit Gerichten, die diese Küche wirklich serviert. Folgen Sie ihm der Reihe nach, teilen Sie alles, und streiten Sie über die Pfefferfrage, als wären Sie hier geboren.",
     btnMenu: "Speisekarte ansehen",
@@ -654,6 +673,7 @@ const firstVisitTranslations = {
       },
       {
         title: "Die Entscheidung: Ihr Kebab",
+        image: { src: "/images/adana.webp", alt: "Adana Kebap auf Fladenbrot mit Bulgur, Tomaten-Zwiebel-Salat und gegrillter grüner Paprika", caption: "Adana, mit der roten Chili ins Fleisch geknetet. Unsicher wegen der Schärfe? Sagen Sie az acılı oder nehmen Sie die Urfa-Seite." },
         paras: [
           "Dies ist die Mitte des Essens, und die erste Frage ist die Pfefferfrage: Adana, scharf mit rotem Pfeffer, oder Urfa, mild mit der dunklen Süße des Isot. Bei Kardeşler leben beide auf einem Teller, dem Adana-Urfa-Kebab, also kann ein Neuling beide nehmen und einen nationalen Streit an einem Tisch beenden.",
           "Drumherum: Beyti, in Lavash gewickeltes Hackfleisch mit Joghurt und Tomatensauce, für alle, die ihren Kebab angezogen wollen; Lammspieß, gewürfelt und an den Rändern geröstet, für Puristen; und Hünkar Beğendi, sautiertes Fleisch auf Püree aus geräucherter Aubergine, wenn Sie den Palast statt des Grills wollen. Ein Kebab pro Person ist die Standardeinheit; ein zweiter zum Teilen für den Tisch ist die Standardaufrüstung.",
@@ -672,6 +692,7 @@ const firstVisitTranslations = {
       },
       {
         title: "Dessert: die Künefe-Regel",
+        image: { src: "/images/kunefe.webp", alt: "Künefe in einer runden Metallform, bestreut mit gehackter Pistazie", caption: "Künefe bestellt man, wenn die Hauptgerichte abgeräumt werden, und isst ihn sofort, solange der Käse noch zieht." },
         paras: [
           "Die Regel ist einfach: Kann der Tisch sich noch bewegen, bestellen Sie Künefe. Es wird auf Bestellung gebacken, zerrupfter Kadayıf über schmelzendem ungesalzenem Käse unter Sirup, also bestellen Sie es, wenn die Hauptgänge abgeräumt sind, und trinken Sie Tee, während es bäckt. Wenn es landet, hören Sie auf zu reden und essen Sie; es wartet nicht.",
           "Der sanftere Schluss ist Fırın Sütlaç, gebackener Milchreis mit seiner gebräunten Haut, das Dessert von tausend Kindheiten. Es gibt keine falsche Antwort, nur eine volle.",
@@ -729,10 +750,11 @@ const firstVisitTranslations = {
 
   // ITALIAN
   it: {
-    metaTitle: "Cosa ordinare alla prima visita in un ristorante di kebab turco | Guida Kardeşler",
+    metaTitle: "Prima volta in un kebab turco? Cosa ordinare a Cihangir | Kardeşler",
     metaDescription: "Un percorso portata per portata per il primo pasto di kebab turco: zuppa ezogelin, mezzé, la decisione Adana o Urfa, lahmacun e pide dal forno a pietra, künefe, ayran e tè turco, tutto dal vero menù di Kardeşler a Cihangir.",
     badge: "GUIDA ALLA PRIMA VISITA",
-    h1: "Il vostro primo pasto di kebab, portata per portata",
+    h1: "Il vostro primo kebab a Istanbul, ordinato come gente del posto",
+    heroImage: { src: "/images/27-Karisik-Kebap_1.webp", alt: "Piatto di kebab misto con carni alla griglia, bulgur, insalata di pomodori e cipolle e pane piatto da Kardeşler a Cihangir", caption: "Karışık kebab: diverse grigliate in un piatto, il modo più rapido per un primo tavolo di conoscere il focolare." },
     lead: "Un menù di kebab turco può correre a cento piatti, e la paura del nuovo arrivato è ordinare male. La buona notizia: il pasto ha una forma, e quando la conosci il menù si legge da solo. La zuppa apre, i mezzé si radunano, il kebab è la decisione, il forno a pietra è la gioia, e il künefe chiude, se avete lasciato spazio.",
     second: "Questo è il percorso su cui porteremmo un amico da Kardeşler, usando solo piatti che questa cucina serve davvero. Seguitelo in ordine, condividete tutto, e discutete sulla questione del peperone come se foste nati qui.",
     btnMenu: "Scopri il menù",
@@ -757,6 +779,7 @@ const firstVisitTranslations = {
       },
       {
         title: "La decisione: il vostro kebab",
+        image: { src: "/images/adana.webp", alt: "Kebab Adana su pane piatto con bulgur, insalata di pomodori e cipolle e peperone verde grigliato", caption: "L'Adana, con il peperoncino rosso impastato nella carne. Dubbi sul fuoco? Dite az acılı, oppure prendete il lato Urfa." },
         paras: [
           "Questo è il centro del pasto, e la prima domanda è la questione del peperone: Adana, forte col peperone rosso, o Urfa, mite con la dolcezza scura dell'isot. Da Kardeşler entrambi vivono su un solo piatto, il kebab Adana-Urfa, così un nuovo arrivato può prenderli entrambi e chiudere un dibattito nazionale a una sola tavola.",
           "Intorno: il beyti, carne macinata arrotolata nel lavash con yogurt e salsa di pomodoro, per chi vuole il kebab vestito; lo spiedo d'agnello, a cubetti e bruciacchiato ai bordi, per i puristi; e l'hünkar beğendi, carne saltata su purea di melanzana affumicata, quando volete il palazzo invece della griglia. Un kebab a persona è l'unità standard; un secondo da condividere per la tavola è il miglioramento standard.",
@@ -775,6 +798,7 @@ const firstVisitTranslations = {
       },
       {
         title: "Il dolce: la regola del künefe",
+        image: { src: "/images/kunefe.webp", alt: "Künefe in una teglia metallica rotonda, coperto di pistacchio tritato", caption: "Il künefe si ordina mentre si sparecchiano i piatti principali e si mangia appena arriva, finché il formaggio fila ancora." },
         paras: [
           "La regola è semplice: se la tavola riesce ancora a muoversi, ordinate il künefe. Si cuoce al momento, kadayıf sfilacciato su formaggio non salato fondente sotto lo sciroppo, quindi ordinatelo quando i piatti principali vengono sparecchiati e prendete un tè mentre cuoce. Quando arriva, smettete di parlare e mangiate; non aspetta.",
           "La chiusura più gentile è il fırın sütlaç, il riso al latte cotto al forno con la sua pelle abbronzata, il dolce di mille infanzie. Non c'è una risposta sbagliata, solo una risposta piena.",
@@ -832,10 +856,11 @@ const firstVisitTranslations = {
 
   // SPANISH
   es: {
-    metaTitle: "Qué pedir en tu primera visita a un restaurante de kebab turco | Guía Kardeşler",
+    metaTitle: "¿Primera vez en un kebab turco? Qué pedir en Cihangir | Kardeşler",
     metaDescription: "Un camino plato a plato para tu primera comida de kebab turco: sopa ezogelin, entrantes, la decisión Adana o Urfa, lahmacun y pide del horno de piedra, künefe, ayran y té turco, todo del menú real de Kardeşler en Cihangir.",
     badge: "GUÍA DE PRIMERA VISITA",
-    h1: "Tu primera comida de kebab, plato a plato",
+    h1: "Tu primer kebab en Estambul, pedido como uno de aquí",
+    heroImage: { src: "/images/27-Karisik-Kebap_1.webp", alt: "Plato de kebab mixto con carnes a la parrilla, bulgur, ensalada de tomate y cebolla y pan plano en Kardeşler, Cihangir", caption: "Karışık kebab: varias parrillas en un plato, la forma más rápida de que una primera mesa conozca el fogón." },
     lead: "Un menú de kebab turco puede correr hasta cien platos, y el miedo del recién llegado es pedir mal. La buena noticia: la comida tiene una forma, y cuando la conoces el menú se lee solo. La sopa abre, los entrantes se reúnen, el kebab es la decisión, el horno de piedra es la alegría, y el künefe cierra, si dejaste sitio.",
     second: "Este es el camino por el que llevaríamos a un amigo en Kardeşler, usando solo platos que esta cocina sirve de verdad. Síguelo en orden, comparte todo, y discute la cuestión del picante como si hubieras nacido aquí.",
     btnMenu: "Ver el menú",
@@ -860,6 +885,7 @@ const firstVisitTranslations = {
       },
       {
         title: "La decisión: tu kebab",
+        image: { src: "/images/adana.webp", alt: "Kebab Adana sobre pan plano con bulgur, ensalada de tomate y cebolla y pimiento verde a la brasa", caption: "El Adana, con el chile rojo amasado dentro de la carne. ¿Dudas con el fuego? Di az acılı o toma el lado Urfa." },
         paras: [
           "Este es el centro de la comida, y la primera pregunta es la cuestión del picante: Adana, fuerte con pimiento rojo, o Urfa, suave con la dulzura oscura del isot. En Kardeşler ambos viven en un solo plato, el kebab Adana-Urfa, así que un recién llegado puede tomar los dos y cerrar un debate nacional en una sola mesa.",
           "Alrededor: el beyti, carne picada envuelta en lavash con yogur y salsa de tomate, para quien quiere su kebab vestido; el shish de cordero, en dados y tostado por los bordes, para puristas; y el hünkar beğendi, carne salteada sobre puré de berenjena ahumada, cuando quieres el palacio en vez de la parrilla. Un kebab por persona es la unidad estándar; un segundo para compartir en la mesa es la mejora estándar.",
@@ -878,6 +904,7 @@ const firstVisitTranslations = {
       },
       {
         title: "El postre: la regla del künefe",
+        image: { src: "/images/kunefe.webp", alt: "Künefe en una bandeja metálica redonda, cubierto de pistacho picado", caption: "El künefe se pide cuando se retiran los platos principales y se come al momento, mientras el queso aún se estira." },
         paras: [
           "La regla es simple: si la mesa aún puede moverse, pide künefe. Se hornea al momento, kadayıf deshilachado sobre queso sin sal fundente bajo almíbar, así que pídelo cuando se retiren los platos principales y toma té mientras se hornea. Cuando aterrice, deja de hablar y come; no espera.",
           "El cierre más suave es el fırın sütlaç, el arroz con leche al horno con su piel bronceada, el postre de mil infancias. No hay respuesta equivocada, solo una respuesta llena.",
@@ -935,10 +962,11 @@ const firstVisitTranslations = {
 
   // CHINESE
   zh: {
-    metaTitle: "第一次去土耳其烤肉店点什么 | Kardeşler 指南",
+    metaTitle: "第一次吃土耳其烤肉？在 Cihangir 点什么、怎么点 | Kardeşler",
     metaDescription: "第一次吃土耳其烤肉的一道一道路线：ezogelin 汤、前菜、Adana 还是 Urfa 的决定、石炉的 lahmacun 和 pide、künefe、ayran 和土耳其茶，全部来自 Kardeşler 在 Cihangir 的真实菜单。",
     badge: "初次到访指南",
-    h1: "您的第一顿烤肉，一道一道来",
+    h1: "在伊斯坦布尔的第一顿烤肉，像本地人一样点",
+    heroImage: { src: "/images/27-Karisik-Kebap_1.webp", alt: "Kardeşler Cihangir 的混合烤肉拼盘，有烤肉、布格麦、番茄洋葱沙拉和扁面包", caption: "Karışık kebab 混合烤肉：一盘多种烤品，是第一桌客人认识烤炉最快的方式。" },
     lead: "土耳其烤肉菜单可以长达上百道菜，新手最怕点错。好消息是：这顿饭有形状，知道了形状，菜单自己会读。汤开场，前菜聚拢，烤肉是决定，石炉是乐趣，künefe 收尾，如果您留了肚子的话。",
     second: "这是我们会带朋友在 Kardeşler 走的路线，只用这家厨房真正供应的菜。按顺序走，什么都分着吃，像生在这里一样争论辣椒问题。",
     btnMenu: "查看菜单",
@@ -963,6 +991,7 @@ const firstVisitTranslations = {
       },
       {
         title: "决定：您的烤肉",
+        image: { src: "/images/adana.webp", alt: "扁面包上的 Adana 烤肉，配布格麦、番茄洋葱沙拉和烤青椒", caption: "Adana 的红辣椒是揉进肉里的。拿不准辣度？说 az acılı，或者选 Urfa 那一侧。" },
         paras: [
           "这是这顿饭的中心，第一个问题是辣椒问题：红辣椒的辣 Adana，还是 isot 深色甜味的温和 Urfa。在 Kardeşler，两者活在同一盘里，Adana-Urfa 烤肉，所以新手可以两个都要，在一张桌上结束一场全国争论。",
           "它周围：beyti，肉末卷在 lavash 里配酸奶和番茄酱，给想把烤肉穿戴整齐的人；羊肉串，肉丁边缘烤焦，给纯粹主义者；还有 hünkar beğendi，烟熏茄子泥上的炒肉，当您想要宫廷而不是烤架时。每人一份烤肉是标准单位，全桌再分一份是标准升级。",
@@ -981,6 +1010,7 @@ const firstVisitTranslations = {
       },
       {
         title: "甜点：künefe 规则",
+        image: { src: "/images/kunefe.webp", alt: "圆形金属盘中的 künefe，表面撒着开心果碎", caption: "Künefe 在撤主菜时点，一上桌就吃，趁奶酪还能拉丝。" },
         paras: [
           "规则很简单：如果桌子还能动，就点 künefe。它现点现烤，细丝 kadayıf 盖在糖浆下融化的无盐奶酪上，所以主菜撤下时就点它，烤的时候喝茶。它一到，停下谈话开吃，它不等。",
           "更温和的收尾是 fırın sütlaç，烤米布丁带着它古铜色的皮，是上千个童年的甜点。没有错误答案，只有吃饱的答案。",
@@ -1038,10 +1068,11 @@ const firstVisitTranslations = {
 
   // KOREAN
   ko: {
-    metaTitle: "터키 케밥집 첫 방문에 무엇을 주문할까 | Kardeşler 가이드",
+    metaTitle: "터키 케밥집이 처음이라면? 지한기르에서 무엇을 어떻게 주문할까 | Kardeşler",
     metaDescription: "첫 터키 케밥 식사를 위한 코스별 길입니다. 에조겔린 수프, 메제, 아다나와 우르파의 결정, 돌 오븐의 라흐마준과 피데, 퀴네페, 아이란과 터키 차까지, 모두 지한기르 Kardeşler의 실제 메뉴에서 가져왔습니다.",
     badge: "첫 방문 가이드",
-    h1: "당신의 첫 케밥 식사, 코스별로",
+    h1: "이스탄불에서의 첫 케밥, 현지인처럼 주문하기",
+    heroImage: { src: "/images/27-Karisik-Kebap_1.webp", alt: "지한기르 Kardeşler의 구운 고기, 불가르, 토마토 양파 샐러드와 납작빵이 담긴 모둠 케밥 접시", caption: "Karışık kebab 모둠 케밥: 한 접시에 여러 구이, 첫 테이블이 화덕을 알아가는 가장 빠른 길입니다." },
     lead: "터키 케밥 메뉴는 백 가지까지 갈 수 있고, 처음 오는 사람의 두려움은 잘못 주문하는 것입니다. 좋은 소식은 식사에 형태가 있다는 것입니다. 그 형태를 알면 메뉴가 스스로 읽힙니다. 수프가 열고, 메제가 모이고, 케밥이 결정이고, 돌 오븐이 기쁨이며, 자리를 남겼다면 퀴네페가 닫습니다.",
     second: "이것은 Kardeşler에서 친구를 안내할 길로, 이 주방이 실제로 내는 요리만으로 구성했습니다. 순서대로 따라가고, 모든 것을 나누고, 고추 문제를 여기서 태어난 사람처럼 논쟁하세요.",
     btnMenu: "메뉴 보기",
@@ -1066,6 +1097,7 @@ const firstVisitTranslations = {
       },
       {
         title: "결정: 당신의 케밥",
+        image: { src: "/images/adana.webp", alt: "납작빵 위의 아다나 케밥과 불가르, 토마토 양파 샐러드, 구운 풋고추", caption: "아다나는 붉은 고추를 고기에 치대 넣습니다. 맵기가 걱정되면 az acılı라고 하거나 우르파 쪽을 고르세요." },
         paras: [
           "이곳이 식사의 중심이고, 첫 질문은 고추 문제입니다. 붉은 고추로 매운 아다나인가, 이소트의 어두운 단맛으로 순한 우르파인가. Kardeşler에서는 둘이 한 접시에 삽니다. 아다나 우르파 케밥이라, 처음 오는 사람은 둘 다 가져가 한 식탁에서 전국적 논쟁을 끝낼 수 있습니다.",
           "그 둘레에는 베티, 요구르트와 토마토 소스를 곁들인 라바슈에 싼 다진 고기로 케밥을 차려입혀 원하는 분께, 양고기 시시, 깍둑 썰어 가장자리를 그을린 것으로 순수주의자께, 그리고 휜카르 베옌디, 훈제 가지 퓌레 위의 볶은 고기로 그릴 대신 궁정을 원할 때가 있습니다. 1인당 케밥 하나가 표준 단위이고, 식탁이 나눌 두 번째가 표준 업그레이드입니다.",
@@ -1084,6 +1116,7 @@ const firstVisitTranslations = {
       },
       {
         title: "디저트: 퀴네페 규칙",
+        image: { src: "/images/kunefe.webp", alt: "둥근 금속 팬에 담기고 다진 피스타치오를 올린 퀴네페", caption: "퀴네페는 메인 접시를 치울 때 주문하고, 치즈가 아직 늘어날 때 바로 먹습니다." },
         paras: [
           "규칙은 간단합니다. 식탁이 아직 움직일 수 있으면 퀴네페를 주문하세요. 주문 즉시 굽습니다. 시럽 아래 녹는 무염 치즈 위의 찢은 카다이프라, 메인이 치워질 때 주문하고 굽는 동안 차를 마시세요. 내려앉으면 말을 멈추고 드세요. 기다리지 않습니다.",
           "더 부드러운 마무리는 프른 쉬틀라치, 황갈색 껍질을 가진 구운 쌀 푸딩으로 수천 어린 시절의 디저트입니다. 틀린 답은 없고, 배부른 답만 있습니다.",

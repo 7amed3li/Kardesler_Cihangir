@@ -12,10 +12,15 @@ const lahmacunTranslations = {
   // ENGLISH
   // ═══════════════════════════════════════════════════════════════
   en: {
-    metaTitle: "Lahmacun: What It Is, How to Eat It, and Lahmacun vs Pide | Kardeşler",
+    metaTitle: "Lahmacun in Cihangir, Istanbul: Stone-Oven Thin, Rolled by Hand | Kardeşler",
     metaDescription: "Lahmacun means meat with dough: a paper-thin round spread with spiced minced meat, baked in a stone oven, then rolled with parsley, onion and lemon. What it is, how to eat it, how it differs from pide, and lahmacun at Kardeşler in Cihangir.",
     badge: "STORIES FROM THE MENU",
-    h1: "Lahmacun: Meat with Dough",
+    h1: "Lahmacun, Rolled Hot from the Stone Oven",
+    heroImage: {
+      src: "/images/lahmacun.webp",
+      alt: "Thin stone-oven lahmacun topped with spiced minced meat, served with parsley, sumac onion and lemon at Kardeşler in Cihangir, Istanbul",
+      caption: "Out of the stone oven, dressed with parsley, sumac onion and lemon, then rolled and eaten by hand.",
+    },
     lead: "Some dishes hide behind their names. Lahmacun does the opposite: its name is its recipe. It comes from the Arabic lahm bi ajin, meat with dough, and that is exactly what arrives at the table: a round of dough stretched almost to transparency, carrying a thin film of seasoned minced meat.",
     second: "It is one of the oldest fast foods of southeastern Anatolia and the Levant, baked in minutes and eaten in your hands. Here is what it is, how to eat it properly, and why it is not pide, and not pizza either.",
     btnMenu: "Explore Menu",
@@ -44,6 +49,11 @@ const lahmacunTranslations = {
       },
       {
         title: "Lahmacun or pide?",
+        image: {
+          src: "/images/kiymali_pide.webp",
+          alt: "Kıymalı pide, the thicker boat-shaped bread topped with minced meat, from the stone oven at Kardeşler",
+          caption: "Kıymalı pide is thicker and boat-shaped, eaten flat. If it rolls, it is lahmacun.",
+        },
         paras: [
           "They share an oven and not much else. Pide is a thicker, boat-shaped bread with chunky toppings, cubed meat, vegetables or melted cheese, and it is eaten flat, sliced or folded, often with a knife and fork nearby. Lahmacun is a thin round with a film of meat, no cheese, and it is rolled up whole and eaten by hand.",
           "The quick test: if you can roll it, it is lahmacun. If it needs a plate and a plan, it is pide. Both come out of our stone oven all day, so the argument can be settled empirically.",
@@ -52,6 +62,11 @@ const lahmacunTranslations = {
       },
       {
         title: "From our stone oven",
+        image: {
+          src: "/images/ozel_lahmacun.webp",
+          alt: "Özel Lahmacun with a generous layer of pure minced meat and no onion, baked in the wood-fired stone oven at Kardeşler",
+          caption: "Özel Lahmacun carries extra pure minced meat and skips the onion entirely.",
+        },
         paras: [
           "Kardeşler bakes its lahmacun the old way, in the wood-fired stone oven, and the standard round is the Çıtır Fırın Lahmacun: crisp, thin, served with parsley, sumac onions and lemon. The Özel Lahmacun carries a larger amount of pure minced meat and is made completely without onion, for those who want the meat uninterrupted. And the Peymacun is the kitchen's own cousin of the dish, the thin round baked with a melted cheese and herb blend.",
           "The oven stays lit until closing, so a lahmacun at one in the morning is baked to order exactly like one at lunch.",
@@ -96,10 +111,15 @@ const lahmacunTranslations = {
   // TURKISH
   // ═══════════════════════════════════════════════════════════════
   tr: {
-    metaTitle: "Lahmacun Nedir, Nasıl Yenir? Lahmacun mu Pide mi? | Kardeşler",
+    metaTitle: "Cihangir'de Lahmacun: Taş Fırında İncecik, Elle Dürülen | Kardeşler",
     metaDescription: "Lahmacun, adıyla tarifi bir arada: lahm et, acin hamur demek. İncecik hamur, üstünde kıymalı harç, taş fırın, sonra maydanoz, soğan, limon ve dürüm. Nedir, nasıl yenir, pideyle farkı ne, Kardeşler'de lahmacun.",
     badge: "MENÜDEN HİKÂYELER",
-    h1: "Lahmacun: Et ve Hamur",
+    h1: "İncecik Hamur, Kızgın Taş, Elle Dürülen Lahmacun",
+    heroImage: {
+      src: "/images/lahmacun.webp",
+      alt: "Kardeşler Cihangir'de baharatlı kıymalı, incecik taş fırın lahmacunu; yanında maydanoz, sumaklı soğan ve limon",
+      caption: "Taş fırından çıkar, maydanoz, sumaklı soğan ve limonla buluşur, dürülüp elle yenir.",
+    },
     lead: "Bazı yemekler adının arkasına saklanır. Lahmacun tam tersini yapar: adı, tarifidir. Arapça lahm bi acin'den gelir; lahm et, acin hamur demektir. Masaya gelen de tam olarak budur: neredeyse saydam açılacak kadar inceltilmiş bir hamur ve üstünde baharatlı kıymadan ince bir tabaka.",
     second: "Güneydoğu Anadolu'nun ve Levant'ın en eski hızlı yemeklerinden biri; dakikalar içinde pişer, elde yenir. Neymiş, nasıl yenirmiş, pideyle ve pizzayla neden aynı şey değilmiş, anlattık.",
     btnMenu: "Menüyü Keşfet",
@@ -128,6 +148,11 @@ const lahmacunTranslations = {
       },
       {
         title: "Lahmacun mu, pide mi?",
+        image: {
+          src: "/images/kiymali_pide.webp",
+          alt: "Kardeşler taş fırınından kıymalı pide: kalın, kayık biçimli, üstü kıymalı hamur",
+          caption: "Kıymalı pide kalındır, kayık biçimlidir, düz yenir. Dürülebiliyorsa lahmacundur.",
+        },
         paras: [
           "Aynı fırını paylaşırlar, o kadar. Pide daha kalın, kayık biçimli bir hamurdur; üstünde kuşbaşı et, sebze ya da erimiş peynir gibi iri malzemeler olur, düz yenir, dilimlenir ya da katlanır, yanında çatal bıçak da olabilir. Lahmacun ise ince, yuvarlak, üstünde et zarı taşıyan bir hamurdur; peyniri yoktur, bütün olarak dürülür ve elde yenir.",
           "Hızlı test şu: dürülebiliyorsa lahmacundur. Tabak ve plan gerektiriyorsa pidedir. İkisi de taş fırınımızdan gün boyu çıkıyor; tartışma deneyerek de bitebilir.",
@@ -136,6 +161,11 @@ const lahmacunTranslations = {
       },
       {
         title: "Taş fırınımızdan",
+        image: {
+          src: "/images/ozel_lahmacun.webp",
+          alt: "Kardeşler odun ateşli taş fırınında bol saf kıymalı, soğansız Özel Lahmacun",
+          caption: "Özel Lahmacun'da saf kıyma bol, soğan hiç yok.",
+        },
         paras: [
           "Kardeşler lahmacununu eski usul, odun ateşli taş fırında pişirir. Klasik yuvarlağımız Çıtır Fırın Lahmacun'dur: çıtır, ince; maydanoz, sumaklı soğan ve limonla gelir. Özel Lahmacun daha bol saf kıyma taşır ve soğansız yapılır; eti kesintisiz isteyenlere. Peymacun ise mutfağın bu işteki kendi kuzeni: ince hamur, üstünde erimiş peynir ve ot karışımı.",
           "Fırın kapanışa kadar yanar; gece birdeki lahmacun da öğlenki gibi sipariş üstüne pişer.",
@@ -180,10 +210,15 @@ const lahmacunTranslations = {
   // ARABIC
   // ═══════════════════════════════════════════════════════════════
   ar: {
-    metaTitle: "لحم بعجين: ما هو وكيف يُؤكل وما الفرق بينه وبين البيدا؟ | كارديشلر",
+    metaTitle: "لحم بعجين في جيهانغير إسطنبول: رقيق من الفرن الحجري ويُلف باليد | كارديشلر",
     metaDescription: "لحم بعجين يعني لحمًا وعجينًا: قرص رقيق جدًا عليه طبقة لحم مفروم متبل، يُخبز في فرن حجري ثم يُلف مع البقدونس والبصل والليمون. ما هو وكيف يؤكل وما فرقه عن البيدا، ولحم بعجين كارديشلر في جيهانكير.",
     badge: "حكايات من المنيو",
-    h1: "لحم بعجين: لحم وعجين",
+    h1: "لحم بعجين ساخن من الفرن الحجري، يُلف ويُؤكل باليد",
+    heroImage: {
+      src: "/images/lahmacun.webp",
+      alt: "لحم بعجين رقيق من الفرن الحجري عليه لحم مفروم متبل، يقدم مع البقدونس وبصل السماق والليمون في كارديشلر جيهانغير إسطنبول",
+      caption: "يخرج من الفرن الحجري، يزين بالبقدونس وبصل السماق والليمون، ثم يلف ويؤكل باليد.",
+    },
     lead: "أطباق تختبئ خلف أسمائها، ولحم بعجين يفعل العكس: اسمه هو وصفته. من العربية «لحم بعجين»، وهذا بالضبط ما يصل إلى الطاولة: قرص عجين ممدود حتى يكاد يكون شفافًا، يحمل طبقة رقيقة من اللحم المفروم المتبل.",
     second: "إنه من أقدم أكلات الشارع في جنوب شرق الأناضول والمشرق، يُخبز في دقائق ويُؤكل باليد. هذه حكايته، وكيف يُؤكل كما يجب، ولماذا ليس بيدا وليس بيتزا أيضًا.",
     btnMenu: "اكتشف المنيو",
@@ -212,6 +247,11 @@ const lahmacunTranslations = {
       },
       {
         title: "لحم بعجين أم بيدا؟",
+        image: {
+          src: "/images/kiymali_pide.webp",
+          alt: "بيدا باللحم المفروم من فرن كارديشلر الحجري: خبز أسمك على شكل قارب تعلوه طبقة لحم مفروم",
+          caption: "البيدا باللحم أسمك وعلى شكل قارب وتؤكل مسطحة. إن استطعت لفها فهي لحم بعجين.",
+        },
         paras: [
           "يتقاسمان الفرن ولا شيء آخر تقريبًا. البيدا خبز أسمك على شكل قارب، حشواته قطع كبيرة: لحم مكعبات أو خضار أو جبن ذائب، ويُؤكل مسطحًا مقطعًا أو مطويًا، وكثيرًا ما تكون الشوكة والسكين قريبتين. أما لحم بعجين فقرص رقيق عليه غشاء لحم، بلا جبن، يُلفّ كاملًا ويُؤكل باليد.",
           "الاختبار السريع: إن استطعت لفّه فهو لحم بعجين، وإن احتاج صحنًا وخطة فهو بيدا. وكلاهما يخرج من فرننا الحجري طول اليوم، فتُحسم المناقشة بالتجربة.",
@@ -220,6 +260,11 @@ const lahmacunTranslations = {
       },
       {
         title: "من فرننا الحجري",
+        image: {
+          src: "/images/ozel_lahmacun.webp",
+          alt: "لحم بعجين خاص بطبقة وفيرة من اللحم المفروم النقي ومن دون بصل، مخبوز في فرن كارديشلر الحجري على الحطب",
+          caption: "لحم بعجين الخاص لحمه النقي أوفر، ولا بصل فيه إطلاقا.",
+        },
         paras: [
           "كارديشلر يخبز لحم بعجين على الطريقة القديمة، في فرن حجري يعمل بالحطب، وقرصنا الأساسي هو لحم بعجين الفرن المقرمش: رقيق ومقرمش، يأتي مع البقدونس وبصل السماق والليمون. ولحم بعجين الخاص يحمل كمية أكبر من اللحم المفروم النقي ويُحضَّر من دون بصل تمامًا، لمن يريد اللحم بلا انقطاع. أما بيهماجون فهو قريب الطبق من مطبخنا: القرص الرقيق مخبوزًا بخلطة جبن ذائب وأعشاب.",
           "ويبقى الفرن مشتعلًا حتى الإغلاق، فالقرص الذي تطلبه في الواحدة فجرًا يُخبز عند الطلب مثل قرص الغداء تمامًا.",
@@ -264,10 +309,15 @@ const lahmacunTranslations = {
   // RUSSIAN
   // ═══════════════════════════════════════════════════════════════
   ru: {
-    metaTitle: "Лахмаджун: что это, как едят, и чем он не пиде | Kardeşler",
+    metaTitle: "Лахмаджун в Джихангире, Стамбул: тонкий, из каменной печи, сворачивают руками | Kardeşler",
     metaDescription: "Лахмаджун значит «мясо с тестом»: тончайший круг теста с плёнкой пряного фарша из каменной печи, который сворачивают с петрушкой, луком и лимоном. Что это, как едят, чем отличается от пиде, и лахмаджун в Kardeşler в Джихангире.",
     badge: "ИСТОРИИ ИЗ МЕНЮ",
-    h1: "Лахмаджун: мясо с тестом",
+    h1: "Лахмаджун горячим из каменной печи, свёрнутый руками",
+    heroImage: {
+      src: "/images/lahmacun.webp",
+      alt: "Тонкий лахмаджун из каменной печи с пряным фаршем, с петрушкой, луком в сумахе и лимоном, в Kardeşler в Джихангире, Стамбул",
+      caption: "Из каменной печи, с петрушкой, луком в сумахе и лимоном, затем сворачивают и едят руками.",
+    },
     lead: "Одни блюда прячутся за своими именами. Лахмаджун делает наоборот: его имя и есть его рецепт. Оно пришло из арабского «лахм би-аджин», мясо с тестом, и ровно это и приносят к столу: круг теста, раскатанный почти до прозрачности, с тонкой плёнкой пряного мясного фарша.",
     second: "Это один из старейших фастфудов юго-восточной Анатолии и Леванта: печётся за минуты и едят его руками. Рассказываем, что это, как его правильно есть и почему он не пиде и не пицца.",
     btnMenu: "Смотреть меню",
@@ -296,6 +346,11 @@ const lahmacunTranslations = {
       },
       {
         title: "Лахмаджун или пиде?",
+        image: {
+          src: "/images/kiymali_pide.webp",
+          alt: "Пиде с фаршем из каменной печи Kardeşler: более толстый хлеб лодочкой с мясным фаршем сверху",
+          caption: "Пиде с фаршем толще, лодочкой, его едят разложенным. Если сворачивается, это лахмаджун.",
+        },
         paras: [
           "Печь у них одна, а в остальном общего мало. Пиде: более толстый хлеб лодочкой с крупной начинкой, кубиками мяса, овощами или расплавленным сыром; его едят разложенным, режут или складывают, часто рядом лежат нож и вилка. Лахмаджун: тонкий круг с плёнкой мяса, без сыра, его сворачивают целиком и едят руками.",
           "Быстрый тест: если можно свернуть, это лахмаджун. Если нужны тарелка и план, это пиде. Оба выходят из нашей каменной печи весь день, так что спор можно решить опытным путём.",
@@ -304,6 +359,11 @@ const lahmacunTranslations = {
       },
       {
         title: "Из нашей каменной печи",
+        image: {
+          src: "/images/ozel_lahmacun.webp",
+          alt: "Особый лахмаджун с щедрым слоем чистого фарша и без лука, из дровяной каменной печи Kardeşler",
+          caption: "В особом лахмаджуне чистого фарша больше, а лука нет совсем.",
+        },
         paras: [
           "Kardeşler печёт лахмаджун по-старому, в дровяной каменной печи, и основной круг у нас: хрустящий печной лахмаджун, тонкий, с петрушкой, луком в сумахе и лимоном. Особый лахмаджун несёт больше чистого фарша и готовится совсем без лука, для тех, кто хочет мясо без перерывов. А пеймаджун: собственный родственник блюда из нашей кухни, тонкий круг, запечённый со смесью плавленого сыра и трав.",
           "Печь горит до закрытия, поэтому лахмаджун в час ночи печётся под заказ точно так же, как в обед.",
@@ -348,10 +408,15 @@ const lahmacunTranslations = {
   // PERSIAN
   // ═══════════════════════════════════════════════════════════════
   fa: {
-    metaTitle: "لاهماجون چیست، چطور خورده می‌شود و فرقش با پیده | کاردشلر",
+    metaTitle: "لاهماجون در جهانگیر استانبول: نازک از تنور سنگی، پیچیده با دست | کاردشلر",
     metaDescription: "لاهماجون یعنی گوشت با خمیر: دایره‌ای کاغذنازک با لایه‌ای از گوشت چرخ‌کرده مزه‌دار از تنور سنگی، که با جعفری و پیاز و لیمو لوله می‌شود. چیست، چطور خورده می‌شود، فرقش با پیده و لاهماجون کاردشلر در جهانگیر.",
     badge: "داستان‌هایی از منو",
-    h1: "لاهماجون: گوشت با خمیر",
+    h1: "لاهماجون داغ از تنور سنگی، پیچیده و خورده‌شده با دست",
+    heroImage: {
+      src: "/images/lahmacun.webp",
+      alt: "لاهماجون نازک تنور سنگی با گوشت چرخ‌کرده مزه‌دار، با جعفری و پیاز سماقی و لیمو، در کاردشلر جهانگیر استانبول",
+      caption: "از تنور سنگی بیرون می‌آید، با جعفری و پیاز سماقی و لیمو همراه می‌شود، بعد پیچیده و با دست خورده می‌شود.",
+    },
     lead: "بعضی غذاها پشت اسمشان قایم می‌شوند. لاهماجون برعکس است: اسمش دستور خودش است. از عربی «لحم بعجین» آمده، یعنی گوشت با خمیر، و دقیقاً همان است که سر میز می‌آید: دایره‌ای از خمیر که تا مرز شفافیت باز شده و لایه نازکی از گوشت چرخ‌کرده مزه‌دار رویش نشسته.",
     second: "یکی از قدیمی‌ترین فست‌فودهای جنوب شرق آناتولی و شام است؛ در چند دقیقه می‌پزد و با دست خورده می‌شود. اینجا می‌گوییم چیست، چطور باید خوردش و چرا نه پیده است و نه پیتزا.",
     btnMenu: "دیدن منو",
@@ -380,6 +445,11 @@ const lahmacunTranslations = {
       },
       {
         title: "لاهماجون یا پیده؟",
+        image: {
+          src: "/images/kiymali_pide.webp",
+          alt: "پیده گوشت چرخ‌کرده از تنور سنگی کاردشلر: نانی کلفت‌تر و قایقی با گوشت چرخ‌کرده رویش",
+          caption: "پیده گوشتی کلفت‌تر و قایقی است و صاف خورده می‌شود. اگر پیچیده شد، لاهماجون است.",
+        },
         paras: [
           "تنورشان یکی است و تقریباً دیگر هیچ. پیده نانی کلفت‌تر و قایقی است با مواد درشت رویش: گوشت مکعبی، سبزیجات یا پنیر ذوب‌شده؛ صاف خورده می‌شود، بریده یا تا می‌شود و اغلب چاقو و چنگال نزدیکش هست. لاهماجون دایره‌ای نازک است با لایه‌ای گوشت، بی‌پنیر، که کامل لوله می‌شود و با دست خورده می‌شود.",
           "آزمون سریع این است: اگر لوله شد، لاهماجون است. اگر بشقاب و برنامه خواست، پیده است. هر دو تمام روز از تنور سنگی ما بیرون می‌آیند، پس دعوا را می‌شود تجربی هم تمام کرد.",
@@ -388,6 +458,11 @@ const lahmacunTranslations = {
       },
       {
         title: "از تنور سنگی ما",
+        image: {
+          src: "/images/ozel_lahmacun.webp",
+          alt: "لاهماجون مخصوص با لایه‌ای فراوان از گوشت چرخ‌کرده خالص و بدون پیاز، پخته در تنور سنگی هیزمی کاردشلر",
+          caption: "لاهماجون مخصوص گوشت خالص بیشتری دارد و پیازش کاملاً حذف شده است.",
+        },
         paras: [
           "کاردشلر لاهماجونش را به روش قدیم می‌پزد، در تنور سنگی هیزمی، و دایره اصلی‌مان لاهماجون تنوری ترد است: ترد و نازک، با جعفری و پیاز سماقی و لیمو. لاهماجون مخصوص گوشت چرخ‌کرده خالص بیشتری دارد و کاملاً بدون پیاز درست می‌شود، برای کسانی که گوشت را بی‌وقفه می‌خواهند. و پیماجون خویشاوند خود آشپزخانه ما از این غذاست: دایره نازک با مخلوط پنیر ذوب‌شده و سبزی.",
           "تنور تا ساعت بستن روشن می‌ماند؛ لاهماجون ساعت یک بامداد هم مثل ظهر به سفارش پخته می‌شود.",
@@ -432,10 +507,15 @@ const lahmacunTranslations = {
   // FRENCH
   // ═══════════════════════════════════════════════════════════════
   fr: {
-    metaTitle: "Lahmacun : ce que c'est, comment le manger, et la différence avec le pide | Kardeşler",
+    metaTitle: "Lahmacun à Cihangir, Istanbul : fin, au four en pierre, roulé à la main | Kardeşler",
     metaDescription: "Lahmacun veut dire viande et pâte : un disque ultrafin nappé d'une pellicule de viande hachée épicée, cuit au four en pierre, puis roulé avec persil, oignon et citron. Ce que c'est, comment le manger, sa différence avec le pide, et le lahmacun chez Kardeşler à Cihangir.",
     badge: "HISTOIRES DU MENU",
-    h1: "Lahmacun : de la viande sur une pâte",
+    h1: "Le lahmacun, roulé chaud à la sortie du four en pierre",
+    heroImage: {
+      src: "/images/lahmacun.webp",
+      alt: "Lahmacun fin au four en pierre garni de viande hachée épicée, servi avec persil, oignon au sumac et citron chez Kardeşler à Cihangir, Istanbul",
+      caption: "À la sortie du four en pierre, avec persil, oignon au sumac et citron, puis roulé et mangé à la main.",
+    },
     lead: "Certains plats se cachent derrière leur nom. Le lahmacun fait l'inverse : son nom est sa recette. Il vient de l'arabe lahm bi ajin, de la viande avec de la pâte, et c'est exactement ce qui arrive à table : un disque de pâte étiré presque jusqu'à la transparence, portant un film mince de viande hachée assaisonnée.",
     second: "C'est l'un des plus anciens plats rapides du sud-est de l'Anatolie et du Levant, cuit en quelques minutes et mangé à la main. Voici ce que c'est, comment le manger comme il faut, et pourquoi ce n'est ni un pide ni une pizza.",
     btnMenu: "Découvrir le menu",
@@ -464,6 +544,11 @@ const lahmacunTranslations = {
       },
       {
         title: "Lahmacun ou pide ?",
+        image: {
+          src: "/images/kiymali_pide.webp",
+          alt: "Pide à la viande hachée du four en pierre de Kardeşler : un pain plus épais en barque garni de viande hachée",
+          caption: "Le pide à la viande est plus épais, en barque, et se mange à plat. Si ça se roule, c'est un lahmacun.",
+        },
         paras: [
           "Ils partagent un four, et à peu près rien d'autre. Le pide est un pain plus épais en forme de barque, avec des garnitures en morceaux, viande en dés, légumes ou fromage fondu ; il se mange à plat, tranché ou plié, souvent avec couteau et fourchette à portée de main. Le lahmacun est un disque fin avec un film de viande, sans fromage, roulé entier et mangé à la main.",
           "Le test rapide : si ça se roule, c'est un lahmacun. S'il faut une assiette et un plan, c'est un pide. Les deux sortent de notre four en pierre toute la journée, le débat peut donc se trancher par l'expérience.",
@@ -472,6 +557,11 @@ const lahmacunTranslations = {
       },
       {
         title: "De notre four en pierre",
+        image: {
+          src: "/images/ozel_lahmacun.webp",
+          alt: "Özel Lahmacun avec une généreuse couche de viande hachée pure et sans oignon, cuit au four en pierre chauffé au bois chez Kardeşler",
+          caption: "L'Özel Lahmacun porte plus de viande hachée pure et se passe entièrement d'oignon.",
+        },
         paras: [
           "Kardeşler cuit son lahmacun à l'ancienne, au four en pierre chauffé au bois, et le disque de base est le Çıtır Fırın Lahmacun : croustillant, fin, servi avec persil, oignons au sumac et citron. Le Özel Lahmacun porte une plus grande quantité de viande hachée pure et se fait entièrement sans oignon, pour ceux qui veulent la viande sans interruption. Et le Peymacun est le cousin du plat inventé par notre cuisine : le disque fin cuit avec un mélange de fromage fondu et d'herbes.",
           "Le four reste allumé jusqu'à la fermeture : un lahmacun à une heure du matin est cuit à la commande exactement comme celui de midi.",
@@ -516,10 +606,15 @@ const lahmacunTranslations = {
   // GERMAN
   // ═══════════════════════════════════════════════════════════════
   de: {
-    metaTitle: "Lahmacun: was es ist, wie man es isst, und der Unterschied zu Pide | Kardeşler",
+    metaTitle: "Lahmacun in Cihangir, Istanbul: dünn aus dem Steinofen, mit der Hand gerollt | Kardeşler",
     metaDescription: "Lahmacun heißt Fleisch mit Teig: ein hauchdünner Fladen mit einem Film aus gewürztem Hackfleisch aus dem Steinofen, gerollt mit Petersilie, Zwiebel und Zitrone. Was es ist, wie man es isst, der Unterschied zu Pide, und Lahmacun bei Kardeşler in Cihangir.",
     badge: "GESCHICHTEN VON DER KARTE",
-    h1: "Lahmacun: Fleisch mit Teig",
+    h1: "Lahmacun, heiß aus dem Steinofen und mit der Hand gerollt",
+    heroImage: {
+      src: "/images/lahmacun.webp",
+      alt: "Dünner Lahmacun aus dem Steinofen mit gewürztem Hackfleisch, serviert mit Petersilie, Sumach-Zwiebeln und Zitrone bei Kardeşler in Cihangir, Istanbul",
+      caption: "Aus dem Steinofen, mit Petersilie, Sumach-Zwiebeln und Zitrone belegt, dann gerollt und mit der Hand gegessen.",
+    },
     lead: "Manche Gerichte verstecken sich hinter ihrem Namen. Lahmacun macht das Gegenteil: Sein Name ist sein Rezept. Er kommt aus dem Arabischen lahm bi ajin, Fleisch mit Teig, und genau das kommt auf den Tisch: ein Teigfladen, fast durchsichtig ausgerollt, mit einem dünnen Film aus gewürztem Hackfleisch.",
     second: "Es ist eines der ältesten Schnellgerichte Südostanatoliens und der Levante, in Minuten gebacken und mit der Hand gegessen. Hier steht, was es ist, wie man es richtig isst und warum es weder Pide noch Pizza ist.",
     btnMenu: "Speisekarte ansehen",
@@ -548,6 +643,11 @@ const lahmacunTranslations = {
       },
       {
         title: "Lahmacun oder Pide?",
+        image: {
+          src: "/images/kiymali_pide.webp",
+          alt: "Pide mit Hackfleisch aus dem Steinofen von Kardeşler: dickeres Brot in Bootsform mit Hackfleisch darauf",
+          caption: "Hackfleisch-Pide ist dicker, bootförmig und wird flach gegessen. Lässt es sich rollen, ist es Lahmacun.",
+        },
         paras: [
           "Sie teilen sich einen Ofen und sonst fast nichts. Pide ist ein dickeres, schiffchenförmiges Brot mit stückigem Belag, Fleischwürfeln, Gemüse oder geschmolzenem Käse; man isst es flach, geschnitten oder geklappt, oft mit Messer und Gabel in Reichweite. Lahmacun ist ein dünner Fladen mit einem Fleischfilm, ohne Käse, der ganz gerollt und mit der Hand gegessen wird.",
           "Der Schnelltest: Lässt es sich rollen, ist es Lahmacun. Braucht es Teller und Plan, ist es Pide. Beides kommt den ganzen Tag aus unserem Steinofen, der Streit lässt sich also empirisch entscheiden.",
@@ -556,6 +656,11 @@ const lahmacunTranslations = {
       },
       {
         title: "Aus unserem Steinofen",
+        image: {
+          src: "/images/ozel_lahmacun.webp",
+          alt: "Özel Lahmacun mit reichlich reinem Hackfleisch und ohne Zwiebeln, gebacken im holzbefeuerten Steinofen von Kardeşler",
+          caption: "Der Özel Lahmacun trägt mehr reines Hackfleisch und kommt ganz ohne Zwiebeln aus.",
+        },
         paras: [
           "Kardeşler backt sein Lahmacun auf die alte Art, im holzbefeuerten Steinofen, und der Standardfladen ist das Çıtır Fırın Lahmacun: knusprig, dünn, serviert mit Petersilie, Sumachzwiebeln und Zitrone. Das Özel Lahmacun trägt mehr reines Hackfleisch und wird ganz ohne Zwiebel gemacht, für alle, die das Fleisch ununterbrochen wollen. Und das Peymacun ist der eigene Cousin des Gerichts aus unserer Küche: der dünne Fladen, gebacken mit einer Mischung aus geschmolzenem Käse und Kräutern.",
           "Der Ofen bleibt bis zur Schließung an, also wird ein Lahmacun um ein Uhr nachts auf Bestellung gebacken, genau wie mittags.",
@@ -600,10 +705,15 @@ const lahmacunTranslations = {
   // ITALIAN
   // ═══════════════════════════════════════════════════════════════
   it: {
-    metaTitle: "Lahmacun: cos'è, come si mangia e la differenza con la pide | Kardeşler",
+    metaTitle: "Lahmacun a Cihangir, Istanbul: sottile, dal forno a pietra, arrotolato a mano | Kardeşler",
     metaDescription: "Lahmacun vuol dire carne con impasto: un disco sottilissimo con una pellicola di carne macinata speziata, cotto nel forno a pietra e arrotolato con prezzemolo, cipolla e limone. Cos'è, come si mangia, la differenza con la pide e il lahmacun da Kardeşler a Cihangir.",
     badge: "STORIE DAL MENÙ",
-    h1: "Lahmacun: carne con impasto",
+    h1: "Lahmacun caldo dal forno a pietra, arrotolato a mano",
+    heroImage: {
+      src: "/images/lahmacun.webp",
+      alt: "Lahmacun sottile dal forno a pietra con carne macinata speziata, servito con prezzemolo, cipolla al sommacco e limone da Kardeşler a Cihangir, Istanbul",
+      caption: "Fuori dal forno a pietra, con prezzemolo, cipolla al sommacco e limone, poi arrotolato e mangiato con le mani.",
+    },
     lead: "Certi piatti si nascondono dietro il loro nome. Il lahmacun fa il contrario: il suo nome è la sua ricetta. Viene dall'arabo lahm bi ajin, carne con impasto, ed è esattamente quello che arriva in tavola: un disco di pasta steso quasi fino alla trasparenza, con una pellicola sottile di carne macinata condita.",
     second: "È uno dei piatti veloci più antichi dell'Anatolia sudorientale e del Levante, cotto in pochi minuti e mangiato con le mani. Ecco cos'è, come si mangia come si deve, e perché non è né pide né pizza.",
     btnMenu: "Scopri il menù",
@@ -632,6 +742,11 @@ const lahmacunTranslations = {
       },
       {
         title: "Lahmacun o pide?",
+        image: {
+          src: "/images/kiymali_pide.webp",
+          alt: "Pide alla carne macinata dal forno a pietra di Kardeşler: pane più spesso a barchetta con carne macinata sopra",
+          caption: "La pide alla carne è più spessa, a barchetta, e si mangia stesa. Se si arrotola, è lahmacun.",
+        },
         paras: [
           "Condividono un forno e poco altro. La pide è un pane più spesso a forma di barchetta, con condimenti a pezzi, carne a cubetti, verdure o formaggio fuso, e si mangia distesa, tagliata o piegata, spesso con coltello e forchetta a portata di mano. Il lahmacun è un disco sottile con una pellicola di carne, senza formaggio, che si arrotola intero e si mangia con le mani.",
           "Il test rapido: se si arrotola, è lahmacun. Se servono piatto e un piano, è pide. Entrambi escono dal nostro forno a pietra tutto il giorno, quindi la disputa si può risolvere con l'esperienza.",
@@ -640,6 +755,11 @@ const lahmacunTranslations = {
       },
       {
         title: "Dal nostro forno a pietra",
+        image: {
+          src: "/images/ozel_lahmacun.webp",
+          alt: "Özel Lahmacun con uno strato generoso di carne macinata pura e senza cipolla, cotto nel forno a pietra a legna di Kardeşler",
+          caption: "L'Özel Lahmacun ha più carne macinata pura e niente cipolla.",
+        },
         paras: [
           "Kardeşler cuoce il suo lahmacun alla vecchia maniera, nel forno a pietra a legna, e il disco di base è il Çıtır Fırın Lahmacun: croccante, sottile, servito con prezzemolo, cipolle al sommacco e limone. L'Özel Lahmacun porta una quantità maggiore di carne macinata pura e si fa completamente senza cipolla, per chi vuole la carne senza interruzioni. E il Peymacun è il cugino del piatto nato nella nostra cucina: il disco sottile cotto con un misto di formaggio fuso ed erbe.",
           "Il forno resta acceso fino alla chiusura, quindi un lahmacun all'una di notte viene cotto al momento esattamente come quello di pranzo.",
@@ -684,10 +804,15 @@ const lahmacunTranslations = {
   // SPANISH
   // ═══════════════════════════════════════════════════════════════
   es: {
-    metaTitle: "Lahmacun: qué es, cómo se come y en qué se diferencia de la pide | Kardeşler",
+    metaTitle: "Lahmacun en Cihangir, Estambul: fino, del horno de piedra, enrollado a mano | Kardeşler",
     metaDescription: "Lahmacun significa carne con masa: un disco finísimo con una película de carne picada especiada, horneado en horno de piedra y enrollado con perejil, cebolla y limón. Qué es, cómo se come, su diferencia con la pide y el lahmacun de Kardeşler en Cihangir.",
     badge: "HISTORIAS DEL MENÚ",
-    h1: "Lahmacun: carne con masa",
+    h1: "Lahmacun caliente del horno de piedra, enrollado a mano",
+    heroImage: {
+      src: "/images/lahmacun.webp",
+      alt: "Lahmacun fino del horno de piedra con carne picada especiada, servido con perejil, cebolla con zumaque y limón en Kardeşler, Cihangir, Estambul",
+      caption: "Sale del horno de piedra, se acompaña con perejil, cebolla con zumaque y limón, y se enrolla para comerlo con las manos.",
+    },
     lead: "Algunos platos se esconden tras su nombre. El lahmacun hace lo contrario: su nombre es su receta. Viene del árabe lahm bi ajin, carne con masa, y eso es exactamente lo que llega a la mesa: un disco de masa estirado casi hasta la transparencia, con una película fina de carne picada condimentada.",
     second: "Es una de las comidas rápidas más antiguas del sureste de Anatolia y el Levante, se hornea en minutos y se come con las manos. Aquí va qué es, cómo comerlo como se debe y por qué no es ni pide ni pizza.",
     btnMenu: "Ver el menú",
@@ -716,6 +841,11 @@ const lahmacunTranslations = {
       },
       {
         title: "¿Lahmacun o pide?",
+        image: {
+          src: "/images/kiymali_pide.webp",
+          alt: "Pide de carne picada del horno de piedra de Kardeşler: pan más grueso en forma de barca con carne picada encima",
+          caption: "La pide de carne es más gruesa, en forma de barca, y se come extendida. Si se enrolla, es lahmacun.",
+        },
         paras: [
           "Comparten horno y poco más. La pide es un pan más grueso en forma de barca, con coberturas en trozos, carne en dados, verduras o queso fundido, y se come extendida, cortada o doblada, a menudo con cuchillo y tenedor cerca. El lahmacun es un disco fino con una película de carne, sin queso, que se enrolla entero y se come con las manos.",
           "La prueba rápida: si se enrolla, es lahmacun. Si necesita plato y un plan, es pide. Ambos salen de nuestro horno de piedra todo el día, así que la discusión se puede resolver por experiencia.",
@@ -724,6 +854,11 @@ const lahmacunTranslations = {
       },
       {
         title: "De nuestro horno de piedra",
+        image: {
+          src: "/images/ozel_lahmacun.webp",
+          alt: "Özel Lahmacun con una capa generosa de carne picada pura y sin cebolla, horneado en el horno de piedra de leña de Kardeşler",
+          caption: "El Özel Lahmacun lleva más carne picada pura y nada de cebolla.",
+        },
         paras: [
           "Kardeşler hornea su lahmacun a la antigua, en el horno de piedra de leña, y el disco base es el Çıtır Fırın Lahmacun: crujiente, fino, servido con perejil, cebolla al zumaque y limón. El Özel Lahmacun lleva una cantidad mayor de carne picada pura y se hace por completo sin cebolla, para quien quiere la carne sin interrupciones. Y el Peymacun es el primo del plato creado en nuestra cocina: el disco fino horneado con una mezcla de queso fundido y hierbas.",
           "El horno sigue encendido hasta el cierre, así que un lahmacun a la una de la madrugada se hornea al momento igual que el del mediodía.",
@@ -768,10 +903,15 @@ const lahmacunTranslations = {
   // CHINESE
   // ═══════════════════════════════════════════════════════════════
   zh: {
-    metaTitle: "土耳其薄饼 Lahmacun 是什么、怎么吃，和 Pide 有什么区别 | Kardeşler",
+    metaTitle: "伊斯坦布尔吉汉吉尔的 Lahmacun：石炉薄饼，卷起来用手吃 | Kardeşler",
     metaDescription: "Lahmacun 的意思就是肉加面团：一张薄如纸的面饼，铺一层香料肉末，进石炉烤，再卷上欧芹、洋葱和柠檬吃。它是什么、怎么吃、和 pide 的区别，以及 Kardeşler 在 Cihangir 的 lahmacun。",
     badge: "菜单里的故事",
-    h1: "Lahmacun：肉与面团",
+    h1: "石炉里热着出来的 Lahmacun，卷起来用手吃",
+    heroImage: {
+      src: "/images/lahmacun.webp",
+      alt: "伊斯坦布尔吉汉吉尔 Kardeşler 的石炉薄饼 Lahmacun，铺着香料肉末，配欧芹、漆树洋葱和柠檬",
+      caption: "出石炉后配上欧芹、漆树洋葱和柠檬，卷起来用手吃。",
+    },
     lead: "有些菜名藏着掖着，lahmacun 恰恰相反：它的名字就是它的配方。名字来自阿拉伯语 lahm bi ajin，意思是肉加面团，端上桌的也正是这个：一张擀得几乎透明的面饼，上面一层薄薄的调味肉末。",
     second: "它是安纳托利亚东南部和黎凡特最古老的快餐之一，几分钟烤好，用手拿着吃。这一页讲它是什么、正确的吃法，以及它为什么既不是 pide，也不是披萨。",
     btnMenu: "查看菜单",
@@ -800,6 +940,11 @@ const lahmacunTranslations = {
       },
       {
         title: "Lahmacun 还是 pide？",
+        image: {
+          src: "/images/kiymali_pide.webp",
+          alt: "Kardeşler 石炉烤出的肉末 pide：更厚的船形面包，上面铺着肉末",
+          caption: "肉末 pide 更厚，是船形的，摊平吃。能卷起来的，就是 Lahmacun。",
+        },
         paras: [
           "它们共用一个炉子，其他就没什么共同点了。Pide 是更厚的船形面饼，上面是块状的馅，肉丁、蔬菜或融化的奶酪，平着吃，切开或对折，旁边常备刀叉。Lahmacun 是薄圆饼，上面一层肉膜，没有奶酪，整张卷起来用手吃。",
           "快速判断法：能卷起来，就是 lahmacun；需要盘子和计划，就是 pide。两者全天都从我们的石炉里出来，所以这场争论可以用吃来解决。",
@@ -808,6 +953,11 @@ const lahmacunTranslations = {
       },
       {
         title: "出自我们的石炉",
+        image: {
+          src: "/images/ozel_lahmacun.webp",
+          alt: "Kardeşler 木柴石炉烤出的特别版 Lahmacun，纯肉末铺得足，不放洋葱",
+          caption: "特别版 Lahmacun 纯肉末更多，完全不放洋葱。",
+        },
         paras: [
           "Kardeşler 用老办法烤 lahmacun，柴火石炉。我们的标准款是 Çıtır Fırın Lahmacun：酥脆、薄，配欧芹、漆树洋葱和柠檬。Özel Lahmacun 用更多的纯肉末，完全不放洋葱，给想一口接一口吃肉的人。Peymacun 则是我们厨房自创的表亲：薄饼上烤一层融化的奶酪和香草。",
           "炉子一直烧到打烊，所以凌晨一点的 lahmacun 和中午的一样，都是现点现烤。",
@@ -852,10 +1002,15 @@ const lahmacunTranslations = {
   // KOREAN
   // ═══════════════════════════════════════════════════════════════
   ko: {
-    metaTitle: "라흐마준이란, 먹는 법, 피데와의 차이 | Kardeşler",
+    metaTitle: "이스탄불 지한기르의 라흐마준: 돌 오븐에서 얇게 구워 손으로 말아 먹는 | Kardeşler",
     metaDescription: "라흐마준은 고기와 반죽이라는 뜻입니다. 종이처럼 얇은 반죽에 양념한 다진 고기를 얇게 펴 돌 오븐에 굽고, 파슬리와 양파, 레몬을 올려 말아 먹습니다. 무엇인지, 먹는 법, 피데와의 차이, 그리고 지한기르 Kardeşler의 라흐마준.",
     badge: "메뉴 속 이야기",
-    h1: "라흐마준: 고기와 반죽",
+    h1: "돌 오븐에서 뜨겁게 나와 손으로 말아 먹는 라흐마준",
+    heroImage: {
+      src: "/images/lahmacun.webp",
+      alt: "이스탄불 지한기르 Kardeşler의 돌 오븐 라흐마준, 향신료 다진 고기를 얇게 펴고 파슬리와 수막 양파, 레몬을 곁들인 모습",
+      caption: "돌 오븐에서 나와 파슬리와 수막 양파, 레몬을 얹고 말아서 손으로 먹습니다.",
+    },
     lead: "이름 뒤에 숨는 음식이 있는가 하면, 라흐마준은 정반대입니다. 이름이 곧 레시피입니다. 아랍어 lahm bi ajin, 고기와 반죽에서 왔고, 식탁에 나오는 것도 정확히 그것입니다. 거의 비칠 만큼 얇게 민 반죽 위에 양념한 다진 고기가 얇은 막처럼 얹혀 있습니다.",
     second: "아나톨리아 남동부와 레반트에서 가장 오래된 패스트푸드 중 하나로, 몇 분이면 구워지고 손으로 들고 먹습니다. 무엇인지, 제대로 먹는 법, 그리고 왜 피데도 피자도 아닌지 정리했습니다.",
     btnMenu: "메뉴 보기",
@@ -884,6 +1039,11 @@ const lahmacunTranslations = {
       },
       {
         title: "라흐마준인가, 피데인가",
+        image: {
+          src: "/images/kiymali_pide.webp",
+          alt: "Kardeşler 돌 오븐에서 구운 다진 고기 피데: 더 두꺼운 배 모양 빵 위에 다진 고기를 올린 모습",
+          caption: "다진 고기 피데는 더 두껍고 배 모양이라 펼쳐서 먹습니다. 말 수 있으면 라흐마준입니다.",
+        },
         paras: [
           "오븐을 공유할 뿐, 그 밖에는 공통점이 거의 없습니다. 피데는 더 두꺼운 배 모양 빵에 큼직한 토핑, 깍둑 썬 고기나 채소, 녹인 치즈가 올라가고, 펼쳐서 자르거나 접어 먹으며 나이프와 포크가 곁에 있는 경우가 많습니다. 라흐마준은 얇은 원형 반죽에 고기 막이 얹힌 것으로, 치즈 없이 통째로 말아 손으로 먹습니다.",
           "빠른 구별법은 이렇습니다. 말 수 있으면 라흐마준, 접시와 계획이 필요하면 피데입니다. 둘 다 하루 종일 저희 돌 오븐에서 나오니, 논쟁은 먹어 보고 끝낼 수도 있습니다.",
@@ -892,6 +1052,11 @@ const lahmacunTranslations = {
       },
       {
         title: "저희 돌 오븐에서",
+        image: {
+          src: "/images/ozel_lahmacun.webp",
+          alt: "Kardeşler 장작 돌 오븐에서 구운 특별 라흐마준, 순수 다진 고기를 넉넉히 올리고 양파는 넣지 않은 모습",
+          caption: "특별 라흐마준은 순수 다진 고기가 더 많고 양파가 전혀 들어가지 않습니다.",
+        },
         paras: [
           "Kardeşler는 장작 돌 오븐에서 옛 방식으로 라흐마준을 굽습니다. 기본 원형은 Çıtır Fırın Lahmacun으로, 바삭하고 얇으며 파슬리, 수막 양파, 레몬과 함께 나옵니다. Özel Lahmacun은 순수 다진 고기를 더 많이 올리고 양파를 전혀 넣지 않아, 고기 맛을 끊김 없이 원하는 분께 맞습니다. Peymacun은 저희 주방이 만든 이 음식의 사촌으로, 얇은 반죽에 녹인 치즈와 허브 블렌드를 구운 것입니다.",
           "오븐은 마감까지 켜져 있어, 새벽 1시의 라흐마준도 점심때와 똑같이 주문 즉시 굽습니다.",

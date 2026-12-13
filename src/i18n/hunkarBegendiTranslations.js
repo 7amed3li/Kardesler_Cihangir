@@ -10,10 +10,11 @@
 const hunkarBegendiTranslations = {
   // ENGLISH
   en: {
-    metaTitle: "Hünkar Beğendi: What It Is and Why It Is Called 'The Sultan Liked It' | Kardeşler",
+    metaTitle: "Hünkar Beğendi in Cihangir: Smoked Eggplant, Béchamel and Lamb | Kardeşler",
     metaDescription: "Hünkar beğendi is smoked aubergine folded into béchamel, topped with lamb braised in tomato. Its name means the sultan liked it. The two traditions behind it, Murad IV and Empress Eugénie, told as traditions, what the dish is, and hünkar beğendi at Kardeşler.",
     badge: "STORIES FROM THE MENU",
-    h1: "Hünkar Beğendi: The Sultan Liked It",
+    h1: "Hünkar Beğendi: Smoked Eggplant Under Lamb, Fit for a Sultan",
+    heroImage: { src: "/images/hunkarbegendi.webp", alt: "Hünkar beğendi at Kardeşler in Cihangir, lamb in tomato sauce over smoked eggplant béchamel", caption: "Our hünkâr beğendi: meat spooned over warm, smoky beğendi at the last moment." },
     lead: "Most dishes are named for what is in them or where they come from. Hünkar beğendi is named for a review. Hünkar is the sovereign, the sultan; beğendi means he liked it. Somewhere in an Ottoman palace kitchen, a cook put a new dish in front of the ruler, and the verdict became the name.",
     second: "Two famous stories compete to explain which sultan and which day. Neither can be proved, and we tell both the way they deserve: as traditions. The dish itself needs no legend. It can be described exactly, and it explains its own name.",
     btnMenu: "Explore Menu",
@@ -21,6 +22,7 @@ const hunkarBegendiTranslations = {
     sections: [
       {
         title: "What the dish is",
+        image: { src: "/images/21-Ali-Nazik-Kebap.webp", alt: "Ali nazik kebab, meat over smoky eggplant, a close cousin of hünkâr beğendi", caption: "Ali nazik, the cousin: eggplant and meat again, but with yoghurt where beğendi uses béchamel." },
         paras: [
           "The base is aubergine, and it starts with fire. Whole aubergines are charred until their skins blacken and the flesh inside turns soft and smoky. That flesh is mashed and folded into a béchamel, butter, flour and milk worked into a pale sauce, enriched with cheese, until the purée is smoky, creamy and faintly sweet all at once. This base has its own name in Turkish: beğendi.",
           "On top goes the meat: lamb braised slowly with tomato until it gives. The plate is a study in contrasts, smoke under cream, cream under a rich tomato braise, soft all the way through but layered in flavour. It is palace cooking in the true sense: French technique and Anatolian fire on the same plate, each making the other better.",
@@ -42,6 +44,7 @@ const hunkarBegendiTranslations = {
       },
       {
         title: "At Kardeşler",
+        image: { src: "/images/14-Patlicanli-Kebap.webp", alt: "Patlıcanlı kebab at Kardeşler, grilled eggplant with meat", caption: "Patlıcanlı kebab from our grill, eggplant and meat in their plainer, charred form." },
         paras: [
           "Our hünkâr beğendi follows the classic build: smoked eggplant purée under sautéed meat, the aubergine charred so the smoke is real, the béchamel worked smooth. It is the richest plate on our kebab menu, the one people order when they want the palace side of this kitchen rather than the grill side.",
           "A practical note from the table: eat it with a spoon as much as a fork, and take the base and the meat in the same bite. The dish was designed as a combination, and it only fully makes sense combined.",
@@ -84,10 +87,11 @@ const hunkarBegendiTranslations = {
 
   // TURKISH
   tr: {
-    metaTitle: "Hünkâr Beğendi Nedir, Adı Neden 'Sultan Beğenmiş'? | Kardeşler",
+    metaTitle: "Cihangir'de Hünkâr Beğendi: Köz Patlıcan, Beşamel ve Kuzu | Kardeşler",
     metaDescription: "Hünkâr beğendi; beşamele katılmış közlenmiş patlıcan ve üstünde domatesli kuzu. Adı, sultan beğenmiş demek. Arkasındaki iki rivayet, IV. Murad ve İmparatoriçe Eugénie, rivayet olarak anlatımıyla; yemek nedir ve Kardeşler'de hünkâr beğendi.",
     badge: "MENÜDEN HİKÂYELER",
-    h1: "Hünkâr Beğendi: Sultan Beğenmiş",
+    h1: "Hünkâr Beğendi: Kuzunun Altında Köz Patlıcan, Sultana Layık",
+    heroImage: { src: "/images/hunkarbegendi.webp", alt: "Cihangir Kardeşler'de hünkâr beğendi, köz patlıcanlı beşamel üstünde domates soslu et", caption: "Bizim hünkâr beğendimiz: ılık ve isli beğendinin üstüne son anda konan et." },
     lead: "Çoğu yemek içindekilerle ya da geldiği yerle anılır. Hünkâr beğendi bir yorumla anılır. Hünkâr, padişahtır; beğendi, beğenmiş demek. Osmanlı saray mutfağının bir yerinde bir aşçı hükümdarın önüne yeni bir yemek koymuş, hüküm de adı olmuş.",
     second: "Hangi sultan, hangi gün sorusuna iki ünlü hikâye yarışır. İkisi de kanıtlanamaz; ikisini de hak ettikleri gibi, rivayet olarak anlatıyoruz. Yemeğin kendisinin efsaneye ihtiyacı yok: tam anlatılabilir ve adını kendi açıklar.",
     btnMenu: "Menüyü Keşfet",
@@ -95,6 +99,7 @@ const hunkarBegendiTranslations = {
     sections: [
       {
         title: "Yemek nedir?",
+        image: { src: "/images/21-Ali-Nazik-Kebap.webp", alt: "Ali nazik kebap, köz patlıcan üstünde et, hünkâr beğendinin yakın akrabası", caption: "Akrabası ali nazik: yine patlıcan ve et, ama beğendideki beşamelin yerinde yoğurt var." },
         paras: [
           "Temel patlıcandır ve iş ateşle başlar. Bütün patlıcanlar kabukları kararana, içleri yumuşayıp is kokana kadar közlenir. O iç ezilir ve beşamele katılır: tereyağı, un ve sütle yapılan açık renk sos, peynirle zenginleşir; püre aynı anda isli, kremamsı ve hafif tatlı olur. Bu temelin Türkçe'de kendi adı var: beğendi.",
           "Üstüne et gelir: domatesle yavaş yavaş pişmiş, lokum gibi olmuş kuzu. Tabak bir karşıtlık çalışmasıdır: kremin altında is, zengin domatesli etin altında krem; baştan sona yumuşak ama tatta katmanlı. Gerçek anlamda saray yemeğidir: Fransız tekniği ile Anadolu ateşi aynı tabakta, ikisi de birbirini daha iyi yapar.",
@@ -116,6 +121,7 @@ const hunkarBegendiTranslations = {
       },
       {
         title: "Kardeşler'de hünkâr beğendi",
+        image: { src: "/images/14-Patlicanli-Kebap.webp", alt: "Kardeşler'de patlıcanlı kebap, közlenmiş patlıcan ve et", caption: "Izgaramızdan patlıcanlı kebap: patlıcanla etin daha sade, közlü hâli." },
         paras: [
           "Bizim hünkâr beğendimiz klasik kuruluşu izler: sote etin altında közlenmiş patlıcan püresi; patlıcan, is tadı gerçek olsun diye közlenir, beşamel pürüzsüz işlenir. Kebap menümüzün en zengin tabağıdır; bu mutfağın ızgara yanını değil saray yanını isteyenlerin söylediğidir.",
           "Sofradan pratik bir not: çatal kadar kaşıkla da yiyin ve temelle eti aynı lokmada alın. Yemek bir birleşim olarak tasarlanmış; tam anlamı ancak birleşince çıkar.",
@@ -158,10 +164,11 @@ const hunkarBegendiTranslations = {
 
   // ARABIC
   ar: {
-    metaTitle: "هونكار بيندي: ما هو ولماذا اسمه «أعجب السلطان»؟ | كارديشلر",
+    metaTitle: "هونكار بيندي في جيهانغير: باذنجان مدخن وبشاميل ولحم ضأن | كارديشلر",
     metaDescription: "هونكار بيندي باذنجان مشوي على النار مطوي في بشاميل، فوقه لحم ضأن مطهو بالطماطم. واسمه يعني أعجب السلطان. الروايتان خلفه، مراد الرابع والإمبراطورة أوجيني، مرويتين كروايات، وما هو الطبق، وهونكار بيندي كارديشلر.",
     badge: "حكايات من المنيو",
-    h1: "هونكار بيندي: أعجب السلطان",
+    h1: "هونكار بيندي: باذنجان مدخن تحت الضأن، يليق بسلطان",
+    heroImage: { src: "/images/hunkarbegendi.webp", alt: "هونكار بيندي عند كارديشلر في جيهانغير، لحم بصوص الطماطم فوق بشاميل باذنجان مدخن", caption: "هونكار بيندي عندنا: اللحم يوضع فوق البيندي الدافئ المدخن في آخر لحظة." },
     lead: "أغلب الأطباق تُسمى بما فيها أو من أين جاءت. هونكار بيندي سُمّي بتقييم. هونكار هو السلطان، وبيندي تعني أعجبه. في مكان ما في مطبخ قصر عثماني وضع طباخ طبقًا جديدًا أمام الحاكم، فصار الحكم هو الاسم.",
     second: "وتتنافس حكايتان مشهورتان على أي سلطان وأي يوم. لا يمكن إثبات أي منهما، ونروي الاثنتين كما تستحقان: روايات. أما الطبق نفسه فلا يحتاج أسطورة، يمكن وصفه بدقة، وهو يشرح اسمه بنفسه.",
     btnMenu: "اكتشف المنيو",
@@ -169,6 +176,7 @@ const hunkarBegendiTranslations = {
     sections: [
       {
         title: "ما هو الطبق؟",
+        image: { src: "/images/21-Ali-Nazik-Kebap.webp", alt: "كباب علي نازك، لحم فوق باذنجان مدخن، قريب هونكار بيندي", caption: "علي نازك، القريب: باذنجان ولحم مرة أخرى، لكن بالزبادي مكان بشاميل البيندي." },
         paras: [
           "القاعدة باذنجان، والعمل يبدأ بالنار. تُشوى حبات الباذنجان كاملة حتى تسودّ قشرتها ويلين داخلها ويدخّن. يُهرس ذلك اللب ويُطوى في بشاميل، زبدة ودقيق وحليب تُعمل صلصة فاتحة وتُغنى بالجبن، فيصير المهروس مدخّنًا وكريميًا وحلوًا خفيفًا في وقت واحد. ولهذه القاعدة اسمها الخاص بالتركية: بيندي.",
           "وفوقها يأتي اللحم: ضأن مطهو ببطء مع الطماطم حتى يستسلم. الصحن دراسة في التناقضات: دخان تحت كريمة، وكريمة تحت طهو طماطم غني، طري من أوله لآخره لكنه متطبق النكهة. إنه طبخ قصور بالمعنى الحقيقي: تقنية فرنسية ونار أناضولية في صحن واحد، كل منهما يجعل الآخر أفضل.",
@@ -190,6 +198,7 @@ const hunkarBegendiTranslations = {
       },
       {
         title: "عند كارديشلر",
+        image: { src: "/images/14-Patlicanli-Kebap.webp", alt: "كباب بالباذنجان عند كارديشلر، باذنجان مشوي مع لحم", caption: "كباب الباذنجان من شوايتنا: الباذنجان واللحم في صورتهما الأبسط المشوية." },
         paras: [
           "هونكار بيندي عندنا يتبع البناء الكلاسيكي: مهروس باذنجان مشوي تحت لحم مقلي سريع، الباذنجان يُشوى حتى يكون الدخان حقيقيًا، والبشاميل تُعمل ناعمة. إنه أغنى صحن في منيو الكباب عندنا، الذي يطلبه من يريد جانب القصر من هذا المطبخ لا جانب الشواء.",
           "وملاحظة عملية من الطاولة: كُله بالملعقة بقدر الشوكة، وخذ القاعدة واللحم في لقمة واحدة. الطبق صُمم تركيبة، ولا يكتمل معناه إلا مركّبًا.",
@@ -232,10 +241,11 @@ const hunkarBegendiTranslations = {
 
   // RUSSIAN
   ru: {
-    metaTitle: "Хюнкар бегенди: что это и почему «султану понравилось» | Kardeşler",
+    metaTitle: "Хюнкар бегенди в Джихангире: дымный баклажан, бешамель и баранина | Kardeşler",
     metaDescription: "Хюнкар бегенди: баклажан с огня, завёрнутый в бешамель, сверху баранина, томлёная в томате. Имя значит «султану понравилось». Две традиции за ним, Мурад IV и императрица Евгения, рассказанные как традиции, что это за блюдо и хюнкар бегенди в Kardeşler.",
     badge: "ИСТОРИИ ИЗ МЕНЮ",
-    h1: "Хюнкар бегенди: султану понравилось",
+    h1: "Хюнкар бегенди: дымный баклажан под бараниной, достойный султана",
+    heroImage: { src: "/images/hunkarbegendi.webp", alt: "Хюнкар бегенди в Kardeşler в Джихангире, мясо в томатном соусе на дымном баклажане с бешамелем", caption: "Наш хюнкар бегенди: мясо выкладывают на тёплый дымный бегенди в последний момент." },
     lead: "Большинство блюд названы по тому, что в них, или откуда они. Хюнкар бегенди назван по отзыву. Хюнкар: повелитель, султан; бегенди значит «ему понравилось». Где-то на османской дворцовой кухне повар поставил перед правителем новое блюдо, и вердикт стал именем.",
     second: "Две знаменитые истории спорят, какой это был султан и какой день. Доказать нельзя ни одну, и мы рассказываем обе так, как они заслуживают: как предания. Самому блюду легенда не нужна: его можно описать точно, и оно объясняет своё имя само.",
     btnMenu: "Смотреть меню",
@@ -243,6 +253,7 @@ const hunkarBegendiTranslations = {
     sections: [
       {
         title: "Что это за блюдо",
+        image: { src: "/images/21-Ali-Nazik-Kebap.webp", alt: "Али назик кебаб, мясо на дымном баклажане, близкий родственник хюнкар бегенди", caption: "Али назик, родственник: снова баклажан и мясо, но с йогуртом вместо бешамеля." },
         paras: [
           "Основа: баклажан, и работа начинается с огня. Целые баклажаны обугливают, пока кожура не почернеет, а мякоть внутри не станет мягкой и дымной. Эту мякоть разминают и вмешивают в бешамель, светлый соус из масла, муки и молока, обогащённый сыром, пока пюре не станет дымным, сливочным и чуть сладким одновременно. У этой основы есть своё турецкое имя: бегенди.",
           "Сверху идёт мясо: баранина, медленно томлёная с томатом, пока не сдастся. Тарелка: этюд контрастов, дым под сливками, сливки под богатым томатным томлением, мягкое насквозь, но слоистое по вкусу. Это дворцовая кухня в истинном смысле: французская техника и анатолийский огонь на одной тарелке, и каждый делает другого лучше.",
@@ -264,6 +275,7 @@ const hunkarBegendiTranslations = {
       },
       {
         title: "В Kardeşler",
+        image: { src: "/images/14-Patlicanli-Kebap.webp", alt: "Патлыджанлы кебаб в Kardeşler, баклажан с гриля и мясо", caption: "Патлыджанлы кебаб с нашего гриля: баклажан и мясо в более простой, поджаренной форме." },
         paras: [
           "Наш хюнкар бегенди следует классической сборке: пюре из дымного баклажана под обжаренным мясом, баклажан обуглен так, что дым настоящий, бешамель выработан гладко. Это самая богатая тарелка в нашем кебабном меню, её заказывают те, кто хочет дворцовую сторону этой кухни, а не грильную.",
           "Практическая заметка со стола: ешьте его ложкой не меньше, чем вилкой, и берите основу и мясо в одном укусе. Блюдо задумано как сочетание, и полностью оно понимается только в сочетании.",
@@ -306,10 +318,11 @@ const hunkarBegendiTranslations = {
 
   // PERSIAN
   fa: {
-    metaTitle: "هونکار بَیَندی چیست و چرا اسمش «سلطان پسندید» است؟ | کاردشلر",
+    metaTitle: "هونکار بَیَندی در جهانگیر: بادمجان دودی، بشامل و بره | کاردشلر",
     metaDescription: "هونکار بَیَندی بادمجان دودی پیچیده در بشامل است با بره پخته‌شده در گوجه رویش. اسمش یعنی سلطان پسندید. دو روایت پشت آن، مراد چهارم و امپراتریس اوژنی، به‌عنوان روایت، خود غذا چیست و هونکار بَیَندی کاردشلر.",
     badge: "داستان‌هایی از منو",
-    h1: "هونکار بَیَندی: سلطان پسندید",
+    h1: "هونکار بَیَندی: بادمجان دودی زیر بره، شایسته سلطان",
+    heroImage: { src: "/images/hunkarbegendi.webp", alt: "هونکار بَیَندی در کاردشلر جهانگیر، گوشت با سس گوجه روی بشامل بادمجان دودی", caption: "هونکار بَیَندی ما: گوشت در آخرین لحظه روی بَیَندی گرم و دودی می‌نشیند." },
     lead: "بیشتر غذاها به آنچه در آن‌هاست یا از کجا آمده‌اند نامیده می‌شوند. هونکار بَیَندی به یک داوری نامیده شده. هونکار یعنی سلطان، و بَیَندی یعنی پسندید. جایی در آشپزخانه قصری عثمانی آشپزی غذای تازه‌ای جلوی حاکم گذاشت و حکم، اسم شد.",
     second: "دو داستان مشهور سر اینکه کدام سلطان و کدام روز رقابت می‌کنند. هیچ‌کدام ثابت نمی‌شود و هر دو را همان‌طور که سزاوارند تعریف می‌کنیم: روایت. خود غذا به افسانه نیازی ندارد؛ می‌شود دقیق توصیفش کرد و اسم خودش را خودش توضیح می‌دهد.",
     btnMenu: "دیدن منو",
@@ -317,6 +330,7 @@ const hunkarBegendiTranslations = {
     sections: [
       {
         title: "غذا چیست؟",
+        image: { src: "/images/21-Ali-Nazik-Kebap.webp", alt: "کباب علی نازیک، گوشت روی بادمجان دودی، خویشاوند نزدیک هونکار بَیَندی", caption: "علی نازیک، خویشاوندش: باز بادمجان و گوشت، اما با ماست به جای بشامل بَیَندی." },
         paras: [
           "پایه بادمجان است و کار با آتش شروع می‌شود. بادمجان‌های کامل آن‌قدر روی آتش می‌مانند که پوستشان سیاه و درونشان نرم و دودی شود. آن مغز له می‌شود و در بشامل پیچیده می‌شود: کره و آرد و شیر که سسی روشن ساخته و با پنیر غنی شده، تا پوره هم‌زمان دودی، خامه‌ای و کمی شیرین شود. این پایه در ترکی نام خودش را دارد: بَیَندی.",
           "رویش گوشت می‌آید: بره‌ای که آرام با گوجه پخته تا وا بدهد. بشقاب مطالعه‌ای در تضادهاست: دود زیر خامه، خامه زیر پخت غنی گوجه‌ای، از سر تا ته نرم اما لایه‌لایه در طعم. این آشپزی قصر به معنای واقعی است: فن فرانسوی و آتش آناتولی در یک بشقاب، هرکدام دیگری را بهتر می‌کند.",
@@ -338,6 +352,7 @@ const hunkarBegendiTranslations = {
       },
       {
         title: "در کاردشلر",
+        image: { src: "/images/14-Patlicanli-Kebap.webp", alt: "کباب بادمجانی در کاردشلر، بادمجان کبابی با گوشت", caption: "کباب بادمجانی از گریل ما: بادمجان و گوشت در ساده‌ترین شکل کبابی‌شان." },
         paras: [
           "هونکار بَیَندی ما ساخت کلاسیک را دنبال می‌کند: پوره بادمجان دودی زیر گوشت تفت‌داده، بادمجان طوری کباب شده که دودش واقعی باشد و بشامل صاف کار شده. غنی‌ترین بشقاب منوی کباب ماست؛ همان که کسانی سفارش می‌دهند که طرف قصری این آشپزخانه را می‌خواهند، نه طرف گریل را.",
           "یادداشتی عملی از سر میز: آن را با قاشق هم به‌اندازه چنگال بخورید و پایه و گوشت را در یک لقمه بردارید. غذا به‌صورت ترکیب طراحی شده و فقط ترکیب که می‌شود کامل معنا می‌دهد.",
@@ -380,10 +395,11 @@ const hunkarBegendiTranslations = {
 
   // FRENCH
   fr: {
-    metaTitle: "Hünkar beğendi : ce que c'est et pourquoi « le sultan a aimé » | Kardeşler",
+    metaTitle: "Hünkar beğendi à Cihangir : aubergine fumée, béchamel et agneau | Kardeşler",
     metaDescription: "Le hünkar beğendi, c'est de l'aubergine fumée pliée dans une béchamel, coiffée d'agneau braisé à la tomate. Son nom veut dire le sultan a aimé. Les deux traditions derrière, Murad IV et l'impératrice Eugénie, racontées comme des traditions, ce qu'est le plat, et le hünkar beğendi chez Kardeşler.",
     badge: "HISTOIRES DU MENU",
-    h1: "Hünkar Beğendi : le sultan a aimé",
+    h1: "Hünkar beğendi : l'aubergine fumée sous l'agneau, digne d'un sultan",
+    heroImage: { src: "/images/hunkarbegendi.webp", alt: "Hünkar beğendi chez Kardeşler à Cihangir, viande à la tomate sur béchamel d'aubergine fumée", caption: "Notre hünkâr beğendi : la viande posée au dernier moment sur le beğendi chaud et fumé." },
     lead: "La plupart des plats portent le nom de ce qu'ils contiennent ou d'où ils viennent. Le hünkar beğendi porte le nom d'un avis. Hünkar, c'est le souverain, le sultan ; beğendi veut dire il a aimé. Quelque part dans une cuisine de palais ottoman, un cuisinier a posé un plat nouveau devant le maître, et le verdict est devenu le nom.",
     second: "Deux histoires célèbres se disputent le sultan et le jour. Aucune ne peut se prouver, et nous racontons les deux comme elles le méritent : comme des traditions. Le plat lui-même n'a pas besoin de légende : il se décrit exactement, et il explique son propre nom.",
     btnMenu: "Découvrir le menu",
@@ -391,6 +407,7 @@ const hunkarBegendiTranslations = {
     sections: [
       {
         title: "Ce qu'est le plat",
+        image: { src: "/images/21-Ali-Nazik-Kebap.webp", alt: "Kebab ali nazik, viande sur aubergine fumée, proche cousin du hünkâr beğendi", caption: "L'ali nazik, le cousin : aubergine et viande encore, mais au yaourt là où le beğendi met la béchamel." },
         paras: [
           "La base est l'aubergine, et le travail commence par le feu. Des aubergines entières sont grillées jusqu'à ce que leur peau noircisse et que la chair dedans devienne tendre et fumée. Cette chair est écrasée et pliée dans une béchamel, beurre, farine et lait travaillés en sauce pâle, enrichie de fromage, jusqu'à ce que la purée soit fumée, crémeuse et légèrement douce à la fois. Cette base a son propre nom en turc : beğendi.",
           "Dessus vient la viande : de l'agneau braisé lentement à la tomate jusqu'à ce qu'il cède. L'assiette est une étude de contrastes, la fumée sous la crème, la crème sous un braisé de tomate riche, fondante d'un bout à l'autre mais en couches de goût. C'est la cuisine de palais au vrai sens : technique française et feu anatolien dans la même assiette, chacun rendant l'autre meilleur.",
@@ -412,6 +429,7 @@ const hunkarBegendiTranslations = {
       },
       {
         title: "Chez Kardeşler",
+        image: { src: "/images/14-Patlicanli-Kebap.webp", alt: "Kebab à l'aubergine chez Kardeşler, aubergine grillée et viande", caption: "Le kebab à l'aubergine de notre gril : aubergine et viande dans leur forme grillée la plus simple." },
         paras: [
           "Notre hünkâr beğendi suit la construction classique : purée d'aubergine fumée sous une viande sautée, l'aubergine grillée pour que la fumée soit réelle, la béchamel travaillée lisse. C'est l'assiette la plus riche de notre carte de kebab, celle que commandent ceux qui veulent le côté palais de cette cuisine plutôt que le côté gril.",
           "Un conseil pratique de la table : mangez-le à la cuillère autant qu'à la fourchette, et prenez la base et la viande dans la même bouchée. Le plat a été pensé comme une combinaison, et il ne prend tout son sens que combiné.",
@@ -454,10 +472,11 @@ const hunkarBegendiTranslations = {
 
   // GERMAN
   de: {
-    metaTitle: "Hünkar Beğendi: was es ist und warum es „Dem Sultan hat es geschmeckt“ heißt | Kardeşler",
+    metaTitle: "Hünkar Beğendi in Cihangir: Rauchaubergine, Béchamel und Lamm | Kardeşler",
     metaDescription: "Hünkar Beğendi ist geräucherte Aubergine, in Béchamel gefaltet, darauf in Tomate geschmortes Lamm. Der Name heißt: Dem Sultan hat es geschmeckt. Die zwei Traditionen dahinter, Murad IV. und Kaiserin Eugénie, als Traditionen erzählt, was das Gericht ist, und Hünkar Beğendi bei Kardeşler.",
     badge: "GESCHICHTEN VON DER KARTE",
-    h1: "Hünkar Beğendi: Dem Sultan hat es geschmeckt",
+    h1: "Hünkar Beğendi: Rauchaubergine unter Lamm, eines Sultans würdig",
+    heroImage: { src: "/images/hunkarbegendi.webp", alt: "Hünkar Beğendi bei Kardeşler in Cihangir, Fleisch in Tomatensoße auf Béchamel aus Rauchaubergine", caption: "Unser Hünkâr Beğendi: Das Fleisch kommt im letzten Moment auf das warme, rauchige Beğendi." },
     lead: "Die meisten Gerichte sind nach ihrem Inhalt oder ihrer Herkunft benannt. Hünkar Beğendi ist nach einer Bewertung benannt. Hünkar ist der Herrscher, der Sultan; beğendi heißt: Es hat ihm geschmeckt. Irgendwo in einer osmanischen Palastküche setzte ein Koch dem Herrscher ein neues Gericht vor, und das Urteil wurde zum Namen.",
     second: "Zwei berühmte Geschichten streiten darum, welcher Sultan und welcher Tag es war. Keine lässt sich beweisen, und wir erzählen beide, wie sie es verdienen: als Traditionen. Das Gericht selbst braucht keine Legende: Es lässt sich genau beschreiben, und es erklärt seinen Namen selbst.",
     btnMenu: "Speisekarte ansehen",
@@ -465,6 +484,7 @@ const hunkarBegendiTranslations = {
     sections: [
       {
         title: "Was das Gericht ist",
+        image: { src: "/images/21-Ali-Nazik-Kebap.webp", alt: "Ali-Nazik-Kebab, Fleisch auf Rauchaubergine, ein naher Verwandter des Hünkâr Beğendi", caption: "Ali Nazik, der Verwandte: wieder Aubergine und Fleisch, aber mit Joghurt statt der Béchamel im Beğendi." },
         paras: [
           "Die Basis ist Aubergine, und die Arbeit beginnt mit Feuer. Ganze Auberginen werden geröstet, bis ihre Haut schwarz und das Fruchtfleisch innen weich und rauchig ist. Dieses Fleisch wird zerdrückt und in eine Béchamel gefaltet, Butter, Mehl und Milch zu einer hellen Sauce gearbeitet, mit Käse angereichert, bis das Püree zugleich rauchig, cremig und leicht süß ist. Diese Basis hat im Türkischen ihren eigenen Namen: Beğendi.",
           "Darauf kommt das Fleisch: Lamm, langsam in Tomate geschmort, bis es nachgibt. Der Teller ist eine Studie der Gegensätze, Rauch unter Creme, Creme unter reichem Tomatenschmor, durch und durch weich, aber im Geschmack geschichtet. Das ist Palastküche im wahren Sinn: französische Technik und anatolisches Feuer auf einem Teller, und jedes macht das andere besser.",
@@ -486,6 +506,7 @@ const hunkarBegendiTranslations = {
       },
       {
         title: "Bei Kardeşler",
+        image: { src: "/images/14-Patlicanli-Kebap.webp", alt: "Patlıcanlı Kebab bei Kardeşler, gegrillte Aubergine mit Fleisch", caption: "Patlıcanlı Kebab von unserem Grill: Aubergine und Fleisch in ihrer schlichteren, gerösteten Form." },
         paras: [
           "Unser Hünkâr Beğendi folgt dem klassischen Aufbau: Püree aus geräucherter Aubergine unter sautiertem Fleisch, die Aubergine so geröstet, dass der Rauch echt ist, die Béchamel glatt gearbeitet. Es ist der reichste Teller unserer Kebabkarte, der, den man bestellt, wenn man die Palastseite dieser Küche will statt der Grillseite.",
           "Ein praktischer Hinweis vom Tisch: Essen Sie es mit dem Löffel so sehr wie mit der Gabel, und nehmen Sie Basis und Fleisch in einem Bissen. Das Gericht ist als Verbindung entworfen, und es ergibt nur verbunden vollständig Sinn.",
@@ -528,10 +549,11 @@ const hunkarBegendiTranslations = {
 
   // ITALIAN
   it: {
-    metaTitle: "Hünkar beğendi: cos'è e perché si chiama «al sultano è piaciuto» | Kardeşler",
+    metaTitle: "Hünkar beğendi a Cihangir: melanzana affumicata, besciamella e agnello | Kardeşler",
     metaDescription: "L'hünkar beğendi è melanzana affumicata piegata in una besciamella, con sopra agnello brasato al pomodoro. Il nome vuol dire al sultano è piaciuto. Le due tradizioni dietro, Murad IV e l'imperatrice Eugenia, raccontate come tradizioni, cos'è il piatto e l'hünkar beğendi da Kardeşler.",
     badge: "STORIE DAL MENÙ",
-    h1: "Hünkar Beğendi: al sultano è piaciuto",
+    h1: "Hünkar Beğendi: melanzana affumicata sotto l'agnello, degna di un sultano",
+    heroImage: { src: "/images/hunkarbegendi.webp", alt: "Hünkar beğendi da Kardeşler a Cihangir, carne al pomodoro su besciamella di melanzana affumicata", caption: "Il nostro hünkâr beğendi: la carne posata all'ultimo momento sul beğendi caldo e affumicato." },
     lead: "La maggior parte dei piatti prende il nome da ciò che contiene o da dove viene. L'hünkar beğendi prende il nome da un giudizio. Hünkar è il sovrano, il sultano; beğendi vuol dire gli è piaciuto. Da qualche parte in una cucina di palazzo ottomana un cuoco mise un piatto nuovo davanti al padrone, e il verdetto divenne il nome.",
     second: "Due storie famose competono su quale sultano e quale giorno. Nessuna si può provare, e le raccontiamo entrambe come meritano: come tradizioni. Il piatto stesso non ha bisogno di leggenda: si può descrivere con esattezza, e spiega da solo il suo nome.",
     btnMenu: "Scopri il menù",
@@ -539,6 +561,7 @@ const hunkarBegendiTranslations = {
     sections: [
       {
         title: "Cos'è il piatto",
+        image: { src: "/images/21-Ali-Nazik-Kebap.webp", alt: "Kebab ali nazik, carne su melanzana affumicata, stretto parente dell'hünkâr beğendi", caption: "L'ali nazik, il parente: ancora melanzana e carne, ma con lo yogurt dove il beğendi usa la besciamella." },
         paras: [
           "La base è la melanzana, e il lavoro comincia col fuoco. Melanzane intere vengono arrostite finché la buccia non annerisce e la polpa dentro non diventa morbida e affumicata. Quella polpa si schiaccia e si piega in una besciamella, burro, farina e latte lavorati in una salsa chiara, arricchita di formaggio, finché la purea non è affumicata, cremosa e leggermente dolce insieme. Questa base ha un nome suo in turco: beğendi.",
           "Sopra va la carne: agnello brasato lentamente col pomodoro finché non cede. Il piatto è uno studio di contrasti, fumo sotto la crema, crema sotto un ricco brasato di pomodoro, morbido da cima a fondo ma a strati di sapore. È cucina di palazzo nel senso vero: tecnica francese e fuoco anatolico nello stesso piatto, ciascuno a rendere migliore l'altro.",
@@ -560,6 +583,7 @@ const hunkarBegendiTranslations = {
       },
       {
         title: "Da Kardeşler",
+        image: { src: "/images/14-Patlicanli-Kebap.webp", alt: "Kebab alla melanzana da Kardeşler, melanzana grigliata e carne", caption: "Il kebab alla melanzana della nostra griglia: melanzana e carne nella forma arrostita più semplice." },
         paras: [
           "Il nostro hünkâr beğendi segue la costruzione classica: purea di melanzana affumicata sotto carne saltata, la melanzana arrostita perché il fumo sia vero, la besciamella lavorata liscia. È il piatto più ricco del nostro menù di kebab, quello che ordina chi vuole il lato palazzo di questa cucina invece del lato griglia.",
           "Un appunto pratico dalla tavola: mangiatelo col cucchiaio quanto con la forchetta, e prendete base e carne nello stesso boccone. Il piatto è pensato come una combinazione, e ha senso pieno solo combinato.",
@@ -602,10 +626,11 @@ const hunkarBegendiTranslations = {
 
   // SPANISH
   es: {
-    metaTitle: "Hünkar beğendi: qué es y por qué se llama «al sultán le gustó» | Kardeşler",
+    metaTitle: "Hünkar beğendi en Cihangir: berenjena ahumada, bechamel y cordero | Kardeşler",
     metaDescription: "El hünkar beğendi es berenjena ahumada envuelta en bechamel, con cordero braseado en tomate encima. Su nombre significa al sultán le gustó. Las dos tradiciones tras él, Murad IV y la emperatriz Eugenia, contadas como tradiciones, qué es el plato y el hünkar beğendi de Kardeşler.",
     badge: "HISTORIAS DEL MENÚ",
-    h1: "Hünkar Beğendi: al sultán le gustó",
+    h1: "Hünkar Beğendi: berenjena ahumada bajo el cordero, digna de un sultán",
+    heroImage: { src: "/images/hunkarbegendi.webp", alt: "Hünkar beğendi en Kardeşler, en Cihangir, carne en salsa de tomate sobre bechamel de berenjena ahumada", caption: "Nuestro hünkâr beğendi: la carne se pone en el último momento sobre el beğendi caliente y ahumado." },
     lead: "La mayoría de los platos se nombran por lo que llevan o por de dónde vienen. El hünkar beğendi se nombra por una crítica. Hünkar es el soberano, el sultán; beğendi significa le gustó. En algún lugar de una cocina de palacio otomana, un cocinero puso un plato nuevo ante el gobernante, y el veredicto se convirtió en el nombre.",
     second: "Dos historias famosas compiten por qué sultán y qué día. Ninguna puede probarse, y contamos ambas como merecen: como tradiciones. El plato mismo no necesita leyenda: puede describirse con exactitud, y explica su propio nombre.",
     btnMenu: "Ver el menú",
@@ -613,6 +638,7 @@ const hunkarBegendiTranslations = {
     sections: [
       {
         title: "Qué es el plato",
+        image: { src: "/images/21-Ali-Nazik-Kebap.webp", alt: "Kebab ali nazik, carne sobre berenjena ahumada, pariente cercano del hünkâr beğendi", caption: "El ali nazik, el pariente: otra vez berenjena y carne, pero con yogur donde el beğendi lleva bechamel." },
         paras: [
           "La base es la berenjena, y el trabajo empieza con fuego. Berenjenas enteras se asan hasta que la piel se ennegrece y la pulpa de dentro se vuelve blanda y ahumada. Esa pulpa se machaca y se envuelve en una bechamel, mantequilla, harina y leche trabajadas en una salsa pálida, enriquecida con queso, hasta que el puré es ahumado, cremoso y ligeramente dulce a la vez. Esta base tiene su propio nombre en turco: beğendi.",
           "Encima va la carne: cordero braseado despacio con tomate hasta que cede. El plato es un estudio de contrastes, humo bajo crema, crema bajo un rico braseado de tomate, blando de principio a fin pero en capas de sabor. Es cocina de palacio en el sentido verdadero: técnica francesa y fuego de Anatolia en el mismo plato, cada uno haciendo mejor al otro.",
@@ -634,6 +660,7 @@ const hunkarBegendiTranslations = {
       },
       {
         title: "En Kardeşler",
+        image: { src: "/images/14-Patlicanli-Kebap.webp", alt: "Kebab de berenjena en Kardeşler, berenjena a la parrilla con carne", caption: "El kebab de berenjena de nuestra parrilla: berenjena y carne en su forma asada más sencilla." },
         paras: [
           "Nuestro hünkâr beğendi sigue la construcción clásica: puré de berenjena ahumada bajo carne salteada, la berenjena asada para que el humo sea de verdad, la bechamel trabajada lisa. Es el plato más rico de nuestro menú de kebab, el que pide quien quiere el lado palacio de esta cocina en vez del lado parrilla.",
           "Una nota práctica desde la mesa: cómalo con cuchara tanto como con tenedor, y tome la base y la carne en el mismo bocado. El plato fue diseñado como una combinación, y solo combinado tiene todo su sentido.",
@@ -676,10 +703,11 @@ const hunkarBegendiTranslations = {
 
   // CHINESE
   zh: {
-    metaTitle: "Hünkar Beğendi 是什么，为什么叫“苏丹说好” | Kardeşler",
+    metaTitle: "Cihangir 的 Hünkar Beğendi：烟熏茄子、白酱与羊肉 | Kardeşler",
     metaDescription: "Hünkar beğendi 是烟熏茄子拌入白酱，上面放番茄炖羊肉。它的名字意思是苏丹说好。背后的两个传说，穆拉德四世和欧仁妮皇后，按传说讲述，这道菜是什么，以及 Kardeşler 的 hünkar beğendi。",
     badge: "菜单里的故事",
-    h1: "Hünkar Beğendi：苏丹说好",
+    h1: "Hünkar Beğendi：羊肉下的烟熏茄子，苏丹也说好",
+    heroImage: { src: "/images/hunkarbegendi.webp", alt: "Cihangir Kardeşler 的 Hünkar Beğendi，番茄酱肉盖在烟熏茄子白酱上", caption: "我们的 hünkâr beğendi：肉在最后一刻才放到温热的烟熏茄子泥上。" },
     lead: "大多数菜名来自配料或产地。Hünkar beğendi 的名字来自一句评价。Hünkar 是君主、苏丹，beğendi 的意思是他喜欢。在奥斯曼宫廷厨房的某个地方，一位厨师把一道新菜端到统治者面前，那句评语就成了菜名。",
     second: "两个有名的故事在争到底是哪位苏丹、哪一天。两个都无法证实，我们也按它们应得的方式讲：传说。这道菜本身不需要传说，它可以被准确描述，也能解释自己的名字。",
     btnMenu: "查看菜单",
@@ -687,6 +715,7 @@ const hunkarBegendiTranslations = {
     sections: [
       {
         title: "这道菜是什么",
+        image: { src: "/images/21-Ali-Nazik-Kebap.webp", alt: "Ali nazik 烤肉，烟熏茄子上的肉，是 hünkâr beğendi 的近亲", caption: "近亲 ali nazik：同样是茄子配肉，只是把 beğendi 的白酱换成了酸奶。" },
         paras: [
           "底是茄子，工作从火开始。整只茄子烤到外皮发黑，里面的肉变软带烟熏味。这肉捣碎，拌入白酱，黄油、面粉和牛奶做成浅色酱汁，再用奶酪增浓，直到泥糊同时有烟熏、奶香和微微的甜。这层底在土耳其语里有自己的名字：beğendi。",
           "上面是肉：羊肉和番茄慢慢炖到软烂。这一盘是对比的研究：奶油之下是烟熏，浓郁番茄炖肉之下是奶油，从头软到尾，味道却有层次。这是真正意义上的宫廷菜：法国技法和安纳托利亚的火在同一盘里，彼此成就。",
@@ -708,6 +737,7 @@ const hunkarBegendiTranslations = {
       },
       {
         title: "在 Kardeşler",
+        image: { src: "/images/14-Patlicanli-Kebap.webp", alt: "Kardeşler 的茄子烤肉，烤茄子配肉", caption: "我们烤架上的茄子烤肉：茄子和肉最朴素的炭烤样子。" },
         paras: [
           "我们的 hünkâr beğendi 沿用经典做法：茄子泥打底、炒肉在上面；茄子烤得烟味真实，白酱打得顺滑。它是我们烤肉菜单上最丰盛的一盘，想吃这家厨房宫廷一面而不是烧烤一面的人会点它。",
           "餐桌上的一条实用提醒：用勺子和叉子一样多地吃它，底和肉要在同一口里。这道菜是按组合设计的，只有组合起来才完全讲得通。",
@@ -750,10 +780,11 @@ const hunkarBegendiTranslations = {
 
   // KOREAN
   ko: {
-    metaTitle: "휜카르 베옌디란, 왜 '술탄이 마음에 들어 한'인가 | Kardeşler",
+    metaTitle: "지한기르 휜카르 베옌디: 훈연 가지, 베샤멜, 양고기 | Kardeşler",
     metaDescription: "휜카르 베옌디는 베샤멜에 접은 훈제 가지를 토마토에 조린 양고기로 덮은 요리입니다. 이름은 술탄이 마음에 들어 했다는 뜻입니다. 그 뒤의 두 전승, 무라드 4세와 외제니 황후를 전승으로 전하고, 요리 자체와 Kardeşler의 휜카르 베옌디를 소개합니다.",
     badge: "메뉴 속 이야기",
-    h1: "휜카르 베옌디: 술탄이 마음에 들어 한",
+    h1: "휜카르 베옌디: 양고기 아래 훈연 가지, 술탄이 인정한 맛",
+    heroImage: { src: "/images/hunkarbegendi.webp", alt: "지한기르 Kardeşler의 휜카르 베옌디, 훈연 가지 베샤멜 위에 토마토 소스 고기", caption: "저희 휜카르 베옌디입니다. 고기는 마지막 순간에 따뜻하고 연기 향 나는 베옌디 위에 올립니다." },
     lead: "대부분의 요리는 재료나 출신지로 이름이 붙습니다. 휜카르 베옌디는 평가로 이름이 붙었습니다. 휜카르는 군주, 술탄이고, 베옌디는 마음에 들어 했다는 뜻입니다. 오스만 궁정 주방 어딘가에서 요리사가 새 요리를 지배자 앞에 내놓았고, 그 판정이 이름이 됐습니다.",
     second: "어느 술탄, 어느 날인지를 두고 두 개의 유명한 이야기가 경쟁합니다. 둘 다 증명할 수 없고, 저희는 둘 다 그에 걸맞게 전승으로 전합니다. 요리 자체는 전설이 필요 없습니다. 정확히 설명할 수 있고, 자기 이름을 스스로 설명합니다.",
     btnMenu: "메뉴 보기",
@@ -761,6 +792,7 @@ const hunkarBegendiTranslations = {
     sections: [
       {
         title: "이 요리는 무엇인가",
+        image: { src: "/images/21-Ali-Nazik-Kebap.webp", alt: "알리 나지크 케밥, 훈연 가지 위의 고기, 휜카르 베옌디의 가까운 친척", caption: "친척인 알리 나지크입니다. 가지와 고기라는 조합은 같지만 베옌디의 베샤멜 자리에 요거트가 들어갑니다." },
         paras: [
           "밑바탕은 가지이고, 일은 불에서 시작합니다. 통가지를 껍질이 검어지고 속이 부드럽고 훈연 향이 날 때까지 굽습니다. 그 속을 으깨 베샤멜에 접어 넣습니다. 버터와 밀가루, 우유로 만든 옅은 소스에 치즈로 풍미를 더해, 퓌레가 훈연 향과 크리미함, 은은한 단맛을 동시에 갖습니다. 이 밑바탕은 터키어로 따로 이름이 있습니다. 베옌디입니다.",
           "위에는 고기가 올라갑니다. 토마토와 함께 천천히 조려 무너지는 양고기입니다. 접시는 대비의 연구입니다. 크림 아래 훈연, 진한 토마토 조림 아래 크림, 처음부터 끝까지 부드럽지만 맛은 층을 이룹니다. 진정한 의미의 궁정 요리로, 프랑스 기법과 아나톨리아의 불이 한 접시에 있고 서로를 더 좋게 만듭니다.",
@@ -782,6 +814,7 @@ const hunkarBegendiTranslations = {
       },
       {
         title: "Kardeşler에서",
+        image: { src: "/images/14-Patlicanli-Kebap.webp", alt: "Kardeşler의 가지 케밥, 구운 가지와 고기", caption: "저희 그릴에서 나오는 가지 케밥입니다. 가지와 고기의 가장 담백한 구운 모습입니다." },
         paras: [
           "저희 휜카르 베옌디는 고전적인 구성을 따릅니다. 볶은 고기 아래 훈제 가지 퓌레, 가지는 훈연 향이 진짜가 되도록 굽고 베샤멜은 매끄럽게 작업합니다. 저희 케밥 메뉴에서 가장 풍성한 접시로, 이 주방의 그릴 쪽이 아니라 궁정 쪽을 원하는 분이 주문합니다.",
           "식탁에서의 실용적인 한마디입니다. 포크만큼 숟가락으로도 드시고, 밑바탕과 고기를 한 입에 함께 드세요. 이 요리는 조합으로 설계됐고, 조합했을 때만 온전히 말이 됩니다.",
