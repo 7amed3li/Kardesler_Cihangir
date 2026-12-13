@@ -207,6 +207,7 @@ export default async function sitemap() {
         'serpme-story',
         'first-visit-kebab-guide',
         'cihangir-food-guide',
+        'vali-kebabi-story',
       ];
       const storyLocales = ['en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh', 'ko'];
       const entries = [];
