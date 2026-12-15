@@ -252,11 +252,9 @@ export default async function MenuServer({ lang = "tr" }) {
         }}
       />
       
-        <div className="max-w-5xl mx-auto px-2.5 sm:px-5 pt-4 pb-1 bg-[#F7F2E7]">
-          <h1 className="text-xl sm:text-2xl font-black text-[#2B2620] text-center" style={{ fontFamily: "var(--font-cairo)" }}>
-            {menuH1[lang] || menuH1.en}
-          </h1>
-        </div>
+        <h1 className="sr-only">
+          {menuH1[lang] || menuH1.en}
+        </h1>
 
         {/* Featured dishes */}
         <section className="relative w-full overflow-hidden bg-[#F7F2E7] pt-2.5 pb-1">
