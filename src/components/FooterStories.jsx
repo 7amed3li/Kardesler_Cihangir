@@ -15,6 +15,8 @@ const LABELS = {
       "Ezogelin Çorbası'nın Hikâyesi",
       "Künefenin Hikâyesi",
       "İlk Kez Kebapçıda Nasıl Sipariş Verilir",
+      "Adana mı Urfa mı? Fark Biberde",
+      "Cihangir'de Yemek, Saat Saat",
     ],
   },
   ar: {
@@ -27,6 +29,8 @@ const LABELS = {
       "حكاية شوربة إيزوجيلين",
       "حكاية الكنافة",
       "إزاي تطلب في مطعم كباب زي أهل البلد",
+      "أضنة أم أورفا؟ الفرق في الفلفل",
+      "الأكل في جيهانكير، ساعة بساعة",
     ],
   },
   en: {
@@ -39,6 +43,8 @@ const LABELS = {
       "The Ezogelin Soup Story",
       "The Künefe Story",
       "Ordering at a Kebab House Like a Local",
+      "Adana vs Urfa: The Difference Is the Pepper",
+      "Eating in Cihangir, Hour by Hour",
     ],
   },
   fa: {
@@ -51,6 +57,8 @@ const LABELS = {
       "داستان سوپ ازوگلین",
       "داستان کونفه",
       "در کبابی مثل محلی‌ها سفارش بدهید",
+      "آدانا یا اورفا؟ تفاوت در فلفل است",
+      "خوردن در جهانگیر، ساعت به ساعت",
     ],
   },
   fr: {
@@ -63,6 +71,8 @@ const LABELS = {
       "L'histoire de la soupe ezogelin",
       "L'histoire du künefe",
       "Commander dans un kebab comme un habitué",
+      "Adana ou Urfa : la différence, c'est le piment",
+      "Manger à Cihangir, heure par heure",
     ],
   },
   ru: {
@@ -75,6 +85,8 @@ const LABELS = {
       "История супа эзогелин",
       "История кюнефе",
       "Как заказать в кебабной как местный",
+      "Адана или Урфа: разница в перце",
+      "Еда в Джихангире, час за часом",
     ],
   },
   de: {
@@ -87,6 +99,8 @@ const LABELS = {
       "Die Geschichte der Ezogelin-Suppe",
       "Die Geschichte des Künefe",
       "Im Kebabhaus bestellen wie ein Einheimischer",
+      "Adana oder Urfa: Der Unterschied ist der Pfeffer",
+      "Essen in Cihangir, Stunde für Stunde",
     ],
   },
   it: {
@@ -99,6 +113,8 @@ const LABELS = {
       "La storia della zuppa ezogelin",
       "La storia del künefe",
       "Ordinare in una kebabberia da locale",
+      "Adana o Urfa: la differenza è il peperoncino",
+      "Mangiare a Cihangir, ora per ora",
     ],
   },
   es: {
@@ -111,6 +127,8 @@ const LABELS = {
       "La historia de la sopa ezogelin",
       "La historia del künefe",
       "Pedir en un kebab como un local",
+      "Adana o Urfa: la diferencia es el pimiento",
+      "Comer en Cihangir, hora a hora",
     ],
   },
   zh: {
@@ -123,6 +141,8 @@ const LABELS = {
       "Ezogelin 汤的故事",
       "Künefe 的故事",
       "像本地人一样在烤肉店点单",
+      "阿达纳还是乌尔法：区别就在辣椒",
+      "在 Cihangir 吃饭，一个小时一个小时来",
     ],
   },
   ko: {
@@ -135,6 +155,8 @@ const LABELS = {
       "에조겔린 수프 이야기",
       "퀴네페 이야기",
       "케밥집에서 현지인처럼 주문하기",
+      "아다나 vs 우르파: 차이는 고추예요",
+      "지한기르에서 먹기, 시간마다",
     ],
   },
 };
@@ -147,6 +169,8 @@ const SLUGS = [
   "ezogelin-soup-story",
   "kunefe-story",
   "first-visit-kebab-guide",
+  "adana-vs-urfa-kebab",
+  "cihangir-food-guide",
 ];
 
 export default function FooterStories({ lang = "tr" }) {
