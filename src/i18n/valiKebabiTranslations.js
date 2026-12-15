@@ -1,7 +1,7 @@
 export default {
   "en": {
     "metaTitle": "Vali Kebab in Cihangir: The Governor's Feast, Baked in Clay",
-    "metaDescription": "What is vali kebab? At Kardeşler in Cihangir: four skewers, half chicken and half lamb, with Adana kebab over baba ghanoush, tomato sauce and cheese on top, baked in the oven in a clay güveç.",
+    "metaDescription": "What is vali kebab? At Kardeşler in Cihangir: three skewers, chicken shish, lamb shish and Adana kebab over baba ghanoush, tomato sauce and cheese on top, baked in the oven in a clay güveç.",
     "badge": "From our charcoal grill in Cihangir",
     "h1": "The Governor's Table: Vali Kebab Bubbling in Its Clay Güveç",
     "heroImage": {
@@ -9,7 +9,7 @@ export default {
       "alt": "Vali kebab in an oval clay güveç at Kardeşler in Cihangir, cheese melted over tomato sauce and skewers",
       "caption": "Straight from the oven in Cihangir: the cheese still bubbling, the clay still holding the heat."
     },
-    "lead": "Vali kebabı, the governor's kebab, is not a single skewer and it is not served on a tray. Ours is built in an oval clay güveç: four skewers, half chicken shish and half lamb shish, with Adana kebab laid across, all over a base of baba ghanoush. Tomato sauce goes on top, then cheese, and the whole dish finishes in the oven before it reaches your table bubbling.",
+    "lead": "Vali kebabı, the governor's kebab, is not a single skewer and it is not served on a tray. Ours is built in an oval clay güveç: three skewers, chicken shish, lamb shish and Adana kebab laid across, all over a base of baba ghanoush. Tomato sauce goes on top, then cheese, and the whole dish finishes in the oven before it reaches your table bubbling.",
     "second": "That makes it the order we suggest when a table cannot agree. One person wants the fire of Adana, another wants lamb, someone else always chooses chicken. The güveç settles the argument without anyone settling for less, and the baba ghanoush underneath catches every drop of juice from the skewers above it.",
     "btnMenu": "See the menu",
     "btnDirections": "Get directions",
@@ -18,7 +18,7 @@ export default {
         "title": "An honest word about the name",
         "paras": [
           "You will hear stories about a governor who visited a town and was served everything the grill had to offer in one dish. The town changes depending on who tells it, and that is exactly the point: vali kebab is not a historically registered dish with one fixed recipe. There is no official specification, no protected name, no single correct composition.",
-          "Every restaurant builds its own version from what its grill does best. That is why two vali kebabs in two cities can look completely different, and why we state ours plainly: four skewers, half chicken and half lamb, with Adana kebab, over baba ghanoush in a clay güveç, tomato sauce and cheese on top, baked in the oven in Cihangir, a short walk from Taksim. The price on the menu below comes straight from our live price list, so what you see is what you pay."
+          "Every restaurant builds its own version from what its grill does best. That is why two vali kebabs in two cities can look completely different, and why we state ours plainly: three skewers, chicken shish, lamb shish and Adana kebab, over baba ghanoush in a clay güveç, tomato sauce and cheese on top, baked in the oven in Cihangir, a short walk from Taksim. The price on the menu below comes straight from our live price list, so what you see is what you pay."
         ]
       },
       {
@@ -62,7 +62,7 @@ export default {
       {
         "title": "How to eat it like you mean it",
         "paras": [
-          "Start mild and finish hot. Begin with the chicken shish, move to the lamb, and save the Adana for when your palate is warmed up. Spoon the baba ghanoush from underneath with every bite, because it has soaked up the tomato sauce, the melted cheese and the juices from all four skewers. A spoonful of sumac onion between bites cuts the richness, and ayran or şalgam keeps the heat in check far better than a sweet drink.",
+          "Start mild and finish hot. Begin with the chicken shish, move to the lamb, and save the Adana for when your palate is warmed up. Spoon the baba ghanoush from underneath with every bite, because it has soaked up the tomato sauce, the melted cheese and the juices from all three skewers. A spoonful of sumac onion between bites cuts the richness, and ayran or şalgam keeps the heat in check far better than a sweet drink.",
           "The güveç suits one hungry person or two people who are also sharing starters. Families usually let children take the chicken while the adults claim the Adana. If the dish leaves you curious about the mild half of the story, the dish and the guide below take you the rest of the way."
         ],
         "dishes": [
@@ -79,7 +79,7 @@ export default {
     "faq": [
       {
         "q": "What is vali kebab?",
-        "a": "Not one fixed recipe, so each restaurant composes its own. Ours is four skewers, half chicken and half lamb, with Adana kebab over baba ghanoush in an oval clay güveç, tomato sauce and cheese on top, finished in the oven."
+        "a": "Not one fixed recipe, so each restaurant composes its own. Ours is three skewers, chicken shish, lamb shish and Adana kebab over baba ghanoush in an oval clay güveç, tomato sauce and cheese on top, finished in the oven."
       },
       {
         "q": "Which is spicy, Adana or Urfa?",
@@ -128,7 +128,7 @@ export default {
   },
   "tr": {
     "metaTitle": "Cihangir'de Vali Kebabı: Toprak Güveçte Fokurdayan Ziyafet",
-    "metaDescription": "Vali kebabı nedir? Kardeşler Cihangir'de dört şiş: yarısı tavuk, yarısı kuzu, yanında Adana kebabı, altında baba ganuş, üstünde domates sosu ve kaşar, güveçte fırınlanır.",
+    "metaDescription": "Vali kebabı nedir? Kardeşler Cihangir'de üç şiş: tavuk şiş, kuzu şiş ve Adana kebabı, altında baba ganuş, üstünde domates sosu ve kaşar, güveçte fırınlanır.",
     "badge": "Cihangir'de kömür ateşinden",
     "h1": "Valinin Sofrası: Güveçte Fokurdayan Vali Kebabı",
     "heroImage": {
@@ -136,7 +136,7 @@ export default {
       "alt": "Kardeşler Cihangir'de oval toprak güveçte vali kebabı, domates sosu ve şişlerin üstünde erimiş kaşar",
       "caption": "Fırından çıkar çıkmaz Cihangir'de: kaşar hâlâ fokurdar, toprak sıcaklığını korur."
     },
-    "lead": "Vali kebabı tek bir şiş değildir, tepside de gelmez. Bizimki oval bir toprak güveçte kurulur: dört şiş, yarısı tavuk şiş yarısı kuzu şiş, üstüne Adana kebabı, hepsi baba ganuşun üzerinde. Üstüne domates sosu, onun üstüne kaşar konur ve yemek fırında tamamlanıp fokurdayarak masanıza gelir.",
+    "lead": "Vali kebabı tek bir şiş değildir, tepside de gelmez. Bizimki oval bir toprak güveçte kurulur: üç şiş, tavuk şiş, kuzu şiş ve üstüne Adana kebabı, hepsi baba ganuşun üzerinde. Üstüne domates sosu, onun üstüne kaşar konur ve yemek fırında tamamlanıp fokurdayarak masanıza gelir.",
     "second": "Bu yüzden masa kararsız kaldığında önerdiğimiz sipariş budur. Biri Adana'nın ateşini ister, öteki kuzu, bir diğeri hep tavuk seçer. Güveç tartışmayı bitirir, kimse azına razı olmaz; alttaki baba ganuş da şişlerin bütün suyunu toplar.",
     "btnMenu": "Menüyü gör",
     "btnDirections": "Yol tarifi al",
@@ -145,7 +145,7 @@ export default {
         "title": "İsmi hakkında dürüst bir not",
         "paras": [
           "Bir valinin şehre gelip ocaktaki her şeyin tek yemekte önüne konduğu hikâyesini duyarsınız. Anlatan kişiye göre şehir değişir ve mesele tam da budur: vali kebabı tarihsel olarak tescilli, tek tarifi olan bir yemek değildir. Resmi bir şartnamesi, korunan bir adı, tek doğru bileşimi yoktur.",
-          "Her lokanta kendi valisini ocağının en iyi yaptığı şeylerden kurar. İki şehirdeki iki vali kebabının birbirine hiç benzememesi bundandır. Bizimkini açıkça söylüyoruz: dört şiş, yarısı tavuk yarısı kuzu, yanında Adana kebabı, altında baba ganuş, üstünde domates sosu ve kaşar, toprak güveçte fırınlanır; Taksim'e yürüme mesafesindeki Cihangir'de. Aşağıdaki fiyat canlı fiyat listemizden gelir, gördüğünüz neyse ödediğiniz odur."
+          "Her lokanta kendi valisini ocağının en iyi yaptığı şeylerden kurar. İki şehirdeki iki vali kebabının birbirine hiç benzememesi bundandır. Bizimkini açıkça söylüyoruz: üç şiş, tavuk şiş, kuzu şiş ve Adana kebabı, altında baba ganuş, üstünde domates sosu ve kaşar, toprak güveçte fırınlanır; Taksim'e yürüme mesafesindeki Cihangir'de. Aşağıdaki fiyat canlı fiyat listemizden gelir, gördüğünüz neyse ödediğiniz odur."
         ]
       },
       {
@@ -189,7 +189,7 @@ export default {
       {
         "title": "Hakkıyla yemek",
         "paras": [
-          "Sakinden başlayın, acıyla bitirin. Önce tavuk şiş, sonra kuzu, Adana'yı damağınız ısındıktan sonraya bırakın. Her lokmada alttaki baba ganuştan da alın; domates sosunu, erimiş kaşarı ve dört şişin suyunu içine çekmiştir. Lokmalar arasında bir kaşık sumaklı soğan yağın ağırlığını keser. Ayran ya da şalgam, acıyı tatlı içecekten çok daha iyi dengeler.",
+          "Sakinden başlayın, acıyla bitirin. Önce tavuk şiş, sonra kuzu, Adana'yı damağınız ısındıktan sonraya bırakın. Her lokmada alttaki baba ganuştan da alın; domates sosunu, erimiş kaşarı ve üç şişin suyunu içine çekmiştir. Lokmalar arasında bir kaşık sumaklı soğan yağın ağırlığını keser. Ayran ya da şalgam, acıyı tatlı içecekten çok daha iyi dengeler.",
           "Güveç aç bir kişiye bol bol yeter, başlangıç paylaşan iki kişiye de güzel bir ortak yemek olur. Ailelerde çocuklar genellikle tavuğu alır, Adana büyüklere kalır. Yemek sizi hikâyenin sakin yarısına meraklandırdıysa aşağıdaki yemek ve rehber devamını getirir."
         ],
         "dishes": [
@@ -206,7 +206,7 @@ export default {
     "faq": [
       {
         "q": "Vali kebabı nedir?",
-        "a": "Tek tarifi olan bir yemek değildir, her lokanta kendi bileşimini kurar. Bizimki dört şiş: yarısı tavuk, yarısı kuzu, yanında Adana kebabı, altında baba ganuş, üstünde domates sosu ve kaşar, oval toprak güveçte fırınlanır."
+        "a": "Tek tarifi olan bir yemek değildir, her lokanta kendi bileşimini kurar. Bizimki üç şiş: tavuk şiş, kuzu şiş ve Adana kebabı, altında baba ganuş, üstünde domates sosu ve kaşar, oval toprak güveçte fırınlanır."
       },
       {
         "q": "Hangisi acılı, Adana mı Urfa mı?",
@@ -255,7 +255,7 @@ export default {
   },
   "ar": {
     "metaTitle": "كباب الوالي في جيهانغير: وليمة الطاجن الفخار اللي بيغلي",
-    "metaDescription": "ايه هو كباب الوالي؟ عند كاردشلار في جيهانغير أربعة أسياخ: نص فراخ ونص ضأن، ومعاهم كباب أضنة، تحتهم بابا غنوج، وفوقهم صوص طماطم وجبنة، وبيستووا في الفرن في طاجن فخار.",
+    "metaDescription": "ايه هو كباب الوالي؟ عند كاردشلار في جيهانغير ثلاثة أسياخ: شيش فراخ وشيش ضأن وكباب أضنة، تحتهم بابا غنوج، وفوقهم صوص طماطم وجبنة، وبيستووا في الفرن في طاجن فخار.",
     "badge": "من على فحم جيهانغير",
     "h1": "سفرة الوالي: طاجن فخار بيغلي وريحته مالية المكان",
     "heroImage": {
@@ -263,7 +263,7 @@ export default {
       "alt": "كباب الوالي في طاجن فخار بيضاوي عند كاردشلار في جيهانغير، جبنة سايحة فوق صوص الطماطم والأسياخ",
       "caption": "طالع من الفرن على طول في جيهانغير: الجبنة لسه بتغلي والفخار حافظ الحرارة."
     },
-    "lead": "كباب الوالي، واسمه بالتركي Vali Kebabı، مش سيخ واحد ومش بييجي في صينية. عندنا بيتبني في طاجن فخار بيضاوي: أربعة أسياخ، نص شيش فراخ ونص شيش ضأن، وفوقهم كباب أضنة، وكل ده على قاعدة بابا غنوج. فوقه صوص طماطم وبعده جبنة، والطاجن بيكمل في الفرن ويوصلك بيغلي.",
+    "lead": "كباب الوالي، واسمه بالتركي Vali Kebabı، مش سيخ واحد ومش بييجي في صينية. عندنا بيتبني في طاجن فخار بيضاوي: ثلاثة أسياخ، شيش فراخ وشيش ضأن وفوقهم كباب أضنة، وكل ده على قاعدة بابا غنوج. فوقه صوص طماطم وبعده جبنة، والطاجن بيكمل في الفرن ويوصلك بيغلي.",
     "second": "عشان كده دي الطلبية اللي بنقترحها لما الترابيزة تحتار. واحد عايز نار الأضنة، والتاني عايز ضأن، والتالت على طول بيختار الفراخ. الطاجن بينهي الخناقة من غير ما حد يتنازل، والبابا غنوج اللي تحت بيلم عصارة الأسياخ كلها.",
     "btnMenu": "شوف المنيو",
     "btnDirections": "هات الاتجاهات",
@@ -272,7 +272,7 @@ export default {
         "title": "كلمة صريحة عن الاسم",
         "paras": [
           "هتسمع حكاية عن والي زار مدينة فحطوله كل اللي على الشواية في طبق واحد. المدينة بتتغير على حسب اللي بيحكي، ودي هي النقطة: كباب الوالي مش طبق مسجل تاريخيا وله وصفة واحدة ثابتة. مفيش مواصفة رسمية ولا اسم محمي ولا تركيبة واحدة صح.",
-          "كل مطعم بيبني الوالي بتاعه من أحسن ما عنده على الفحم، وعشان كده طبقين والي في مدينتين ممكن ما يشبهوش بعض خالص. إحنا بنقول تركيبتنا بوضوح: أربعة أسياخ، نص فراخ ونص ضأن، ومعاهم كباب أضنة، تحتهم بابا غنوج وفوقهم صوص طماطم وجبنة، في طاجن فخار بيستوي في الفرن في جيهانغير، على بعد دقايق مشي من تقسيم. والسعر اللي تحت جاي من قائمة أسعارنا الحية، اللي تشوفه هو اللي تدفعه."
+          "كل مطعم بيبني الوالي بتاعه من أحسن ما عنده على الفحم، وعشان كده طبقين والي في مدينتين ممكن ما يشبهوش بعض خالص. إحنا بنقول تركيبتنا بوضوح: ثلاثة أسياخ، شيش فراخ وشيش ضأن وكباب أضنة، تحتهم بابا غنوج وفوقهم صوص طماطم وجبنة، في طاجن فخار بيستوي في الفرن في جيهانغير، على بعد دقايق مشي من تقسيم. والسعر اللي تحت جاي من قائمة أسعارنا الحية، اللي تشوفه هو اللي تدفعه."
         ]
       },
       {
@@ -316,7 +316,7 @@ export default {
       {
         "title": "إزاي تاكله صح",
         "paras": [
-          "ابدأ بالهادي واختم بالحار. الأول شيش الفراخ، بعدين الضأن، وسيب الأضنة لما بقّك يسخن. وخد مع كل لقمة من البابا غنوج اللي تحت، لأنه شرب صوص الطماطم والجبنة السايحة وعصارة الأسياخ الأربعة. ومعلقة بصل بالسماق بين لقمة والتانية بتقطع دسامة الدهن، والعيران أو الشلغم بيظبطوا الحرافة أحسن بكتير من أي مشروب مسكر.",
+          "ابدأ بالهادي واختم بالحار. الأول شيش الفراخ، بعدين الضأن، وسيب الأضنة لما بقّك يسخن. وخد مع كل لقمة من البابا غنوج اللي تحت، لأنه شرب صوص الطماطم والجبنة السايحة وعصارة الأسياخ الثلاثة. ومعلقة بصل بالسماق بين لقمة والتانية بتقطع دسامة الدهن، والعيران أو الشلغم بيظبطوا الحرافة أحسن بكتير من أي مشروب مسكر.",
           "الطاجن يكفي شخص جعان على الآخر، أو يبقى مشاركة لاتنين بيقسموا مقبلات كمان. والعائلات عادة بتسيب الفراخ للعيال والأضنة للكبار. ولو الطاجن خلاك فضولي تعرف الناحية الهادية من الحكاية، الطبق والدليل اللي تحت بيكملوا المشوار."
         ],
         "dishes": [
@@ -333,7 +333,7 @@ export default {
     "faq": [
       {
         "q": "ايه هو كباب الوالي؟",
-        "a": "مش وصفة واحدة ثابتة، فكل مطعم بيكوّنه بنفسه. عندنا أربعة أسياخ: نص فراخ ونص ضأن، ومعاهم كباب أضنة، تحتهم بابا غنوج وفوقهم صوص طماطم وجبنة، في طاجن فخار بيضاوي بيستوي في الفرن."
+        "a": "مش وصفة واحدة ثابتة، فكل مطعم بيكوّنه بنفسه. عندنا ثلاثة أسياخ: شيش فراخ وشيش ضأن وكباب أضنة، تحتهم بابا غنوج وفوقهم صوص طماطم وجبنة، في طاجن فخار بيضاوي بيستوي في الفرن."
       },
       {
         "q": "مين الحار، الأضنة ولا الأورفا؟",
@@ -382,7 +382,7 @@ export default {
   },
   "ru": {
     "metaTitle": "Вали-кебаб в Джихангире: пир губернатора в глиняном гювече",
-    "metaDescription": "Что такое вали-кебаб? В Kardeşler в Джихангире это четыре шампура: половина курица, половина баранина, плюс кебаб адана, снизу баба-гануш, сверху томатный соус и сыр, запекается в глиняном гювече.",
+    "metaDescription": "Что такое вали-кебаб? В Kardeşler в Джихангире это три шампура: куриный шиш, бараний шиш и кебаб адана, снизу баба-гануш, сверху томатный соус и сыр, запекается в глиняном гювече.",
     "badge": "С нашего угольного мангала в Джихангире",
     "h1": "Стол губернатора: вали-кебаб, кипящий в глине",
     "heroImage": {
@@ -390,7 +390,7 @@ export default {
       "alt": "Вали-кебаб в овальном глиняном гювече в Kardeşler в Джихангире, расплавленный сыр поверх томатного соуса и шампуров",
       "caption": "Прямо из печи в Джихангире: сыр ещё кипит, глина держит жар."
     },
-    "lead": "Вали-кебаб, по-турецки vali kebabı, это не один шампур и подаётся не на подносе. У нас его собирают в овальном глиняном гювече: четыре шампура, половина куриного шиша и половина бараньего, сверху кебаб адана, и всё это на основе из баба-гануша. Сверху томатный соус, затем сыр, и блюдо доходит в печи, а к столу приходит кипящим.",
+    "lead": "Вали-кебаб, по-турецки vali kebabı, это не один шампур и подаётся не на подносе. У нас его собирают в овальном глиняном гювече: три шампура, куриный шиш, бараний шиш и сверху кебаб адана, и всё это на основе из баба-гануша. Сверху томатный соус, затем сыр, и блюдо доходит в печи, а к столу приходит кипящим.",
     "second": "Поэтому мы советуем его, когда стол не может договориться. Один хочет огонь аданы, другой баранину, третий всегда выбирает курицу. Гювеч заканчивает спор, и никто не остаётся с меньшим, а баба-гануш снизу собирает весь сок шампуров.",
     "btnMenu": "Смотреть меню",
     "btnDirections": "Как добраться",
@@ -399,7 +399,7 @@ export default {
         "title": "Честное слово о названии",
         "paras": [
           "Вы услышите историю о губернаторе, который приехал в город, и ему подали всё с мангала в одном блюде. Город меняется в зависимости от рассказчика, и в этом суть: вали-кебаб не зарегистрированное исторически блюдо с одним рецептом. Нет официальной спецификации, защищённого названия и единственно верного состава.",
-          "Каждый ресторан собирает свой вариант из того, что его мангал делает лучше всего. Поэтому два вали-кебаба в двух городах могут совсем не походить друг на друга. Наш мы называем прямо: четыре шампура, половина курица и половина баранина, плюс кебаб адана, снизу баба-гануш, сверху томатный соус и сыр, запекается в глиняном гювече в Джихангире, в нескольких минутах ходьбы от Таксима. Цена ниже берётся из нашего живого прайса: что видите, то и платите."
+          "Каждый ресторан собирает свой вариант из того, что его мангал делает лучше всего. Поэтому два вали-кебаба в двух городах могут совсем не походить друг на друга. Наш мы называем прямо: три шампура, куриный шиш, бараний шиш и кебаб адана, снизу баба-гануш, сверху томатный соус и сыр, запекается в глиняном гювече в Джихангире, в нескольких минутах ходьбы от Таксима. Цена ниже берётся из нашего живого прайса: что видите, то и платите."
         ]
       },
       {
@@ -460,7 +460,7 @@ export default {
     "faq": [
       {
         "q": "Что такое вали-кебаб?",
-        "a": "Не один фиксированный рецепт, каждый ресторан собирает свой. У нас четыре шампура: половина курица, половина баранина, плюс кебаб адана, снизу баба-гануш, сверху томатный соус и сыр, в овальном глиняном гювече из печи."
+        "a": "Не один фиксированный рецепт, каждый ресторан собирает свой. У нас три шампура: куриный шиш, бараний шиш и кебаб адана, снизу баба-гануш, сверху томатный соус и сыр, в овальном глиняном гювече из печи."
       },
       {
         "q": "Что острее, адана или урфа?",
@@ -509,7 +509,7 @@ export default {
   },
   "fa": {
     "metaTitle": "والی کباب در جهانگیر: ضیافت والی در گوج سفالی جوشان",
-    "metaDescription": "والی کباب چیست؟ در Kardeşler جهانگیر چهار سیخ است: نیمی مرغ و نیمی بره، همراه کباب آدانا، زیرش بابا غنوش، رویش سس گوجه و پنیر، در گوج سفالی داخل فر پخته می‌شود.",
+    "metaDescription": "والی کباب چیست؟ در Kardeşler جهانگیر سه سیخ است: شیش مرغ، شیش بره و کباب آدانا، زیرش بابا غنوش، رویش سس گوجه و پنیر، در گوج سفالی داخل فر پخته می‌شود.",
     "badge": "از منقل زغالی ما در جهانگیر",
     "h1": "سفره والی: والی کبابی که در گوج سفالی می‌جوشد",
     "heroImage": {
@@ -517,7 +517,7 @@ export default {
       "alt": "والی کباب در گوج سفالی بیضی در Kardeşler جهانگیر، پنیر آب‌شده روی سس گوجه و سیخ‌ها",
       "caption": "مستقیم از فر در جهانگیر: پنیر هنوز می‌جوشد و سفال گرما را نگه داشته است."
     },
-    "lead": "والی کباب، به ترکی vali kebabı، یک سیخ تنها نیست و در سینی هم نمی‌آید. مال ما در یک گوج سفالی بیضی چیده می‌شود: چهار سیخ، نیمی شیش مرغ و نیمی شیش بره، رویش کباب آدانا، همه روی بستری از بابا غنوش. رویش سس گوجه و بعد پنیر می‌آید و غذا در فر کامل می‌شود و جوشان به میزتان می‌رسد.",
+    "lead": "والی کباب، به ترکی vali kebabı، یک سیخ تنها نیست و در سینی هم نمی‌آید. مال ما در یک گوج سفالی بیضی چیده می‌شود: سه سیخ، شیش مرغ، شیش بره و رویش کباب آدانا، همه روی بستری از بابا غنوش. رویش سس گوجه و بعد پنیر می‌آید و غذا در فر کامل می‌شود و جوشان به میزتان می‌رسد.",
     "second": "برای همین وقتی میز به توافق نمی‌رسد این را پیشنهاد می‌کنیم. یکی آتش آدانا می‌خواهد، دیگری بره، سومی همیشه مرغ انتخاب می‌کند. گوج بحث را تمام می‌کند و کسی کمتر نمی‌گیرد؛ بابا غنوش زیر هم آب همه سیخ‌ها را جمع می‌کند.",
     "btnMenu": "دیدن منو",
     "btnDirections": "مسیر را نشان بده",
@@ -526,7 +526,7 @@ export default {
         "title": "حرفی صادقانه درباره نام",
         "paras": [
           "داستان والی‌ای را می‌شنوید که به شهری آمد و هرچه روی منقل بود در یک غذا جلویش گذاشتند. شهر بسته به گوینده عوض می‌شود و نکته همین است: والی کباب غذای ثبت‌شده تاریخی با یک دستور ثابت نیست. مشخصات رسمی، نام محافظت‌شده و ترکیب درست واحدی ندارد.",
-          "هر رستوران نسخه خودش را از بهترین کار منقلش می‌سازد. برای همین دو والی کباب در دو شهر می‌توانند هیچ شباهتی نداشته باشند. مال خودمان را روشن می‌گوییم: چهار سیخ، نیمی مرغ و نیمی بره، همراه کباب آدانا، زیرش بابا غنوش، رویش سس گوجه و پنیر، در گوج سفالی داخل فر در جهانگیر، چند دقیقه پیاده از تقسیم. قیمت پایین از فهرست قیمت زنده ما می‌آید؛ همان را که می‌بینید می‌پردازید."
+          "هر رستوران نسخه خودش را از بهترین کار منقلش می‌سازد. برای همین دو والی کباب در دو شهر می‌توانند هیچ شباهتی نداشته باشند. مال خودمان را روشن می‌گوییم: سه سیخ، شیش مرغ، شیش بره و کباب آدانا، زیرش بابا غنوش، رویش سس گوجه و پنیر، در گوج سفالی داخل فر در جهانگیر، چند دقیقه پیاده از تقسیم. قیمت پایین از فهرست قیمت زنده ما می‌آید؛ همان را که می‌بینید می‌پردازید."
         ]
       },
       {
@@ -570,7 +570,7 @@ export default {
       {
         "title": "درست خوردنش",
         "paras": [
-          "از ملایم شروع کنید و با تند تمام کنید. اول شیش مرغ، بعد بره، آدانا را برای وقتی بگذارید که کام‌تان گرم شده باشد. با هر لقمه از بابا غنوش زیر هم بردارید؛ سس گوجه، پنیر آب‌شده و آب هر چهار سیخ را به خود کشیده است. یک قاشق پیاز سماقی میان لقمه‌ها چربی را می‌برد و دوغ یا شلغم تندی را خیلی بهتر از نوشیدنی شیرین نگه می‌دارد.",
+          "از ملایم شروع کنید و با تند تمام کنید. اول شیش مرغ، بعد بره، آدانا را برای وقتی بگذارید که کام‌تان گرم شده باشد. با هر لقمه از بابا غنوش زیر هم بردارید؛ سس گوجه، پنیر آب‌شده و آب هر سه سیخ را به خود کشیده است. یک قاشق پیاز سماقی میان لقمه‌ها چربی را می‌برد و دوغ یا شلغم تندی را خیلی بهتر از نوشیدنی شیرین نگه می‌دارد.",
           "گوج برای یک آدم گرسنه حسابی کافی است یا برای دو نفر که پیش‌غذا هم شریک می‌شوند. در خانواده‌ها بچه‌ها معمولا مرغ را برمی‌دارند و آدانا به بزرگ‌ترها می‌رسد. اگر غذا کنجکاوی‌تان را برای نیمه ملایم داستان بیدار کرد، غذا و راهنمای پایین ادامه‌اش را می‌رسانند."
         ],
         "dishes": [
@@ -587,7 +587,7 @@ export default {
     "faq": [
       {
         "q": "کباب والی چیست؟",
-        "a": "یک دستور ثابت نیست، هر رستوران ترکیب خودش را می‌سازد. مال ما چهار سیخ است: نیمی مرغ و نیمی بره، همراه کباب آدانا، زیرش بابا غنوش، رویش سس گوجه و پنیر، در گوج سفالی بیضی داخل فر."
+        "a": "یک دستور ثابت نیست، هر رستوران ترکیب خودش را می‌سازد. مال ما سه سیخ است: شیش مرغ، شیش بره و کباب آدانا، زیرش بابا غنوش، رویش سس گوجه و پنیر، در گوج سفالی بیضی داخل فر."
       },
       {
         "q": "کدام تند است، آدانا یا اورفا؟",
@@ -636,7 +636,7 @@ export default {
   },
   "fr": {
     "metaTitle": "Vali kebab à Cihangir : le festin du gouverneur en terre cuite",
-    "metaDescription": "Qu'est-ce que le vali kebab ? Chez Kardeşler à Cihangir : quatre brochettes, moitié poulet moitié agneau, avec kebab Adana, sur baba ganoush, sauce tomate et fromage dessus, cuit au four en güveç de terre.",
+    "metaDescription": "Qu'est-ce que le vali kebab ? Chez Kardeşler à Cihangir : trois brochettes, poulet, agneau et kebab Adana, sur baba ganoush, sauce tomate et fromage dessus, cuit au four en güveç de terre.",
     "badge": "De notre grill au charbon à Cihangir",
     "h1": "À la table du gouverneur : le vali kebab qui bouillonne",
     "heroImage": {
@@ -644,7 +644,7 @@ export default {
       "alt": "Vali kebab dans un güveç ovale en terre chez Kardeşler à Cihangir, fromage fondu sur sauce tomate et brochettes",
       "caption": "Tout droit du four à Cihangir : le fromage bouillonne encore, la terre garde la chaleur."
     },
-    "lead": "Le vali kebabı, le kebab du gouverneur, n'est pas une brochette unique et n'arrive pas sur un plateau. Le nôtre se monte dans un güveç ovale en terre : quatre brochettes, moitié poulet moitié agneau, kebab Adana par-dessus, le tout sur un lit de baba ganoush. Sauce tomate dessus, puis fromage, et le plat finit au four avant d'arriver bouillonnant à table.",
+    "lead": "Le vali kebabı, le kebab du gouverneur, n'est pas une brochette unique et n'arrive pas sur un plateau. Le nôtre se monte dans un güveç ovale en terre : trois brochettes, poulet, agneau et kebab Adana par-dessus, le tout sur un lit de baba ganoush. Sauce tomate dessus, puis fromage, et le plat finit au four avant d'arriver bouillonnant à table.",
     "second": "C'est pour cela que nous le conseillons quand la table n'arrive pas à se décider. L'un veut le feu de l'Adana, l'autre l'agneau, un troisième choisit toujours le poulet. Le güveç clôt le débat sans que personne se contente de moins, et le baba ganoush en dessous recueille tout le jus des brochettes.",
     "btnMenu": "Voir la carte",
     "btnDirections": "Itinéraire",
@@ -653,7 +653,7 @@ export default {
         "title": "Un mot honnête sur le nom",
         "paras": [
           "Vous entendrez l'histoire d'un gouverneur en visite à qui l'on servit tout ce que le grill offrait dans un seul plat. La ville change selon qui raconte, et c'est exactement le point : le vali kebab n'est pas un plat historiquement enregistré à recette unique. Pas de spécification officielle, pas de nom protégé, pas de composition seule correcte.",
-          "Chaque restaurant compose sa version avec ce que son grill fait de mieux. Voilà pourquoi deux vali kebabs dans deux villes peuvent ne pas se ressembler du tout. Nous annonçons le nôtre clairement : quatre brochettes, moitié poulet moitié agneau, avec kebab Adana, sur baba ganoush, sauce tomate et fromage dessus, cuit au four en güveç de terre à Cihangir, à quelques minutes à pied de Taksim. Le prix ci-dessous vient de notre liste de prix en direct : ce que vous voyez est ce que vous payez."
+          "Chaque restaurant compose sa version avec ce que son grill fait de mieux. Voilà pourquoi deux vali kebabs dans deux villes peuvent ne pas se ressembler du tout. Nous annonçons le nôtre clairement : trois brochettes, poulet, agneau et kebab Adana, sur baba ganoush, sauce tomate et fromage dessus, cuit au four en güveç de terre à Cihangir, à quelques minutes à pied de Taksim. Le prix ci-dessous vient de notre liste de prix en direct : ce que vous voyez est ce que vous payez."
         ]
       },
       {
@@ -697,7 +697,7 @@ export default {
       {
         "title": "Le manger comme il faut",
         "paras": [
-          "Commencez doux, finissez fort. D'abord la brochette de poulet, puis l'agneau, gardez l'Adana pour quand le palais est échauffé. Prenez du baba ganoush en dessous à chaque bouchée : il a bu la sauce tomate, le fromage fondu et le jus des quatre brochettes. Une cuillerée d'oignon au sumac entre les bouchées coupe la richesse, et l'ayran ou le şalgam tiennent le piquant bien mieux qu'une boisson sucrée.",
+          "Commencez doux, finissez fort. D'abord la brochette de poulet, puis l'agneau, gardez l'Adana pour quand le palais est échauffé. Prenez du baba ganoush en dessous à chaque bouchée : il a bu la sauce tomate, le fromage fondu et le jus des trois brochettes. Une cuillerée d'oignon au sumac entre les bouchées coupe la richesse, et l'ayran ou le şalgam tiennent le piquant bien mieux qu'une boisson sucrée.",
           "Le güveç rassasie largement une personne affamée, ou se partage à deux avec des entrées. En famille, les enfants prennent en général le poulet pendant que les adultes gardent l'Adana. Si le plat éveille votre curiosité pour la moitié douce de l'histoire, le plat et le guide ci-dessous vous mènent au bout."
         ],
         "dishes": [
@@ -714,7 +714,7 @@ export default {
     "faq": [
       {
         "q": "Qu'est-ce que le vali kebab ?",
-        "a": "Pas de recette fixe, chaque restaurant compose la sienne. Le nôtre : quatre brochettes, moitié poulet moitié agneau, avec kebab Adana, sur baba ganoush, sauce tomate et fromage dessus, en güveç ovale de terre au four."
+        "a": "Pas de recette fixe, chaque restaurant compose la sienne. Le nôtre : trois brochettes, poulet, agneau et kebab Adana, sur baba ganoush, sauce tomate et fromage dessus, en güveç ovale de terre au four."
       },
       {
         "q": "Lequel pique, Adana ou Urfa ?",
@@ -763,7 +763,7 @@ export default {
   },
   "de": {
     "metaTitle": "Vali Kebab in Cihangir: Das Festmahl aus dem Tontopf",
-    "metaDescription": "Was ist Vali Kebab? Bei Kardeşler in Cihangir: vier Spieße, halb Hähnchen halb Lamm, dazu Adana Kebab, darunter Baba Ghanoush, oben Tomatensauce und Käse, im Tongüveç im Ofen gebacken.",
+    "metaDescription": "Was ist Vali Kebab? Bei Kardeşler in Cihangir: drei Spieße, Hähnchen, Lamm und Adana Kebab, darunter Baba Ghanoush, oben Tomatensauce und Käse, im Tongüveç im Ofen gebacken.",
     "badge": "Von unserem Holzkohlegrill in Cihangir",
     "h1": "Wie für einen Gouverneur: Vali Kebab, blubbernd aus dem Ofen",
     "heroImage": {
@@ -771,7 +771,7 @@ export default {
       "alt": "Vali Kebab in einem ovalen Tongüveç bei Kardeşler in Cihangir, geschmolzener Käse über Tomatensauce und Spießen",
       "caption": "Direkt aus dem Ofen in Cihangir: Der Käse blubbert noch, der Ton hält die Hitze."
     },
-    "lead": "Vali kebabı, der Kebab des Gouverneurs, ist kein einzelner Spieß und kommt auch nicht auf einem Tablett. Unserer wird in einem ovalen Tongüveç gebaut: vier Spieße, halb Hähnchenspieß und halb Lammspieß, Adana Kebab darüber, alles auf einer Schicht Baba Ghanoush. Oben Tomatensauce, dann Käse, und das Gericht gart im Ofen fertig, bevor es blubbernd an Ihren Tisch kommt.",
+    "lead": "Vali kebabı, der Kebab des Gouverneurs, ist kein einzelner Spieß und kommt auch nicht auf einem Tablett. Unserer wird in einem ovalen Tongüveç gebaut: drei Spieße, Hähnchenspieß, Lammspieß und Adana Kebab darüber, alles auf einer Schicht Baba Ghanoush. Oben Tomatensauce, dann Käse, und das Gericht gart im Ofen fertig, bevor es blubbernd an Ihren Tisch kommt.",
     "second": "Darum empfehlen wir ihn, wenn sich ein Tisch nicht einigen kann. Einer will das Feuer des Adana, ein anderer Lamm, ein dritter wählt immer Hähnchen. Der Güveç beendet die Diskussion, ohne dass jemand weniger bekommt, und das Baba Ghanoush darunter fängt jeden Tropfen Saft der Spieße auf.",
     "btnMenu": "Speisekarte ansehen",
     "btnDirections": "Route anzeigen",
@@ -780,7 +780,7 @@ export default {
         "title": "Ein ehrliches Wort zum Namen",
         "paras": [
           "Sie werden die Geschichte eines Gouverneurs hören, der eine Stadt besuchte und alles vom Grill in einem Gericht vorgesetzt bekam. Die Stadt wechselt mit dem Erzähler, und genau darum geht es: Vali Kebab ist kein historisch eingetragenes Gericht mit einem festen Rezept. Keine offizielle Spezifikation, kein geschützter Name, keine einzige richtige Zusammensetzung.",
-          "Jedes Restaurant baut seine Version aus dem, was sein Grill am besten kann. Darum können zwei Vali Kebabs in zwei Städten völlig verschieden aussehen. Unseren nennen wir klar: vier Spieße, halb Hähnchen halb Lamm, dazu Adana Kebab, darunter Baba Ghanoush, oben Tomatensauce und Käse, im Tongüveç im Ofen gebacken in Cihangir, wenige Gehminuten vom Taksim. Der Preis unten kommt aus unserer Live-Preisliste: Was Sie sehen, zahlen Sie."
+          "Jedes Restaurant baut seine Version aus dem, was sein Grill am besten kann. Darum können zwei Vali Kebabs in zwei Städten völlig verschieden aussehen. Unseren nennen wir klar: drei Spieße, Hähnchen, Lamm und Adana Kebab, darunter Baba Ghanoush, oben Tomatensauce und Käse, im Tongüveç im Ofen gebacken in Cihangir, wenige Gehminuten vom Taksim. Der Preis unten kommt aus unserer Live-Preisliste: Was Sie sehen, zahlen Sie."
         ]
       },
       {
@@ -824,7 +824,7 @@ export default {
       {
         "title": "Ihn richtig essen",
         "paras": [
-          "Mild anfangen, scharf enden. Erst der Hähnchenspieß, dann das Lamm, Adana aufheben, bis der Gaumen warm ist. Nehmen Sie bei jedem Bissen Baba Ghanoush von unten dazu: Es hat Tomatensauce, geschmolzenen Käse und den Saft aller vier Spieße aufgesogen. Ein Löffel Sumach-Zwiebel zwischen den Bissen schneidet die Fülle, Ayran oder Şalgam halten die Schärfe weit besser als ein süßes Getränk.",
+          "Mild anfangen, scharf enden. Erst der Hähnchenspieß, dann das Lamm, Adana aufheben, bis der Gaumen warm ist. Nehmen Sie bei jedem Bissen Baba Ghanoush von unten dazu: Es hat Tomatensauce, geschmolzenen Käse und den Saft aller drei Spieße aufgesogen. Ein Löffel Sumach-Zwiebel zwischen den Bissen schneidet die Fülle, Ayran oder Şalgam halten die Schärfe weit besser als ein süßes Getränk.",
           "Der Güveç reicht satt für eine hungrige Person oder zum Teilen für zwei mit Vorspeisen. In Familien nehmen Kinder meist das Hähnchen, Adana bleibt den Erwachsenen. Weckt das Gericht Ihre Neugier auf die milde Hälfte der Geschichte, führen Gericht und Guide unten Sie weiter."
         ],
         "dishes": [
@@ -841,7 +841,7 @@ export default {
     "faq": [
       {
         "q": "Was ist Vali Kebab?",
-        "a": "Kein festes Rezept, jedes Restaurant stellt seins zusammen. Unserer: vier Spieße, halb Hähnchen halb Lamm, dazu Adana Kebab, darunter Baba Ghanoush, oben Tomatensauce und Käse, im ovalen Tongüveç aus dem Ofen."
+        "a": "Kein festes Rezept, jedes Restaurant stellt seins zusammen. Unserer: drei Spieße, Hähnchen, Lamm und Adana Kebab, darunter Baba Ghanoush, oben Tomatensauce und Käse, im ovalen Tongüveç aus dem Ofen."
       },
       {
         "q": "Welcher ist scharf, Adana oder Urfa?",
@@ -890,7 +890,7 @@ export default {
   },
   "it": {
     "metaTitle": "Vali kebab a Cihangir: il banchetto del governatore in terracotta",
-    "metaDescription": "Cos'è il vali kebab? Da Kardeşler a Cihangir: quattro spiedini, metà pollo metà agnello, con kebab Adana, sotto baba ganoush, sopra salsa di pomodoro e formaggio, cotto al forno in güveç di terracotta.",
+    "metaDescription": "Cos'è il vali kebab? Da Kardeşler a Cihangir: tre spiedini, pollo, agnello e kebab Adana, sotto baba ganoush, sopra salsa di pomodoro e formaggio, cotto al forno in güveç di terracotta.",
     "badge": "Dalla nostra griglia a carbone a Cihangir",
     "h1": "Alla tavola del governatore: il vali kebab che ribolle",
     "heroImage": {
@@ -898,7 +898,7 @@ export default {
       "alt": "Vali kebab in un güveç ovale di terracotta da Kardeşler a Cihangir, formaggio fuso su salsa di pomodoro e spiedini",
       "caption": "Appena uscito dal forno a Cihangir: il formaggio ribolle ancora, la terracotta trattiene il calore."
     },
-    "lead": "Il vali kebabı, il kebab del governatore, non è un singolo spiedino e non arriva su un vassoio. Il nostro si costruisce in un güveç ovale di terracotta: quattro spiedini, metà pollo e metà agnello, kebab Adana sopra, tutto su una base di baba ganoush. Sopra salsa di pomodoro, poi formaggio, e il piatto finisce in forno prima di arrivare bollente al tavolo.",
+    "lead": "Il vali kebabı, il kebab del governatore, non è un singolo spiedino e non arriva su un vassoio. Il nostro si costruisce in un güveç ovale di terracotta: tre spiedini, pollo, agnello e kebab Adana sopra, tutto su una base di baba ganoush. Sopra salsa di pomodoro, poi formaggio, e il piatto finisce in forno prima di arrivare bollente al tavolo.",
     "second": "Per questo lo consigliamo quando un tavolo non si mette d'accordo. Uno vuole il fuoco dell'Adana, un altro l'agnello, un terzo sceglie sempre il pollo. Il güveç chiude la discussione senza che nessuno si accontenti di meno, e il baba ganoush sotto raccoglie ogni goccia di succo degli spiedini.",
     "btnMenu": "Guarda il menu",
     "btnDirections": "Come arrivare",
@@ -907,7 +907,7 @@ export default {
         "title": "Una parola onesta sul nome",
         "paras": [
           "Sentirete la storia di un governatore in visita a cui servirono tutto ciò che la griglia offriva in un solo piatto. La città cambia secondo chi racconta, ed è proprio questo il punto: il vali kebab non è un piatto storicamente registrato con una ricetta fissa. Nessuna specifica ufficiale, nessun nome protetto, nessuna composizione unica giusta.",
-          "Ogni ristorante compone la sua versione con ciò che la sua griglia fa meglio. Ecco perché due vali kebab in due città possono non somigliarsi affatto. Il nostro lo diciamo chiaro: quattro spiedini, metà pollo metà agnello, con kebab Adana, sotto baba ganoush, sopra salsa di pomodoro e formaggio, cotto al forno in güveç di terracotta a Cihangir, a pochi minuti a piedi da Taksim. Il prezzo qui sotto viene dal nostro listino in diretta: ciò che vedete è ciò che pagate."
+          "Ogni ristorante compone la sua versione con ciò che la sua griglia fa meglio. Ecco perché due vali kebab in due città possono non somigliarsi affatto. Il nostro lo diciamo chiaro: tre spiedini, pollo, agnello e kebab Adana, sotto baba ganoush, sopra salsa di pomodoro e formaggio, cotto al forno in güveç di terracotta a Cihangir, a pochi minuti a piedi da Taksim. Il prezzo qui sotto viene dal nostro listino in diretta: ciò che vedete è ciò che pagate."
         ]
       },
       {
@@ -951,7 +951,7 @@ export default {
       {
         "title": "Mangiarlo come si deve",
         "paras": [
-          "Cominciate mite, finite forte. Prima lo spiedino di pollo, poi l'agnello, tenete l'Adana per quando il palato è caldo. Prendete baba ganoush da sotto a ogni boccone: ha bevuto salsa di pomodoro, formaggio fuso e il succo di tutti e quattro gli spiedini. Un cucchiaio di cipolla al sommacco tra un boccone e l'altro taglia la ricchezza, e ayran o şalgam tengono il piccante molto meglio di una bevanda dolce.",
+          "Cominciate mite, finite forte. Prima lo spiedino di pollo, poi l'agnello, tenete l'Adana per quando il palato è caldo. Prendete baba ganoush da sotto a ogni boccone: ha bevuto salsa di pomodoro, formaggio fuso e il succo di tutti e tre gli spiedini. Un cucchiaio di cipolla al sommacco tra un boccone e l'altro taglia la ricchezza, e ayran o şalgam tengono il piccante molto meglio di una bevanda dolce.",
           "Il güveç sazia largamente una persona affamata, o si condivide in due con antipasti. In famiglia i bambini prendono di solito il pollo mentre gli adulti tengono l'Adana. Se il piatto vi incuriosisce sulla metà mite della storia, il piatto e la guida qui sotto vi portano fino in fondo."
         ],
         "dishes": [
@@ -968,7 +968,7 @@ export default {
     "faq": [
       {
         "q": "Che cos'è il vali kebab?",
-        "a": "Nessuna ricetta fissa, ogni ristorante compone la sua. Il nostro: quattro spiedini, metà pollo metà agnello, con kebab Adana, sotto baba ganoush, sopra salsa di pomodoro e formaggio, in güveç ovale di terracotta dal forno."
+        "a": "Nessuna ricetta fissa, ogni ristorante compone la sua. Il nostro: tre spiedini, pollo, agnello e kebab Adana, sotto baba ganoush, sopra salsa di pomodoro e formaggio, in güveç ovale di terracotta dal forno."
       },
       {
         "q": "Quale è piccante, Adana o Urfa?",
@@ -1017,7 +1017,7 @@ export default {
   },
   "es": {
     "metaTitle": "Vali kebab en Cihangir: el festín del gobernador en barro",
-    "metaDescription": "¿Qué es el vali kebab? En Kardeşler, Cihangir: cuatro brochetas, mitad pollo mitad cordero, con kebab Adana, debajo baba ganoush, encima salsa de tomate y queso, horneado en güveç de barro.",
+    "metaDescription": "¿Qué es el vali kebab? En Kardeşler, Cihangir: tres brochetas, pollo, cordero y kebab Adana, debajo baba ganoush, encima salsa de tomate y queso, horneado en güveç de barro.",
     "badge": "De nuestra parrilla de carbón en Cihangir",
     "h1": "La mesa del gobernador: vali kebab burbujeando en su güveç",
     "heroImage": {
@@ -1025,7 +1025,7 @@ export default {
       "alt": "Vali kebab en un güveç ovalado de barro en Kardeşler, Cihangir, queso fundido sobre salsa de tomate y brochetas",
       "caption": "Recién salido del horno en Cihangir: el queso aún burbujea y el barro guarda el calor."
     },
-    "lead": "El vali kebabı, el kebab del gobernador, no es una sola brocheta ni llega en bandeja. El nuestro se monta en un güveç ovalado de barro: cuatro brochetas, mitad pollo y mitad cordero, kebab Adana encima, todo sobre una base de baba ganoush. Encima salsa de tomate, luego queso, y el plato se termina en el horno antes de llegar burbujeante a la mesa.",
+    "lead": "El vali kebabı, el kebab del gobernador, no es una sola brocheta ni llega en bandeja. El nuestro se monta en un güveç ovalado de barro: tres brochetas, pollo, cordero y kebab Adana encima, todo sobre una base de baba ganoush. Encima salsa de tomate, luego queso, y el plato se termina en el horno antes de llegar burbujeante a la mesa.",
     "second": "Por eso lo recomendamos cuando una mesa no se pone de acuerdo. Uno quiere el fuego del Adana, otro el cordero, un tercero siempre elige pollo. El güveç cierra la discusión sin que nadie se conforme con menos, y el baba ganoush de debajo recoge todo el jugo de las brochetas.",
     "btnMenu": "Ver la carta",
     "btnDirections": "Cómo llegar",
@@ -1034,7 +1034,7 @@ export default {
         "title": "Una palabra honesta sobre el nombre",
         "paras": [
           "Escuchará la historia de un gobernador de visita al que sirvieron todo lo que la parrilla ofrecía en un solo plato. La ciudad cambia según quién lo cuenta, y ese es justo el punto: el vali kebab no es un plato registrado históricamente con una receta fija. Sin especificación oficial, sin nombre protegido, sin una única composición correcta.",
-          "Cada restaurante compone su versión con lo que su parrilla hace mejor. Por eso dos vali kebabs en dos ciudades pueden no parecerse en nada. El nuestro lo decimos claro: cuatro brochetas, mitad pollo mitad cordero, con kebab Adana, debajo baba ganoush, encima salsa de tomate y queso, horneado en güveç de barro en Cihangir, a pocos minutos a pie de Taksim. El precio de abajo viene de nuestra lista de precios en vivo: lo que ve es lo que paga."
+          "Cada restaurante compone su versión con lo que su parrilla hace mejor. Por eso dos vali kebabs en dos ciudades pueden no parecerse en nada. El nuestro lo decimos claro: tres brochetas, pollo, cordero y kebab Adana, debajo baba ganoush, encima salsa de tomate y queso, horneado en güveç de barro en Cihangir, a pocos minutos a pie de Taksim. El precio de abajo viene de nuestra lista de precios en vivo: lo que ve es lo que paga."
         ]
       },
       {
@@ -1078,7 +1078,7 @@ export default {
       {
         "title": "Comerlo como se debe",
         "paras": [
-          "Empiece suave, termine fuerte. Primero la brocheta de pollo, luego el cordero, guarde el Adana para cuando el paladar esté caliente. Tome baba ganoush de debajo en cada bocado: ha bebido salsa de tomate, queso fundido y el jugo de las cuatro brochetas. Una cucharada de cebolla con zumaque entre bocados corta la riqueza, y el ayran o el şalgam aguantan el picante mucho mejor que una bebida dulce.",
+          "Empiece suave, termine fuerte. Primero la brocheta de pollo, luego el cordero, guarde el Adana para cuando el paladar esté caliente. Tome baba ganoush de debajo en cada bocado: ha bebido salsa de tomate, queso fundido y el jugo de las tres brochetas. Una cucharada de cebolla con zumaque entre bocados corta la riqueza, y el ayran o el şalgam aguantan el picante mucho mejor que una bebida dulce.",
           "El güveç sacia de sobra a una persona hambrienta, o se comparte entre dos con entrantes. En familia los niños suelen tomar el pollo mientras los adultos se quedan el Adana. Si el plato le despierta curiosidad por la mitad suave de la historia, el plato y la guía de abajo lo llevan hasta el final."
         ],
         "dishes": [
@@ -1095,7 +1095,7 @@ export default {
     "faq": [
       {
         "q": "¿Qué es el vali kebab?",
-        "a": "Sin receta fija, cada restaurante compone la suya. El nuestro: cuatro brochetas, mitad pollo mitad cordero, con kebab Adana, debajo baba ganoush, encima salsa de tomate y queso, en güveç ovalado de barro del horno."
+        "a": "Sin receta fija, cada restaurante compone la suya. El nuestro: tres brochetas, pollo, cordero y kebab Adana, debajo baba ganoush, encima salsa de tomate y queso, en güveç ovalado de barro del horno."
       },
       {
         "q": "¿Cuál pica, Adana o Urfa?",
@@ -1144,7 +1144,7 @@ export default {
   },
   "zh": {
     "metaTitle": "Cihangir 的 Vali Kebab：陶土锅里沸腾的总督盛宴",
-    "metaDescription": "Vali kebab 是什么？在吉汉吉尔的 Kardeşler：四串，一半鸡肉一半羊肉，配 Adana 烤肉，下面是 baba ganoush，上面番茄酱和奶酪，在陶土 güveç 里入炉烤制。",
+    "metaDescription": "Vali kebab 是什么？在吉汉吉尔的 Kardeşler：三串，鸡肉串、羊肉串和 Adana 烤肉，下面是 baba ganoush，上面番茄酱和奶酪，在陶土 güveç 里入炉烤制。",
     "badge": "来自我们在吉汉吉尔的炭火烤炉",
     "h1": "总督的餐桌：陶土 güveç 里咕嘟冒泡的 Vali Kebab",
     "heroImage": {
@@ -1152,7 +1152,7 @@ export default {
       "alt": "Kardeşler Cihangir 店椭圆形陶土 güveç 里的 Vali Kebab，番茄酱和肉串上覆着融化的奶酪",
       "caption": "刚出炉就上桌，在 Cihangir：奶酪还在冒泡，陶土还存着热气。"
     },
-    "lead": "Vali kebabı，也就是总督烤肉，不是单独一串，也不用托盘上。我们的装在椭圆形陶土 güveç 里：四串，一半鸡肉串一半羊肉串，上面放 Adana 烤肉，底下垫 baba ganoush。上面浇番茄酱，再撒奶酪，整道菜在烤箱里完成，上桌时还咕嘟冒泡。",
+    "lead": "Vali kebabı，也就是总督烤肉，不是单独一串，也不用托盘上。我们的装在椭圆形陶土 güveç 里：三串，鸡肉串、羊肉串，上面放 Adana 烤肉，底下垫 baba ganoush。上面浇番茄酱，再撒奶酪，整道菜在烤箱里完成，上桌时还咕嘟冒泡。",
     "second": "所以一桌人拿不定主意时我们推荐它。有人想要 Adana 的火辣，有人想要羊肉，还有人永远选鸡肉。这一 güveç 结束争论，谁都不用将就，底下的 baba ganoush 还接住串上滴下的每一滴汁。",
     "btnMenu": "查看菜单",
     "btnDirections": "获取路线",
@@ -1161,7 +1161,7 @@ export default {
         "title": "关于名字说句实话",
         "paras": [
           "您会听到一个故事：一位总督来访，烤架上的一切都装在一道菜里端给他。城市随讲述者而变，关键正在这里：vali kebab 不是有固定食谱的历史登记菜。没有官方规格，没有受保护的名称，也没有唯一正确的组成。",
-          "每家餐厅都用自家烤架最拿手的东西组自己的版本。所以两座城市的两份 vali kebab 可以完全不像。我们的说清楚：四串，一半鸡肉一半羊肉，配 Adana 烤肉，下面 baba ganoush，上面番茄酱和奶酪，在吉汉吉尔的陶土 güveç 里入炉烤制，步行几分钟到塔克西姆。下面的价格来自我们的实时价目表，看到多少付多少。"
+          "每家餐厅都用自家烤架最拿手的东西组自己的版本。所以两座城市的两份 vali kebab 可以完全不像。我们的说清楚：三串，鸡肉串、羊肉串和 Adana 烤肉，下面 baba ganoush，上面番茄酱和奶酪，在吉汉吉尔的陶土 güveç 里入炉烤制，步行几分钟到塔克西姆。下面的价格来自我们的实时价目表，看到多少付多少。"
         ]
       },
       {
@@ -1205,7 +1205,7 @@ export default {
       {
         "title": "吃出它的讲究",
         "paras": [
-          "先温和，后火辣。先鸡肉串，再羊肉，Adana 留到味蕾热起来。每口都带一点底下的 baba ganoush：它吸了番茄酱、融化的奶酪和四串的肉汁。两口之间一勺漆树洋葱切掉油腻，ayran 或 şalgam 压辣比甜饮料强得多。",
+          "先温和，后火辣。先鸡肉串，再羊肉，Adana 留到味蕾热起来。每口都带一点底下的 baba ganoush：它吸了番茄酱、融化的奶酪和三串的肉汁。两口之间一勺漆树洋葱切掉油腻，ayran 或 şalgam 压辣比甜饮料强得多。",
           "这一 güveç 够一个饿坏的人吃饱，或两个人配前菜分享。家里孩子通常拿鸡肉，大人留 Adana。如果这道菜让您好奇故事温和的那一半，下面的菜和指南带您走完。"
         ],
         "dishes": [
@@ -1222,7 +1222,7 @@ export default {
     "faq": [
       {
         "q": "什么是瓦利烤肉？",
-        "a": "没有固定食谱，每家餐厅自己组。我们的：四串，一半鸡肉一半羊肉，配 Adana 烤肉，下面 baba ganoush，上面番茄酱和奶酪，装在椭圆形陶土 güveç 里出炉。"
+        "a": "没有固定食谱，每家餐厅自己组。我们的：三串，鸡肉串、羊肉串和 Adana 烤肉，下面 baba ganoush，上面番茄酱和奶酪，装在椭圆形陶土 güveç 里出炉。"
       },
       {
         "q": "哪个辣，阿达纳还是乌尔法？",
@@ -1271,7 +1271,7 @@ export default {
   },
   "ko": {
     "metaTitle": "지한기르 발리 케밥: 토기 그릇에서 보글보글 끓는 총독의 잔치",
-    "metaDescription": "발리 케밥이란? 지한기르 Kardeşler에서는 네 꼬치, 절반은 닭 절반은 양고기, 아다나 케밥을 곁들이고 아래 바바 가누시, 위 토마토 소스와 치즈, 토기 güveç에 넣어 오븐에 굽습니다.",
+    "metaDescription": "발리 케밥이란? 지한기르 Kardeşler에서는 세 꼬치, 닭고기 시시, 양고기 시시와 아다나 케밥을 곁들이고 아래 바바 가누시, 위 토마토 소스와 치즈, 토기 güveç에 넣어 오븐에 굽습니다.",
     "badge": "지한기르 숯불 그릴에서",
     "h1": "총독의 식탁: 토기 güveç에서 끓어오르는 발리 케밥",
     "heroImage": {
@@ -1279,7 +1279,7 @@ export default {
       "alt": "지한기르 Kardeşler의 타원형 토기 güveç에 담긴 발리 케밥, 토마토 소스와 꼬치 위에 녹은 치즈",
       "caption": "오븐에서 막 나와 지한기르 식탁으로: 치즈는 아직 끓고 토기는 열을 품고 있습니다."
     },
-    "lead": "발리 케밥, 터키어로 vali kebabı는 꼬치 하나가 아니고 쟁반에 나오지도 않습니다. 우리 것은 타원형 토기 güveç에 담깁니다: 네 꼬치, 절반은 닭고기 시시 절반은 양고기 시시, 위에 아다나 케밥, 모두 바바 가누시 위에 얹힙니다. 위에 토마토 소스, 그 위에 치즈를 얹고 오븐에서 마무리해 보글보글 끓으며 상에 옵니다.",
+    "lead": "발리 케밥, 터키어로 vali kebabı는 꼬치 하나가 아니고 쟁반에 나오지도 않습니다. 우리 것은 타원형 토기 güveç에 담깁니다: 세 꼬치, 닭고기 시시, 양고기 시시, 위에 아다나 케밥, 모두 바바 가누시 위에 얹힙니다. 위에 토마토 소스, 그 위에 치즈를 얹고 오븐에서 마무리해 보글보글 끓으며 상에 옵니다.",
     "second": "그래서 일행이 정하지 못할 때 권하는 주문입니다. 누구는 아다나의 불맛을, 누구는 양고기를, 또 누구는 늘 닭고기를 고릅니다. güveç가 논쟁을 끝내고 누구도 덜 받지 않으며, 아래 바바 가누시가 꼬치의 육즙을 모두 받습니다.",
     "btnMenu": "메뉴 보기",
     "btnDirections": "길찾기",
@@ -1288,7 +1288,7 @@ export default {
         "title": "이름에 대한 솔직한 한마디",
         "paras": [
           "총독이 도시를 방문해 그릴의 모든 것을 한 접시에 대접받았다는 이야기를 들을 겁니다. 도시는 말하는 사람마다 바뀌고, 바로 그게 핵심입니다: 발리 케밥은 고정된 조리법이 있는 역사 등록 음식이 아닙니다. 공식 규격도, 보호받는 이름도, 유일하게 옳은 구성도 없습니다.",
-          "모든 식당이 자기 그릴이 가장 잘하는 것으로 자기 버전을 만듭니다. 그래서 두 도시의 발리 케밥 두 개가 전혀 닮지 않을 수 있습니다. 우리 것은 분명히 말합니다: 네 꼬치, 절반 닭 절반 양고기, 아다나 케밥을 곁들이고 아래 바바 가누시, 위 토마토 소스와 치즈, 탁심에서 걸어 몇 분인 지한기르에서 토기 güveç에 오븐으로 굽습니다. 아래 가격은 실시간 가격표에서 오니 보이는 만큼 냅니다."
+          "모든 식당이 자기 그릴이 가장 잘하는 것으로 자기 버전을 만듭니다. 그래서 두 도시의 발리 케밥 두 개가 전혀 닮지 않을 수 있습니다. 우리 것은 분명히 말합니다: 세 꼬치, 닭고기 시시, 양고기 시시와 아다나 케밥을 곁들이고 아래 바바 가누시, 위 토마토 소스와 치즈, 탁심에서 걸어 몇 분인 지한기르에서 토기 güveç에 오븐으로 굽습니다. 아래 가격은 실시간 가격표에서 오니 보이는 만큼 냅니다."
         ]
       },
       {
@@ -1332,7 +1332,7 @@ export default {
       {
         "title": "제대로 먹는 법",
         "paras": [
-          "순하게 시작해 맵게 끝내세요. 먼저 닭고기 시시, 다음 양고기, 아다나는 입맛이 달아오른 뒤로 미루세요. 한 입마다 아래 바바 가누시를 함께 뜨세요: 토마토 소스와 녹은 치즈, 네 꼬치의 육즙을 머금었습니다. 입 사이에 수막 양파 한 숟가락이 느끼함을 끊고, 아이란이나 샬감은 단 음료보다 매운맛을 훨씬 잘 잡습니다.",
+          "순하게 시작해 맵게 끝내세요. 먼저 닭고기 시시, 다음 양고기, 아다나는 입맛이 달아오른 뒤로 미루세요. 한 입마다 아래 바바 가누시를 함께 뜨세요: 토마토 소스와 녹은 치즈, 세 꼬치의 육즙을 머금었습니다. 입 사이에 수막 양파 한 숟가락이 느끼함을 끊고, 아이란이나 샬감은 단 음료보다 매운맛을 훨씬 잘 잡습니다.",
           "güveç는 배고픈 한 사람에게 넉넉하거나 전채를 나누는 두 사람이 함께 먹기 좋습니다. 가족끼리는 보통 아이가 닭고기를, 어른이 아다나를 차지합니다. 이 음식이 이야기의 순한 절반을 궁금하게 했다면 아래 음식과 가이드가 나머지를 이끕니다."
         ],
         "dishes": [
@@ -1349,7 +1349,7 @@ export default {
     "faq": [
       {
         "q": "발리 케밥이란 무엇인가요?",
-        "a": "고정된 조리법이 없어 식당마다 자기 구성을 만듭니다. 우리 것은 네 꼬치: 절반 닭, 절반 양고기, 아다나 케밥을 곁들이고 아래 바바 가누시, 위 토마토 소스와 치즈, 타원형 토기 güveç로 오븐에서 나옵니다."
+        "a": "고정된 조리법이 없어 식당마다 자기 구성을 만듭니다. 우리 것은 세 꼬치: 닭고기 시시, 양고기 시시와 아다나 케밥을 곁들이고 아래 바바 가누시, 위 토마토 소스와 치즈, 타원형 토기 güveç로 오븐에서 나옵니다."
       },
       {
         "q": "어느 쪽이 맵나요, 아다나인가요 우르파인가요?",
