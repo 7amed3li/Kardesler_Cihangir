@@ -34,6 +34,20 @@ const bestSellersTitle = {
   ko: "인기 메뉴", fr: "Meilleures Ventes", en: "Best Sellers",
 };
 
+const menuH1 = {
+  tr: "Kardeşler Kebap Menü Fiyatları",
+  en: "Kardeşler Kebap Menu and Prices",
+  ar: "منيو مطعم كارديشلر كباب والأسعار",
+  fa: "منو و قیمت‌های رستوران کاردشلر کباب",
+  ru: "Меню и цены ресторана Kardeşler Kebap",
+  fr: "Menu et prix du restaurant Kardeşler Kebap",
+  de: "Speisekarte und Preise, Kardeşler Kebap",
+  it: "Menu e prezzi del ristorante Kardeşler Kebap",
+  es: "Menú y precios del restaurante Kardeşler Kebap",
+  zh: "Kardeşler 烤肉餐厅菜单和价格",
+  ko: "Kardeşler 케밥 메뉴와 가격",
+};
+
 const breakfastLabel = {
   ar: "استكشف الإفطار التركي ←", tr: "Türk Kahvaltısını Keşfet →", ru: "Турецкий завтрак →",
   fa: "صبحانه ترکی ←", fr: "Découvrir le petit-déjeuner turc →", de: "Türkisches Frühstück entdecken →",
@@ -238,6 +252,12 @@ export default async function MenuServer({ lang = "tr" }) {
         }}
       />
       
+        <div className="max-w-5xl mx-auto px-2.5 sm:px-5 pt-4 pb-1 bg-[#F7F2E7]">
+          <h1 className="text-xl sm:text-2xl font-black text-[#2B2620] text-center" style={{ fontFamily: "var(--font-cairo)" }}>
+            {menuH1[lang] || menuH1.en}
+          </h1>
+        </div>
+
         {/* Featured dishes */}
         <section className="relative w-full overflow-hidden bg-[#F7F2E7] pt-2.5 pb-1">
           <div className="max-w-5xl mx-auto px-2.5 sm:px-5">
@@ -342,7 +362,7 @@ export default async function MenuServer({ lang = "tr" }) {
                           {firstItemImage ? (
                             <Image
                               src={firstItemImage}
-                              alt=""
+                              alt={menuT.categories?.[cat.id] || cat.category.en}
                               fill
                               style={{ objectFit: "cover" }}
                               sizes="56px"
