@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect } from "react";
 import Link from "next/link";
 import { Utensils, Home, MessageCircle, MapPin, Compass, Globe } from "lucide-react";
 import { useAppContext } from "@/context/AppContext";
@@ -121,6 +121,10 @@ const notFoundI18n = {
 export default function NotFound() {
   const { lang, changeLang } = useAppContext();
   const t = notFoundI18n[lang] || notFoundI18n.tr;
+
+  useEffect(() => {
+    document.title = `${t.title} | Kardeşler Kebap Cihangir`;
+  }, [t.title]);
   const isRTL = lang === "ar" || lang === "fa";
 
   const languages = [
