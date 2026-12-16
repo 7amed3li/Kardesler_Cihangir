@@ -242,24 +242,39 @@ export default async function sitemap() {
       }
       return entries;
     })(),
-    {
-      url: `${baseUrl}/about`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/kvkk`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    },
+    // ── Static Pages: about / contact / kvkk (root + 11 languages) ──
+    ...(() => {
+      const staticLocales = ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh', 'ko'];
+      const staticPages = [
+        { slug: 'about', priority: 0.8 },
+        { slug: 'contact', priority: 0.7 },
+        { slug: 'kvkk', priority: 0.5 },
+      ];
+      const entries = [];
+      for (const { slug, priority } of staticPages) {
+        const alternates = { 'x-default': `${baseUrl}/${slug}` };
+        for (const loc of staticLocales) {
+          alternates[loc] = `${baseUrl}/${loc}/${slug}`;
+        }
+        entries.push({
+          url: `${baseUrl}/${slug}`,
+          lastModified: currentDate,
+          changeFrequency: 'monthly',
+          priority,
+          alternates: { languages: alternates },
+        });
+        for (const loc of staticLocales) {
+          entries.push({
+            url: `${baseUrl}/${loc}/${slug}`,
+            lastModified: currentDate,
+            changeFrequency: 'monthly',
+            priority,
+            alternates: { languages: alternates },
+          });
+        }
+      }
+      return entries;
+    })(),
     // ── Developer Profile Pages (All 11 Languages) ──
     ...(() => {
       const devAlternates = {
