@@ -8,6 +8,7 @@ const CairoWrap = dynamic(() => import("@/components/CairoWrap"));
 import { getLocaleData } from "@/lib/serverLocale";
 import { getLivePricesMap } from "@/lib/services/priceService";
 import "@/app/globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 
 
@@ -370,6 +371,7 @@ export default async function RootShell({ locale = 'en', appLocale, children }) 
           if (locale === 'ar' || locale === 'fa') return <CairoWrap>{inner}</CairoWrap>;
           return inner;
         })()}
+        <Analytics />
       </body>
     </html>
   );
