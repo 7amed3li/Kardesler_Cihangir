@@ -6,6 +6,11 @@ export function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
 }
 
+// Only the 11 real locales exist. Without this, any invented root slug
+// (for example /siparis or /menuu) is treated as a lang value and serves
+// an indexable English homepage clone with a self canonical (soft 404).
+export const dynamicParams = false;
+
 export async function generateMetadata({ params }) {
   const { lang } = await params;
   const baseUrl = "https://www.kardeslercihangir.com";

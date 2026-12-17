@@ -15,7 +15,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "Serpme Kahvaltı (2 Kişilik)",
+      "name": "Desayuno serpme (para 2)",
       "desc": "Plato de quesos, variedades de aceitunas, miel y crema, variedades de mermelada, queso halloumi, papas fritas, chocolate, halva de nuez, huevos, babagannoush, damascos secos y nueces, simit."
     },
     "pacanga_boregi": {
@@ -335,11 +335,11 @@
       "desc": "Ensalada del Pastor — Tomates a dados, pepino, pimientos y perejil."
     },
     "cig_kofte": {
-      "name": "Çiğ Köfte Porsiyon",
+      "name": "Çiğ köfte (ración)",
       "desc": "Plato Çiğköfte Vegano — Albóndigas de bulgur especiado con lechuga."
     },
     "icli_kofte": {
-      "name": "İçli Köfte (3 Adet/Porsiyon)",
+      "name": "İçli köfte (3 piezas)",
       "desc": "Kibbeh (Unidad) — Bola de bulgur crujiente rellena de carne y nueces."
     },
     "cacik": {
@@ -535,7 +535,7 @@
       "desc": "Rollitos Crujientes de Queso — Finas hojas de masa filo enrolladas y rellenas de queso blanco turco y perejil fresco, fritas hasta quedar doradas y crujientes."
     },
     "gozleme_cesitleri": {
-      "name": "Gözleme Çeşitleri",
+      "name": "Variedades de gözleme",
       "desc": "Variedad de Gözleme — Pan plano tradicional estirado a mano y cocinado a la plancha, relleno de queso, patata especiada o carne picada, untado con mantequilla derretida."
     },
     "pastirmali_yumurta": {

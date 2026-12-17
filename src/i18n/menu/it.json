@@ -15,7 +15,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "Serpme Kahvaltı (2 Kişilik)",
+      "name": "Colazione serpme (per 2)",
       "desc": "Piatto di formaggi, varietà di olive, miele e panna, varietà di marmellate, formaggio halloumi, patatine fritte, cioccolato, halva di noci, uova, babagannoush, albicocche secche e noci, simit."
     },
     "pacanga_boregi": {
@@ -335,11 +335,11 @@
       "desc": "Insalata del Pastore — Pomodori a cubetti, cetrioli, peperoni e prezzemolo."
     },
     "cig_kofte": {
-      "name": "Çiğ Köfte Porsiyon",
+      "name": "Çiğ köfte (porzione)",
       "desc": "Piatto Çiğköfte Vegano — Polpette di bulgur speziato con lattuga."
     },
     "icli_kofte": {
-      "name": "İçli Köfte (3 Adet/Porsiyon)",
+      "name": "İçli köfte (3 pezzi)",
       "desc": "Kibbeh (Pezzo) — Guscio di bulgur croccante ripieno di carne e noci."
     },
     "cacik": {
@@ -535,7 +535,7 @@
       "desc": "Involtini Croccanti al Formaggio — Sottile pasta fillo arrotolata e ripiena di formaggio bianco turco e prezzemolo fresco, fritta alla perfezione dorata."
     },
     "gozleme_cesitleri": {
-      "name": "Gözleme Çeşitleri",
+      "name": "Varietà di gözleme",
       "desc": "Assortimento di Gözleme — Sottile focaccia tradizionale tirata a mano e cotta su piastra tonda, farcita con formaggio, patate speziate o carne macinata e spennellata di burro fuso."
     },
     "pastirmali_yumurta": {

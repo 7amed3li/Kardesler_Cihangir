@@ -15,7 +15,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "Serpme Kahvaltı (2 Kişilik)",
+      "name": "土耳其 serpme 早餐（2人份）",
       "desc": "奶酪拼盘、各种橄榄、蜂蜜和凝乳、各种果酱、哈罗米奶酪、炸薯条、巧克力、核桃哈尔瓦、鸡蛋、巴巴加努什、杏干和核桃、土耳其芝麻圈（Simit）。"
     },
     "pacanga_boregi": {
@@ -163,7 +163,7 @@
       "desc": "炭烤羊肉串套餐 — 150克。包含极品羊肉串、冷盘小吃、沙拉与饮料。"
     },
     "lahmacun_menu": {
-      "name": "Lahmacun Menü (2 Adet)",
+      "name": "Lahmacun 套餐（2张）",
       "desc": "土耳其薄饼套餐 (2片) — 2片传统石炉薄饼 (Lahmacun)，配以冷盘小吃、沙拉与饮料。"
     },
     "adana_durum": {
@@ -231,11 +231,11 @@
       "desc": "白奶酪烤饼 — 特色羊乳白奶酪搭配新鲜欧芹烤制。"
     },
     "cig_kofte": {
-      "name": "Çiğ Köfte Porsiyon",
+      "name": "Çiğ köfte 生肉丸（1份）",
       "desc": "土耳其生肉丸 (纯素) — 传统手揉纯素小麦碎肉丸，配新鲜生菜叶、柠檬与浓郁石榴糖浆。"
     },
     "icli_kofte": {
-      "name": "İçli Köfte (3 Adet/Porsiyon)",
+      "name": "İçli köfte 炸肉丸（3个）",
       "desc": "炸碎麦肉丸 (单个) — 酥脆的碎麦外壳，包裹着核桃肉末馅料。"
     },
     "suzem_yogurt": {
@@ -607,7 +607,7 @@
       "desc": "酥脆芝士春卷 — 传统薄脆千层酥皮包裹香浓白芝士与新鲜香芹碎，油炸至金黄酥脆，趁热享用口感绝佳。"
     },
     "gozleme_cesitleri": {
-      "name": "土耳其馅饼拼选 (Gözleme Çeşitleri)",
+      "name": "土耳其馅饼拼选",
       "desc": "传统土耳其铁板馅饼 — 现擀薄面皮在圆形铁板（Sac）上烙烤，可选用香浓奶酪、风味土豆或调味碎肉为馅，出锅刷上醇香黄油。"
     },
     "pastirmali_yumurta": {

@@ -15,7 +15,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "Serpme Kahvaltı (2 Kişilik)",
+      "name": "Petit-déjeuner serpme (pour 2)",
       "desc": "Assiette de fromages, variétés d'olives, miel et crème, variétés de confitures, fromage halloumi, frites, chocolat, halva aux noix, œufs, babagannoush, abricots secs et noix, simit."
     },
     "pacanga_boregi": {
@@ -335,11 +335,11 @@
       "desc": "Çoban Salata — Salade du berger - Tomates, concombre, poivron, légumes"
     },
     "cig_kofte": {
-      "name": "Çiğ Köfte Porsiyon",
+      "name": "Çiğ köfte (portion)",
       "desc": "Çiğ Köfte — Boulettes crues végétariennes"
     },
     "icli_kofte": {
-      "name": "İçli Köfte (3 Adet/Porsiyon)",
+      "name": "İçli köfte (3 pièces)",
       "desc": "İçli Köfte — Boulettes farcies aux noix"
     },
     "cacik": {
@@ -535,7 +535,7 @@
       "desc": "Rouleaux de Féta Croustillants — Feuilles de pâte filo croustillantes roulées et farcies au fromage blanc turc et persil frais, dorées à point."
     },
     "gozleme_cesitleri": {
-      "name": "Gözleme Çeşitleri",
+      "name": "Variétés de gözleme",
       "desc": "Assortiment de Gözleme — Crêpe traditionnelle turque étalée à la main et cuite sur plaque (sac), garnie de fromage, pommes de terre épicées ou viande hachée, badigeonnée de beurre."
     },
     "pastirmali_yumurta": {

@@ -15,7 +15,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "Serpme Kahvaltı (2 Kişilik)",
+      "name": "Serpme-Frühstück (für 2)",
       "desc": "Käseteller, Olivensorten, Honig & Rahm, Marmeladensorten, Halloumi-Käse, Pommes frites, Schokolade, Walnuss-Halva, Eier, Babagannoush, getrocknete Aprikosen und Walnüsse, Simit."
     },
     "pacanga_boregi": {
@@ -335,11 +335,11 @@
       "desc": "Türkischer Bauernsalat — Würfel-Tomaten, Gurken, Paprika, Zwiebeln & Petersilie."
     },
     "cig_kofte": {
-      "name": "Çiğ Köfte Porsiyon",
+      "name": "Çiğ Köfte (Portion)",
       "desc": "Çiğköfte Teller — Gewürzte Bulgur-Bällchen mit Salat & Granatapfelsirup."
     },
     "icli_kofte": {
-      "name": "İçli Köfte (3 Adet/Porsiyon)",
+      "name": "İçli Köfte (3 Stück)",
       "desc": "İçli Köfte (Stück) — Knuspriges Bulgur-Bällchen gefüllt mit Hackfleisch & Walnüssen."
     },
     "cacik": {
@@ -535,7 +535,7 @@
       "desc": "Zigarren-Börek — Knusprig gerollter Filoteig gefüllt mit feinem Schafskäse und frischer Petersilie, goldbraun frittiert."
     },
     "gozleme_cesitleri": {
-      "name": "Gözleme Çeşitleri",
+      "name": "Gözleme-Sorten",
       "desc": "Traditionelle Gözleme — Handgerollte dünne Teigfladen auf dem heißen Sac gebacken, wahlweise mit Käse, gewürzten Kartoffeln oder Hackfleisch gefüllt und mit Butter bestrichen."
     },
     "pastirmali_yumurta": {

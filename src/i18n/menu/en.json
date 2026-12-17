@@ -15,7 +15,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "Serpme Kahvaltı (2 Kişilik)",
+      "name": "Serpme Breakfast (for 2)",
       "desc": "Cheese plate, olive varieties, honey & clotted cream, jam varieties, halloumi cheese, french fries, chocolate, walnut halva, eggs, babagannoush, dried apricots and walnuts, simit."
     },
     "pacanga_boregi": {
@@ -335,11 +335,11 @@
       "desc": "Traditional Shepherd's Salad — Diced tomatoes, cucumbers, bell peppers, onions, parsley & extra virgin olive oil."
     },
     "cig_kofte": {
-      "name": "Çiğ Köfte Porsiyon",
+      "name": "Çiğ Köfte (portion)",
       "desc": "Vegan Çiğköfte Platter — Spiced bulgur pate served with fresh lettuce leaves & pomegranate glaze."
     },
     "icli_kofte": {
-      "name": "İçli Köfte (3 Adet/Porsiyon)",
+      "name": "İçli Köfte (3 pieces)",
       "desc": "Kibbeh (İçli Köfte) — Crispy bulgur shell stuffed with spiced minced beef & walnuts."
     },
     "cacik": {
@@ -535,7 +535,7 @@
       "desc": "Cheese-Filled Pastry Rolls — Crispy rolled phyllo pastry filled with seasoned Turkish white cheese and fresh parsley, fried to golden perfection."
     },
     "gozleme_cesitleri": {
-      "name": "Gözleme Çeşitleri",
+      "name": "Gözleme Varieties",
       "desc": "Assorted Turkish Gözleme — Traditional hand-rolled flatbread cooked on a hot griddle, filled with savory cheese, spiced potato, or minced meat, brushed with melted butter."
     },
     "pastirmali_yumurta": {
