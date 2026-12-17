@@ -166,6 +166,32 @@ const nextConfig = {
         destination: "/contact",
         permanent: true,
       },
+      // Guessed money-path URLs a customer types by hand
+      {
+        source: "/siparis",
+        destination: "/menu",
+        permanent: true,
+      },
+      {
+        source: "/order",
+        destination: "/menu",
+        permanent: true,
+      },
+      {
+        source: "/rezervasyon",
+        destination: "/contact",
+        permanent: true,
+      },
+      {
+        source: "/reservation",
+        destination: "/contact",
+        permanent: true,
+      },
+      {
+        source: "/reservations",
+        destination: "/contact",
+        permanent: true,
+      },
       // Old WordPress Admin & System paths -> /
       {
         source: "/wp-admin/:slug*",
