@@ -19,9 +19,9 @@ export async function generateMetadata({ params }) {
     ko: "메뉴와 가격 | Kardeşler 케밥 지한기르",
   };
   const descriptions = {
-    tr: "Cihangir menü fiyatları: kebap, taş fırın pide, lahmacun ve serpme kahvaltı güncel fiyatlarıyla. Taksim Meydanı'na beş dakika, her gün 09.00 ile 02.00 arası açık.",
-    en: "Cihangir menu with current prices: charcoal kebab, stone-oven pide, lahmacun and serpme Turkish breakfast. Five minutes from Taksim Square, open daily 09:00 to 02:00.",
-    ar: "منيو جيهانكير بالأسعار الحالية: كباب على الفحم، بيدا من الفرن الحجري، لحم بعجين وفطور تركي مشكل. خمس دقائق من ميدان تقسيم، مفتوح يوميًا 09:00 حتى 02:00.",
+    tr: "Cihangir menü fiyatları: kebap, taş fırın pide, lahmacun ve serpme kahvaltı güncel fiyatlarıyla. Taksim Meydanı'na on dakika, her gün 09.00 ile 02.00 arası açık.",
+    en: "Cihangir menu with current prices: charcoal kebab, stone-oven pide, lahmacun and serpme Turkish breakfast. Ten minutes from Taksim Square, open daily 09:00 to 02:00.",
+    ar: "منيو جيهانكير بالأسعار الحالية: كباب على الفحم، بيدا من الفرن الحجري، لحم بعجين وفطور تركي مشكل. عشر دقائق من ميدان تقسيم، مفتوح يوميًا 09:00 حتى 02:00.",
     fa: "منوی رستوران کاردشلر کباب جهانگیر: کباب‌های اصیل، پیده، لاهماجون و صبحانه سنتی ترکی در جهانگیر استانبول.",
     ru: "Меню ресторана Kardeşler Kebap в Джихангире: традиционные кебабы на углях, пиде, лахмаджун и турецкий завтрак.",
     fr: "Menu du restaurant Kardeşler Kebap à Cihangir : kebabs traditionnels au feu de bois, pides, lahmacun et petit-déjeuner turc.",

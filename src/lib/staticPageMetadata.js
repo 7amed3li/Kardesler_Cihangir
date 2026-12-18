@@ -9,57 +9,57 @@ const PAGES = {
     tr: {
       metaTitle: "Hakkımızda | Kardeşler Kebap Cihangir",
       metaDescription:
-        "1998'den beri Cihangir'de Kardeşler Kebap: babadan oğula aile geleneği, zırhla çekilen et ve taş fırın. Firuzağa Camii Sok. No:1/A, Taksim'e beş dakika.",
+        "1998'den beri Cihangir'de Kardeşler Kebap: babadan oğula aile geleneği, zırhla çekilen et ve taş fırın. Firuzağa Camii Sok. No:1/A, Taksim'e on dakika.",
     },
     en: {
       metaTitle: "About Us | Kardeşler Kebap Cihangir",
       metaDescription:
-        "Kardeşler Kebap in Cihangir since 1998: a family tradition passed from father to son, hand-minced meat and a stone oven. Firuzağa Camii Sok. No:1/A, five minutes from Taksim.",
+        "Kardeşler Kebap in Cihangir since 1998: a family tradition passed from father to son, hand-minced meat and a stone oven. Firuzağa Camii Sok. No:1/A, ten minutes from Taksim.",
     },
     ar: {
       metaTitle: "من نحن | كارديشلر كباب جيهانكير",
       metaDescription:
-        "كارديشلر كباب في جيهانكير منذ 1998: تقليد عائلي يتوارثه الأبناء عن الآباء، لحم مفروم يدويًا وفرن حجري. شارع فيروز آغا جامي رقم 1/A، خمس دقائق من تقسيم.",
+        "كارديشلر كباب في جيهانكير منذ 1998: تقليد عائلي يتوارثه الأبناء عن الآباء، لحم مفروم يدويًا وفرن حجري. شارع فيروز آغا جامي رقم 1/A، عشر دقائق من تقسيم.",
     },
     ru: {
       metaTitle: "О нас | Kardeşler Kebap, Джихангир",
       metaDescription:
-        "Kardeşler Kebap в Джихангире с 1998 года: семейная традиция от отца к сыну, мясо ручной рубки и каменная печь. Firuzağa Camii Sok. No:1/A, пять минут от Таксима.",
+        "Kardeşler Kebap в Джихангире с 1998 года: семейная традиция от отца к сыну, мясо ручной рубки и каменная печь. Firuzağa Camii Sok. No:1/A, десять минут от Таксима.",
     },
     fa: {
       metaTitle: "درباره ما | رستوران کاردشلر کباب جهانگیر",
       metaDescription:
-        "رستوران کاردشلر کباب در جهانگیر از سال ۱۹۹۸: سنتی خانوادگی از پدر به پسر، گوشت خرد شده با دست و تنور سنگی. خیابان فیروزآقا جامی پلاک ۱/A، پنج دقیقه از تکسیم.",
+        "رستوران کاردشلر کباب در جهانگیر از سال ۱۹۹۸: سنتی خانوادگی از پدر به پسر، گوشت خرد شده با دست و تنور سنگی. خیابان فیروزآقا جامی پلاک ۱/A، ده دقیقه از تکسیم.",
     },
     fr: {
       metaTitle: "À Propos | Kardeşler Kebap Cihangir",
       metaDescription:
-        "Kardeşler Kebap à Cihangir depuis 1998 : une tradition familiale de père en fils, viande hachée à la main et four à pierre. Firuzağa Camii Sok. No:1/A, à cinq minutes de Taksim.",
+        "Kardeşler Kebap à Cihangir depuis 1998 : une tradition familiale de père en fils, viande hachée à la main et four à pierre. Firuzağa Camii Sok. No:1/A, à dix minutes de Taksim.",
     },
     de: {
       metaTitle: "Über Uns | Kardeşler Kebap Cihangir",
       metaDescription:
-        "Kardeşler Kebap in Cihangir seit 1998: Familientradition vom Vater zum Sohn, handgehacktes Fleisch und Steinofen. Firuzağa Camii Sok. No:1/A, fünf Minuten vom Taksim-Platz.",
+        "Kardeşler Kebap in Cihangir seit 1998: Familientradition vom Vater zum Sohn, handgehacktes Fleisch und Steinofen. Firuzağa Camii Sok. No:1/A, zehn Minuten vom Taksim-Platz.",
     },
     it: {
       metaTitle: "Chi Siamo | Kardeşler Kebap Cihangir",
       metaDescription:
-        "Kardeşler Kebap a Cihangir dal 1998: tradizione di famiglia da padre in figlio, carne tritata a mano e forno a pietra. Firuzağa Camii Sok. No:1/A, cinque minuti da Taksim.",
+        "Kardeşler Kebap a Cihangir dal 1998: tradizione di famiglia da padre in figlio, carne tritata a mano e forno a pietra. Firuzağa Camii Sok. No:1/A, dieci minuti da Taksim.",
     },
     es: {
       metaTitle: "Nosotros | Kardeşler Kebap Cihangir",
       metaDescription:
-        "Kardeşler Kebap en Cihangir desde 1998: tradición familiar de padre a hijo, carne picada a mano y horno de piedra. Firuzağa Camii Sok. No:1/A, a cinco minutos de Taksim.",
+        "Kardeşler Kebap en Cihangir desde 1998: tradición familiar de padre a hijo, carne picada a mano y horno de piedra. Firuzağa Camii Sok. No:1/A, a diez minutos de Taksim.",
     },
     zh: {
       metaTitle: "关于我们 | Kardeşler 烤肉餐厅 吉汉吉尔",
       metaDescription:
-        "Kardeşler 烤肉餐厅自1998年起位于吉汉吉尔：父子相传的家族传统，手工剁肉与石窑。Firuzağa Camii Sok. No:1/A，距塔克西姆广场五分钟。",
+        "Kardeşler 烤肉餐厅自1998年起位于吉汉吉尔：父子相传的家族传统，手工剁肉与石窑。Firuzağa Camii Sok. No:1/A，距塔克西姆广场十分钟。",
     },
     ko: {
       metaTitle: "소개 | Kardeşler 케밥 지한기르",
       metaDescription:
-        "1998년부터 지한기르에 있는 Kardeşler 케밥: 아버지에서 아들로 이어지는 가족 전통, 손으로 다진 고기와 돌 화덕. Firuzağa Camii Sok. No:1/A, 탁심 광장에서 도보 5분.",
+        "1998년부터 지한기르에 있는 Kardeşler 케밥: 아버지에서 아들로 이어지는 가족 전통, 손으로 다진 고기와 돌 화덕. Firuzağa Camii Sok. No:1/A, 탁심 광장에서 도보 10분.",
     },
   },
   contact: {

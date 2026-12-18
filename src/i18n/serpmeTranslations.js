@@ -58,7 +58,7 @@ const serpmeTranslations = {
       {
         title: "Where to find it",
         paras: [
-          "Kardeşler Kebap and Breakfast has been in Cihangir since 1998, at Firuzağa Camii Sok. No:1/A, five minutes on foot from Taksim Square. Walk down from the square and you are there before the coffee has gone cold.",
+          "Kardeşler Kebap and Breakfast has been in Cihangir since 1998, at Firuzağa Camii Sok. No:1/A, ten minutes on foot from Taksim Square. Walk down from the square and you are there before the coffee has gone cold.",
           "The spread is served at the same tables as everything else we make, in the same room, with the same stone oven behind it. Breakfast here is not a separate place. It is the same kitchen, earlier in the day.",
         ],
         link: { slug: "late-night-food-taksim", label: "Eating late near Taksim: our late-night page" },
@@ -84,7 +84,7 @@ const serpmeTranslations = {
       },
       {
         q: "Where is Kardeşler?",
-        a: "At Firuzağa Camii Sok. No:1/A in Cihangir, Beyoğlu, five minutes on foot from Taksim Square. We have been here since 1998.",
+        a: "At Firuzağa Camii Sok. No:1/A in Cihangir, Beyoğlu, ten minutes on foot from Taksim Square. We have been here since 1998.",
       },
     ],
     relatedTitle: "More stories from the menu",
@@ -146,7 +146,7 @@ const serpmeTranslations = {
       {
         title: "Nerede",
         paras: [
-          "Kardeşler Kebap ve Kahvaltı, 1998'den beri Cihangir'de; Firuzağa Camii Sok. No:1/A, Taksim Meydanı'na beş dakika yürüme mesafesinde. Meydandan aşağı inin, kahveniz soğumadan varırsınız.",
+          "Kardeşler Kebap ve Kahvaltı, 1998'den beri Cihangir'de; Firuzağa Camii Sok. No:1/A, Taksim Meydanı'na on dakika yürüme mesafesinde. Meydandan aşağı inin, kahveniz soğumadan varırsınız.",
           "Serpme, diğer her şeyle aynı masalarda, aynı salonda, arkasında aynı taş fırınla servis edilir. Buradaki kahvaltı ayrı bir yer değildir; aynı mutfaktır, günün erken saatlerinde.",
         ],
         link: { slug: "late-night-food-taksim", label: "Taksim'de gece yemek: gece sayfamız" },
@@ -172,7 +172,7 @@ const serpmeTranslations = {
       },
       {
         q: "Kardeşler nerede?",
-        a: "Cihangir, Beyoğlu'nda, Firuzağa Camii Sok. No:1/A adresinde; Taksim Meydanı'na beş dakika yürüme mesafesinde. 1998'den beri buradayız.",
+        a: "Cihangir, Beyoğlu'nda, Firuzağa Camii Sok. No:1/A adresinde; Taksim Meydanı'na on dakika yürüme mesafesinde. 1998'den beri buradayız.",
       },
     ],
     relatedTitle: "Menüden başka hikâyeler",
@@ -234,7 +234,7 @@ const serpmeTranslations = {
       {
         title: "أين تجدها؟",
         paras: [
-          "كارديشلر كباب وإفطار في جيهانكير منذ 1998، في شارع فيروز آغا جامي رقم 1/أ، على بعد خمس دقائق مشيًا من ميدان تقسيم. انزل من الميدان وستصل قبل أن تبرد قهوتك.",
+          "كارديشلر كباب وإفطار في جيهانكير منذ 1998، في شارع فيروز آغا جامي رقم 1/أ، على بعد عشر دقائق مشيًا من ميدان تقسيم. انزل من الميدان وستصل قبل أن تبرد قهوتك.",
           "تُقدَّم السربمه على الطاولات نفسها التي تُقدَّم عليها بقية أطباقنا، في القاعة نفسها، وخلفها الفرن الحجري نفسه. الإفطار هنا ليس مكانًا منفصلًا؛ إنه المطبخ نفسه في ساعات الصباح الأولى.",
         ],
         link: { slug: "late-night-food-taksim", label: "طعام آخر الليل قرب تقسيم: صفحتنا الليلية" },
@@ -260,7 +260,7 @@ const serpmeTranslations = {
       },
       {
         q: "أين يقع كارديشلر؟",
-        a: "في شارع فيروز آغا جامي رقم 1/أ في جيهانكير، بيوغلو، على بعد خمس دقائق مشيًا من ميدان تقسيم. ونحن هنا منذ 1998.",
+        a: "في شارع فيروز آغا جامي رقم 1/أ في جيهانكير، بيوغلو، على بعد عشر دقائق مشيًا من ميدان تقسيم. ونحن هنا منذ 1998.",
       },
     ],
     relatedTitle: "حكايات أخرى من المنيو",
@@ -410,7 +410,7 @@ const serpmeTranslations = {
       {
         title: "کجاست؟",
         paras: [
-          "کاردشلر کباب و صبحانه از ۱۹۹۸ در جهانگیر است، خیابان فیروزآقا جامی شماره ۱/آ، پنج دقیقه پیاده تا میدان تقسیم. از میدان پایین بیایید؛ پیش از سرد شدن قهوه‌تان رسیده‌اید.",
+          "کاردشلر کباب و صبحانه از ۱۹۹۸ در جهانگیر است، خیابان فیروزآقا جامی شماره ۱/آ، ده دقیقه پیاده تا میدان تقسیم. از میدان پایین بیایید؛ پیش از سرد شدن قهوه‌تان رسیده‌اید.",
           "سرپمه روی همان میزهایی سرو می‌شود که بقیه غذاهایمان، در همان سالن، با همان تنور سنگی پشت سر. صبحانه اینجا جای جداگانه‌ای نیست؛ همان آشپزخانه است، فقط زودتر در روز.",
         ],
         link: { slug: "late-night-food-taksim", label: "غذای بعد از نیمه‌شب نزدیک تقسیم: صفحه شبانه ما" },
@@ -436,7 +436,7 @@ const serpmeTranslations = {
       },
       {
         q: "کاردشلر کجاست؟",
-        a: "در خیابان فیروزآقا جامی شماره ۱/آ در جهانگیر، بی‌اوغلو، پنج دقیقه پیاده تا میدان تقسیم. از ۱۹۹۸ اینجا هستیم.",
+        a: "در خیابان فیروزآقا جامی شماره ۱/آ در جهانگیر، بی‌اوغلو، ده دقیقه پیاده تا میدان تقسیم. از ۱۹۹۸ اینجا هستیم.",
       },
     ],
     relatedTitle: "داستان‌های دیگر از منو",
@@ -498,7 +498,7 @@ const serpmeTranslations = {
       {
         title: "Où le trouver",
         paras: [
-          "Kardeşler Kebap et Petit-déjeuner est à Cihangir depuis 1998, au Firuzağa Camii Sok. No:1/A, à cinq minutes à pied de la place Taksim. Descendez de la place et vous y êtes avant que le café refroidisse.",
+          "Kardeşler Kebap et Petit-déjeuner est à Cihangir depuis 1998, au Firuzağa Camii Sok. No:1/A, à dix minutes à pied de la place Taksim. Descendez de la place et vous y êtes avant que le café refroidisse.",
           "Le serpme est servi aux mêmes tables que tout le reste, dans la même salle, avec le même four en pierre derrière. Le petit-déjeuner ici n'est pas un lieu à part. C'est la même cuisine, plus tôt dans la journée.",
         ],
         link: { slug: "late-night-food-taksim", label: "Manger tard près de Taksim : notre page de nuit" },
@@ -524,7 +524,7 @@ const serpmeTranslations = {
       },
       {
         q: "Où est Kardeşler ?",
-        a: "Au Firuzağa Camii Sok. No:1/A à Cihangir, Beyoğlu, à cinq minutes à pied de la place Taksim. Nous sommes là depuis 1998.",
+        a: "Au Firuzağa Camii Sok. No:1/A à Cihangir, Beyoğlu, à dix minutes à pied de la place Taksim. Nous sommes là depuis 1998.",
       },
     ],
     relatedTitle: "D'autres histoires du menu",
@@ -762,7 +762,7 @@ const serpmeTranslations = {
       {
         title: "Dónde encontrarlo",
         paras: [
-          "Kardeşler Kebap y Desayuno está en Cihangir desde 1998, en Firuzağa Camii Sok. n.º 1/A, a cinco minutos a pie de la plaza de Taksim. Baja desde la plaza y llegas antes de que se enfríe el café.",
+          "Kardeşler Kebap y Desayuno está en Cihangir desde 1998, en Firuzağa Camii Sok. n.º 1/A, a diez minutos a pie de la plaza de Taksim. Baja desde la plaza y llegas antes de que se enfríe el café.",
           "El serpme se sirve en las mismas mesas que todo lo demás, en la misma sala, con el mismo horno de piedra detrás. El desayuno aquí no es un lugar aparte. Es la misma cocina, más temprano en el día.",
         ],
         link: { slug: "late-night-food-taksim", label: "Comida de madrugada cerca de Taksim: nuestra página nocturna" },
@@ -788,7 +788,7 @@ const serpmeTranslations = {
       },
       {
         q: "¿Dónde está Kardeşler?",
-        a: "En Firuzağa Camii Sok. n.º 1/A, Cihangir, Beyoğlu, a cinco minutos a pie de la plaza de Taksim. Estamos aquí desde 1998.",
+        a: "En Firuzağa Camii Sok. n.º 1/A, Cihangir, Beyoğlu, a diez minutos a pie de la plaza de Taksim. Estamos aquí desde 1998.",
       },
     ],
     relatedTitle: "Más historias del menú",
@@ -850,7 +850,7 @@ const serpmeTranslations = {
       {
         title: "在哪里",
         paras: [
-          "Kardeşler Kebap and Breakfast自1998年起就在Cihangir，地址是Firuzağa Camii Sok. 1/A号，从塔克西姆广场走路五分钟就到。从广场往下走，咖啡还没凉就到了。",
+          "Kardeşler Kebap and Breakfast自1998年起就在Cihangir，地址是Firuzağa Camii Sok. 1/A号，从塔克西姆广场走路十分钟就到。从广场往下走，咖啡还没凉就到了。",
           "Serpme和我们其他菜一样，在同样的桌子、同样的餐厅里供应，身后是同样的石窑。这里的早餐不是另外一个地方，就是同一间厨房，只是在一天更早的时候。",
         ],
         link: { slug: "late-night-food-taksim", label: "塔克西姆附近的深夜美食：我们的深夜页面" },
@@ -876,7 +876,7 @@ const serpmeTranslations = {
       },
       {
         q: "Kardeşler在哪里？",
-        a: "在Cihangir，Beyoğlu，Firuzağa Camii Sok. 1/A号，从塔克西姆广场走路五分钟就到。我们自1998年起就在这里。",
+        a: "在Cihangir，Beyoğlu，Firuzağa Camii Sok. 1/A号，从塔克西姆广场走路十分钟就到。我们自1998年起就在这里。",
       },
     ],
     relatedTitle: "菜单背后的更多故事",
@@ -938,7 +938,7 @@ const serpmeTranslations = {
       {
         title: "어디에 있나요",
         paras: [
-          "Kardeşler Kebap and Breakfast는 1998년부터 Cihangir에 있어요. Firuzağa Camii Sok. 1/A, 탁심 광장에서 걸어서 5분 거리예요. 광장에서 내려오면 커피가 식기 전에 도착해요.",
+          "Kardeşler Kebap and Breakfast는 1998년부터 Cihangir에 있어요. Firuzağa Camii Sok. 1/A, 탁심 광장에서 걸어서 10분 거리예요. 광장에서 내려오면 커피가 식기 전에 도착해요.",
           "Serpme는 다른 모든 음식과 같은 탁자, 같은 공간, 뒤에 같은 석재 오븐과 함께 나와요. 이곳의 아침식사는 별도의 공간이 아니에요. 같은 주방이, 하루 중 조금 더 이른 시간에 문을 여는 거예요.",
         ],
         link: { slug: "late-night-food-taksim", label: "탁심 근처 심야 음식: 저희 심야 페이지" },
@@ -964,7 +964,7 @@ const serpmeTranslations = {
       },
       {
         q: "Kardeşler는 어디에 있어요?",
-        a: "Cihangir, Beyoğlu, Firuzağa Camii Sok. 1/A에 있어요. 탁심 광장에서 걸어서 5분 거리예요. 1998년부터 이곳에 있어요.",
+        a: "Cihangir, Beyoğlu, Firuzağa Camii Sok. 1/A에 있어요. 탁심 광장에서 걸어서 10분 거리예요. 1998년부터 이곳에 있어요.",
       },
     ],
     relatedTitle: "메뉴에 담긴 다른 이야기",

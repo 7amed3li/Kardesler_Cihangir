@@ -75,7 +75,7 @@ const firstVisitTranslations = {
       {
         title: "Practical notes for the first visit",
         paras: [
-          "Kardeşler sits in Cihangir, five minutes on foot from Taksim Square, and the kitchen is open every day from 09:00 to 02:00 with the full menu until closing. Walk-ins are welcome; you do not need a reservation, and you do not need to dress up. Kebab houses are family rooms with better food.",
+          "Kardeşler sits in Cihangir, ten minutes on foot from Taksim Square, and the kitchen is open every day from 09:00 to 02:00 with the full menu until closing. Walk-ins are welcome; you do not need a reservation, and you do not need to dress up. Kebab houses are family rooms with better food.",
           "Order for the table, not for yourself: dishes here are built to be shared, tasted across, and argued over. And if you are stuck at any point, ask for the Adana-Urfa plate and a lahmacun. Thousands of first visits have started exactly there.",
         ],
       },
@@ -100,7 +100,7 @@ const firstVisitTranslations = {
       },
       {
         q: "Do I need a reservation at Kardeşler?",
-        a: "No. Walk-ins are welcome every day from 09:00 to 02:00, five minutes on foot from Taksim Square.",
+        a: "No. Walk-ins are welcome every day from 09:00 to 02:00, ten minutes on foot from Taksim Square.",
       },
     ],
     relatedTitle: "Go deeper",
@@ -181,7 +181,7 @@ const firstVisitTranslations = {
       {
         title: "İlk ziyaret için pratik notlar",
         paras: [
-          "Kardeşler Cihangir'de, Taksim Meydanı'ndan yürüyerek beş dakika; mutfak her gün 09:00'den 02:00'ye açık ve kapanışa kadar bütün menüyü verir. Rezervasyonsuz gelinir; rezervasyona da şık giyinmeye de gerek yok. Kebapçılar, yemeği daha iyi aile odalarıdır.",
+          "Kardeşler Cihangir'de, Taksim Meydanı'ndan yürüyerek on dakika; mutfak her gün 09:00'den 02:00'ye açık ve kapanışa kadar bütün menüyü verir. Rezervasyonsuz gelinir; rezervasyona da şık giyinmeye de gerek yok. Kebapçılar, yemeği daha iyi aile odalarıdır.",
           "Kendinize değil masaya söyleyin: buradaki yemekler paylaşılmak, aralarında tadılmak ve üstlerine tartışılmak için yapılır. Bir yerde takılırsanız Adana-Urfa tabağıyla bir lahmacun isteyin. Binlerce ilk ziyaret tam oradan başladı.",
         ],
       },
@@ -206,7 +206,7 @@ const firstVisitTranslations = {
       },
       {
         q: "Kardeşler'de rezervasyon gerekir mi?",
-        a: "Hayır. Her gün 09:00 ile 02:00 arasında rezervasyonsuz gelinir; Taksim Meydanı'ndan yürüyerek beş dakika.",
+        a: "Hayır. Her gün 09:00 ile 02:00 arasında rezervasyonsuz gelinir; Taksim Meydanı'ndan yürüyerek on dakika.",
       },
     ],
     relatedTitle: "Derine inin",
@@ -287,7 +287,7 @@ const firstVisitTranslations = {
       {
         title: "ملاحظات عملية للزيارة الأولى",
         paras: [
-          "كارديشلر في جيهانكير، خمس دقائق مشيًا من ميدان تقسيم، والمطبخ مفتوح كل يوم من 09:00 إلى 02:00 بالمنيو الكامل حتى الإغلاق. الدخول بلا حجز مرحب به؛ لا تحتاج حجزًا ولا تحتاج أن تتأنق. بيوت الكباب غرف عائلية بطعام أفضل.",
+          "كارديشلر في جيهانكير، عشر دقائق مشيًا من ميدان تقسيم، والمطبخ مفتوح كل يوم من 09:00 إلى 02:00 بالمنيو الكامل حتى الإغلاق. الدخول بلا حجز مرحب به؛ لا تحتاج حجزًا ولا تحتاج أن تتأنق. بيوت الكباب غرف عائلية بطعام أفضل.",
           "اطلب للطاولة لا لنفسك: الأطباق هنا مبنية لتُشارك وتُذاق عبر الطاولة ويُتجادل عليها. وإن علقت في أي نقطة، اطلب صحن أضنة أورفا ولحم بعجين. آلاف الزيارات الأولى بدأت هناك بالضبط.",
         ],
       },
@@ -312,7 +312,7 @@ const firstVisitTranslations = {
       },
       {
         q: "هل أحتاج حجزًا عند كارديشلر؟",
-        a: "لا. الدخول بلا حجز مرحب به كل يوم من 09:00 إلى 02:00، خمس دقائق مشيًا من ميدان تقسيم.",
+        a: "لا. الدخول بلا حجز مرحب به كل يوم من 09:00 إلى 02:00، عشر دقائق مشيًا من ميدان تقسيم.",
       },
     ],
     relatedTitle: "تعمق أكثر",
@@ -499,7 +499,7 @@ const firstVisitTranslations = {
       {
         title: "یادداشت‌های عملی برای بازدید اول",
         paras: [
-          "کاردشلر در جهانگیر است، پنج دقیقه پیاده از میدان تقسیم، و آشپزخانه هر روز از ۰۹:۰۰ تا ۰۲:۰۰ با تمام منو تا بستن باز است. بدون رزرو خوش آمدید؛ نه رزرو لازم است نه لباس رسمی. کباب‌خانه‌ها اتاق‌های خانوادگی با غذای بهترند.",
+          "کاردشلر در جهانگیر است، ده دقیقه پیاده از میدان تقسیم، و آشپزخانه هر روز از ۰۹:۰۰ تا ۰۲:۰۰ با تمام منو تا بستن باز است. بدون رزرو خوش آمدید؛ نه رزرو لازم است نه لباس رسمی. کباب‌خانه‌ها اتاق‌های خانوادگی با غذای بهترند.",
           "برای میز سفارش بدهید نه برای خودتان: غذاهای اینجا ساخته شده‌اند که شریک شوند، از آن‌طرف میز چشیده شوند و سرشان بحث شود. و اگر جایی گیر کردید، بشقاب آدانا اورفا و یک لاهماجون بخواهید. هزاران بازدید اول دقیقاً از همان‌جا شروع شده‌اند.",
         ],
       },
@@ -524,7 +524,7 @@ const firstVisitTranslations = {
       },
       {
         q: "در کاردشلر رزرو لازم است؟",
-        a: "نه. هر روز از ۰۹:۰۰ تا ۰۲:۰۰ بدون رزرو خوش آمدید، پنج دقیقه پیاده از میدان تقسیم.",
+        a: "نه. هر روز از ۰۹:۰۰ تا ۰۲:۰۰ بدون رزرو خوش آمدید، ده دقیقه پیاده از میدان تقسیم.",
       },
     ],
     relatedTitle: "عمیق‌تر شوید",
@@ -605,7 +605,7 @@ const firstVisitTranslations = {
       {
         title: "Notes pratiques pour la première visite",
         paras: [
-          "Kardeşler est à Cihangir, à cinq minutes à pied de la place Taksim, et la cuisine est ouverte tous les jours de 09h00 à 02h00 avec toute la carte jusqu'à la fermeture. Les clients sans réservation sont les bienvenus ; pas besoin de réserver, ni de s'habiller. Les maisons de kebab sont des pièces de famille avec une meilleure cuisine.",
+          "Kardeşler est à Cihangir, à dix minutes à pied de la place Taksim, et la cuisine est ouverte tous les jours de 09h00 à 02h00 avec toute la carte jusqu'à la fermeture. Les clients sans réservation sont les bienvenus ; pas besoin de réserver, ni de s'habiller. Les maisons de kebab sont des pièces de famille avec une meilleure cuisine.",
           "Commandez pour la table, pas pour vous : les plats ici sont faits pour être partagés, goûtés à travers la table et débattus. Et si vous bloquez quelque part, demandez l'assiette Adana-Urfa et un lahmacun. Des milliers de premières visites ont commencé exactement là.",
         ],
       },
@@ -630,7 +630,7 @@ const firstVisitTranslations = {
       },
       {
         q: "Faut-il réserver chez Kardeşler ?",
-        a: "Non. Les clients sans réservation sont les bienvenus tous les jours de 09h00 à 02h00, à cinq minutes à pied de la place Taksim.",
+        a: "Non. Les clients sans réservation sont les bienvenus tous les jours de 09h00 à 02h00, à dix minutes à pied de la place Taksim.",
       },
     ],
     relatedTitle: "Aller plus loin",
@@ -711,7 +711,7 @@ const firstVisitTranslations = {
       {
         title: "Praktische Hinweise für den ersten Besuch",
         paras: [
-          "Kardeşler liegt in Cihangir, fünf Minuten zu Fuß vom Taksim-Platz, und die Küche ist jeden Tag von 09:00 bis 02:00 Uhr offen, mit der ganzen Karte bis zur Schließung. Gäste ohne Reservierung sind willkommen; Sie brauchen keine Reservierung und müssen sich nicht herausputzen. Kebabhäuser sind Familienzimmer mit besserem Essen.",
+          "Kardeşler liegt in Cihangir, zehn Minuten zu Fuß vom Taksim-Platz, und die Küche ist jeden Tag von 09:00 bis 02:00 Uhr offen, mit der ganzen Karte bis zur Schließung. Gäste ohne Reservierung sind willkommen; Sie brauchen keine Reservierung und müssen sich nicht herausputzen. Kebabhäuser sind Familienzimmer mit besserem Essen.",
           "Bestellen Sie für den Tisch, nicht für sich: Die Gerichte hier sind gebaut, um geteilt, über den Tisch gekostet und diskutiert zu werden. Und wenn Sie irgendwo festhängen, verlangen Sie den Adana-Urfa-Teller und ein Lahmacun. Tausende erste Besuche haben genau dort begonnen.",
         ],
       },
@@ -736,7 +736,7 @@ const firstVisitTranslations = {
       },
       {
         q: "Brauche ich bei Kardeşler eine Reservierung?",
-        a: "Nein. Gäste ohne Reservierung sind jeden Tag von 09:00 bis 02:00 Uhr willkommen, fünf Minuten zu Fuß vom Taksim-Platz.",
+        a: "Nein. Gäste ohne Reservierung sind jeden Tag von 09:00 bis 02:00 Uhr willkommen, zehn Minuten zu Fuß vom Taksim-Platz.",
       },
     ],
     relatedTitle: "Tiefer gehen",
@@ -817,7 +817,7 @@ const firstVisitTranslations = {
       {
         title: "Note pratiche per la prima visita",
         paras: [
-          "Kardeşler è a Cihangir, a cinque minuti a piedi da piazza Taksim, e la cucina è aperta ogni giorno dalle 09:00 alle 02:00 con tutto il menù fino alla chiusura. Chi arriva senza prenotazione è benvenuto; non serve prenotare e non serve vestirsi eleganti. Le case di kebab sono stanze di famiglia con cibo migliore.",
+          "Kardeşler è a Cihangir, a dieci minuti a piedi da piazza Taksim, e la cucina è aperta ogni giorno dalle 09:00 alle 02:00 con tutto il menù fino alla chiusura. Chi arriva senza prenotazione è benvenuto; non serve prenotare e non serve vestirsi eleganti. Le case di kebab sono stanze di famiglia con cibo migliore.",
           "Ordinate per la tavola, non per voi: i piatti qui sono fatti per essere condivisi, assaggiati attraverso la tavola e discussi. E se vi bloccate da qualche parte, chiedete il piatto Adana-Urfa e un lahmacun. Migliaia di prime visite sono cominciate esattamente lì.",
         ],
       },
@@ -842,7 +842,7 @@ const firstVisitTranslations = {
       },
       {
         q: "Serve prenotare da Kardeşler?",
-        a: "No. Chi arriva senza prenotazione è benvenuto ogni giorno dalle 09:00 alle 02:00, a cinque minuti a piedi da piazza Taksim.",
+        a: "No. Chi arriva senza prenotazione è benvenuto ogni giorno dalle 09:00 alle 02:00, a dieci minuti a piedi da piazza Taksim.",
       },
     ],
     relatedTitle: "Andare più a fondo",
@@ -923,7 +923,7 @@ const firstVisitTranslations = {
       {
         title: "Notas prácticas para la primera visita",
         paras: [
-          "Kardeşler está en Cihangir, a cinco minutos a pie de la plaza Taksim, y la cocina está abierta cada día de 09:00 a 02:00 con todo el menú hasta el cierre. Quien llega sin reserva es bienvenido; no necesitas reservar ni vestirte de gala. Las casas de kebab son salas familiares con mejor comida.",
+          "Kardeşler está en Cihangir, a diez minutos a pie de la plaza Taksim, y la cocina está abierta cada día de 09:00 a 02:00 con todo el menú hasta el cierre. Quien llega sin reserva es bienvenido; no necesitas reservar ni vestirte de gala. Las casas de kebab son salas familiares con mejor comida.",
           "Pide para la mesa, no para ti: los platos aquí están hechos para compartirse, probarse a través de la mesa y discutirse. Y si te atascas en algún punto, pide el plato Adana-Urfa y un lahmacun. Miles de primeras visitas empezaron exactamente ahí.",
         ],
       },
@@ -948,7 +948,7 @@ const firstVisitTranslations = {
       },
       {
         q: "¿Necesito reserva en Kardeşler?",
-        a: "No. Quien llega sin reserva es bienvenido cada día de 09:00 a 02:00, a cinco minutos a pie de la plaza Taksim.",
+        a: "No. Quien llega sin reserva es bienvenido cada día de 09:00 a 02:00, a diez minutos a pie de la plaza Taksim.",
       },
     ],
     relatedTitle: "Profundiza",
@@ -1029,7 +1029,7 @@ const firstVisitTranslations = {
       {
         title: "第一次到访的实用提醒",
         paras: [
-          "Kardeşler 在 Cihangir，离塔克西姆广场步行五分钟，厨房每天 09:00 到 02:00 营业，全菜单供应到打烊。不预约也欢迎，不需要订位，也不需要盛装。烤肉店是食物更好的家庭房间。",
+          "Kardeşler 在 Cihangir，离塔克西姆广场步行十分钟，厨房每天 09:00 到 02:00 营业，全菜单供应到打烊。不预约也欢迎，不需要订位，也不需要盛装。烤肉店是食物更好的家庭房间。",
           "为桌子点菜，不为自己：这里的菜生来就是要分享、隔着桌子尝、为之争论的。如果您在哪一步卡住，就要 Adana-Urfa 盘和一张 lahmacun。上千次第一次到访正是从那里开始的。",
         ],
       },
@@ -1054,7 +1054,7 @@ const firstVisitTranslations = {
       },
       {
         q: "在 Kardeşler 需要订位吗？",
-        a: "不需要。每天 09:00 到 02:00 不预约也欢迎，离塔克西姆广场步行五分钟。",
+        a: "不需要。每天 09:00 到 02:00 不预约也欢迎，离塔克西姆广场步行十分钟。",
       },
     ],
     relatedTitle: "深入了解",
@@ -1135,7 +1135,7 @@ const firstVisitTranslations = {
       {
         title: "첫 방문을 위한 실용 메모",
         paras: [
-          "Kardeşler는 지한기르에 있고 탁심 광장에서 걸어서 5분이며, 주방은 매일 09:00부터 02:00까지 마감까지 전 메뉴를 냅니다. 예약 없이 오셔도 환영합니다. 예약도, 차려입는 것도 필요 없습니다. 케밥집은 음식이 더 좋은 가족의 방입니다.",
+          "Kardeşler는 지한기르에 있고 탁심 광장에서 걸어서 10분이며, 주방은 매일 09:00부터 02:00까지 마감까지 전 메뉴를 냅니다. 예약 없이 오셔도 환영합니다. 예약도, 차려입는 것도 필요 없습니다. 케밥집은 음식이 더 좋은 가족의 방입니다.",
           "자신이 아니라 식탁을 위해 주문하세요. 이곳 요리는 나누고, 식탁 건너 맛보고, 논쟁하기 위해 만들어졌습니다. 어딘가에서 막히면 아다나 우르파 접시와 라흐마준을 요청하세요. 수천 번의 첫 방문이 정확히 거기서 시작했습니다.",
         ],
       },
@@ -1160,7 +1160,7 @@ const firstVisitTranslations = {
       },
       {
         q: "Kardeşler에 예약이 필요한가요?",
-        a: "아니요. 매일 09:00부터 02:00까지 예약 없이 환영하며, 탁심 광장에서 걸어서 5분입니다.",
+        a: "아니요. 매일 09:00부터 02:00까지 예약 없이 환영하며, 탁심 광장에서 걸어서 10분입니다.",
       },
     ],
     relatedTitle: "더 깊이",

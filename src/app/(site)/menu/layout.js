@@ -5,7 +5,7 @@ import trMenu from "@/i18n/menu/tr.json";
 export const metadata = {
   title: "Menü Fiyatları | Kardeşler Kebap Cihangir, Taksim",
   description:
-    "Cihangir menü fiyatları: kebap, taş fırın pide, lahmacun ve serpme kahvaltı güncel fiyatlarıyla. Taksim Meydanı'na beş dakika, her gün 09.00 ile 02.00 arası açık.",
+    "Cihangir menü fiyatları: kebap, taş fırın pide, lahmacun ve serpme kahvaltı güncel fiyatlarıyla. Taksim Meydanı'na on dakika, her gün 09.00 ile 02.00 arası açık.",
   keywords: [
     "best kebab taksim",
     "lahmacun taksim",

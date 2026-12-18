@@ -47,17 +47,17 @@ export async function generateMetadata({ params }) {
 
   // Localized descriptions per language
   const descriptions = {
-    tr: "Cihangir'de 1998'den beri Kardeşler Kebap: Adana kebap, taş fırın pide, lahmacun, serpme kahvaltı ve 100'den fazla lezzet. Taksim Meydanı'na beş dakika, her gün 09.00 ile 02.00 arası açık.",
-    en: "Kebab restaurant in Cihangir since 1998, five minutes from Taksim Square: Adana kebab, stone-oven pide, lahmacun and serpme Turkish breakfast, over 100 dishes. Open daily 09:00 to 02:00.",
-    ar: "مطعم كارديشلر كباب في جيهانكير منذ 1998: كباب أضنة، بيدا من الفرن الحجري، لحم بعجين وفطور تركي مشكل، أكثر من 100 طبق. خمس دقائق من ميدان تقسيم، مفتوح يوميًا 09:00 حتى 02:00.",
-    ru: "Аутентичная турецкая кухня в сердце Джихангира, 5 мин от площади Таксим. 100+ блюд — Адана-кебаб, пиде, лахмаджун, турецкий завтрак. Ежедневно 09:00–02:00.",
-    fa: "غذای اصیل ترکی در قلب جهانگیر، ۵ دقیقه از میدان تکسیم. +۱۰۰ غذا — کباب آدانا، پیده سنگی، لاهماجون، صبحانه ترکی. هر روز ۰۹:۰۰–۰۲:۰۰.",
-    fr: "Cuisine turque authentique au cœur de Cihangir, à 5 min de Taksim. 100+ plats — kebab Adana, pide au four à pierre, lahmacun, petit-déjeuner turc. Ouvert 09h–02h.",
-    de: "Authentische türkische Küche im Herzen von Cihangir, 5 Min. vom Taksim-Platz. 100+ Gerichte — Adana-Kebab, Steinofen-Pide, Lahmacun, türkisches Frühstück. Täglich 09:00–02:00.",
-    it: "Cucina turca autentica nel cuore di Cihangir, 5 min da Piazza Taksim. 100+ piatti — Adana kebab, pide al forno a legna, lahmacun, colazione turca. Aperto 09:00–02:00.",
-    es: "Cocina turca auténtica en el corazón de Cihangir, 5 min de la Plaza Taksim. 100+ platos — kebab Adana, pide al horno de piedra, lahmacun, desayuno turco. Abierto 09:00–02:00.",
-    zh: "位于吉汉吉尔中心地带的正宗土耳其美食，距塔克西姆广场5分钟。100+道菜——阿达纳烤肉、石窑披萨、薄饼、土耳其早餐。每天09:00–02:00。",
-    ko: "지한기르 중심에서 즐기는 정통 터키 요리, 탁심 광장에서 도보 5분. 아다나 케밥, 돌 화덕 피데, 라흐마준, 터키식 아침 식사까지 100가지가 넘는 메뉴. 매일 09:00–02:00 영업합니다.",
+    tr: "Cihangir'de 1998'den beri Kardeşler Kebap: Adana kebap, taş fırın pide, lahmacun, serpme kahvaltı ve 100'den fazla lezzet. Taksim Meydanı'na on dakika, her gün 09.00 ile 02.00 arası açık.",
+    en: "Kebab restaurant in Cihangir since 1998, ten minutes from Taksim Square: Adana kebab, stone-oven pide, lahmacun and serpme Turkish breakfast, over 100 dishes. Open daily 09:00 to 02:00.",
+    ar: "مطعم كارديشلر كباب في جيهانكير منذ 1998: كباب أضنة، بيدا من الفرن الحجري، لحم بعجين وفطور تركي مشكل، أكثر من 100 طبق. عشر دقائق من ميدان تقسيم، مفتوح يوميًا 09:00 حتى 02:00.",
+    ru: "Аутентичная турецкая кухня в сердце Джихангира, 10 мин от площади Таксим. 100+ блюд — Адана-кебаб, пиде, лахмаджун, турецкий завтрак. Ежедневно 09:00–02:00.",
+    fa: "غذای اصیل ترکی در قلب جهانگیر، ۱۰ دقیقه از میدان تکسیم. +۱۰۰ غذا — کباب آدانا، پیده سنگی، لاهماجون، صبحانه ترکی. هر روز ۰۹:۰۰–۰۲:۰۰.",
+    fr: "Cuisine turque authentique au cœur de Cihangir, à 10 min de Taksim. 100+ plats — kebab Adana, pide au four à pierre, lahmacun, petit-déjeuner turc. Ouvert 09h–02h.",
+    de: "Authentische türkische Küche im Herzen von Cihangir, 10 Min. vom Taksim-Platz. 100+ Gerichte — Adana-Kebab, Steinofen-Pide, Lahmacun, türkisches Frühstück. Täglich 09:00–02:00.",
+    it: "Cucina turca autentica nel cuore di Cihangir, 10 min da Piazza Taksim. 100+ piatti — Adana kebab, pide al forno a legna, lahmacun, colazione turca. Aperto 09:00–02:00.",
+    es: "Cocina turca auténtica en el corazón de Cihangir, 10 min de la Plaza Taksim. 100+ platos — kebab Adana, pide al horno de piedra, lahmacun, desayuno turco. Abierto 09:00–02:00.",
+    zh: "位于吉汉吉尔中心地带的正宗土耳其美食，距塔克西姆广场10分钟。100+道菜——阿达纳烤肉、石窑披萨、薄饼、土耳其早餐。每天09:00–02:00。",
+    ko: "지한기르 중심에서 즐기는 정통 터키 요리, 탁심 광장에서 도보 10분. 아다나 케밥, 돌 화덕 피데, 라흐마준, 터키식 아침 식사까지 100가지가 넘는 메뉴. 매일 09:00–02:00 영업합니다.",
   };
   
   const currentLocale = localeMap[lang] || 'tr_TR';

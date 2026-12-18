@@ -17,7 +17,7 @@ export const rootMetadata = {
   metadataBase: new URL("https://www.kardeslercihangir.com"),
   title: "Kardeşler Kebap & Pide Cihangir | 1998'den Beri Geleneksel Lezzetler",
   description:
-    "Cihangir'in kalbinde 1998'den beri hizmet veren Kardeşler Kebap — Adana kebap, taş fırın pide, lahmacun, serpme kahvaltı ve 100+ geleneksel lezzet. Taksim Meydanı'na beş dakika yürüme mesafesinde. Her gün 09:00–02:00.",
+    "Cihangir'in kalbinde 1998'den beri hizmet veren Kardeşler Kebap — Adana kebap, taş fırın pide, lahmacun, serpme kahvaltı ve 100+ geleneksel lezzet. Taksim Meydanı'na on dakika yürüme mesafesinde. Her gün 09:00–02:00.",
   keywords: [
     // Core Brand & Location
     "Kardeşler Cihangir",
@@ -143,7 +143,7 @@ const globalSchemaGraph = {
       "@id": `${siteUrl}/#restaurant`,
       name: "Kardeşler Kebap & Cafe Cihangir",
       alternateName: ["Kardeşler Cihangir", "Kardesler Cihangir", "Kardeşler Kebap", "Kardesler Kebap", "Kardeşler Pide", "Kardeşler Kebap Cihangir", "كاردشلر جيهانغير", "كاردشلر كباب"],
-      description: "Authentic Turkish kebab, pide & lahmacun restaurant in Cihangir, 5 minutes from Taksim Square. Serving traditional wood-fired cuisine for 28 years since 1998.",
+      description: "Authentic Turkish kebab, pide & lahmacun restaurant in Cihangir, 10 minutes from Taksim Square. Serving traditional wood-fired cuisine for 28 years since 1998.",
       url: siteUrl,
       telephone: "+905439233696",
       logo: {

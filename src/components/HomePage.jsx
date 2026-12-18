@@ -561,7 +561,7 @@ export default function HomePage({ lang = "tr" }) {
                 {t.locationTitle || "Location & Contact"}
               </h3>
               <p className="text-sm text-[#514A3C] font-medium uppercase tracking-widest mt-1">
-                {t.locationSubtitle || "5 Minutes from Taksim Square"}
+                {t.locationSubtitle || "10 Minutes from Taksim Square"}
               </p>
             </div>
             

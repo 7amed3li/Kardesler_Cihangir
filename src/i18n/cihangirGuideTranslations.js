@@ -10,7 +10,7 @@ const cihangirGuideTranslations = {
   // ENGLISH
   en: {
     metaTitle: "Eating in Cihangir: Breakfast, Lunch, Dinner and Late Night | Kardeşler Guide",
-    metaDescription: "A full day of eating in Cihangir at Kardeşler: Turkish breakfast from 09:00, a soup and lahmacun lunch, kebab at dinner, and a kitchen open until 02:00, five minutes on foot from Taksim Square, with the funicular and metro routes in.",
+    metaDescription: "A full day of eating in Cihangir at Kardeşler: Turkish breakfast from 09:00, a soup and lahmacun lunch, kebab at dinner, and a kitchen open until 02:00, ten minutes on foot from Taksim Square, with the funicular and metro routes in.",
     badge: "NEIGHBOURHOOD GUIDE",
     h1: "Eating in Cihangir, Hour by Hour",
     lead: "Cihangir is the quarter Istanbul artists and writers made their own: steep streets, old apartment houses, cats with tenure, and café tables on every corner. It is also, less famously, a serious eating neighbourhood, and Kardeşler has fed it from the same corner since long before the guidebooks arrived, from breakfast at nine in the morning to the last soup at two at night.",
@@ -21,7 +21,7 @@ const cihangirGuideTranslations = {
     facts: [
       { label: "Open", value: "Every day 09:00 to 02:00" },
       { label: "Breakfast", value: "09:00 to 13:00" },
-      { label: "From Taksim Square", value: "5 minutes on foot" },
+      { label: "From Taksim Square", value: "10 minutes on foot" },
       { label: "Kitchen", value: "Full menu until closing" },
     ],
     sections: [
@@ -63,7 +63,7 @@ const cihangirGuideTranslations = {
       {
         title: "Getting to Cihangir",
         paras: [
-          "From Taksim Square it is a five-minute walk down Sıraselviler Avenue into the quarter; the restaurant stands on Firuzağa Camii Sok. at the Cihangir entrance of the neighbourhood. The M2 metro brings you to Taksim from either side of the city.",
+          "From Taksim Square it is a ten-minute walk down Sıraselviler Avenue into the quarter; the restaurant stands on Firuzağa Camii Sok. at the Cihangir entrance of the neighbourhood. The M2 metro brings you to Taksim from either side of the city.",
           "From the waterfront, the F1 funicular climbs from Kabataş to Taksim in about three minutes, and Cihangir is the downhill walk from there. However you arrive, you arrive hungry in the right place: the kitchen is open until 02:00 every day.",
         ],
       },
@@ -72,7 +72,7 @@ const cihangirGuideTranslations = {
     faq: [
       {
         q: "Where should I eat breakfast in Cihangir?",
-        a: "Kardeşler serves the full Turkish serpme breakfast in Cihangir from 09:00 to 13:00 every day, with menemen and the full spread of cheeses, olives, honey and eggs, five minutes on foot from Taksim Square.",
+        a: "Kardeşler serves the full Turkish serpme breakfast in Cihangir from 09:00 to 13:00 every day, with menemen and the full spread of cheeses, olives, honey and eggs, ten minutes on foot from Taksim Square.",
       },
       {
         q: "What time do restaurants in Cihangir close?",
@@ -80,7 +80,7 @@ const cihangirGuideTranslations = {
       },
       {
         q: "How do I get to Cihangir from Taksim?",
-        a: "Walk: five minutes down Sıraselviler Avenue from Taksim Square. The M2 metro serves Taksim, and the F1 funicular climbs from Kabataş to Taksim in about three minutes.",
+        a: "Walk: ten minutes down Sıraselviler Avenue from Taksim Square. The M2 metro serves Taksim, and the F1 funicular climbs from Kabataş to Taksim in about three minutes.",
       },
       {
         q: "Is Cihangir a good area for dinner?",
@@ -103,7 +103,7 @@ const cihangirGuideTranslations = {
   // TURKISH
   tr: {
     metaTitle: "Cihangir'de Yemek: Kahvaltı, Öğle, Akşam ve Gece | Kardeşler Rehberi",
-    metaDescription: "Kardeşler'de Cihangir'de dolu bir gün: 09:00'den Türk kahvaltısı, çorba ve lahmacunla öğle, akşam kebap ve 02:00'ye kadar açık mutfak. Taksim Meydanı'ndan yürüyerek beş dakika; füniküler ve metro yollarıyla.",
+    metaDescription: "Kardeşler'de Cihangir'de dolu bir gün: 09:00'den Türk kahvaltısı, çorba ve lahmacunla öğle, akşam kebap ve 02:00'ye kadar açık mutfak. Taksim Meydanı'ndan yürüyerek on dakika; füniküler ve metro yollarıyla.",
     badge: "MAHALLE REHBERİ",
     h1: "Cihangir'de Yemek, Saat Saat",
     lead: "Cihangir, İstanbul'un sanatçılarının ve yazarlarının kendine yurt edindiği mahalle: dik sokaklar, eski apartmanlar, kadrolu kediler ve her köşede kafe masaları. Daha az bilineni, ciddi bir yemek mahallesi de olması; Kardeşler rehber kitapları gelmeden çok önce aynı köşeden onu besliyordu: sabah dokuzda kahvaltıdan gece ikide son çorbaya.",
@@ -114,7 +114,7 @@ const cihangirGuideTranslations = {
     facts: [
       { label: "Açık", value: "Her gün 09:00 ile 02:00" },
       { label: "Kahvaltı", value: "09:00 ile 13:00" },
-      { label: "Taksim Meydanı'ndan", value: "Yürüyerek 5 dakika" },
+      { label: "Taksim Meydanı'ndan", value: "Yürüyerek 10 dakika" },
       { label: "Mutfak", value: "Kapanışa kadar bütün menü" },
     ],
     sections: [
@@ -156,7 +156,7 @@ const cihangirGuideTranslations = {
       {
         title: "Cihangir'e ulaşım",
         paras: [
-          "Taksim Meydanı'ndan Sıraselviler Caddesi'nden aşağı mahalleye beş dakikalık bir yürüyüş; lokanta Firuzağa Camii Sokak üstünde, mahallenin Cihangir girişinde durur. M2 metrosu sizi şehrin iki yanından da Taksim'e getirir.",
+          "Taksim Meydanı'ndan Sıraselviler Caddesi'nden aşağı mahalleye on dakikalık bir yürüyüş; lokanta Firuzağa Camii Sokak üstünde, mahallenin Cihangir girişinde durur. M2 metrosu sizi şehrin iki yanından da Taksim'e getirir.",
           "Sahil tarafından F1 füniküleri Kabataş'tan Taksim'e yaklaşık üç dakikada çıkar; Cihangir oradan aşağı yürüyüştür. Nasıl gelirseniz gelin, doğru yere aç gelirsiniz: mutfak her gün 02:00'ye kadar açık.",
         ],
       },
@@ -165,7 +165,7 @@ const cihangirGuideTranslations = {
     faq: [
       {
         q: "Cihangir'de kahvaltıyı nerede yapmalıyım?",
-        a: "Kardeşler, Cihangir'de her gün 09:00 ile 13:00 arasında serpme Türk kahvaltısı verir; menemen ve peynir, zeytin, bal ve yumurtanın tam takımı ile. Taksim Meydanı'ndan yürüyerek beş dakika.",
+        a: "Kardeşler, Cihangir'de her gün 09:00 ile 13:00 arasında serpme Türk kahvaltısı verir; menemen ve peynir, zeytin, bal ve yumurtanın tam takımı ile. Taksim Meydanı'ndan yürüyerek on dakika.",
       },
       {
         q: "Cihangir'de lokantalar kaçta kapanır?",
@@ -173,7 +173,7 @@ const cihangirGuideTranslations = {
       },
       {
         q: "Taksim'den Cihangir'e nasıl giderim?",
-        a: "Yürüyerek: Taksim Meydanı'ndan Sıraselviler Caddesi'nden aşağı beş dakika. M2 metrosu Taksim'e çalışır ve F1 füniküleri Kabataş'tan Taksim'e yaklaşık üç dakikada çıkar.",
+        a: "Yürüyerek: Taksim Meydanı'ndan Sıraselviler Caddesi'nden aşağı on dakika. M2 metrosu Taksim'e çalışır ve F1 füniküleri Kabataş'tan Taksim'e yaklaşık üç dakikada çıkar.",
       },
       {
         q: "Cihangir akşam yemeği için iyi bir yer mi?",
@@ -196,7 +196,7 @@ const cihangirGuideTranslations = {
   // ARABIC
   ar: {
     metaTitle: "الأكل في جيهانكير: إفطار وغداء وعشاء وآخر الليل | دليل كارديشلر",
-    metaDescription: "يوم كامل من الأكل في جيهانكير عند كارديشلر: إفطار تركي من 09:00، وغداء شوربة ولحم بعجين، وكباب في العشاء، ومطبخ مفتوح حتى 02:00، خمس دقائق مشيًا من ميدان تقسيم، مع طرق الفونيكولار والمترو.",
+    metaDescription: "يوم كامل من الأكل في جيهانكير عند كارديشلر: إفطار تركي من 09:00، وغداء شوربة ولحم بعجين، وكباب في العشاء، ومطبخ مفتوح حتى 02:00، عشر دقائق مشيًا من ميدان تقسيم، مع طرق الفونيكولار والمترو.",
     badge: "دليل الحي",
     h1: "الأكل في جيهانكير، ساعة بساعة",
     lead: "جيهانكير هو الحي الذي جعله فنانو إسطنبول وكتّابها حيّهم: شوارع شديدة الانحدار وبيوت قديمة وقطط بمقاعد ثابتة وطاولات مقاهٍ في كل زاوية. وهو أيضًا، وهو أقل شهرة، حي أكل جاد، وكارديشلر يطعمه من الزاوية نفسها منذ ما قبل كتب الأدلة بزمن: من الإفطار في التاسعة صباحًا إلى آخر شوربة في الثانية ليلًا.",
@@ -207,7 +207,7 @@ const cihangirGuideTranslations = {
     facts: [
       { label: "مفتوح", value: "كل يوم 09:00 إلى 02:00" },
       { label: "الإفطار", value: "09:00 إلى 13:00" },
-      { label: "من ميدان تقسيم", value: "5 دقائق مشيًا" },
+      { label: "من ميدان تقسيم", value: "10 دقائق مشيًا" },
       { label: "المطبخ", value: "المنيو الكامل حتى الإغلاق" },
     ],
     sections: [
@@ -249,7 +249,7 @@ const cihangirGuideTranslations = {
       {
         title: "الوصول إلى جيهانكير",
         paras: [
-          "من ميدان تقسيم مشي خمس دقائق نازلًا شارع سيرا سيلفيلر إلى الحي؛ المطعم يقف على شارع فيروز آغا جامي عند مدخل جيهانكير للحي. ومترو M2 يأتي بك إلى تقسيم من جانبي المدينة.",
+          "من ميدان تقسيم مشي عشر دقائق نازلًا شارع سيرا سيلفيلر إلى الحي؛ المطعم يقف على شارع فيروز آغا جامي عند مدخل جيهانكير للحي. ومترو M2 يأتي بك إلى تقسيم من جانبي المدينة.",
           "ومن الواجهة المائية يصعد فونيكولار F1 من كاباتاش إلى تقسيم في نحو ثلاث دقائق، وجيهانكير هو المشي المنحدر من هناك. كيفما وصلت، تصل جائعًا إلى المكان الصحيح: المطبخ مفتوح حتى 02:00 كل يوم.",
         ],
       },
@@ -258,7 +258,7 @@ const cihangirGuideTranslations = {
     faq: [
       {
         q: "أين آكل الإفطار في جيهانكير؟",
-        a: "كارديشلر يقدم الإفطار التركي الكامل سيربه في جيهانكير من 09:00 إلى 13:00 كل يوم، مع المينيمين وطقم الأجبان والزيتون والعسل والبيض الكامل، خمس دقائق مشيًا من ميدان تقسيم.",
+        a: "كارديشلر يقدم الإفطار التركي الكامل سيربه في جيهانكير من 09:00 إلى 13:00 كل يوم، مع المينيمين وطقم الأجبان والزيتون والعسل والبيض الكامل، عشر دقائق مشيًا من ميدان تقسيم.",
       },
       {
         q: "متى تغلق مطاعم جيهانكير؟",
@@ -266,7 +266,7 @@ const cihangirGuideTranslations = {
       },
       {
         q: "كيف أصل إلى جيهانكير من تقسيم؟",
-        a: "مشيًا: خمس دقائق نازلًا شارع سيرا سيلفيلر من ميدان تقسيم. ومترو M2 يخدم تقسيم، وفونيكولار F1 يصعد من كاباتاش إلى تقسيم في نحو ثلاث دقائق.",
+        a: "مشيًا: عشر دقائق نازلًا شارع سيرا سيلفيلر من ميدان تقسيم. ومترو M2 يخدم تقسيم، وفونيكولار F1 يصعد من كاباتاش إلى تقسيم في نحو ثلاث دقائق.",
       },
       {
         q: "هل جيهانكير منطقة جيدة للعشاء؟",
@@ -300,7 +300,7 @@ const cihangirGuideTranslations = {
     facts: [
       { label: "Открыто", value: "Каждый день с 09:00 до 02:00" },
       { label: "Завтрак", value: "С 09:00 до 13:00" },
-      { label: "От площади Таксим", value: "5 минут пешком" },
+      { label: "От площади Таксим", value: "10 минут пешком" },
       { label: "Кухня", value: "Полное меню до закрытия" },
     ],
     sections: [
@@ -342,7 +342,7 @@ const cihangirGuideTranslations = {
       {
         title: "Как добраться до Джихангира",
         paras: [
-          "От площади Таксим: пять минут пешком вниз по проспекту Сырасельвилер в квартал; ресторан стоит на Дефтердар Йокушу у джихангирского входа в район. Метро M2 привозит вас в Таксим с обеих сторон города.",
+          "От площади Таксим: десять минут пешком вниз по проспекту Сырасельвилер в квартал; ресторан стоит на Дефтердар Йокушу у джихангирского входа в район. Метро M2 привозит вас в Таксим с обеих сторон города.",
           "От набережной фуникулёр F1 поднимается из Кабаташа в Таксим примерно за три минуты, а Джихангир: спуск пешком оттуда. Как бы вы ни прибыли, вы прибываете голодными в правильное место: кухня открыта до 02:00 каждый день.",
         ],
       },
@@ -359,7 +359,7 @@ const cihangirGuideTranslations = {
       },
       {
         q: "Как добраться из Таксима в Джихангир?",
-        a: "Пешком: пять минут вниз по проспекту Сырасельвилер от площади Таксим. Метро M2 обслуживает Таксим, а фуникулёр F1 поднимается из Кабаташа в Таксим примерно за три минуты.",
+        a: "Пешком: десять минут вниз по проспекту Сырасельвилер от площади Таксим. Метро M2 обслуживает Таксим, а фуникулёр F1 поднимается из Кабаташа в Таксим примерно за три минуты.",
       },
       {
         q: "Джихангир: хорошее место для ужина?",
@@ -382,7 +382,7 @@ const cihangirGuideTranslations = {
   // PERSIAN
   fa: {
     metaTitle: "غذا در جهانگیر: صبحانه، ناهار، شام و آخر شب | راهنمای کاردشلر",
-    metaDescription: "روزی کامل از خوردن در جهانگیر در کاردشلر: صبحانه ترکی از ۰۹:۰۰، ناهار سوپ و لاهماجون، کباب در شام و آشپزخانه‌ای باز تا ۰۲:۰۰، پنج دقیقه پیاده از میدان تقسیم، با مسیرهای فونیکولار و مترو.",
+    metaDescription: "روزی کامل از خوردن در جهانگیر در کاردشلر: صبحانه ترکی از ۰۹:۰۰، ناهار سوپ و لاهماجون، کباب در شام و آشپزخانه‌ای باز تا ۰۲:۰۰، ده دقیقه پیاده از میدان تقسیم، با مسیرهای فونیکولار و مترو.",
     badge: "راهنمای محله",
     h1: "خوردن در جهانگیر، ساعت به ساعت",
     lead: "جهانگیر محله‌ای است که هنرمندان و نویسندگان استانبول از آن خودشان کردند: خیابان‌های تند، خانه‌های قدیمی، گربه‌های باسابقه و میزهای کافه در هر گوشه. و کمتر مشهور است که محله‌ای جدی برای خوردن هم هست، و کاردشلر از همان گوشه، خیلی پیش از کتاب‌های راهنما، غذایش می‌داد: از صبحانه ساعت نه صبح تا آخرین سوپ ساعت دو شب.",
@@ -393,7 +393,7 @@ const cihangirGuideTranslations = {
     facts: [
       { label: "باز", value: "هر روز ۰۹:۰۰ تا ۰۲:۰۰" },
       { label: "صبحانه", value: "۰۹:۰۰ تا ۱۳:۰۰" },
-      { label: "از میدان تقسیم", value: "۵ دقیقه پیاده" },
+      { label: "از میدان تقسیم", value: "۱۰ دقیقه پیاده" },
       { label: "آشپزخانه", value: "تمام منو تا بستن" },
     ],
     sections: [
@@ -435,7 +435,7 @@ const cihangirGuideTranslations = {
       {
         title: "رسیدن به جهانگیر",
         paras: [
-          "از میدان تقسیم پنج دقیقه پیاده پایین خیابان سیراسلویلر به داخل محله است؛ رستوران در خیابان فیروزآقا جامی در ورودی جهانگیر محله می‌ایستد. متروی M2 از هر دو طرف شهر شما را به تقسیم می‌آورد.",
+          "از میدان تقسیم ده دقیقه پیاده پایین خیابان سیراسلویلر به داخل محله است؛ رستوران در خیابان فیروزآقا جامی در ورودی جهانگیر محله می‌ایستد. متروی M2 از هر دو طرف شهر شما را به تقسیم می‌آورد.",
           "از سمت آب، فونیکولار F1 از کاباتاش به تقسیم در حدود سه دقیقه بالا می‌رود و جهانگیر پیاده‌روی سرازیری از آنجاست. هرطور برسید، گرسنه به جای درست می‌رسید: آشپزخانه هر روز تا ۰۲:۰۰ باز است.",
         ],
       },
@@ -444,7 +444,7 @@ const cihangirGuideTranslations = {
     faq: [
       {
         q: "در جهانگیر صبحانه را کجا بخورم؟",
-        a: "کاردشلر صبحانه کامل ترکی سرپمه را در جهانگیر هر روز از ۰۹:۰۰ تا ۱۳:۰۰ سرو می‌کند، با منمن و مجموعه کامل پنیر و زیتون و عسل و تخم‌مرغ، پنج دقیقه پیاده از میدان تقسیم.",
+        a: "کاردشلر صبحانه کامل ترکی سرپمه را در جهانگیر هر روز از ۰۹:۰۰ تا ۱۳:۰۰ سرو می‌کند، با منمن و مجموعه کامل پنیر و زیتون و عسل و تخم‌مرغ، ده دقیقه پیاده از میدان تقسیم.",
       },
       {
         q: "رستوران‌های جهانگیر چه ساعتی می‌بندند؟",
@@ -452,7 +452,7 @@ const cihangirGuideTranslations = {
       },
       {
         q: "از تقسیم چطور به جهانگیر بروم؟",
-        a: "پیاده: پنج دقیقه پایین خیابان سیراسلویلر از میدان تقسیم. متروی M2 به تقسیم می‌رود و فونیکولار F1 از کاباتاش به تقسیم در حدود سه دقیقه بالا می‌رود.",
+        a: "پیاده: ده دقیقه پایین خیابان سیراسلویلر از میدان تقسیم. متروی M2 به تقسیم می‌رود و فونیکولار F1 از کاباتاش به تقسیم در حدود سه دقیقه بالا می‌رود.",
       },
       {
         q: "جهانگیر برای شام جای خوبی است؟",
@@ -475,7 +475,7 @@ const cihangirGuideTranslations = {
   // FRENCH
   fr: {
     metaTitle: "Manger à Cihangir : petit déjeuner, déjeuner, dîner et fin de nuit | Guide Kardeşler",
-    metaDescription: "Une journée entière à manger à Cihangir chez Kardeşler : petit déjeuner turc dès 09h00, déjeuner soupe et lahmacun, kebab au dîner, et une cuisine ouverte jusqu'à 02h00, à cinq minutes à pied de la place Taksim, avec les accès funiculaire et métro.",
+    metaDescription: "Une journée entière à manger à Cihangir chez Kardeşler : petit déjeuner turc dès 09h00, déjeuner soupe et lahmacun, kebab au dîner, et une cuisine ouverte jusqu'à 02h00, à dix minutes à pied de la place Taksim, avec les accès funiculaire et métro.",
     badge: "GUIDE DE QUARTIER",
     h1: "Manger à Cihangir, heure par heure",
     lead: "Cihangir est le quartier que les artistes et écrivains d'Istanbul ont fait leur : rues raides, vieilles maisons, chats titulaires de leur poste et tables de café à chaque coin. C'est aussi, moins célèbrement, un quartier où l'on mange sérieusement, et Kardeşler le nourrit du même coin depuis bien avant les guides, du petit déjeuner à neuf heures du matin à la dernière soupe à deux heures de la nuit.",
@@ -486,7 +486,7 @@ const cihangirGuideTranslations = {
     facts: [
       { label: "Ouvert", value: "Tous les jours de 09h00 à 02h00" },
       { label: "Petit déjeuner", value: "De 09h00 à 13h00" },
-      { label: "Depuis la place Taksim", value: "5 minutes à pied" },
+      { label: "Depuis la place Taksim", value: "10 minutes à pied" },
       { label: "Cuisine", value: "Toute la carte jusqu'à la fermeture" },
     ],
     sections: [
@@ -528,7 +528,7 @@ const cihangirGuideTranslations = {
       {
         title: "Venir à Cihangir",
         paras: [
-          "Depuis la place Taksim, c'est cinq minutes à pied en descendant l'avenue Sıraselviler dans le quartier ; le restaurant se tient sur Firuzağa Camii Sok., à l'entrée Cihangir du quartier. Le métro M2 vous amène à Taksim des deux côtés de la ville.",
+          "Depuis la place Taksim, c'est dix minutes à pied en descendant l'avenue Sıraselviler dans le quartier ; le restaurant se tient sur Firuzağa Camii Sok., à l'entrée Cihangir du quartier. Le métro M2 vous amène à Taksim des deux côtés de la ville.",
           "Depuis le front de mer, le funiculaire F1 monte de Kabataş à Taksim en trois minutes environ, et Cihangir est la descente à pied depuis là. De quelque façon que vous arriviez, vous arrivez affamé au bon endroit : la cuisine est ouverte jusqu'à 02h00 tous les jours.",
         ],
       },
@@ -537,7 +537,7 @@ const cihangirGuideTranslations = {
     faq: [
       {
         q: "Où prendre le petit déjeuner à Cihangir ?",
-        a: "Kardeşler sert le petit déjeuner turc complet serpme à Cihangir de 09h00 à 13h00 tous les jours, avec menemen et l'ensemble complet de fromages, olives, miel et œufs, à cinq minutes à pied de la place Taksim.",
+        a: "Kardeşler sert le petit déjeuner turc complet serpme à Cihangir de 09h00 à 13h00 tous les jours, avec menemen et l'ensemble complet de fromages, olives, miel et œufs, à dix minutes à pied de la place Taksim.",
       },
       {
         q: "À quelle heure ferment les restaurants de Cihangir ?",
@@ -545,7 +545,7 @@ const cihangirGuideTranslations = {
       },
       {
         q: "Comment aller de Taksim à Cihangir ?",
-        a: "À pied : cinq minutes en descendant l'avenue Sıraselviler depuis la place Taksim. Le métro M2 dessert Taksim, et le funiculaire F1 monte de Kabataş à Taksim en trois minutes environ.",
+        a: "À pied : dix minutes en descendant l'avenue Sıraselviler depuis la place Taksim. Le métro M2 dessert Taksim, et le funiculaire F1 monte de Kabataş à Taksim en trois minutes environ.",
       },
       {
         q: "Cihangir est-il un bon quartier pour dîner ?",
@@ -568,7 +568,7 @@ const cihangirGuideTranslations = {
   // GERMAN
   de: {
     metaTitle: "Essen in Cihangir: Frühstück, Mittag, Abend und späte Nacht | Kardeşler Ratgeber",
-    metaDescription: "Ein ganzer Esstag in Cihangir bei Kardeşler: türkisches Frühstück ab 09:00 Uhr, ein Mittag aus Suppe und Lahmacun, Kebab am Abend und eine Küche, die bis 02:00 Uhr offen ist, fünf Minuten zu Fuß vom Taksim-Platz, mit Funicular- und Metro-Wegen hinein.",
+    metaDescription: "Ein ganzer Esstag in Cihangir bei Kardeşler: türkisches Frühstück ab 09:00 Uhr, ein Mittag aus Suppe und Lahmacun, Kebab am Abend und eine Küche, die bis 02:00 Uhr offen ist, zehn Minuten zu Fuß vom Taksim-Platz, mit Funicular- und Metro-Wegen hinein.",
     badge: "STADTTEIL-RATGEBER",
     h1: "Essen in Cihangir, Stunde für Stunde",
     lead: "Cihangir ist das Viertel, das Istanbuls Künstler und Schriftsteller zu ihrem gemacht haben: steile Straßen, alte Häuser, Katzen mit Festanstellung und Cafétische an jeder Ecke. Es ist auch, weniger berühmt, ein ernstes Essviertel, und Kardeşler füttert es von derselben Ecke, lange bevor die Reiseführer kamen, vom Frühstück um neun Uhr morgens bis zur letzten Suppe um zwei Uhr nachts.",
@@ -579,7 +579,7 @@ const cihangirGuideTranslations = {
     facts: [
       { label: "Offen", value: "Jeden Tag 09:00 bis 02:00 Uhr" },
       { label: "Frühstück", value: "09:00 bis 13:00 Uhr" },
-      { label: "Vom Taksim-Platz", value: "5 Minuten zu Fuß" },
+      { label: "Vom Taksim-Platz", value: "10 Minuten zu Fuß" },
       { label: "Küche", value: "Ganze Karte bis zur Schließung" },
     ],
     sections: [
@@ -621,7 +621,7 @@ const cihangirGuideTranslations = {
       {
         title: "Nach Cihangir kommen",
         paras: [
-          "Vom Taksim-Platz sind es fünf Minuten zu Fuß die Sıraselviler-Allee hinunter ins Viertel; das Restaurant steht an der Firuzağa Camii Sok. am Cihangir-Eingang des Viertels. Die Metro M2 bringt Sie von beiden Seiten der Stadt nach Taksim.",
+          "Vom Taksim-Platz sind es zehn Minuten zu Fuß die Sıraselviler-Allee hinunter ins Viertel; das Restaurant steht an der Firuzağa Camii Sok. am Cihangir-Eingang des Viertels. Die Metro M2 bringt Sie von beiden Seiten der Stadt nach Taksim.",
           "Von der Wasserseite steigt die Standseilbahn F1 in etwa drei Minuten von Kabataş nach Taksim, und Cihangir ist der Abstieg zu Fuß von dort. Wie immer Sie ankommen, Sie kommen hungrig am richtigen Ort an: Die Küche ist jeden Tag bis 02:00 Uhr offen.",
         ],
       },
@@ -630,7 +630,7 @@ const cihangirGuideTranslations = {
     faq: [
       {
         q: "Wo sollte ich in Cihangir frühstücken?",
-        a: "Kardeşler serviert das volle türkische Serpme-Frühstück in Cihangir jeden Tag von 09:00 bis 13:00 Uhr, mit Menemen und dem vollen Satz aus Käse, Oliven, Honig und Eiern, fünf Minuten zu Fuß vom Taksim-Platz.",
+        a: "Kardeşler serviert das volle türkische Serpme-Frühstück in Cihangir jeden Tag von 09:00 bis 13:00 Uhr, mit Menemen und dem vollen Satz aus Käse, Oliven, Honig und Eiern, zehn Minuten zu Fuß vom Taksim-Platz.",
       },
       {
         q: "Wann schließen die Restaurants in Cihangir?",
@@ -638,7 +638,7 @@ const cihangirGuideTranslations = {
       },
       {
         q: "Wie komme ich von Taksim nach Cihangir?",
-        a: "Zu Fuß: fünf Minuten die Sıraselviler-Allee vom Taksim-Platz hinunter. Die Metro M2 bedient Taksim, und die Standseilbahn F1 steigt in etwa drei Minuten von Kabataş nach Taksim.",
+        a: "Zu Fuß: zehn Minuten die Sıraselviler-Allee vom Taksim-Platz hinunter. Die Metro M2 bedient Taksim, und die Standseilbahn F1 steigt in etwa drei Minuten von Kabataş nach Taksim.",
       },
       {
         q: "Ist Cihangir eine gute Gegend zum Abendessen?",
@@ -661,7 +661,7 @@ const cihangirGuideTranslations = {
   // ITALIAN
   it: {
     metaTitle: "Mangiare a Cihangir: colazione, pranzo, cena e notte fonda | Guida Kardeşler",
-    metaDescription: "Un'intera giornata di cibo a Cihangir da Kardeşler: colazione turca dalle 09:00, pranzo di zuppa e lahmacun, kebab a cena e una cucina aperta fino alle 02:00, a cinque minuti a piedi da piazza Taksim, con le vie di funicolare e metro.",
+    metaDescription: "Un'intera giornata di cibo a Cihangir da Kardeşler: colazione turca dalle 09:00, pranzo di zuppa e lahmacun, kebab a cena e una cucina aperta fino alle 02:00, a dieci minuti a piedi da piazza Taksim, con le vie di funicolare e metro.",
     badge: "GUIDA DI QUARTIERE",
     h1: "Mangiare a Cihangir, ora per ora",
     lead: "Cihangir è il quartiere che gli artisti e gli scrittori di Istanbul hanno fatto proprio: strade ripide, vecchie case, gatti con posto fisso e tavoli di caffè a ogni angolo. È anche, meno notoriamente, un quartiere dove si mangia sul serio, e Kardeşler lo nutre dallo stesso angolo da molto prima che arrivassero le guide, dalla colazione alle nove del mattino all'ultima zuppa alle due di notte.",
@@ -672,7 +672,7 @@ const cihangirGuideTranslations = {
     facts: [
       { label: "Aperto", value: "Ogni giorno dalle 09:00 alle 02:00" },
       { label: "Colazione", value: "Dalle 09:00 alle 13:00" },
-      { label: "Da piazza Taksim", value: "5 minuti a piedi" },
+      { label: "Da piazza Taksim", value: "10 minuti a piedi" },
       { label: "Cucina", value: "Tutto il menù fino alla chiusura" },
     ],
     sections: [
@@ -714,7 +714,7 @@ const cihangirGuideTranslations = {
       {
         title: "Arrivare a Cihangir",
         paras: [
-          "Da piazza Taksim sono cinque minuti a piedi giù per il viale Sıraselviler nel quartiere; il ristorante sta su Firuzağa Camii Sok. all'ingresso Cihangir del quartiere. La metro M2 vi porta a Taksim da entrambi i lati della città.",
+          "Da piazza Taksim sono dieci minuti a piedi giù per il viale Sıraselviler nel quartiere; il ristorante sta su Firuzağa Camii Sok. all'ingresso Cihangir del quartiere. La metro M2 vi porta a Taksim da entrambi i lati della città.",
           "Dal lungomare, la funicolare F1 sale da Kabataş a Taksim in circa tre minuti, e Cihangir è la discesa a piedi da lì. Comunque arriviate, arrivate affamati nel posto giusto: la cucina è aperta fino alle 02:00 ogni giorno.",
         ],
       },
@@ -723,7 +723,7 @@ const cihangirGuideTranslations = {
     faq: [
       {
         q: "Dove dovrei fare colazione a Cihangir?",
-        a: "Kardeşler serve la colazione turca completa serpme a Cihangir dalle 09:00 alle 13:00 ogni giorno, con menemen e il corredo completo di formaggi, olive, miele e uova, a cinque minuti a piedi da piazza Taksim.",
+        a: "Kardeşler serve la colazione turca completa serpme a Cihangir dalle 09:00 alle 13:00 ogni giorno, con menemen e il corredo completo di formaggi, olive, miele e uova, a dieci minuti a piedi da piazza Taksim.",
       },
       {
         q: "A che ora chiudono i ristoranti a Cihangir?",
@@ -731,7 +731,7 @@ const cihangirGuideTranslations = {
       },
       {
         q: "Come vado da Taksim a Cihangir?",
-        a: "A piedi: cinque minuti giù per il viale Sıraselviler da piazza Taksim. La metro M2 serve Taksim, e la funicolare F1 sale da Kabataş a Taksim in circa tre minuti.",
+        a: "A piedi: dieci minuti giù per il viale Sıraselviler da piazza Taksim. La metro M2 serve Taksim, e la funicolare F1 sale da Kabataş a Taksim in circa tre minuti.",
       },
       {
         q: "Cihangir è una buona zona per cenare?",
@@ -754,7 +754,7 @@ const cihangirGuideTranslations = {
   // SPANISH
   es: {
     metaTitle: "Comer en Cihangir: desayuno, comida, cena y madrugada | Guía Kardeşler",
-    metaDescription: "Un día entero comiendo en Cihangir en Kardeşler: desayuno turco desde las 09:00, comida de sopa y lahmacun, kebab en la cena y una cocina abierta hasta las 02:00, a cinco minutos a pie de la plaza Taksim, con las rutas del funicular y el metro.",
+    metaDescription: "Un día entero comiendo en Cihangir en Kardeşler: desayuno turco desde las 09:00, comida de sopa y lahmacun, kebab en la cena y una cocina abierta hasta las 02:00, a diez minutos a pie de la plaza Taksim, con las rutas del funicular y el metro.",
     badge: "GUÍA DEL BARRIO",
     h1: "Comer en Cihangir, hora a hora",
     lead: "Cihangir es el barrio que los artistas y escritores de Estambul hicieron suyo: calles empinadas, casas viejas, gatos con plaza fija y mesas de café en cada esquina. También es, menos famosamente, un barrio de comida seria, y Kardeşler lo alimenta desde la misma esquina desde mucho antes de que llegaran las guías, del desayuno a las nueve de la mañana a la última sopa a las dos de la noche.",
@@ -765,7 +765,7 @@ const cihangirGuideTranslations = {
     facts: [
       { label: "Abierto", value: "Cada día de 09:00 a 02:00" },
       { label: "Desayuno", value: "De 09:00 a 13:00" },
-      { label: "Desde la plaza Taksim", value: "5 minutos a pie" },
+      { label: "Desde la plaza Taksim", value: "10 minutos a pie" },
       { label: "Cocina", value: "Todo el menú hasta el cierre" },
     ],
     sections: [
@@ -807,7 +807,7 @@ const cihangirGuideTranslations = {
       {
         title: "Llegar a Cihangir",
         paras: [
-          "Desde la plaza Taksim son cinco minutos a pie bajando la avenida Sıraselviler hacia el barrio; el restaurante está en Firuzağa Camii Sok., en la entrada Cihangir del barrio. El metro M2 te trae a Taksim desde ambos lados de la ciudad.",
+          "Desde la plaza Taksim son diez minutos a pie bajando la avenida Sıraselviler hacia el barrio; el restaurante está en Firuzağa Camii Sok., en la entrada Cihangir del barrio. El metro M2 te trae a Taksim desde ambos lados de la ciudad.",
           "Desde el paseo marítimo, el funicular F1 sube de Kabataş a Taksim en unos tres minutos, y Cihangir es la bajada a pie desde allí. Llegues como llegues, llegas hambriento al sitio correcto: la cocina está abierta hasta las 02:00 cada día.",
         ],
       },
@@ -816,7 +816,7 @@ const cihangirGuideTranslations = {
     faq: [
       {
         q: "¿Dónde debería desayunar en Cihangir?",
-        a: "Kardeşler sirve el desayuno turco completo serpme en Cihangir de 09:00 a 13:00 cada día, con menemen y el conjunto completo de quesos, aceitunas, miel y huevos, a cinco minutos a pie de la plaza Taksim.",
+        a: "Kardeşler sirve el desayuno turco completo serpme en Cihangir de 09:00 a 13:00 cada día, con menemen y el conjunto completo de quesos, aceitunas, miel y huevos, a diez minutos a pie de la plaza Taksim.",
       },
       {
         q: "¿A qué hora cierran los restaurantes en Cihangir?",
@@ -824,7 +824,7 @@ const cihangirGuideTranslations = {
       },
       {
         q: "¿Cómo voy de Taksim a Cihangir?",
-        a: "A pie: cinco minutos bajando la avenida Sıraselviler desde la plaza Taksim. El metro M2 sirve Taksim, y el funicular F1 sube de Kabataş a Taksim en unos tres minutos.",
+        a: "A pie: diez minutos bajando la avenida Sıraselviler desde la plaza Taksim. El metro M2 sirve Taksim, y el funicular F1 sube de Kabataş a Taksim en unos tres minutos.",
       },
       {
         q: "¿Es Cihangir una buena zona para cenar?",
@@ -847,7 +847,7 @@ const cihangirGuideTranslations = {
   // CHINESE
   zh: {
     metaTitle: "在 Cihangir 吃饭：早餐、午餐、晚餐和深夜 | Kardeşler 指南",
-    metaDescription: "在 Cihangir 的 Kardeşler 吃满一天：09:00 起的土耳其早餐、汤和 lahmacun 午餐、晚餐的烤肉、营业到 02:00 的厨房，离塔克西姆广场步行五分钟，含缆车和地铁路线。",
+    metaDescription: "在 Cihangir 的 Kardeşler 吃满一天：09:00 起的土耳其早餐、汤和 lahmacun 午餐、晚餐的烤肉、营业到 02:00 的厨房，离塔克西姆广场步行十分钟，含缆车和地铁路线。",
     badge: "街区指南",
     h1: "在 Cihangir 吃饭，一个小时一个小时来",
     lead: "Cihangir 是伊斯坦布尔的艺术家和作家据为己有的街区：陡峭的街道、老公寓、有编制的猫、每个角落都有咖啡桌。它还有一个不那么出名的身份：认真的吃饭街区。Kardeşler 在指南书到来之前很久，就在同一个角落喂养它，从早上九点的早餐到凌晨两点最后一碗汤。",
@@ -858,7 +858,7 @@ const cihangirGuideTranslations = {
     facts: [
       { label: "营业", value: "每天 09:00 到 02:00" },
       { label: "早餐", value: "09:00 到 13:00" },
-      { label: "从塔克西姆广场", value: "步行 5 分钟" },
+      { label: "从塔克西姆广场", value: "步行 10 分钟" },
       { label: "厨房", value: "全菜单供应到打烊" },
     ],
     sections: [
@@ -900,7 +900,7 @@ const cihangirGuideTranslations = {
       {
         title: "怎么到 Cihangir",
         paras: [
-          "从塔克西姆广场沿 Sıraselviler 大道往下步行五分钟进入街区；餐厅位于 Firuzağa Camii Sok.，在街区的 Cihangir 入口处。M2 地铁从城市两侧都能把您带到塔克西姆。",
+          "从塔克西姆广场沿 Sıraselviler 大道往下步行十分钟进入街区；餐厅位于 Firuzağa Camii Sok.，在街区的 Cihangir 入口处。M2 地铁从城市两侧都能把您带到塔克西姆。",
           "从水边，F1 缆车约三分钟从 Kabataş 爬到塔克西姆，Cihangir 就是从那里往下走。不管您怎么来，您都是饿着来到对的地方：厨房每天营业到 02:00。",
         ],
       },
@@ -909,7 +909,7 @@ const cihangirGuideTranslations = {
     faq: [
       {
         q: "在 Cihangir 应该去哪吃早餐？",
-        a: "Kardeşler 在 Cihangir 每天 09:00 到 13:00 供应完整的土耳其 serpme 早餐，有 menemen 和奶酪、橄榄、蜂蜜、鸡蛋的完整组合，离塔克西姆广场步行五分钟。",
+        a: "Kardeşler 在 Cihangir 每天 09:00 到 13:00 供应完整的土耳其 serpme 早餐，有 menemen 和奶酪、橄榄、蜂蜜、鸡蛋的完整组合，离塔克西姆广场步行十分钟。",
       },
       {
         q: "Cihangir 的餐厅几点关门？",
@@ -917,7 +917,7 @@ const cihangirGuideTranslations = {
       },
       {
         q: "从塔克西姆怎么去 Cihangir？",
-        a: "步行：从塔克西姆广场沿 Sıraselviler 大道往下五分钟。M2 地铁通塔克西姆，F1 缆车约三分钟从 Kabataş 爬到塔克西姆。",
+        a: "步行：从塔克西姆广场沿 Sıraselviler 大道往下十分钟。M2 地铁通塔克西姆，F1 缆车约三分钟从 Kabataş 爬到塔克西姆。",
       },
       {
         q: "Cihangir 适合吃晚餐吗？",
@@ -940,7 +940,7 @@ const cihangirGuideTranslations = {
   // KOREAN
   ko: {
     metaTitle: "지한기르에서 먹기: 아침, 점심, 저녁, 심야 | Kardeşler 가이드",
-    metaDescription: "지한기르 Kardeşler에서 먹는 하루 전체입니다. 09:00부터의 터키식 아침, 수프와 라흐마준 점심, 저녁의 케밥, 그리고 02:00까지 여는 주방. 탁심 광장에서 걸어서 5분, 푸니쿨라와 지하철 길 안내 포함.",
+    metaDescription: "지한기르 Kardeşler에서 먹는 하루 전체입니다. 09:00부터의 터키식 아침, 수프와 라흐마준 점심, 저녁의 케밥, 그리고 02:00까지 여는 주방. 탁심 광장에서 걸어서 10분, 푸니쿨라와 지하철 길 안내 포함.",
     badge: "동네 가이드",
     h1: "지한기르에서 먹기, 시간마다",
     lead: "지한기르는 이스탄불의 예술가와 작가들이 자기 동네로 만든 곳입니다. 가파른 거리, 오래된 아파트, 자리를 지킨 고양이들, 모든 모퉁이의 카페 테이블. 덜 알려졌지만 진지하게 먹는 동네이기도 하고, Kardeşler는 가이드북이 오기 훨씬 전부터 같은 모퉁이에서 이 동네를 먹여 왔습니다. 아침 9시의 아침 식사부터 새벽 2시의 마지막 수프까지입니다.",
@@ -951,7 +951,7 @@ const cihangirGuideTranslations = {
     facts: [
       { label: "영업", value: "매일 09:00부터 02:00까지" },
       { label: "아침 식사", value: "09:00부터 13:00까지" },
-      { label: "탁심 광장에서", value: "걸어서 5분" },
+      { label: "탁심 광장에서", value: "걸어서 10분" },
       { label: "주방", value: "마감까지 전 메뉴" },
     ],
     sections: [
@@ -993,7 +993,7 @@ const cihangirGuideTranslations = {
       {
         title: "지한기르 오시는 길",
         paras: [
-          "탁심 광장에서 스라셀빌레르 대로를 따라 동네로 걸어서 5분 내려갑니다. 식당은 동네의 지한기르 입구인 데프테르다르 요쿠슈에 서 있습니다. M2 지하철은 도시 양쪽에서 탁심으로 데려옵니다.",
+          "탁심 광장에서 스라셀빌레르 대로를 따라 동네로 걸어서 10분 내려갑니다. 식당은 동네의 지한기르 입구인 데프테르다르 요쿠슈에 서 있습니다. M2 지하철은 도시 양쪽에서 탁심으로 데려옵니다.",
           "물가에서는 F1 푸니쿨라가 카바타슈에서 탁심까지 약 3분에 오르고, 지한기르는 거기서 내리막을 걷는 길입니다. 어떻게 오시든 배고픈 채로 맞는 곳에 도착합니다. 주방은 매일 02:00까지 엽니다.",
         ],
       },
@@ -1002,7 +1002,7 @@ const cihangirGuideTranslations = {
     faq: [
       {
         q: "지한기르에서 아침은 어디서 먹어야 하나요?",
-        a: "Kardeşler는 지한기르에서 매일 09:00부터 13:00까지 온전한 터키식 세르프메 아침을 내며, 메네멘과 치즈, 올리브, 꿀, 달걀의 온전한 구성으로 탁심 광장에서 걸어서 5분입니다.",
+        a: "Kardeşler는 지한기르에서 매일 09:00부터 13:00까지 온전한 터키식 세르프메 아침을 내며, 메네멘과 치즈, 올리브, 꿀, 달걀의 온전한 구성으로 탁심 광장에서 걸어서 10분입니다.",
       },
       {
         q: "지한기르 식당들은 몇 시에 닫나요?",
@@ -1010,7 +1010,7 @@ const cihangirGuideTranslations = {
       },
       {
         q: "탁심에서 지한기르까지 어떻게 가나요?",
-        a: "걸어서 탁심 광장에서 스라셀빌레르 대로를 따라 5분 내려갑니다. M2 지하철이 탁심을 운행하고, F1 푸니쿨라는 카바타슈에서 탁심까지 약 3분에 오릅니다.",
+        a: "걸어서 탁심 광장에서 스라셀빌레르 대로를 따라 10분 내려갑니다. M2 지하철이 탁심을 운행하고, F1 푸니쿨라는 카바타슈에서 탁심까지 약 3분에 오릅니다.",
       },
       {
         q: "지한기르는 저녁 식사에 좋은 동네인가요?",

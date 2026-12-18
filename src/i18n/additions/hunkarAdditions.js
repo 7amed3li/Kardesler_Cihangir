@@ -16,7 +16,7 @@ export default {
         paras: [
           "Hünkâr beğendi is not a dish you pick at. The meat arrives in its tomato sauce, sitting in a hollow pressed into the warm purée, and it should be eaten straight away, while the purée is still soft and the sauce still glossy. Wait too long and the meat juices thin the base out. Take a spoonful that carries both layers together, meat and purée in the same bite, because neither half is the dish on its own.",
           "Warm bread is made for the edges of the plate, where the purée and sauce meet. Rice or bulgur on the side turns it into a fuller meal, and a plain salad or a glass of ayran cuts the richness of the butter and cheese. It is a rich plate, so something fresh and sharp alongside it is not decoration, it is balance.",
-          "At Kardeşler Kebap in Cihangir we serve it the same way it should leave any kitchen: eggplant charred over fire, drained properly, chopped by hand, and the meat spooned over at the last moment. We are at Firuzağa Camii Sok. No:1/A in Cihangir, Beyoğlu, about five minutes on foot from Taksim, and the kitchen is open every day from 09:00 to 02:00. That makes it as much a late dinner after a long Istanbul evening as it is a proper lunch."
+          "At Kardeşler Kebap in Cihangir we serve it the same way it should leave any kitchen: eggplant charred over fire, drained properly, chopped by hand, and the meat spooned over at the last moment. We are at Firuzağa Camii Sok. No:1/A in Cihangir, Beyoğlu, about ten minutes on foot from Taksim, and the kitchen is open every day from 09:00 to 02:00. That makes it as much a late dinner after a long Istanbul evening as it is a proper lunch."
         ]
       },
       {
@@ -70,7 +70,7 @@ export default {
         paras: [
           "Hünkâr beğendi didiklenerek yenecek bir yemek değildir. Et, domatesli sosuyla birlikte ılık pürenin ortasına açılmış çukura konur ve püre hâlâ yumuşakken, sos hâlâ parlakken hemen yenir. Bekledikçe etin suyu tabanı sulandırır. Kaşığı iki katmanı birden alacak şekilde daldırın; et ve püre aynı lokmada olmalı, çünkü ikisi de tek başına bu yemek değildir.",
           "Sıcak ekmek, tabağın kenarında püreyle sosun buluştuğu yer içindir. Yanına pilav ya da bulgur yemeği doyurur; sade bir salata ya da bir bardak ayran, tereyağı ve peynirin ağırlığını keser. Zengin bir tabaktır bu, yanında taze ve ekşimsi bir şey süs değil dengedir.",
-          "Cihangir'deki Kardeşler Kebap'ta biz de aynısını yapıyoruz: patlıcan ateşte közlenir, acı suyu süzülür, bıçakla doğranır, et en son anda üstüne konur. Adresimiz Firuzağa Camii Sok. No:1/A, Cihangir, Beyoğlu; Taksim'den yürüyerek yaklaşık beş dakika. Mutfak her gün 09:00 ile 02:00 arası açık. Yani uzun bir İstanbul akşamının sonunda geç bir akşam yemeği olarak da, doğru dürüst bir öğle yemeği olarak da yenir."
+          "Cihangir'deki Kardeşler Kebap'ta biz de aynısını yapıyoruz: patlıcan ateşte közlenir, acı suyu süzülür, bıçakla doğranır, et en son anda üstüne konur. Adresimiz Firuzağa Camii Sok. No:1/A, Cihangir, Beyoğlu; Taksim'den yürüyerek yaklaşık on dakika. Mutfak her gün 09:00 ile 02:00 arası açık. Yani uzun bir İstanbul akşamının sonunda geç bir akşam yemeği olarak da, doğru dürüst bir öğle yemeği olarak da yenir."
         ]
       },
       {
@@ -124,7 +124,7 @@ export default {
         paras: [
           "الهونكار بيغندي مش طبق يتاكل حتة حتة على مهل. اللحم بينزل بصوص الطماطم بتاعه في حفرة متفتحة في وسط البيوريه الدافي، ولازم يتاكل على طول، والبيوريه لسه طري والصوص لسه بيلمع. كل ما استنيت، عصارة اللحم هتخفف القاعدة. خد معلقة شايلة الطبقتين مع بعض، لحم وبيوريه في نفس اللقمة، لأن ولا نص فيهم لوحده هو الطبق.",
           "العيش السخن معمول لحواف الطبق، المكان اللي البيوريه والصوص بيتقابلوا فيه. رز أو برغل على الجنب بيخليه وجبة أكمل، وسلطة بسيطة أو كوباية عيران بتكسر دسامة الزبدة والجبنة. ده طبق غني، فحاجة فريش وحامضة جنبه مش ديكور، دي موازنة.",
-          "عندنا في كاردشلار كباب في جيهانغير بنقدمه زي ما لازم يطلع من أي مطبخ: باذنجان مشوي على النار، متصفي كويس، متقطع بالسكينة، واللحم يتحط فوقه في آخر لحظة. عنواننا Firuzağa Camii Sok. No:1/A في جيهانغير، بي أوغلو، حوالي خمس دقائق مشي من تقسيم، والمطبخ مفتوح كل يوم من 09:00 لـ02:00. يعني ينفع عشا متأخر بعد سهرة طويلة في إسطنبول زي ما ينفع غدا محترم بالنهار."
+          "عندنا في كاردشلار كباب في جيهانغير بنقدمه زي ما لازم يطلع من أي مطبخ: باذنجان مشوي على النار، متصفي كويس، متقطع بالسكينة، واللحم يتحط فوقه في آخر لحظة. عنواننا Firuzağa Camii Sok. No:1/A في جيهانغير، بي أوغلو، حوالي عشر دقائق مشي من تقسيم، والمطبخ مفتوح كل يوم من 09:00 لـ02:00. يعني ينفع عشا متأخر بعد سهرة طويلة في إسطنبول زي ما ينفع غدا محترم بالنهار."
         ]
       },
       {
@@ -232,7 +232,7 @@ export default {
         paras: [
           "هونکار بگندی غذایی نیست که تکه تکه با آن بازی کنند. گوشت با سس گوجه‌اش در گودی وسط پوره گرم گذاشته می‌شود و باید همان لحظه خورده شود، وقتی پوره هنوز نرم است و سس برق می‌زند. هر چه بیشتر صبر کنید آب گوشت پایه را شل‌تر می‌کند. قاشق را طوری بردارید که هر دو لایه با هم بیایند، گوشت و پوره در یک لقمه، چون هیچ کدام به تنهایی این غذا نیستند.",
           "نان گرم برای لبه‌های بشقاب است، جایی که پوره و سس به هم می‌رسند. برنج یا بلغور کنارش غذا را کامل‌تر می‌کند و یک سالاد ساده یا یک لیوان عیران چربی کره و پنیر را می‌برد. این بشقاب سنگین و غنی است، پس چیز تازه و ترش کنارش تزئین نیست، تعادل است.",
-          "در کاردشلار کباب در جهانگیر ما هم همان طور سروش می‌کنیم که باید از هر آشپزخانه‌ای بیرون بیاید: بادمجان روی آتش کباب شده، آبش خوب گرفته شده، با چاقو خرد شده و گوشت در آخرین لحظه رویش آمده است. نشانی ما Firuzağa Camii Sok. No:1/A در جهانگیر، بی‌اوغلو است، حدود پنج دقیقه پیاده از تقسیم، و آشپزخانه هر روز از 09:00 تا 02:00 باز است. یعنی هم شام دیرهنگام بعد از یک شب طولانی استانبول است و هم ناهاری درست و حسابی."
+          "در کاردشلار کباب در جهانگیر ما هم همان طور سروش می‌کنیم که باید از هر آشپزخانه‌ای بیرون بیاید: بادمجان روی آتش کباب شده، آبش خوب گرفته شده، با چاقو خرد شده و گوشت در آخرین لحظه رویش آمده است. نشانی ما Firuzağa Camii Sok. No:1/A در جهانگیر، بی‌اوغلو است، حدود ده دقیقه پیاده از تقسیم، و آشپزخانه هر روز از 09:00 تا 02:00 باز است. یعنی هم شام دیرهنگام بعد از یک شب طولانی استانبول است و هم ناهاری درست و حسابی."
         ]
       },
       {
@@ -286,7 +286,7 @@ export default {
         paras: [
           "Le hünkâr beğendi ne se picore pas. La viande arrive dans sa sauce tomate, posée dans un creux ménagé au centre de la purée chaude, et elle se mange tout de suite, pendant que la purée est encore souple et la sauce encore brillante. Attendre trop longtemps, c'est laisser le jus de la viande détremper la base. Prenez une cuillerée qui emporte les deux couches ensemble, viande et purée dans la même bouchée, car aucune des deux moitiés n'est le plat à elle seule.",
           "Le pain chaud est fait pour les bords de l'assiette, là où purée et sauce se rencontrent. Du riz ou du boulgour à côté en fait un repas plus complet, et une salade simple ou un verre d'ayran tranche la richesse du beurre et du fromage. C'est une assiette riche, alors quelque chose de frais et d'acidulé à côté n'est pas une décoration, c'est un équilibre.",
-          "Chez Kardeşler Kebap, à Cihangir, nous le servons comme il doit sortir de toute cuisine : aubergine grillée au feu, bien égouttée, hachée au couteau, et la viande déposée dessus au dernier moment. Nous sommes au Firuzağa Camii Sok. No:1/A, à Cihangir, Beyoğlu, à environ cinq minutes à pied de Taksim, et la cuisine est ouverte tous les jours de 09:00 à 02:00. Cela en fait aussi bien un dîner tardif après une longue soirée à Istanbul qu'un vrai déjeuner."
+          "Chez Kardeşler Kebap, à Cihangir, nous le servons comme il doit sortir de toute cuisine : aubergine grillée au feu, bien égouttée, hachée au couteau, et la viande déposée dessus au dernier moment. Nous sommes au Firuzağa Camii Sok. No:1/A, à Cihangir, Beyoğlu, à environ dix minutes à pied de Taksim, et la cuisine est ouverte tous les jours de 09:00 à 02:00. Cela en fait aussi bien un dîner tardif après une longue soirée à Istanbul qu'un vrai déjeuner."
         ]
       },
       {
@@ -340,7 +340,7 @@ export default {
         paras: [
           "Hünkâr Beğendi ist kein Gericht zum Herumstochern. Das Fleisch kommt in seiner Tomatensoße in eine Mulde, die in das warme Püree gedrückt wurde, und es gehört sofort gegessen, solange das Püree noch weich und die Soße noch glänzend ist. Wer zu lange wartet, lässt den Fleischsaft die Basis verwässern. Nehmen Sie einen Löffel, der beide Schichten zusammen trägt, Fleisch und Püree im selben Bissen, denn keine Hälfte ist für sich allein das Gericht.",
           "Warmes Brot ist für die Tellerränder gemacht, dort, wo Püree und Soße aufeinandertreffen. Reis oder Bulgur daneben macht eine vollere Mahlzeit daraus, und ein einfacher Salat oder ein Glas Ayran schneidet die Schwere von Butter und Käse. Es ist ein reicher Teller, also ist etwas Frisches und Säuerliches daneben keine Dekoration, sondern Ausgleich.",
-          "Bei Kardeşler Kebap in Cihangir servieren wir es so, wie es aus jeder Küche kommen sollte: Aubergine über Feuer geröstet, gut abgetropft, mit dem Messer gehackt, das Fleisch im letzten Moment daraufgelegt. Wir sind in der Firuzağa Camii Sok. No:1/A in Cihangir, Beyoğlu, etwa fünf Minuten zu Fuß von Taksim, und die Küche ist jeden Tag von 09:00 bis 02:00 geöffnet. Damit ist es ebenso ein spätes Abendessen nach einem langen Istanbuler Abend wie ein richtiges Mittagessen."
+          "Bei Kardeşler Kebap in Cihangir servieren wir es so, wie es aus jeder Küche kommen sollte: Aubergine über Feuer geröstet, gut abgetropft, mit dem Messer gehackt, das Fleisch im letzten Moment daraufgelegt. Wir sind in der Firuzağa Camii Sok. No:1/A in Cihangir, Beyoğlu, etwa zehn Minuten zu Fuß von Taksim, und die Küche ist jeden Tag von 09:00 bis 02:00 geöffnet. Damit ist es ebenso ein spätes Abendessen nach einem langen Istanbuler Abend wie ein richtiges Mittagessen."
         ]
       },
       {
@@ -394,7 +394,7 @@ export default {
         paras: [
           "L'hünkâr beğendi non è un piatto da spizzicare. La carne arriva nella sua salsa di pomodoro, posata in una conca scavata nella purea calda, e va mangiata subito, mentre la purea è ancora morbida e la salsa ancora lucida. Aspettare troppo significa lasciare che il succo della carne annacqui la base. Prendete una cucchiaiata che porti insieme i due strati, carne e purea nello stesso boccone, perché nessuna delle due metà da sola è il piatto.",
           "Il pane caldo è fatto per i bordi del piatto, dove purea e salsa si incontrano. Riso o bulgur accanto ne fanno un pasto più completo, e un'insalata semplice o un bicchiere di ayran tagliano la ricchezza di burro e formaggio. È un piatto ricco, quindi qualcosa di fresco e acidulo accanto non è decorazione, è equilibrio.",
-          "Da Kardeşler Kebap a Cihangir lo serviamo come dovrebbe uscire da qualsiasi cucina: melanzana arrostita sul fuoco, ben scolata, tritata al coltello e carne posata sopra all'ultimo momento. Siamo in Firuzağa Camii Sok. No:1/A a Cihangir, Beyoğlu, a circa cinque minuti a piedi da Taksim, e la cucina è aperta ogni giorno dalle 09:00 alle 02:00. Così è tanto una cena tardiva dopo una lunga serata a Istanbul quanto un vero pranzo."
+          "Da Kardeşler Kebap a Cihangir lo serviamo come dovrebbe uscire da qualsiasi cucina: melanzana arrostita sul fuoco, ben scolata, tritata al coltello e carne posata sopra all'ultimo momento. Siamo in Firuzağa Camii Sok. No:1/A a Cihangir, Beyoğlu, a circa dieci minuti a piedi da Taksim, e la cucina è aperta ogni giorno dalle 09:00 alle 02:00. Così è tanto una cena tardiva dopo una lunga serata a Istanbul quanto un vero pranzo."
         ]
       },
       {
@@ -448,7 +448,7 @@ export default {
         paras: [
           "El hünkâr beğendi no es un plato para picotear. La carne llega en su salsa de tomate, puesta en un hueco abierto en el puré caliente, y se come enseguida, mientras el puré aún está suave y la salsa aún brilla. Esperar demasiado es dejar que el jugo de la carne agüe la base. Tome una cucharada que lleve las dos capas juntas, carne y puré en el mismo bocado, porque ninguna de las dos mitades por sí sola es el plato.",
           "El pan caliente está hecho para los bordes del plato, donde el puré y la salsa se encuentran. Arroz o bulgur al lado lo convierte en una comida más completa, y una ensalada sencilla o un vaso de ayran cortan la riqueza de la mantequilla y el queso. Es un plato rico, así que algo fresco y ácido al lado no es decoración, es equilibrio.",
-          "En Kardeşler Kebap, en Cihangir, lo servimos como debe salir de cualquier cocina: berenjena asada al fuego, bien escurrida, picada a cuchillo y la carne puesta encima en el último momento. Estamos en Firuzağa Camii Sok. No:1/A, en Cihangir, Beyoğlu, a unos cinco minutos a pie de Taksim, y la cocina abre todos los días de 09:00 a 02:00. Así sirve tanto de cena tardía tras una noche larga en Estambul como de comida en condiciones."
+          "En Kardeşler Kebap, en Cihangir, lo servimos como debe salir de cualquier cocina: berenjena asada al fuego, bien escurrida, picada a cuchillo y la carne puesta encima en el último momento. Estamos en Firuzağa Camii Sok. No:1/A, en Cihangir, Beyoğlu, a unos diez minutos a pie de Taksim, y la cocina abre todos los días de 09:00 a 02:00. Así sirve tanto de cena tardía tras una noche larga en Estambul como de comida en condiciones."
         ]
       },
       {
@@ -502,7 +502,7 @@ export default {
         paras: [
           "Hünkâr beğendi 不是慢慢挑着吃的菜。肉带着番茄酱汁，放在温热茄泥中间压出的凹坑里，要马上吃，趁茄泥还柔软、酱汁还发亮。等太久，肉汁会把底稀释掉。一勺要同时带起两层，肉和茄泥在同一口里，因为任何一半单独都不是这道菜。",
           "热面包是为盘子边缘准备的，那里茄泥和酱汁相遇。旁边配米饭或 bulgur 麦饭更顶饱，一份简单的沙拉或一杯 ayran 咸酸奶能解黄油和奶酪的腻。这是一盘很丰盛的菜，旁边配点清新带酸的，不是装饰，是平衡。",
-          "在 Cihangir 的 Kardeşler Kebap，我们按它应有的样子上桌：茄子在火上烤焦、沥干、用刀切碎，肉在最后一刻才放上去。我们在 Cihangir, Beyoğlu 的 Firuzağa Camii Sok. No:1/A，从 Taksim 步行约五分钟，厨房每天 09:00 到 02:00 营业。所以它既可以是伊斯坦布尔长夜之后的深夜晚餐，也可以是一顿正经午餐。"
+          "在 Cihangir 的 Kardeşler Kebap，我们按它应有的样子上桌：茄子在火上烤焦、沥干、用刀切碎，肉在最后一刻才放上去。我们在 Cihangir, Beyoğlu 的 Firuzağa Camii Sok. No:1/A，从 Taksim 步行约十分钟，厨房每天 09:00 到 02:00 营业。所以它既可以是伊斯坦布尔长夜之后的深夜晚餐，也可以是一顿正经午餐。"
         ]
       },
       {
@@ -556,7 +556,7 @@ export default {
         paras: [
           "힌카르 베엔디는 조금씩 집어 먹는 요리가 아닙니다. 고기는 토마토 소스와 함께 따뜻한 퓌레 가운데 눌러 만든 오목한 자리에 담겨 나오고, 퓌레가 아직 부드럽고 소스가 아직 윤기 있을 때 바로 먹어야 합니다. 오래 기다리면 고기 즙이 바닥을 묽게 만듭니다. 두 층을 한 번에 떠서 고기와 퓌레가 같은 한 입에 들어가게 하세요. 어느 한쪽만으로는 이 요리가 아니기 때문입니다.",
           "따뜻한 빵은 접시 가장자리를 위한 것입니다. 퓌레와 소스가 만나는 자리입니다. 옆에 밥이나 불구르를 곁들이면 더 든든한 식사가 되고, 간단한 샐러드나 아이란 한 잔은 버터와 치즈의 느끼함을 끊어 줍니다. 풍성한 한 접시이므로 옆의 신선하고 새콤한 것은 장식이 아니라 균형입니다.",
-          "지한기르의 Kardeşler Kebap에서는 어느 주방에서든 나와야 하는 모습 그대로 냅니다. 불에 그을린 가지, 제대로 뺀 물기, 칼로 다진 속살, 그리고 마지막 순간에 올린 고기입니다. 저희는 Cihangir, Beyoğlu의 Firuzağa Camii Sok. No:1/A에 있고, 탁심에서 걸어서 약 5분 거리이며, 주방은 매일 09:00부터 02:00까지 열려 있습니다. 그래서 이스탄불의 긴 저녁 뒤 늦은 저녁 식사로도, 제대로 된 점심으로도 좋습니다."
+          "지한기르의 Kardeşler Kebap에서는 어느 주방에서든 나와야 하는 모습 그대로 냅니다. 불에 그을린 가지, 제대로 뺀 물기, 칼로 다진 속살, 그리고 마지막 순간에 올린 고기입니다. 저희는 Cihangir, Beyoğlu의 Firuzağa Camii Sok. No:1/A에 있고, 탁심에서 걸어서 약 10분 거리이며, 주방은 매일 09:00부터 02:00까지 열려 있습니다. 그래서 이스탄불의 긴 저녁 뒤 늦은 저녁 식사로도, 제대로 된 점심으로도 좋습니다."
         ]
       },
       {

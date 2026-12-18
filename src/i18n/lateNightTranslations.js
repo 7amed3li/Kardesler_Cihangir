@@ -15,18 +15,18 @@ const lateNightTranslations = {
   // ═══════════════════════════════════════════════════════════════
   en: {
     metaTitle: "Late Night Food Near Taksim: Kebab in Cihangir Open Until 2 AM | Kardeşler Kebap",
-    metaDescription: "Kardeşler Kebap in Cihangir is open every day from 09:00 to 02:00, and the full menu runs the whole time. Kebab, pide and lahmacun after midnight, five minutes from Taksim Square.",
+    metaDescription: "Kardeşler Kebap in Cihangir is open every day from 09:00 to 02:00, and the full menu runs the whole time. Kebab, pide and lahmacun after midnight, ten minutes from Taksim Square.",
     badge: "OPEN EVERY DAY UNTIL 2 AM",
     h1: "Late-Night Kebab in Cihangir, Open Until 2 AM",
     lead: "Kardeşler Kebap in Cihangir is open every day from 09:00 to 02:00, and the full menu runs the whole time, so kebab, pide and lahmacun are served after midnight exactly as they are at lunch.",
-    second: "If you are looking for somewhere to eat after midnight near Taksim, Kardeşler is a five minute walk from Taksim Square, down Sıraselviler Avenue into Cihangir.",
+    second: "If you are looking for somewhere to eat after midnight near Taksim, Kardeşler is a ten minute walk from Taksim Square, down Sıraselviler Avenue into Cihangir.",
     btnMenu: "Explore Menu",
     btnDirections: "Get Directions",
     factsTitle: "Quick Facts",
     facts: [
       { label: "Open Daily", value: "Every day, 09:00 to 02:00" },
       { label: "Kitchen", value: "Full menu served until 02:00" },
-      { label: "From Taksim Square", value: "Five minute walk" },
+      { label: "From Taksim Square", value: "Ten minute walk" },
       { label: "Reservations", value: "Not needed, walk-ins welcome" },
       { label: "Delivery", value: "Beyoğlu, Şişli, Beşiktaş, Fatih" },
     ],
@@ -59,7 +59,7 @@ const lateNightTranslations = {
     routes: [
       {
         title: "On Foot from Taksim Square",
-        text: "Put the Republic Monument behind you and walk down Sıraselviler Avenue into Cihangir. The restaurant is on Firuzağa Camii Sok., about five minutes from the square.",
+        text: "Put the Republic Monument behind you and walk down Sıraselviler Avenue into Cihangir. The restaurant is on Firuzağa Camii Sok., about ten minutes from the square.",
       },
       {
         title: "M2 Metro",
@@ -89,7 +89,7 @@ const lateNightTranslations = {
       },
       {
         q: "Where can I eat kebab after midnight near Taksim?",
-        a: "At Kardeşler Kebap in Cihangir, five minutes from Taksim Square. Kebab, pide and lahmacun are all on the full menu, which runs until 02:00 every day.",
+        a: "At Kardeşler Kebap in Cihangir, ten minutes from Taksim Square. Kebab, pide and lahmacun are all on the full menu, which runs until 02:00 every day.",
       },
       {
         q: "Does the menu get smaller late at night?",
@@ -113,7 +113,7 @@ const lateNightTranslations = {
       },
       {
         q: "How do I get to Kardeşler late at night?",
-        a: "Walk five minutes down Sıraselviler Avenue from Taksim Square, ride the M2 metro to Taksim, or take the F1 funicular from Kabataş up to Taksim and walk down from the square.",
+        a: "Walk ten minutes down Sıraselviler Avenue from Taksim Square, ride the M2 metro to Taksim, or take the F1 funicular from Kabataş up to Taksim and walk down from the square.",
       },
     ],
   },
@@ -123,18 +123,18 @@ const lateNightTranslations = {
   // ═══════════════════════════════════════════════════════════════
   tr: {
     metaTitle: "Gece Açık Kebapçı Taksim: Kardeşler Kebap Cihangir, Her Gün 02.00'ye Kadar Açık",
-    metaDescription: "Kardeşler Kebap Cihangir'de her gün 09.00 ile 02.00 arasında açık; menünün tamamı gece yarısından sonra da servis ediliyor. Taksim Meydanı'na beş dakika yürüme mesafesinde kebap, pide ve lahmacun.",
+    metaDescription: "Kardeşler Kebap Cihangir'de her gün 09.00 ile 02.00 arasında açık; menünün tamamı gece yarısından sonra da servis ediliyor. Taksim Meydanı'na on dakika yürüme mesafesinde kebap, pide ve lahmacun.",
     badge: "HER GÜN 02.00'YE KADAR AÇIK",
     h1: "Cihangir'de Gece 02.00'ye Kadar Açık Kebap ve Pide",
     lead: "Kardeşler Kebap her gün 09.00 ile 02.00 arasında açık. Menünün tamamı kapanışa kadar servis ediliyor; gece yarısından sonra gelen misafir de öğlen gelen misafirle aynı menüyü buluyor.",
-    second: "Gece 12'den sonra Taksim çevresinde açık restoran arıyorsanız, Kardeşler Cihangir'de, Taksim Meydanı'na beş dakika yürüme mesafesinde.",
+    second: "Gece 12'den sonra Taksim çevresinde açık restoran arıyorsanız, Kardeşler Cihangir'de, Taksim Meydanı'na on dakika yürüme mesafesinde.",
     btnMenu: "Menüyü Keşfet",
     btnDirections: "Yol Tarifi Al",
     factsTitle: "Bir Bakışta",
     facts: [
       { label: "Açık", value: "Her gün 09.00 - 02.00" },
       { label: "Mutfak", value: "Menünün tamamı 02.00'ye kadar" },
-      { label: "Taksim Meydanı'ndan", value: "Beş dakika yürüme" },
+      { label: "Taksim Meydanı'ndan", value: "On dakika yürüme" },
       { label: "Rezervasyon", value: "Gerekmez, çat kapı gelinir" },
       { label: "Paket Servis", value: "Beyoğlu, Şişli, Beşiktaş, Fatih" },
     ],
@@ -167,7 +167,7 @@ const lateNightTranslations = {
     routes: [
       {
         title: "Taksim Meydanı'ndan Yürüyerek",
-        text: "Cumhuriyet Anıtı'nı arkanıza alıp Sıraselviler Caddesi'nden Cihangir'e doğru inin. Restoran Firuzağa Camii Sokak'ta, meydana yaklaşık beş dakika.",
+        text: "Cumhuriyet Anıtı'nı arkanıza alıp Sıraselviler Caddesi'nden Cihangir'e doğru inin. Restoran Firuzağa Camii Sokak'ta, meydana yaklaşık on dakika.",
       },
       {
         title: "M2 Metrosu",
@@ -201,7 +201,7 @@ const lateNightTranslations = {
       },
       {
         q: "Gece geç saatte Taksim yakınında nerede kebap yenir?",
-        a: "Cihangir'deki Kardeşler Kebap'ta. Taksim Meydanı'na beş dakika yürüme mesafesindeyiz; kebap, pide ve lahmacun her gün 02.00'ye kadar servis ediliyor.",
+        a: "Cihangir'deki Kardeşler Kebap'ta. Taksim Meydanı'na on dakika yürüme mesafesindeyiz; kebap, pide ve lahmacun her gün 02.00'ye kadar servis ediliyor.",
       },
       {
         q: "Paket servis hangi bölgelere var?",
@@ -221,7 +221,7 @@ const lateNightTranslations = {
       },
       {
         q: "Gece geç saatte Kardeşler'e nasıl gelinir?",
-        a: "Taksim Meydanı'ndan Sıraselviler Caddesi'nden beş dakika yürüyerek, M2 metrosuyla Taksim'e gelerek ya da Kabataş'tan F1 füniküleriyle meydana çıkıp aşağı yürüyerek.",
+        a: "Taksim Meydanı'ndan Sıraselviler Caddesi'nden on dakika yürüyerek, M2 metrosuyla Taksim'e gelerek ya da Kabataş'tan F1 füniküleriyle meydana çıkıp aşağı yürüyerek.",
       },
     ],
   },
@@ -231,18 +231,18 @@ const lateNightTranslations = {
   // ═══════════════════════════════════════════════════════════════
   ar: {
     metaTitle: "طعام آخر الليل قرب تقسيم: كباب في جيهانكير مفتوح حتى 2 فجرًا | كارديشلر كباب",
-    metaDescription: "جائع في آخر الليل وقريب من تقسيم؟ كارديشلر كباب في جيهانكير مفتوح كل يوم من 09:00 حتى 02:00 فجرًا، والمنيو كامل متاح حتى الإغلاق. كباب وبيدا ولحم بعجين بعد منتصف الليل، على بعد خمس دقائق مشيًا من ميدان تقسيم.",
+    metaDescription: "جائع في آخر الليل وقريب من تقسيم؟ كارديشلر كباب في جيهانكير مفتوح كل يوم من 09:00 حتى 02:00 فجرًا، والمنيو كامل متاح حتى الإغلاق. كباب وبيدا ولحم بعجين بعد منتصف الليل، على بعد عشر دقائق مشيًا من ميدان تقسيم.",
     badge: "مفتوح كل يوم حتى 2 فجرًا",
     h1: "كباب آخر الليل في جيهانكير، مفتوح حتى الثانية فجرًا",
     lead: "كارديشلر كباب في جيهانكير مفتوح كل يوم من 09:00 صباحًا حتى 02:00 فجرًا، والمنيو كامل متاح طوال هذه الساعات. الكباب والبيدا واللحم بعجين بعد منتصف الليل عندنا مثل وقت الغداء تمامًا، لا ينقص منه شيء.",
-    second: "إذا كنت تبحث عن مكان تأكل فيه بعد منتصف الليل قرب تقسيم، فأنت على بعد خمس دقائق مشيًا من ميدان تقسيم: انزل شارع سيراسيلفيلر باتجاه جيهانكير وستصل.",
+    second: "إذا كنت تبحث عن مكان تأكل فيه بعد منتصف الليل قرب تقسيم، فأنت على بعد عشر دقائق مشيًا من ميدان تقسيم: انزل شارع سيراسيلفيلر باتجاه جيهانكير وستصل.",
     btnMenu: "تصفح المنيو",
     btnDirections: "الاتجاهات",
     factsTitle: "باختصار",
     facts: [
       { label: "ساعات العمل", value: "كل يوم 09:00 – 02:00" },
       { label: "المطبخ", value: "المنيو كامل حتى 02:00" },
-      { label: "من ميدان تقسيم", value: "خمس دقائق مشيًا" },
+      { label: "من ميدان تقسيم", value: "عشر دقائق مشيًا" },
       { label: "الحجز", value: "من دون حجز" },
       { label: "التوصيل", value: "بيوغلو، شيشلي، بشكتاش، الفاتح" },
     ],
@@ -305,7 +305,7 @@ const lateNightTranslations = {
       },
       {
         q: "أين آكل الكباب بعد منتصف الليل قرب تقسيم؟",
-        a: "في كارديشلر كباب بجيهانكير، على بعد خمس دقائق من ميدان تقسيم. الكباب والبيدا واللحم بعجين ضمن المنيو الكامل الذي يُقدَّم كل يوم حتى 02:00.",
+        a: "في كارديشلر كباب بجيهانكير، على بعد عشر دقائق من ميدان تقسيم. الكباب والبيدا واللحم بعجين ضمن المنيو الكامل الذي يُقدَّم كل يوم حتى 02:00.",
       },
       {
         q: "هل يقلّ المنيو في آخر الليل؟",
@@ -329,7 +329,7 @@ const lateNightTranslations = {
       },
       {
         q: "كيف أصل إلى كارديشلر في آخر الليل؟",
-        a: "مشيًا خمس دقائق في شارع سيراسيلفيلر من ميدان تقسيم، أو بمترو M2 إلى تقسيم، أو بقطار F1 الجبلي من كاباتاش إلى تقسيم ثم النزول مشيًا من الميدان.",
+        a: "مشيًا عشر دقائق في شارع سيراسيلفيلر من ميدان تقسيم، أو بمترو M2 إلى تقسيم، أو بقطار F1 الجبلي من كاباتاش إلى تقسيم ثم النزول مشيًا من الميدان.",
       },
     ],
   },
@@ -343,14 +343,14 @@ const lateNightTranslations = {
     badge: "ОТКРЫТЫ КАЖДЫЙ ДЕНЬ ДО ДВУХ НОЧИ",
     h1: "Кебаб ночью в Джихангире: открыты до двух ночи",
     lead: "Kardeşler Kebap в Джихангире работает каждый день с 09:00 до 02:00, и всё это время можно заказать любое блюдо из меню. После полуночи кебаб, пиде и лахмаджун подают точно так же, как в обед.",
-    second: "Если ищете, где поесть после полуночи рядом с Таксимом, от площади до нас пять минут пешком: вниз по Сырасельвилер в сторону Джихангира.",
+    second: "Если ищете, где поесть после полуночи рядом с Таксимом, от площади до нас десять минут пешком: вниз по Сырасельвилер в сторону Джихангира.",
     btnMenu: "Меню",
     btnDirections: "Как добраться",
     factsTitle: "Вкратце",
     facts: [
       { label: "Часы работы", value: "Каждый день с 09:00 до 02:00" },
       { label: "Кухня", value: "Всё меню до 02:00" },
-      { label: "От площади Таксим", value: "5 минут пешком" },
+      { label: "От площади Таксим", value: "10 минут пешком" },
       { label: "Бронь", value: "Не нужна, заходите так" },
       { label: "Доставка", value: "Бейоглу, Шишли, Бешикташ, Фатих" },
     ],
@@ -437,7 +437,7 @@ const lateNightTranslations = {
       },
       {
         q: "Как до вас добраться ночью?",
-        a: "Пешком пять минут по Сырасельвилер от площади Таксим, на метро M2 до Таксима или на фуникулёре F1 из Кабаташа до Таксима и дальше пешком от площади.",
+        a: "Пешком десять минут по Сырасельвилер от площади Таксим, на метро M2 до Таксима или на фуникулёре F1 из Кабаташа до Таксима и дальше пешком от площади.",
       },
     ],
   },
@@ -447,18 +447,18 @@ const lateNightTranslations = {
   // ═══════════════════════════════════════════════════════════════
   fa: {
     metaTitle: "کباب آخر شب در جهانگیر، تا ۲ بامداد باز | کارداشلر کباب",
-    metaDescription: "نیمه‌شب گذشته و نزدیک تقسیم گرسنه‌اید؟ کارداشلر کباب در جهانگیر هر روز از ۰۹:۰۰ تا ۰۲:۰۰ بامداد باز است و منوی کامل تا لحظه تعطیلی سرو می‌شود. کباب، پیده و لاهماجون بعد از نیمه‌شب، پنج دقیقه پیاده از میدان تقسیم.",
+    metaDescription: "نیمه‌شب گذشته و نزدیک تقسیم گرسنه‌اید؟ کارداشلر کباب در جهانگیر هر روز از ۰۹:۰۰ تا ۰۲:۰۰ بامداد باز است و منوی کامل تا لحظه تعطیلی سرو می‌شود. کباب، پیده و لاهماجون بعد از نیمه‌شب، ده دقیقه پیاده از میدان تقسیم.",
     badge: "هر روز تا ۲ بامداد بازیم",
     h1: "کباب آخر شب در جهانگیر، تا ۲ بامداد",
     lead: "کارداشلر کباب در جهانگیر هر روز از ساعت ۰۹:۰۰ تا ۰۲:۰۰ بامداد باز است و منوی کامل در تمام این ساعت‌ها سرو می‌شود. کباب، پیده و لاهماجونی که بعد از نیمه‌شب می‌خورید، همان است که ظهر می‌خورید؛ چیزی از منو کم نمی‌شود.",
-    second: "اگر نیمه‌شب گذشته نزدیک تقسیم دنبال جایی برای غذا می‌گردید، ما پنج دقیقه پیاده با میدان تقسیم فاصله داریم؛ از خیابان سیراسلویلر سرازیر شوید به سمت جهانگیر.",
+    second: "اگر نیمه‌شب گذشته نزدیک تقسیم دنبال جایی برای غذا می‌گردید، ما ده دقیقه پیاده با میدان تقسیم فاصله داریم؛ از خیابان سیراسلویلر سرازیر شوید به سمت جهانگیر.",
     btnMenu: "دیدن منو",
     btnDirections: "مسیریابی",
     factsTitle: "در یک نگاه",
     facts: [
       { label: "ساعات کاری", value: "هر روز ۰۹:۰۰ تا ۰۲:۰۰" },
       { label: "آشپزخانه", value: "منوی کامل تا ۰۲:۰۰" },
-      { label: "از میدان تقسیم", value: "۵ دقیقه پیاده" },
+      { label: "از میدان تقسیم", value: "۱۰ دقیقه پیاده" },
       { label: "رزرو", value: "لازم نیست، سرزده بیایید" },
       { label: "ارسال", value: "بی‌اوغلو، شیشلی، بشیکتاش، فاتح" },
     ],
@@ -521,7 +521,7 @@ const lateNightTranslations = {
       },
       {
         q: "نیمه‌شب گذشته نزدیک تقسیم کجا کباب بخوریم؟",
-        a: "در کارداشلر کباب در جهانگیر، پنج دقیقه پیاده از میدان تقسیم. کباب، پیده و لاهماجون در منوی کاملی هستند که هر روز تا ۰۲:۰۰ سرو می‌شود.",
+        a: "در کارداشلر کباب در جهانگیر، ده دقیقه پیاده از میدان تقسیم. کباب، پیده و لاهماجون در منوی کاملی هستند که هر روز تا ۰۲:۰۰ سرو می‌شود.",
       },
       {
         q: "آخر شب منو کوچک‌تر می‌شود؟",
@@ -545,7 +545,7 @@ const lateNightTranslations = {
       },
       {
         q: "آخر شب چطور به کارداشلر برسم؟",
-        a: "از میدان تقسیم پنج دقیقه در خیابان سیراسلویلر پیاده بیایید، یا با متروی M2 تا تقسیم بیایید، یا از کاباتاش با فونیکولار F1 به تقسیم بروید و از میدان پایین بیایید.",
+        a: "از میدان تقسیم ده دقیقه در خیابان سیراسلویلر پیاده بیایید، یا با متروی M2 تا تقسیم بیایید، یا از کاباتاش با فونیکولار F1 به تقسیم بروید و از میدان پایین بیایید.",
       },
     ],
   },
@@ -555,18 +555,18 @@ const lateNightTranslations = {
   // ═══════════════════════════════════════════════════════════════
   fr: {
     metaTitle: "Manger tard près de Taksim : kebab à Cihangir, ouvert jusqu’à 2 h du matin | Kardeşler Kebap",
-    metaDescription: "Une petite faim après minuit, du côté de Taksim ? Kardeşler Kebap, à Cihangir, sert toute sa carte tous les jours de 09h00 à 02h00. Kebab, pide et lahmacun à cinq minutes à pied de la place Taksim.",
+    metaDescription: "Une petite faim après minuit, du côté de Taksim ? Kardeşler Kebap, à Cihangir, sert toute sa carte tous les jours de 09h00 à 02h00. Kebab, pide et lahmacun à dix minutes à pied de la place Taksim.",
     badge: "OUVERT TOUS LES JOURS JUSQU’À 2 H DU MATIN",
     h1: "Le kebab de nuit à Cihangir, jusqu’à 2 h du matin",
     lead: "À Cihangir, Kardeşler Kebap ouvre tous les jours de 09h00 à 02h00, et la cuisine sert toute la carte jusqu’au bout. Après minuit, le kebab, le pide et le lahmacun arrivent exactement comme à midi.",
-    second: "Si vous cherchez où manger un morceau après minuit près de Taksim, c’est à cinq minutes à pied de la place : on descend l’avenue Sıraselviler vers Cihangir.",
+    second: "Si vous cherchez où manger un morceau après minuit près de Taksim, c’est à dix minutes à pied de la place : on descend l’avenue Sıraselviler vers Cihangir.",
     btnMenu: "La carte",
     btnDirections: "Itinéraire",
     factsTitle: "En bref",
     facts: [
       { label: "Horaires", value: "Tous les jours, 09h00 – 02h00" },
       { label: "Cuisine", value: "Toute la carte jusqu’à 02h00" },
-      { label: "Depuis la place Taksim", value: "5 minutes à pied" },
+      { label: "Depuis la place Taksim", value: "10 minutes à pied" },
       { label: "Réservation", value: "Sans réservation" },
       { label: "Livraison", value: "Beyoğlu, Şişli, Beşiktaş, Fatih" },
     ],
@@ -599,7 +599,7 @@ const lateNightTranslations = {
     routes: [
       {
         title: "À pied depuis la place Taksim",
-        text: "Dos au monument de la République, descendez l’avenue Sıraselviler vers Cihangir. Le restaurant est dans Firuzağa Camii Sok., à cinq minutes environ de la place.",
+        text: "Dos au monument de la République, descendez l’avenue Sıraselviler vers Cihangir. Le restaurant est dans Firuzağa Camii Sok., à dix minutes environ de la place.",
       },
       {
         title: "Métro M2",
@@ -629,7 +629,7 @@ const lateNightTranslations = {
       },
       {
         q: "Où manger un kebab après minuit près de Taksim ?",
-        a: "Chez Kardeşler Kebap, à Cihangir, à cinq minutes de la place Taksim. Kebab, pide et lahmacun sont à la carte complète, servie tous les jours jusqu’à 02h00.",
+        a: "Chez Kardeşler Kebap, à Cihangir, à dix minutes de la place Taksim. Kebab, pide et lahmacun sont à la carte complète, servie tous les jours jusqu’à 02h00.",
       },
       {
         q: "La carte est-elle réduite le soir tard ?",
@@ -653,7 +653,7 @@ const lateNightTranslations = {
       },
       {
         q: "Comment venir chez vous tard le soir ?",
-        a: "À pied, cinq minutes par l’avenue Sıraselviler depuis la place Taksim ; en métro M2 jusqu’à Taksim ; ou en funiculaire F1 de Kabataş à Taksim, puis à pied depuis la place.",
+        a: "À pied, dix minutes par l’avenue Sıraselviler depuis la place Taksim ; en métro M2 jusqu’à Taksim ; ou en funiculaire F1 de Kabataş à Taksim, puis à pied depuis la place.",
       },
     ],
   },
@@ -707,7 +707,7 @@ const lateNightTranslations = {
     routes: [
       {
         title: "Zu Fuß vom Taksim-Platz",
-        text: "Vom Republikdenkmal die Sıraselviler-Allee hinunter Richtung Cihangir. Das Restaurant liegt in der Firuzağa Camii Sok., rund fünf Minuten vom Platz.",
+        text: "Vom Republikdenkmal die Sıraselviler-Allee hinunter Richtung Cihangir. Das Restaurant liegt in der Firuzağa Camii Sok., rund zehn Minuten vom Platz.",
       },
       {
         title: "Metro M2",
@@ -775,14 +775,14 @@ const lateNightTranslations = {
     badge: "APERTO TUTTI I GIORNI FINO ALLE 2 DI NOTTE",
     h1: "Kebab a Cihangir, aperto fino alle 2 di notte",
     lead: "Kardeşler Kebap, a Cihangir, è aperto tutti i giorni dalle 09:00 alle 02:00, con la cucina che serve tutto il menu fino alla chiusura. Dopo mezzanotte, kebab, pide e lahmacun arrivano come a pranzo.",
-    second: "Se cercate dove mangiare qualcosa dopo mezzanotte vicino a Taksim, da piazza Taksim sono cinque minuti a piedi, due passi: si scende lungo viale Sıraselviler verso Cihangir.",
+    second: "Se cercate dove mangiare qualcosa dopo mezzanotte vicino a Taksim, da piazza Taksim sono dieci minuti a piedi, due passi: si scende lungo viale Sıraselviler verso Cihangir.",
     btnMenu: "Il menu",
     btnDirections: "Come arrivare",
     factsTitle: "In breve",
     facts: [
       { label: "Orari", value: "Tutti i giorni 09:00 – 02:00" },
       { label: "Cucina", value: "Tutto il menu fino alle 02:00" },
-      { label: "Da piazza Taksim", value: "5 minuti a piedi" },
+      { label: "Da piazza Taksim", value: "10 minuti a piedi" },
       { label: "Prenotazione", value: "Non serve, entrate pure" },
       { label: "Consegna", value: "Beyoğlu, Şişli, Beşiktaş, Fatih" },
     ],
@@ -815,7 +815,7 @@ const lateNightTranslations = {
     routes: [
       {
         title: "A piedi da piazza Taksim",
-        text: "Dal Monumento alla Repubblica scendete lungo viale Sıraselviler verso Cihangir. Il ristorante è in Firuzağa Camii Sok., a circa cinque minuti dalla piazza.",
+        text: "Dal Monumento alla Repubblica scendete lungo viale Sıraselviler verso Cihangir. Il ristorante è in Firuzağa Camii Sok., a circa dieci minuti dalla piazza.",
       },
       {
         title: "Metro M2",
@@ -845,7 +845,7 @@ const lateNightTranslations = {
       },
       {
         q: "Dove si mangia un kebab dopo mezzanotte vicino a Taksim?",
-        a: "Da Kardeşler Kebap, a Cihangir, a cinque minuti da piazza Taksim. Kebab, pide e lahmacun sono nel menu completo, servito tutti i giorni fino alle 02:00.",
+        a: "Da Kardeşler Kebap, a Cihangir, a dieci minuti da piazza Taksim. Kebab, pide e lahmacun sono nel menu completo, servito tutti i giorni fino alle 02:00.",
       },
       {
         q: "Il menu si riduce a tarda notte?",
@@ -869,7 +869,7 @@ const lateNightTranslations = {
       },
       {
         q: "Come arrivo da voi a tarda sera?",
-        a: "A piedi, cinque minuti lungo viale Sıraselviler da piazza Taksim; con la metro M2 fino a Taksim; o con la funicolare F1 da Kabataş a Taksim e poi a piedi dalla piazza.",
+        a: "A piedi, dieci minuti lungo viale Sıraselviler da piazza Taksim; con la metro M2 fino a Taksim; o con la funicolare F1 da Kabataş a Taksim e poi a piedi dalla piazza.",
       },
     ],
   },
@@ -879,18 +879,18 @@ const lateNightTranslations = {
   // ═══════════════════════════════════════════════════════════════
   es: {
     metaTitle: "Comer de madrugada en Estambul: kebab en Cihangir abierto hasta las 2 | Kardeşler Kebap",
-    metaDescription: "¿Hambre de madrugada cerca de Taksim? Kardeşler Kebap, en Cihangir, abre todos los días de 09:00 a 02:00 y sirve la carta entera hasta cerrar. Kebab, pide y lahmacun a cinco minutos a pie de la plaza Taksim.",
+    metaDescription: "¿Hambre de madrugada cerca de Taksim? Kardeşler Kebap, en Cihangir, abre todos los días de 09:00 a 02:00 y sirve la carta entera hasta cerrar. Kebab, pide y lahmacun a diez minutos a pie de la plaza Taksim.",
     badge: "ABIERTO TODOS LOS DÍAS HASTA LAS 2 DE LA MADRUGADA",
     h1: "Kebab de madrugada en Cihangir, hasta las 2",
     lead: "Kardeşler Kebap, en Cihangir, abre todos los días de 09:00 a 02:00, y la cocina sirve la carta entera hasta cerrar. Pasada la medianoche, el kebab, el pide y el lahmacun salen igual que al mediodía.",
-    second: "Si buscas dónde comer algo de madrugada cerca de Taksim, estamos a cinco minutos a pie de la plaza, bajando por la avenida Sıraselviler hacia Cihangir.",
+    second: "Si buscas dónde comer algo de madrugada cerca de Taksim, estamos a diez minutos a pie de la plaza, bajando por la avenida Sıraselviler hacia Cihangir.",
     btnMenu: "La carta",
     btnDirections: "Cómo llegar",
     factsTitle: "De un vistazo",
     facts: [
       { label: "Horario", value: "Todos los días, 09:00 – 02:00" },
       { label: "Cocina", value: "La carta entera hasta las 02:00" },
-      { label: "Desde la plaza Taksim", value: "5 minutos a pie" },
+      { label: "Desde la plaza Taksim", value: "10 minutos a pie" },
       { label: "Reserva", value: "Sin reserva" },
       { label: "Reparto", value: "Beyoğlu, Şişli, Beşiktaş, Fatih" },
     ],
@@ -923,7 +923,7 @@ const lateNightTranslations = {
     routes: [
       {
         title: "Andando desde la plaza Taksim",
-        text: "Desde el Monumento a la República, bajad por la avenida Sıraselviler hacia Cihangir. El restaurante está en Firuzağa Camii Sok., a unos cinco minutos de la plaza.",
+        text: "Desde el Monumento a la República, bajad por la avenida Sıraselviler hacia Cihangir. El restaurante está en Firuzağa Camii Sok., a unos diez minutos de la plaza.",
       },
       {
         title: "Metro M2",
@@ -953,7 +953,7 @@ const lateNightTranslations = {
       },
       {
         q: "¿Dónde se puede comer kebab de madrugada cerca de Taksim?",
-        a: "En Kardeşler Kebap, en Cihangir, a cinco minutos de la plaza Taksim. El kebab, el pide y el lahmacun están en la carta completa, que se sirve todos los días hasta las 02:00.",
+        a: "En Kardeşler Kebap, en Cihangir, a diez minutos de la plaza Taksim. El kebab, el pide y el lahmacun están en la carta completa, que se sirve todos los días hasta las 02:00.",
       },
       {
         q: "¿La carta se reduce de madrugada?",
@@ -977,7 +977,7 @@ const lateNightTranslations = {
       },
       {
         q: "¿Cómo llego hasta vosotros de noche?",
-        a: "Andando cinco minutos por la avenida Sıraselviler desde la plaza Taksim, en metro M2 hasta Taksim, o en el funicular F1 de Kabataş a Taksim y luego andando desde la plaza.",
+        a: "Andando diez minutos por la avenida Sıraselviler desde la plaza Taksim, en metro M2 hasta Taksim, o en el funicular F1 de Kabataş a Taksim y luego andando desde la plaza.",
       },
     ],
   },
@@ -987,18 +987,18 @@ const lateNightTranslations = {
   // ═══════════════════════════════════════════════════════════════
   zh: {
     metaTitle: "塔克西姆附近深夜美食：吉汉吉尔烤肉营业到凌晨2点 | Kardeşler Kebap",
-    metaDescription: "半夜在塔克西姆附近饿了？Kardeşler Kebap 位于吉汉吉尔，每天 09:00 到凌晨 02:00 营业，全菜单供应到打烊。过午夜也能吃烤肉、皮塔饼和土耳其薄饼，从塔克西姆广场走路5分钟。",
+    metaDescription: "半夜在塔克西姆附近饿了？Kardeşler Kebap 位于吉汉吉尔，每天 09:00 到凌晨 02:00 营业，全菜单供应到打烊。过午夜也能吃烤肉、皮塔饼和土耳其薄饼，从塔克西姆广场走路10分钟。",
     badge: "每天营业到凌晨2点",
     h1: "吉汉吉尔的夜宵烤肉，营业到凌晨2点",
     lead: "Kardeşler Kebap 位于吉汉吉尔，每天早上 09:00 营业到凌晨 02:00，整段时间全菜单照常供应。半夜来吃的烤肉、皮塔饼和土耳其薄饼，跟中午吃的一模一样。",
-    second: "想在塔克西姆附近找个吃夜宵的地方，从塔克西姆广场沿 Sıraselviler 大道往吉汉吉尔方向走，走路5分钟就到。",
+    second: "想在塔克西姆附近找个吃夜宵的地方，从塔克西姆广场沿 Sıraselviler 大道往吉汉吉尔方向走，走路10分钟就到。",
     btnMenu: "看菜单",
     btnDirections: "怎么走",
     factsTitle: "一目了然",
     facts: [
       { label: "营业时间", value: "每天 09:00 – 02:00" },
       { label: "厨房", value: "全菜单供应到 02:00" },
-      { label: "离塔克西姆广场", value: "走路5分钟" },
+      { label: "离塔克西姆广场", value: "走路10分钟" },
       { label: "订位", value: "不用订位，直接来" },
       { label: "外送", value: "贝伊奥卢、希什利、贝西克塔斯、法蒂赫" },
     ],
@@ -1031,7 +1031,7 @@ const lateNightTranslations = {
     routes: [
       {
         title: "从塔克西姆广场走过来",
-        text: "背对共和国纪念碑，沿 Sıraselviler 大道往吉汉吉尔方向走。餐厅在 Firuzağa Camii Sok. 街上，离广场走路大约5分钟。",
+        text: "背对共和国纪念碑，沿 Sıraselviler 大道往吉汉吉尔方向走。餐厅在 Firuzağa Camii Sok. 街上，离广场走路大约10分钟。",
       },
       {
         title: "地铁 M2 线",
@@ -1061,7 +1061,7 @@ const lateNightTranslations = {
       },
       {
         q: "半夜在塔克西姆附近哪里能吃烤肉？",
-        a: "吉汉吉尔的 Kardeşler Kebap，离塔克西姆广场走路5分钟。烤肉、皮塔饼和土耳其薄饼都在全菜单里，每天供应到 02:00。",
+        a: "吉汉吉尔的 Kardeşler Kebap，离塔克西姆广场走路10分钟。烤肉、皮塔饼和土耳其薄饼都在全菜单里，每天供应到 02:00。",
       },
       {
         q: "到了晚上菜单会变少吗？",
@@ -1085,7 +1085,7 @@ const lateNightTranslations = {
       },
       {
         q: "大半夜怎么到你们店？",
-        a: "从塔克西姆广场沿 Sıraselviler 大道走路5分钟；坐地铁 M2 线到塔克西姆；或者从卡巴塔什坐 F1 缆车到塔克西姆，再从广场走下来。",
+        a: "从塔克西姆广场沿 Sıraselviler 大道走路10分钟；坐地铁 M2 线到塔克西姆；或者从卡巴塔什坐 F1 缆车到塔克西姆，再从广场走下来。",
       },
     ],
   },
@@ -1095,18 +1095,18 @@ const lateNightTranslations = {
   // ═══════════════════════════════════════════════════════════════
   ko: {
     metaTitle: "탁심 근처 야식: 지한기르 케밥, 새벽 2시까지 영업 | Kardeşler Kebap",
-    metaDescription: "밤늦게 탁심 근처에서 출출하다면? 지한기르 Kardeşler Kebap은 매일 09:00부터 새벽 02:00까지 영업하고, 전체 메뉴를 마감까지 냅니다. 자정이 넘어도 케밥, 피데, 라흐마준을 탁심 광장에서 걸어서 5분 거리에서 드실 수 있어요.",
+    metaDescription: "밤늦게 탁심 근처에서 출출하다면? 지한기르 Kardeşler Kebap은 매일 09:00부터 새벽 02:00까지 영업하고, 전체 메뉴를 마감까지 냅니다. 자정이 넘어도 케밥, 피데, 라흐마준을 탁심 광장에서 걸어서 10분 거리에서 드실 수 있어요.",
     badge: "매일 새벽 2시까지 영업",
     h1: "지한기르 야식 케밥, 새벽 2시까지",
     lead: "지한기르 Kardeşler Kebap은 매일 09:00부터 새벽 02:00까지 영업하고, 그 시간 내내 전체 메뉴를 냅니다. 자정이 넘어 드시는 케밥, 피데, 라흐마준이 점심때와 똑같아요.",
-    second: "자정이 넘어 탁심 근처에서 야식 먹을 곳을 찾으신다면, 탁심 광장에서 걸어서 5분 거리예요. Sıraselviler 거리를 따라 지한기르 쪽으로 내려오시면 됩니다.",
+    second: "자정이 넘어 탁심 근처에서 야식 먹을 곳을 찾으신다면, 탁심 광장에서 걸어서 10분 거리예요. Sıraselviler 거리를 따라 지한기르 쪽으로 내려오시면 됩니다.",
     btnMenu: "메뉴 보기",
     btnDirections: "길 찾기",
     factsTitle: "한눈에 보기",
     facts: [
       { label: "영업시간", value: "매일 09:00 – 02:00" },
       { label: "주방", value: "전체 메뉴 새벽 02:00까지" },
-      { label: "탁심 광장에서", value: "걸어서 5분" },
+      { label: "탁심 광장에서", value: "걸어서 10분" },
       { label: "예약", value: "예약 없이 그냥 오세요" },
       { label: "배달", value: "베요을루, 시슐리, 베식타시, 파티흐" },
     ],
@@ -1139,7 +1139,7 @@ const lateNightTranslations = {
     routes: [
       {
         title: "탁심 광장에서 걸어오기",
-        text: "공화국 기념비를 등지고 Sıraselviler 거리를 따라 지한기르 쪽으로 내려오세요. 식당은 Firuzağa Camii Sok.에 있고, 광장에서 걸어서 5분쯤 걸려요.",
+        text: "공화국 기념비를 등지고 Sıraselviler 거리를 따라 지한기르 쪽으로 내려오세요. 식당은 Firuzağa Camii Sok.에 있고, 광장에서 걸어서 10분쯤 걸려요.",
       },
       {
         title: "지하철 M2",
@@ -1169,7 +1169,7 @@ const lateNightTranslations = {
       },
       {
         q: "자정이 넘어 탁심 근처에서 케밥은 어디서 먹어요?",
-        a: "탁심 광장에서 걸어서 5분 거리, 지한기르 Kardeşler Kebap에서요. 케밥, 피데, 라흐마준 모두 전체 메뉴에 있고 매일 새벽 02:00까지 냅니다.",
+        a: "탁심 광장에서 걸어서 10분 거리, 지한기르 Kardeşler Kebap에서요. 케밥, 피데, 라흐마준 모두 전체 메뉴에 있고 매일 새벽 02:00까지 냅니다.",
       },
       {
         q: "밤늦으면 메뉴가 줄어드나요?",
@@ -1193,7 +1193,7 @@ const lateNightTranslations = {
       },
       {
         q: "밤늦게 어떻게 가면 돼요?",
-        a: "탁심 광장에서 Sıraselviler 거리를 따라 걸어서 5분, 지하철 M2를 타고 탁심까지, 또는 카바타쉬에서 F1 푸니쿨라로 탁심에 올라와 광장에서 걸어 내려오시면 돼요.",
+        a: "탁심 광장에서 Sıraselviler 거리를 따라 걸어서 10분, 지하철 M2를 타고 탁심까지, 또는 카바타쉬에서 F1 푸니쿨라로 탁심에 올라와 광장에서 걸어 내려오시면 돼요.",
       },
     ],
   },
