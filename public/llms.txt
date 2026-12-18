@@ -14,13 +14,13 @@
 ## Pages
 
 - [Home](https://www.kardeslercihangir.com/): restaurant overview, signature dishes, reviews
-- [Menu](https://www.kardeslercihangir.com/menu): full menu with categories, photos and prices
-- [Turkish breakfast in Cihangir](https://www.kardeslercihangir.com/turkish-breakfast-cihangir): serpme breakfast details
-- [Best kebab near Taksim](https://www.kardeslercihangir.com/best-kebab-taksim): kebab selection and location guide
-- [Late night food in Taksim](https://www.kardeslercihangir.com/late-night-food-taksim): open until 02:00
-- [Delivery areas](https://www.kardeslercihangir.com/delivery-areas): neighbourhoods served
-- [About](https://www.kardeslercihangir.com/about): story since 1998
-- [Contact](https://www.kardeslercihangir.com/contact): address, phone, directions
+- [Menu](https://www.kardeslercihangir.com/en/menu): full menu with categories, photos and prices
+- [Turkish breakfast in Cihangir](https://www.kardeslercihangir.com/en/turkish-breakfast-cihangir): serpme breakfast details
+- [Best kebab near Taksim](https://www.kardeslercihangir.com/en/best-kebab-taksim): kebab selection and location guide
+- [Late night food in Taksim](https://www.kardeslercihangir.com/en/late-night-food-taksim): open until 02:00
+- [Delivery areas](https://www.kardeslercihangir.com/en/delivery-areas): neighbourhoods served
+- [About](https://www.kardeslercihangir.com/en/about): story since 1998
+- [Contact](https://www.kardeslercihangir.com/en/contact): address, phone, directions
 
 ## Localized menus
 

@@ -9,7 +9,7 @@ export default function Footer({ lang = "tr", t = {} }) {
   const fc = t.footer || {};
 
 
-  const kvkkHref = lang === "en" ? "/kvkk" : `/${lang}/kvkk`;
+  const kvkkHref = `/${lang}/kvkk`;
 
   const guideHref = {
     tr: "/tr/best-kebab-taksim",
@@ -22,8 +22,8 @@ export default function Footer({ lang = "tr", t = {} }) {
     es: "/es/best-kebab-taksim",
     zh: "/zh/best-kebab-taksim",
     ko: "/ko/best-kebab-taksim",
-    en: "/best-kebab-taksim",
-  }[lang] || (lang === "en" ? "/best-kebab-taksim" : `/${lang}/best-kebab-taksim`);
+    en: "/en/best-kebab-taksim",
+  }[lang] || `/${lang}/best-kebab-taksim`;
 
   const isRTL = lang === "ar" || lang === "fa";
   const ArrowIcon = isRTL ? ChevronLeft : ChevronRight;
@@ -70,7 +70,7 @@ export default function Footer({ lang = "tr", t = {} }) {
             <ul className="space-y-2.5 text-xs sm:text-sm">
               <li>
                 <Link
-                  href="/"
+                  href={`/${lang}`}
                   className="text-[#514A3C] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
                 >
                   <ArrowIcon size={13} className="text-[#6E4F1A]" />
@@ -90,7 +90,7 @@ export default function Footer({ lang = "tr", t = {} }) {
               </li>
               <li>
                 <Link
-                  href="/menu"
+                  href={`/${lang}/menu`}
                   className="text-[#514A3C] hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
                 >
                   <ArrowIcon size={13} className="text-[#6E4F1A]" />
@@ -131,7 +131,7 @@ export default function Footer({ lang = "tr", t = {} }) {
               <li>
                 <Link
                   href={
-                    { tr: "/tr/turkish-breakfast-cihangir", ar: "/ar/turkish-breakfast-cihangir", ru: "/ru/turkish-breakfast-cihangir", fa: "/fa/turkish-breakfast-cihangir", fr: "/fr/turkish-breakfast-cihangir", de: "/de/turkish-breakfast-cihangir", it: "/it/turkish-breakfast-cihangir", es: "/es/turkish-breakfast-cihangir", zh: "/zh/turkish-breakfast-cihangir", ko: "/ko/turkish-breakfast-cihangir", en: "/turkish-breakfast-cihangir" }[lang] || "/turkish-breakfast-cihangir"
+                    { tr: "/tr/turkish-breakfast-cihangir", ar: "/ar/turkish-breakfast-cihangir", ru: "/ru/turkish-breakfast-cihangir", fa: "/fa/turkish-breakfast-cihangir", fr: "/fr/turkish-breakfast-cihangir", de: "/de/turkish-breakfast-cihangir", it: "/it/turkish-breakfast-cihangir", es: "/es/turkish-breakfast-cihangir", zh: "/zh/turkish-breakfast-cihangir", ko: "/ko/turkish-breakfast-cihangir", en: "/en/turkish-breakfast-cihangir" }[lang] || `/${lang}/turkish-breakfast-cihangir`
                   }
                   className="text-[#6E4F1A] font-bold hover:text-[#2B2620] transition-colors inline-flex items-center gap-1.5 group"
                 >
@@ -175,7 +175,7 @@ export default function Footer({ lang = "tr", t = {} }) {
               </li>
               <li>
                 <Link
-                  href="/about"
+                  href={`/${lang}/about`}
                   className="text-[#514A3C] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
                 >
                   <ArrowIcon size={13} className="text-[#6E4F1A]" />
@@ -195,7 +195,7 @@ export default function Footer({ lang = "tr", t = {} }) {
               </li>
               <li>
                 <Link
-                  href="/contact"
+                  href={`/${lang}/contact`}
                   className="text-[#514A3C] hover:text-[#2B2620] font-medium transition-colors inline-flex items-center gap-1.5 group"
                 >
                   <ArrowIcon size={13} className="text-[#6E4F1A]" />

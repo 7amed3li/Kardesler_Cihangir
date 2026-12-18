@@ -85,19 +85,19 @@ export default function HeaderActions({ labels, guideHref, breakfastHref, lang =
         {isMenuOpen && (
           <div className="absolute end-0 mt-2 w-56 rounded-md bg-[#F7F2E7] border border-[#9C7A3F]/30 shadow-lg overflow-hidden z-50 animate-fadeIn">
             <div className="py-2 flex flex-col">
-              <Link prefetch={false} href="/" onClick={() => setIsMenuOpen(false)} className={itemClass}>
+              <Link prefetch={false} href={`/${lang}`} onClick={() => setIsMenuOpen(false)} className={itemClass}>
                 <House size={18} className="text-[#4E5F4C]" />
                 <span style={{ fontFamily: "var(--font-cairo)" }}>{labels.home}</span>
               </Link>
-              <Link prefetch={false} href="/menu" onClick={() => setIsMenuOpen(false)} className={itemClass}>
+              <Link prefetch={false} href={`/${lang}/menu`} onClick={() => setIsMenuOpen(false)} className={itemClass}>
                 <BookOpen size={18} className="text-[#4E5F4C]" />
                 <span style={{ fontFamily: "var(--font-cairo)" }}>{labels.menu}</span>
               </Link>
-              <Link prefetch={false} href="/about" onClick={() => setIsMenuOpen(false)} className={itemClass}>
+              <Link prefetch={false} href={`/${lang}/about`} onClick={() => setIsMenuOpen(false)} className={itemClass}>
                 <Info size={18} className="text-[#4E5F4C]" />
                 <span style={{ fontFamily: "var(--font-cairo)" }}>{labels.about}</span>
               </Link>
-              <Link prefetch={false} href="/contact" onClick={() => setIsMenuOpen(false)} className={itemClass}>
+              <Link prefetch={false} href={`/${lang}/contact`} onClick={() => setIsMenuOpen(false)} className={itemClass}>
                 <Phone size={18} className="text-[#4E5F4C]" />
                 <span style={{ fontFamily: "var(--font-cairo)" }}>{labels.contact}</span>
               </Link>

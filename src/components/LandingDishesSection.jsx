@@ -860,7 +860,7 @@ export default function LandingDishesSection({ currentLocale = "ar" }) {
         {/* View Full Menu CTA */}
         <div className="text-center pt-2">
           <Link
-            href="/menu"
+            href={`/${currentLocale}/menu`}
             className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-8 py-3.5 rounded-md bg-[#4E5F4C] hover:bg-[#3D4B3B] text-[#EAF0E6] font-bold text-xs uppercase tracking-wider transition-colors shadow-sm"
           >
             <span>{labels.viewFullMenu}</span>

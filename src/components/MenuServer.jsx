@@ -228,7 +228,7 @@ export default async function MenuServer({ lang = "tr" }) {
   let prices = {};
   try { prices = await getLivePricesMap(); } catch (_) { prices = {}; }
   const firstCategory = menuData[0].id;
-  const breakfastHref = lang === "tr" ? "/turkish-breakfast-cihangir" : `/${lang}/turkish-breakfast-cihangir`;
+  const breakfastHref = `/${lang}/turkish-breakfast-cihangir`;
   const filters = [
     { id: "signature", label: t.signature || "Signature" },
     { id: "vegetarian", label: t.vegetarian || "Vegetarian" },

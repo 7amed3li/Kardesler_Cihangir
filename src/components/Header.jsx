@@ -10,8 +10,8 @@ export default function Header({ lang = "tr", t = {} }) {
     ru: "/ru/best-kebab-taksim",
     fa: "/fa/best-kebab-taksim",
     fr: "/fr/best-kebab-taksim",
-    tr: "/best-kebab-taksim",
-  }[lang] || "/best-kebab-taksim";
+    tr: "/tr/best-kebab-taksim",
+  }[lang] || `/${lang}/best-kebab-taksim`;
 
   const breakfastHref = {
     en: "/en/turkish-breakfast-cihangir",
@@ -24,8 +24,8 @@ export default function Header({ lang = "tr", t = {} }) {
     de: "/de/turkish-breakfast-cihangir",
     zh: "/zh/turkish-breakfast-cihangir",
     ko: "/ko/turkish-breakfast-cihangir",
-    tr: "/turkish-breakfast-cihangir",
-  }[lang] || "/turkish-breakfast-cihangir";
+    tr: "/tr/turkish-breakfast-cihangir",
+  }[lang] || `/${lang}/turkish-breakfast-cihangir`;
 
   const getNavLabel = (key) => {
     if (key === "home") {
@@ -136,7 +136,7 @@ export default function Header({ lang = "tr", t = {} }) {
   return (
     <header className="sticky top-0 z-40 w-full bg-[#F7F2E7] border-b-2 border-[#9C7A3F]/35 shadow-xs overflow-visible animate-fadeIn">
       <div className="max-w-5xl mx-auto px-3 sm:px-4 h-15 flex items-center justify-between">
-        <Link prefetch={false} href="/" className="flex items-center gap-2.5 hover:opacity-90 transition-opacity shrink-0 group">
+        <Link prefetch={false} href={`/${lang}`} className="flex items-center gap-2.5 hover:opacity-90 transition-opacity shrink-0 group">
           <div className="relative w-12 h-12 sm:w-14 sm:h-14 shrink-0 flex items-center justify-center">
             <Image
               src="/logo.webp"

@@ -146,7 +146,7 @@ export default function NotFound() {
         {/* Quick Action Buttons */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4">
           <Link
-            href="/menu"
+            href={`/${lang}/menu`}
             className="flex items-center justify-center gap-2 px-5 py-3.5 rounded-md bg-[#4E5F4C] hover:bg-[#3D4B3B] text-[#EAF0E6] font-bold text-xs uppercase tracking-wider transition-colors shadow-sm"
           >
             <Utensils size={17} />
@@ -154,7 +154,7 @@ export default function NotFound() {
           </Link>
 
           <Link
-            href="/"
+            href={`/${lang}`}
             className="flex items-center justify-center gap-2 px-5 py-3.5 rounded-md bg-[#F7F2E7] hover:bg-[#EDE3CE] border border-[#9C7A3F]/30 text-[#2B2620] font-bold text-xs uppercase tracking-wider transition-colors"
           >
             <Home size={17} />
@@ -175,7 +175,7 @@ export default function NotFound() {
           </a>
           <span className="opacity-30">&bull;</span>
           <Link
-            href="/contact"
+            href={`/${lang}/contact`}
             className="flex items-center gap-1.5 hover:text-gold transition-colors"
           >
             <MapPin size={15} className="text-copper" />
