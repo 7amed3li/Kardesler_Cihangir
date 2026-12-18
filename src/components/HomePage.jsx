@@ -270,7 +270,7 @@ export default function HomePage({ lang = "tr" }) {
           {/* Elegant CTAs */}
           <div className="pt-6 flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-md mx-auto">
             <Link prefetch={false}
-              href={timeBasedHero === "breakfast" ? "/menu?category=kahvalti" : "/menu"}
+              href={timeBasedHero === "breakfast" ? `/${lang}/menu?category=kahvalti` : `/${lang}/menu`}
               className="w-full sm:w-auto min-h-[56px] px-10 bg-[#4E5F4C] hover:bg-[#3D4B3B] text-[#EAF0E6] font-bold text-xs sm:text-sm tracking-widest uppercase rounded-full transition-all duration-300 shadow-lg hover:shadow-xl inline-flex items-center justify-center gap-3 group"
             >
               <span>

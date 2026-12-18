@@ -11,7 +11,7 @@ export default function DeepMenuSchema({ locale = "en" }) {
   
   const baseUrl = "https://kardeslercihangir.com";
   // The locale-specific menu path
-  const localePath = locale === "en" ? "/menu" : `/${locale}/menu`;
+  const localePath = `/${locale}/menu`;
   const menuUrl = `${baseUrl}${localePath}`;
 
   // Build the hasMenuSection array
