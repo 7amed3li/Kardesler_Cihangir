@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ChevronLeft } from "lucide-react";
 import { getLivePricesMap } from "@/lib/services/priceService";
+import { formatPrice } from "@/lib/formatPrice";
 
 import tr from "@/i18n/menu/tr.json";
 import en from "@/i18n/menu/en.json";
@@ -82,14 +83,14 @@ export async function generateMetadata({ params }) {
   const siteUrl = RESTAURANT_INFO.siteUrl;
 
   const alternates = {
-    canonical: `${siteUrl}/${lang}/dish/${id}`,
+    canonical: lang === "tr" ? `${siteUrl}/dish/${id}` : `${siteUrl}/${lang}/dish/${id}`,
     languages: {
-      "x-default": `${siteUrl}/tr/dish/${id}`,
+      "x-default": `${siteUrl}/dish/${id}`,
     }
   };
-  
+
   Object.keys(translations).forEach(l => {
-    alternates.languages[l] = `${siteUrl}/${l}/dish/${id}`;
+    alternates.languages[l] = l === "tr" ? `${siteUrl}/dish/${id}` : `${siteUrl}/${l}/dish/${id}`;
   });
 
   const seoPrefix = {
@@ -113,7 +114,7 @@ export async function generateMetadata({ params }) {
     openGraph: {
       title: seoTitle,
       description: seoDesc,
-      url: `${siteUrl}/${lang}/dish/${id}`,
+      url: lang === "tr" ? `${siteUrl}/dish/${id}` : `${siteUrl}/${lang}/dish/${id}`,
       images: itemData.image ? [{ url: `${siteUrl}${itemData.image}` }] : [],
     }
   };
@@ -178,7 +179,7 @@ export default async function DishPage({ params }) {
                 {itemName}
               </h1>
               <span className="shrink-0 text-xl font-bold text-[#6E4F1A] bg-[#EDE3CE] px-3 py-1 rounded-md border border-[#9C7A3F]/30" style={{ fontFamily: "var(--font-inter)" }}>
-                {displayPrice} ₺
+                {formatPrice(displayPrice, lang)}
               </span>
             </div>
             

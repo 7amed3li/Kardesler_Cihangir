@@ -39,12 +39,12 @@ export async function generateMetadata({ params }) {
     title: currentTitle,
     description: currentDesc,
     alternates: {
-      canonical: `${siteUrl}/${lang}/menu`,
+      canonical: lang === "tr" ? `${siteUrl}/menu` : `${siteUrl}/${lang}/menu`,
       languages: {
         "x-default": `${siteUrl}/menu`,
         en: `${siteUrl}/en/menu`,
         ar: `${siteUrl}/ar/menu`,
-        tr: `${siteUrl}/tr/menu`,
+        tr: `${siteUrl}/menu`,
         ru: `${siteUrl}/ru/menu`,
         fa: `${siteUrl}/fa/menu`,
         fr: `${siteUrl}/fr/menu`,
@@ -58,7 +58,7 @@ export async function generateMetadata({ params }) {
     openGraph: {
       title: currentTitle,
       description: currentDesc,
-      url: `${siteUrl}/${lang}/menu`,
+      url: lang === "tr" ? `${siteUrl}/menu` : `${siteUrl}/${lang}/menu`,
       type: "website"
     }
   };

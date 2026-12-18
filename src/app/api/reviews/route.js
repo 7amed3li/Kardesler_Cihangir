@@ -86,7 +86,7 @@ export async function GET() {
         name: "Google Maps",
         rating: liveGoogleRating,
         reviewsCount: liveGoogleCount,
-        link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
+        link: "https://search.google.com/local/reviews?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g",
         writeReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
         color: "#4285F4",
         badgeBg: "rgba(66, 133, 244, 0.12)",

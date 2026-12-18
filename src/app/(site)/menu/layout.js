@@ -3,9 +3,9 @@ import { menuData } from "@/data/menuData";
 import trMenu from "@/i18n/menu/tr.json";
 
 export const metadata = {
-  title: "Menu and Prices | Kardeşler Kebap Cihangir, Taksim",
+  title: "Menü Fiyatları | Kardeşler Kebap Cihangir, Taksim",
   description:
-    "Cihangir menu prices for charcoal kebab, stone-oven lahmacun and pide, serpme Turkish breakfast and mezes. Five minutes from Taksim Square, open daily 09:00 to 02:00, phone +90 543 923 36 96.",
+    "Cihangir menü fiyatları: kebap, taş fırın pide, lahmacun ve serpme kahvaltı güncel fiyatlarıyla. Taksim Meydanı'na beş dakika, her gün 09.00 ile 02.00 arası açık.",
   keywords: [
     "best kebab taksim",
     "lahmacun taksim",
@@ -27,9 +27,9 @@ export const metadata = {
     canonical: "https://www.kardeslercihangir.com/menu",
     languages: {
       "x-default": "https://www.kardeslercihangir.com/menu",
-      en: "https://www.kardeslercihangir.com/menu",
+      en: "https://www.kardeslercihangir.com/en/menu",
       ar: "https://www.kardeslercihangir.com/ar/menu",
-      tr: "https://www.kardeslercihangir.com/tr/menu",
+      tr: "https://www.kardeslercihangir.com/menu",
       ru: "https://www.kardeslercihangir.com/ru/menu",
       fa: "https://www.kardeslercihangir.com/fa/menu",
       fr: "https://www.kardeslercihangir.com/fr/menu",
@@ -41,9 +41,9 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: "Menu and Prices | Kardeşler Kebap Cihangir",
+    title: "Menü Fiyatları | Kardeşler Kebap Cihangir",
     description:
-      "Explore 100+ authentic Turkish dishes: kebabs, stone-baked lahmacun, pide, breakfast and mezes in Cihangir, Taksim.",
+      "Cihangir menü fiyatları: kebap, taş fırın pide, lahmacun ve serpme kahvaltı güncel fiyatlarıyla.",
     url: "https://www.kardeslercihangir.com/menu",
     siteName: "Kardeşler Cihangir",
     images: [
@@ -51,7 +51,7 @@ export const metadata = {
         url: "https://www.kardeslercihangir.com/images/27-Karisik-Kebap_1.webp",
         width: 1200,
         height: 630,
-        alt: "Kardeşler Cihangir menu and prices, kebap and lahmacun",
+        alt: "Kardeşler Cihangir menü fiyatları, kebap ve lahmacun",
       },
     ],
   },

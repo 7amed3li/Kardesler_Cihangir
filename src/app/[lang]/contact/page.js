@@ -69,7 +69,7 @@ const contactContent = {
 };
 
 export default function ContactPage() {
-  const { t } = useAppContext();
+  const { t, lang } = useAppContext();
   const c = t.contactPage || {};
 
   return (
@@ -117,7 +117,7 @@ export default function ContactPage() {
             <div>
               <h3 className="font-bold text-[#2B2620] text-sm mb-1">{c.phoneLabel}</h3>
               <p className="text-[#514A3C] text-sm font-medium" style={{ fontFamily: "var(--font-inter)" }}>
-                +90 543 923 36 96
+                <bdi dir="ltr">+90 543 923 36 96</bdi>
               </p>
             </div>
           </a>
@@ -139,6 +139,16 @@ export default function ContactPage() {
         </div>
 
 
+
+        <a
+          href={`https://wa.me/905439233696?text=${encodeURIComponent({ tr: "Merhaba, sipariş vermek istiyorum.", en: "Hello, I would like to place an order.", ar: "مرحباً، أريد تقديم طلب.", fa: "سلام، می‌خواهم سفارش بدهم.", ru: "Здравствуйте, хочу сделать заказ.", fr: "Bonjour, je souhaite passer une commande.", de: "Hallo, ich möchte bestellen.", it: "Buongiorno, vorrei fare un ordine.", es: "Hola, quiero hacer un pedido.", zh: "您好，我想点餐。", ko: "안녕하세요, 주문하고 싶습니다." }[lang] || "Hello")}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-[#25D366] text-white font-bold hover:bg-[#1DA851] transition-colors"
+        >
+          <MessageCircle size={18} />
+          <span>{c.whatsapp || "WhatsApp"}</span>
+        </a>
 
         {/* Map */}
         <div className="pt-4">

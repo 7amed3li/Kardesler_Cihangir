@@ -24,20 +24,20 @@ export function buildArticleMetadata(translations, slug, lang) {
 
   const languages = { "x-default": `${siteUrl}/${slug}` };
   for (const locale of ARTICLE_LOCALES) {
-    languages[locale] = `${siteUrl}/${locale}/${slug}`;
+    languages[locale] = locale === "tr" ? `${siteUrl}/${slug}` : `${siteUrl}/${locale}/${slug}`;
   }
 
   return {
     title: t.metaTitle,
     description: t.metaDescription,
     alternates: {
-      canonical: `${siteUrl}/${lang}/${slug}`,
+      canonical: lang === "tr" ? `${siteUrl}/${slug}` : `${siteUrl}/${lang}/${slug}`,
       languages,
     },
     openGraph: {
       title: t.metaTitle,
       description: t.metaDescription,
-      url: `${siteUrl}/${lang}/${slug}`,
+      url: lang === "tr" ? `${siteUrl}/${slug}` : `${siteUrl}/${lang}/${slug}`,
       siteName: RESTAURANT_INFO.name,
       locale: ARTICLE_OG_LOCALES[lang] || "en_US",
       type: "website",

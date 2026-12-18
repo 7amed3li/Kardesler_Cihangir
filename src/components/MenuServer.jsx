@@ -12,6 +12,7 @@ import FaqAccordion from "@/components/FaqAccordion";
 import menuFaqTranslations from "@/i18n/menuFaqTranslations";
 import { ASK_AI_TEXT, ASK_AI_PROVIDERS, askAiQuestion, askAiLinks } from "@/lib/askAi";
 import { ariaLabels } from "@/lib/ariaLabels";
+import { formatPrice } from "@/lib/formatPrice";
 
 const featuredDishes = [
   { id: "karisik_kebap_2", image: "/images/28-Karisik-Kebap_2.webp", badgeKey: "signature", defaultBadge: "ŞEFİN SEÇİMİ" },
@@ -103,7 +104,7 @@ function DishCard({ item, lang, t, menuT, prices, priority = false }) {
               className="flex items-center px-2.5 py-1 rounded-[4px] bg-[#6E4F1A] text-[#FFFFFF] font-bold text-xs tracking-wide shadow-xs"
               style={{ fontFamily: "var(--font-inter)" }}
             >
-              {price === null ? "-" : `${Number(price).toFixed(2)} ₺`}
+              {price === null ? "-" : formatPrice(price, lang)}
             </span>
           </div>
           <div className="absolute bottom-2 start-2 z-20 flex flex-wrap gap-1 pointer-events-none">
@@ -170,7 +171,7 @@ function DishCard({ item, lang, t, menuT, prices, priority = false }) {
           )}
           {!item.image && (
             <span data-price-badge className="text-[#6E4F1A] font-bold text-sm" style={{ fontFamily: "var(--font-inter)" }}>
-              {price === null ? "-" : `${Number(price).toFixed(2)} ₺`}
+              {price === null ? "-" : formatPrice(price, lang)}
             </span>
           )}
           <div className="flex items-center justify-between gap-2">
@@ -436,7 +437,7 @@ export default async function MenuServer({ lang = "tr" }) {
                     return (
                       <li key={item.id}>
                         {menuT.items?.[item.id]?.name || item?.name?.en || item.id}
-                        {price !== null ? ` - ${Number(price).toFixed(2)} ₺` : ""}
+                        {price !== null ? ` - ${formatPrice(price, lang)}` : ""}
                         {menuT.items?.[item.id]?.desc ? ` - ${menuT.items[item.id].desc}` : ""}
                       </li>
                     );

@@ -188,11 +188,13 @@ export function buildStaticPageMetadata(slug, lang, canonicalPath) {
   const t = translations[lang] || translations.en;
   const url = canonicalPath
     ? `${siteUrl}${canonicalPath}`
-    : `${siteUrl}/${lang}/${slug}`;
+    : lang === "tr"
+      ? `${siteUrl}/${slug}`
+      : `${siteUrl}/${lang}/${slug}`;
 
   const languages = { "x-default": `${siteUrl}/${slug}` };
   for (const locale of ARTICLE_LOCALES) {
-    languages[locale] = `${siteUrl}/${locale}/${slug}`;
+    languages[locale] = locale === "tr" ? `${siteUrl}/${slug}` : `${siteUrl}/${locale}/${slug}`;
   }
 
   return {

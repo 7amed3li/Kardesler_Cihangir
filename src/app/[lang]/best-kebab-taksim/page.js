@@ -27,7 +27,21 @@ export async function generateMetadata({ params }) {
       "cihangir kebab restaurant"
     ],
     alternates: {
-      canonical: `https://www.kardeslercihangir.com/${lang}/best-kebab-taksim`,
+      canonical: lang === "tr" ? "https://www.kardeslercihangir.com/best-kebab-taksim" : `https://www.kardeslercihangir.com/${lang}/best-kebab-taksim`,
+      languages: {
+        "x-default": "https://www.kardeslercihangir.com/best-kebab-taksim",
+        tr: "https://www.kardeslercihangir.com/best-kebab-taksim",
+        en: "https://www.kardeslercihangir.com/en/best-kebab-taksim",
+        ar: "https://www.kardeslercihangir.com/ar/best-kebab-taksim",
+        ru: "https://www.kardeslercihangir.com/ru/best-kebab-taksim",
+        fa: "https://www.kardeslercihangir.com/fa/best-kebab-taksim",
+        fr: "https://www.kardeslercihangir.com/fr/best-kebab-taksim",
+        de: "https://www.kardeslercihangir.com/de/best-kebab-taksim",
+        it: "https://www.kardeslercihangir.com/it/best-kebab-taksim",
+        es: "https://www.kardeslercihangir.com/es/best-kebab-taksim",
+        zh: "https://www.kardeslercihangir.com/zh/best-kebab-taksim",
+        ko: "https://www.kardeslercihangir.com/ko/best-kebab-taksim",
+      },
     },
   };
 }

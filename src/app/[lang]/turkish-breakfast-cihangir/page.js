@@ -49,13 +49,13 @@ export async function generateMetadata({ params }) {
     title: t.metaTitle,
     description: t.metaDescription,
     alternates: {
-      canonical: `${siteUrl}/${lang}/${slug}`,
+      canonical: lang === "tr" ? `${siteUrl}/${slug}` : `${siteUrl}/${lang}/${slug}`,
       languages: buildAlternates(),
     },
     openGraph: {
       title: t.metaTitle,
       description: t.metaDescription,
-      url: `${siteUrl}/${lang}/${slug}`,
+      url: lang === "tr" ? `${siteUrl}/${slug}` : `${siteUrl}/${lang}/${slug}`,
       siteName: "Kardeşler Kebap & Breakfast Cihangir - Istanbul",
       locale: OG_LOCALES[lang] || "en_US",
       type: "website",

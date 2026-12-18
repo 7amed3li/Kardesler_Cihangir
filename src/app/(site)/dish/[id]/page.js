@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ChevronLeft } from "lucide-react";
 import { getLivePricesMap } from "@/lib/services/priceService";
+import { formatPrice } from "@/lib/formatPrice";
 
 import tr from "@/i18n/menu/tr.json";
 import en from "@/i18n/menu/en.json";
@@ -18,7 +19,7 @@ import zh from "@/i18n/menu/zh.json";
 import ko from "@/i18n/menu/ko.json";
 
 const translations = { tr, en, ar, ru, fa, fr, de, it, es, zh, ko };
-const lang = "en"; // Default fallback locale
+const lang = "tr"; // Root layer is the Turkish canonical layer
 
 export async function generateStaticParams() {
   const params = [];
@@ -57,17 +58,17 @@ export async function generateMetadata({ params }) {
   const alternates = {
     canonical: `${siteUrl}/dish/${id}`,
     languages: {
-      "x-default": `${siteUrl}/tr/dish/${id}`,
+      "x-default": `${siteUrl}/dish/${id}`,
     }
   };
   
   Object.keys(translations).forEach(l => {
-    alternates.languages[l] = `${siteUrl}/${l}/dish/${id}`;
+    alternates.languages[l] = l === "tr" ? `${siteUrl}/dish/${id}` : `${siteUrl}/${l}/dish/${id}`;
   });
 
   return {
     title: `${itemName} | Kardeşler Cihangir`,
-    description: itemDesc || `Delicious ${itemName} at Kardeşler Cihangir Restaurant.`,
+    description: itemDesc || `${itemName}, Kardeşler Kebap Cihangir menüsünde.`,
     alternates,
     openGraph: {
       title: `${itemName} | Kardeşler Cihangir`,
@@ -114,7 +115,7 @@ export default async function DishPage({ params }) {
           className="inline-flex items-center gap-2 text-[#6E4F1A] font-bold mb-6 hover:text-[#2B2620] transition-colors"
         >
           <ChevronLeft size={20} className={isRTL ? "rotate-180" : ""} />
-          <span>Back to Menu</span>
+          <span>Menüye Dön</span>
         </Link>
         
         <div className="bg-[#F7F2E7] rounded-2xl shadow-xl overflow-hidden border border-[#9C7A3F]/30 flex flex-col md:flex-row">
@@ -136,24 +137,24 @@ export default async function DishPage({ params }) {
                 {itemName}
               </h1>
               <span className="shrink-0 text-xl font-bold text-[#6E4F1A] bg-[#EDE3CE] px-3 py-1 rounded-md border border-[#9C7A3F]/30" style={{ fontFamily: "var(--font-inter)" }}>
-                {displayPrice} ₺
+                {formatPrice(displayPrice, "tr")}
               </span>
             </div>
             
             <div className="flex flex-wrap gap-2 mb-6">
               {itemData.tags?.includes("signature") && (
                 <span className="px-3 py-1 bg-gold/10 text-gold border border-gold/30 text-xs font-bold rounded-full uppercase tracking-wider">
-                  Signature
+                  İmza Lezzet
                 </span>
               )}
               {itemData.tags?.includes("spicy") && (
                 <span className="px-3 py-1 bg-brick/10 text-brick border border-brick/30 text-xs font-bold rounded-full uppercase tracking-wider">
-                  Spicy
+                  Acılı
                 </span>
               )}
               {itemData.tags?.includes("vegetarian") && (
                 <span className="px-3 py-1 bg-teal/10 text-teal border border-teal/30 text-xs font-bold rounded-full uppercase tracking-wider">
-                  Veg
+                  Vejetaryen
                 </span>
               )}
             </div>

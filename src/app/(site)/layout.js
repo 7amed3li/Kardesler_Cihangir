@@ -2,7 +2,7 @@ import RootShell, { rootMetadata } from "@/components/RootShell";
 
 export const metadata = rootMetadata;
 
-// Non-localized routes previously rendered with lang="en" (proxy default).
+// Root layer is the Turkish canonical layer (Hamed, 18 Dec 2026).
 export default function SiteRootLayout({ children }) {
-  return <RootShell locale="en" appLocale="tr">{children}</RootShell>;
+  return <RootShell locale="tr" appLocale="tr">{children}</RootShell>;
 }

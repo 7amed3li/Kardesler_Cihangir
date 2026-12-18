@@ -143,7 +143,7 @@ const nextConfig = {
       },
       {
         source: "/about-us",
-        destination: "/about",
+        destination: "/en/about",
         permanent: true,
       },
       {
@@ -158,7 +158,7 @@ const nextConfig = {
       },
       {
         source: "/contact-us",
-        destination: "/contact",
+        destination: "/en/contact",
         permanent: true,
       },
       {
@@ -174,7 +174,7 @@ const nextConfig = {
       },
       {
         source: "/order",
-        destination: "/menu",
+        destination: "/en/menu",
         permanent: true,
       },
       {
@@ -184,12 +184,12 @@ const nextConfig = {
       },
       {
         source: "/reservation",
-        destination: "/contact",
+        destination: "/en/contact",
         permanent: true,
       },
       {
         source: "/reservations",
-        destination: "/contact",
+        destination: "/en/contact",
         permanent: true,
       },
       // Old WordPress Admin & System paths -> /

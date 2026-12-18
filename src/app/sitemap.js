@@ -43,12 +43,19 @@ export default async function sitemap() {
         },
       },
     },
+    ...['en','ar','ru','fa','fr','de','it','es','zh','ko'].map((loc) => ({
+      url: `${baseUrl}/${loc}`,
+      lastModified: currentDate,
+      changeFrequency: 'daily',
+      priority: 0.95,
+      alternates: { languages: { 'x-default': `${baseUrl}/`, tr: `${baseUrl}/`, en: `${baseUrl}/en`, ar: `${baseUrl}/ar`, ru: `${baseUrl}/ru`, fa: `${baseUrl}/fa`, fr: `${baseUrl}/fr`, de: `${baseUrl}/de`, it: `${baseUrl}/it`, es: `${baseUrl}/es`, zh: `${baseUrl}/zh`, ko: `${baseUrl}/ko` } },
+    })),
     // ── Localized Menu Pages ──
     ...(() => {
       const menuAlternates = {
-        en: `${baseUrl}/menu`,
+        en: `${baseUrl}/en/menu`,
         ar: `${baseUrl}/ar/menu`,
-        tr: `${baseUrl}/tr/menu`,
+        tr: `${baseUrl}/menu`,
         ru: `${baseUrl}/ru/menu`,
         fa: `${baseUrl}/fa/menu`,
         fr: `${baseUrl}/fr/menu`,
@@ -60,8 +67,8 @@ export default async function sitemap() {
       };
       const menuPages = [
         { url: `${baseUrl}/menu`, priority: 0.95 },
+        { url: `${baseUrl}/en/menu`, priority: 0.95 },
         { url: `${baseUrl}/ar/menu`, priority: 0.95 },
-        { url: `${baseUrl}/tr/menu`, priority: 0.95 },
         { url: `${baseUrl}/ru/menu`, priority: 0.95 },
         { url: `${baseUrl}/fa/menu`, priority: 0.95 },
         { url: `${baseUrl}/fr/menu`, priority: 0.95 },
@@ -85,17 +92,18 @@ export default async function sitemap() {
       const locales = ["en", "ar", "tr", "ru", "fa", "fr", "de", "it", "es", "zh", "ko"];
       const landingAlternates = {};
       
+      landingAlternates['x-default'] = `${baseUrl}/${slug}`;
       locales.forEach(loc => {
-        landingAlternates[loc] = loc === "en" ? `${baseUrl}/${slug}` : `${baseUrl}/${loc}/${slug}`;
+        landingAlternates[loc] = loc === "tr" ? `${baseUrl}/${slug}` : `${baseUrl}/${loc}/${slug}`;
       });
 
-      return locales.map(loc => ({
-        url: loc === "en" ? `${baseUrl}/${slug}` : `${baseUrl}/${loc}/${slug}`,
+      return [{ url: `${baseUrl}/${slug}`, lastModified: currentDate, changeFrequency: 'weekly', priority: 0.9, alternates: { languages: landingAlternates } }, ...locales.filter(loc => loc !== "tr").map(loc => ({
+        url: `${baseUrl}/${loc}/${slug}`,
         lastModified: currentDate,
         changeFrequency: 'weekly',
         priority: 0.9,
         alternates: { languages: landingAlternates },
-      }));
+      }))];
     })(),
     // ── Turkish Breakfast Landing Pages ──
     ...(() => {
@@ -118,7 +126,6 @@ export default async function sitemap() {
         { url: `${baseUrl}/${bfSlug}`, priority: 0.9 },
         { url: `${baseUrl}/en/${bfSlug}`, priority: 0.9 },
         { url: `${baseUrl}/ar/${bfSlug}`, priority: 0.9 },
-        { url: `${baseUrl}/tr/${bfSlug}`, priority: 0.9 },
         { url: `${baseUrl}/ru/${bfSlug}`, priority: 0.85 },
         { url: `${baseUrl}/fa/${bfSlug}`, priority: 0.85 },
         { url: `${baseUrl}/fr/${bfSlug}`, priority: 0.85 },
@@ -156,7 +163,6 @@ export default async function sitemap() {
       const lnPages = [
         { url: `${baseUrl}/${lnSlug}`, priority: 0.9 },
         { url: `${baseUrl}/en/${lnSlug}`, priority: 0.9 },
-        { url: `${baseUrl}/tr/${lnSlug}`, priority: 0.9 },
         { url: `${baseUrl}/ar/${lnSlug}`, priority: 0.85 },
         { url: `${baseUrl}/ru/${lnSlug}`, priority: 0.85 },
         { url: `${baseUrl}/fa/${lnSlug}`, priority: 0.85 },
@@ -223,13 +229,6 @@ export default async function sitemap() {
           priority: 0.9,
           alternates: { languages: alternates },
         });
-        entries.push({
-          url: `${baseUrl}/tr/${s}`,
-          lastModified: currentDate,
-          changeFrequency: 'weekly',
-          priority: 0.9,
-          alternates: { languages: alternates },
-        });
         for (const loc of storyLocales) {
           entries.push({
             url: `${baseUrl}/${loc}/${s}`,
@@ -254,7 +253,7 @@ export default async function sitemap() {
       for (const { slug, priority } of staticPages) {
         const alternates = { 'x-default': `${baseUrl}/${slug}` };
         for (const loc of staticLocales) {
-          alternates[loc] = `${baseUrl}/${loc}/${slug}`;
+          alternates[loc] = loc === 'tr' ? `${baseUrl}/${slug}` : `${baseUrl}/${loc}/${slug}`;
         }
         entries.push({
           url: `${baseUrl}/${slug}`,
@@ -263,7 +262,7 @@ export default async function sitemap() {
           priority,
           alternates: { languages: alternates },
         });
-        for (const loc of staticLocales) {
+        for (const loc of staticLocales.filter((l) => l !== 'tr')) {
           entries.push({
             url: `${baseUrl}/${loc}/${slug}`,
             lastModified: currentDate,
@@ -323,14 +322,21 @@ export default async function sitemap() {
         liveItems.forEach(item => {
           if (!item.id) return;
           
-          const dishAlternates = {};
+          const dishAlternates = { 'x-default': `${baseUrl}/dish/${item.id}` };
           locales.forEach(loc => {
-            dishAlternates[loc] = loc === "en" ? `${baseUrl}/dish/${item.id}` : `${baseUrl}/${loc}/dish/${item.id}`;
+            dishAlternates[loc] = loc === "tr" ? `${baseUrl}/dish/${item.id}` : `${baseUrl}/${loc}/dish/${item.id}`;
           });
 
-          locales.forEach(loc => {
+          dishPages.push({
+            url: `${baseUrl}/dish/${item.id}`,
+            lastModified: currentDate,
+            changeFrequency: 'weekly',
+            priority: 0.8,
+            alternates: { languages: dishAlternates },
+          });
+          locales.filter(loc => loc !== "tr").forEach(loc => {
             dishPages.push({
-              url: loc === "en" ? `${baseUrl}/dish/${item.id}` : `${baseUrl}/${loc}/dish/${item.id}`,
+              url: `${baseUrl}/${loc}/dish/${item.id}`,
               lastModified: currentDate,
               changeFrequency: 'weekly',
               priority: 0.8,

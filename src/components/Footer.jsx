@@ -26,6 +26,9 @@ export default function Footer({ lang = "tr", t = {} }) {
   }[lang] || `/${lang}/best-kebab-taksim`;
 
   const isRTL = lang === "ar" || lang === "fa";
+  const whatsappLabel = { tr: "WhatsApp ile Sipariş", en: "Order on WhatsApp", ar: "اطلب عبر واتساب", fa: "سفارش واتس‌اپ", ru: "Заказать в WhatsApp", fr: "Commander sur WhatsApp", de: "Per WhatsApp bestellen", it: "Ordina su WhatsApp", es: "Pedir por WhatsApp", zh: "通过 WhatsApp 点餐", ko: "WhatsApp으로 주문" }[lang] || "WhatsApp";
+  const whatsappText = { tr: "Merhaba, sipariş vermek istiyorum.", en: "Hello, I would like to place an order.", ar: "مرحباً، أريد تقديم طلب.", fa: "سلام، می‌خواهم سفارش بدهم.", ru: "Здравствуйте, хочу сделать заказ.", fr: "Bonjour, je souhaite passer une commande.", de: "Hallo, ich möchte bestellen.", it: "Buongiorno, vorrei fare un ordine.", es: "Hola, quiero hacer un pedido.", zh: "您好，我想点餐。", ko: "안녕하세요, 주문하고 싶습니다." }[lang] || "Hello";
+
   const ArrowIcon = isRTL ? ChevronLeft : ChevronRight;
 
   return (
@@ -273,7 +276,7 @@ export default function Footer({ lang = "tr", t = {} }) {
             <div className="flex items-center gap-2.5 mb-2.5">
               <Phone size={15} className="text-[#4E5F4C] shrink-0" />
               <a href="tel:+905439233696" className="text-[#2B2620] text-xs sm:text-sm font-semibold hover:text-[#6E4F1A] transition-colors">
-                +90 543 923 36 96
+                <bdi dir="ltr">+90 543 923 36 96</bdi>
               </a>
             </div>
             <div className="flex items-center gap-2.5 mb-4">
@@ -307,6 +310,15 @@ export default function Footer({ lang = "tr", t = {} }) {
                   "Call to Order"
                 )}
               </span>
+            </a>
+            <a
+              href={`https://wa.me/905439233696?text=${encodeURIComponent(whatsappText)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 w-full py-2.5 rounded-md bg-[#25D366] text-white hover:bg-[#1DA851] transition-colors mt-2"
+            >
+              <MessageCircle size={16} className="text-white" />
+              <span className="font-semibold text-xs sm:text-sm">{whatsappLabel}</span>
             </a>
           </div>
 

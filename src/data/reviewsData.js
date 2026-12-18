@@ -5,7 +5,7 @@ export const platforms = [
     rating: "4.6",
     reviewsCount: "1,747+",
     totalCountNumber: 1747,
-    link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
+    link: "https://search.google.com/local/reviews?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g",
     writeReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
     color: "#4285F4",
     badgeBg: "rgba(66, 133, 244, 0.12)",
@@ -86,7 +86,7 @@ export const reviewsList = [
       zh: "在 Cihangir 吃过最棒的阿达纳烤肉！前菜非常新鲜，拉瓦什薄饼刚出炉还冒着热气。真正的土耳其式热情好客，绝对的五星品质。",
       ko: "Cihangir에서 먹은 아다나 케밥 중에 제일 맛있었어요! 메제가 신선하고 라바시가 오븐에서 갓 나와 따끈따끈하게 왔어요. 정겨운 동네 식당 분위기에 맛까지, 별 다섯 개가 아깝지 않아요.",
     },
-    link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
+    link: "https://search.google.com/local/reviews?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g",
   },
   {
     id: "gm-2",
@@ -135,7 +135,7 @@ export const reviewsList = [
       zh: "我们伊斯坦布尔之行中最美味的一站！Beyti 烤肉和烤米布丁太惊艳了。来 Cihangir 的朋友绝对不容错过！",
       ko: "이스탄불 여행에서 제일 맛있게 먹은 곳이었어요. Beyti 케밥이랑 오븐에 구운 쉬트라치가 정말 대단했어요. Cihangir에 오시는 분들은 꼭 드셔 보세요!",
     },
-    link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
+    link: "https://search.google.com/local/reviews?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g",
   },
   {
     id: "gm-3",
@@ -184,7 +184,7 @@ export const reviewsList = [
       zh: "什锦烤肉拼盘份量惊人且极其美味。小羊排和烤肉串鲜嫩多汁如同融化一般。靠近塔克西姆广场，价格也非常公道。",
       ko: "모둠 케밥 양이 정말 푸짐하고 맛있었어요. 양갈비랑 꼬치가 입에서 살살 녹아요. 탁심 근처인데 가격도 아주 합리적이에요.",
     },
-    link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
+    link: "https://search.google.com/local/reviews?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g",
   },
   {
     id: "gm-4",
@@ -233,7 +233,7 @@ export const reviewsList = [
       zh: "多年来始终保持极高品质的宝藏餐厅。丰富丰盛的土耳其大平盘早餐和柴火炭烤肉在 Cihangir 独树一帜。",
       ko: "몇 년째 품질이 한결같은 진짜 맛집이에요. 푸짐하게 차려지는 터키식 아침 식사랑 장작불 케밥은 Cihangir에서 여기만 한 곳이 없어요.",
     },
-    link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
+    link: "https://search.google.com/local/reviews?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g",
   },
   {
     id: "gm-5",
@@ -282,7 +282,7 @@ export const reviewsList = [
       zh: "烤肉之后呈上的滚烫库纳法（Künefe）简直是味蕾盛宴！奶酪拉丝极长，糖浆甜度恰到好处。服务无可挑剔。",
       ko: "케밥을 먹고 나서 나온 따끈한 퀴네페가 정말 잔치 같았어요! 치즈가 쭉쭉 늘어나고 시럽도 딱 적당했어요. 서비스도 훌륭했어요.",
     },
-    link: "https://search.google.com/local/writereview?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g&source=g.page.m.ia._&utm_source=gbp&laa=nmx-review-solicitation-ia2",
+    link: "https://search.google.com/local/reviews?placeid=ChIJMz3TWu23yhQRZJD_LzDM82g",
   },
 
   // ─── YEMEKSEPETİ 5-STAR REVIEWS ───

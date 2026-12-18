@@ -37,7 +37,7 @@ const kebabTranslations = {
   },
   tr: {
     metaTitle: "Taksim ve Cihangir'in En İyi Kebabı | Odun Ateşinde (1998'den Beri)",
-    metaDescription: "Tarihi Cihangir'de meşe kömürü ateşinde pişen otantik kebapları ve taş fırın pidelerini deneyimleyin. Taksim'e 10 dk mesafede.",
+    metaDescription: "Tarihi Cihangir'de meşe kömürü ateşinde pişen otantik kebapları ve taş fırın pidelerini deneyimleyin. Taksim Meydanı'na beş dakika mesafede.",
     badge1: "1998'DEN BERİ",
     badge2: "TARİHİ CİHANGİR",
     h1Line1: "Taksim'in En İyi Kebabı",
