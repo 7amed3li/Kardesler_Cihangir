@@ -124,7 +124,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
     if (!item) return null;
     const price = livePrice(id);
     return (
-      <div key={id} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 overflow-hidden flex flex-col">
+      <div key={id} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 overflow-hidden flex flex-col min-w-0">
         {item.image && (
           <div className="relative w-full h-44">
             <Image
@@ -138,7 +138,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
         )}
         <div className="p-5 flex flex-col gap-2 flex-1">
           <div className="flex items-start justify-between gap-3">
-            <h3 className="font-bold text-[#2B2620] text-sm sm:text-base leading-snug" style={{ fontFamily: "var(--font-inter)" }}>
+            <h3 className="font-bold text-[#2B2620] text-sm sm:text-base leading-snug min-w-0 break-words [overflow-wrap:anywhere]" style={{ fontFamily: "var(--font-inter)" }}>
               {dishName(id)}
             </h3>
             {price != null && (
@@ -171,7 +171,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
       {/* ── HERO ── */}
       <section className="relative flex items-center justify-center pt-32 pb-20 px-4 overflow-hidden bg-[#F7F2E7]">
         <div className="absolute inset-0 border-b border-[#9C7A3F]/20"></div>
-        <div className="max-w-4xl mx-auto text-center space-y-8 relative z-10">
+        <div className="max-w-5xl mx-auto text-center space-y-8 relative z-10">
           {t.badge && (
             <div className="inline-flex items-center gap-3 px-5 py-2 border border-[#9C7A3F]/40 text-[#6E4F1A] text-xs font-bold uppercase tracking-[0.2em]">
               <UtensilsCrossed size={14} />
@@ -186,11 +186,11 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
             {t.h1}
           </h1>
 
-          <p className="max-w-2xl mx-auto text-sm sm:text-base md:text-lg text-[#2B2620]/75 font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+          <p className="max-w-3xl mx-auto text-sm sm:text-base md:text-lg text-[#2B2620]/75 font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
             {t.lead}
           </p>
           {t.second && (
-            <p className="max-w-2xl mx-auto text-sm sm:text-base md:text-lg text-[#2B2620]/75 font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
+            <p className="max-w-3xl mx-auto text-sm sm:text-base md:text-lg text-[#2B2620]/75 font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
               {t.second}
             </p>
           )}
@@ -214,7 +214,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
           </div>
 
           {t.heroImage && (
-            <ArticleImage image={t.heroImage} priority className="mx-auto max-w-3xl pt-4" />
+            <ArticleImage image={t.heroImage} priority className="mx-auto max-w-4xl pt-4" />
           )}
         </div>
       </section>
@@ -230,10 +230,10 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
               {t.facts.map((fact, i) => {
                 const Icon = FACT_ICONS[i] || Clock;
                 return (
-                  <div key={fact.label} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 p-5 space-y-2">
+                  <div key={fact.label} className="bg-[#F7F2E7] border border-[#9C7A3F]/20 p-5 space-y-2 min-w-0">
                     <div className="flex items-center gap-2">
                       <Icon size={18} className="text-[#6E4F1A] shrink-0" />
-                      <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-[11px]">{fact.label}</h3>
+                      <h3 className="font-bold text-[#2B2620] uppercase tracking-wide text-[11px] min-w-0 break-words">{fact.label}</h3>
                     </div>
                     <p className="text-sm text-[#2B2620]/75 font-medium leading-relaxed" style={{ fontFamily: "var(--font-inter)" }}>
                       {fact.value}
@@ -252,7 +252,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
           key={si}
           className={`py-16 px-4 sm:px-6 lg:px-8 ${si % 2 === 1 ? "bg-[#F7F2E7] border-y border-[#9C7A3F]/20" : ""}`}
         >
-          <div className="max-w-3xl mx-auto space-y-5">
+          <div className="max-w-4xl mx-auto space-y-5">
             <h2 className="text-3xl sm:text-4xl font-black text-[#2B2620]" style={{ fontFamily: "var(--font-cairo)" }}>
               {section.title}
             </h2>
@@ -275,7 +275,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
           </div>
           {section.dishes && (
             <div className="max-w-6xl mx-auto mt-10">
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
                 {section.dishes.map((id) => renderDishCard(id))}
               </div>
             </div>
@@ -285,39 +285,39 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
 
       {/* ── BUSINESS BLOCK ── */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 border-t border-[#9C7A3F]/20 bg-[#F7F2E7]">
-        <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 xl:gap-8">
+          <div className="p-6 xl:p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4 min-w-0">
             <div className="flex items-center gap-2.5">
               <MapPin size={22} className="text-[#6E4F1A] shrink-0" />
-              <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{block.addressLabel}</h3>
+              <h3 className="font-bold text-[#2B2620] uppercase tracking-wide text-sm min-w-0 break-words">{block.addressLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">
               {RESTAURANT_INFO.address.street} {RESTAURANT_INFO.address.locality}, {RESTAURANT_INFO.address.region} {RESTAURANT_INFO.address.postalCode}
             </p>
           </div>
 
-          <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
+          <div className="p-6 xl:p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4 min-w-0">
             <div className="flex items-center gap-2.5">
               <Clock size={22} className="text-[#6E4F1A] shrink-0" />
-              <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{block.hoursLabel}</h3>
+              <h3 className="font-bold text-[#2B2620] uppercase tracking-wide text-sm min-w-0 break-words">{block.hoursLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">{block.hoursText}</p>
           </div>
 
-          <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
+          <div className="p-6 xl:p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4 min-w-0">
             <div className="flex items-center gap-2.5">
               <UtensilsCrossed size={22} className="text-[#6E4F1A] shrink-0" />
-              <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{block.cuisineLabel}</h3>
+              <h3 className="font-bold text-[#2B2620] uppercase tracking-wide text-sm min-w-0 break-words">{block.cuisineLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">
               {block.cuisineText} · {block.priceLabel}: ₺₺
             </p>
           </div>
 
-          <div className="p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4">
+          <div className="p-6 xl:p-8 border border-[#9C7A3F]/20 bg-[#EDE3CE] space-y-4 min-w-0">
             <div className="flex items-center gap-2.5">
               <Star size={22} className="text-[#6E4F1A] shrink-0" />
-              <h3 className="font-bold text-[#2B2620] uppercase tracking-widest text-sm">{block.ratingLabel}</h3>
+              <h3 className="font-bold text-[#2B2620] uppercase tracking-wide text-sm min-w-0 break-words">{block.ratingLabel}</h3>
             </div>
             <p className="text-xs text-[#2B2620]/60 leading-relaxed">{block.ratingText}</p>
             <a href="tel:+905439233696" className="flex items-center gap-2 text-[#6E4F1A] font-bold text-xs uppercase tracking-[0.1em] hover:text-[#2B2620] transition-colors">
@@ -334,7 +334,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
       {/* ── RELATED ── */}
       {t.related && (
         <section className="py-16 px-4 sm:px-6 lg:px-8 border-t border-[#9C7A3F]/20">
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-4xl mx-auto">
             <h2 className="text-2xl sm:text-3xl font-black text-[#2B2620] mb-8" style={{ fontFamily: "var(--font-cairo)" }}>
               {t.relatedTitle}
             </h2>

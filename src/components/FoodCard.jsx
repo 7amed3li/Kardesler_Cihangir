@@ -127,7 +127,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
         {/* Image Section */}
         {item.image && (
           <div 
-            className={`${isVertical ? "w-full aspect-[4/3] sm:aspect-square" : "w-32 sm:w-40 h-full shrink-0"} relative overflow-hidden bg-white z-10 cursor-pointer`}
+            className={`${isVertical ? "w-full aspect-[4/3] sm:aspect-square" : "w-32 sm:w-36 h-full shrink-0"} relative overflow-hidden bg-white z-10 cursor-pointer`}
             onClick={() => setIsModalOpen(true)}
           >
             <div className="absolute inset-0 group-hover:scale-105 transition-transform duration-500">
@@ -136,7 +136,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
                 alt={name} 
                 fill 
                 style={{ objectFit: "contain" }} 
-                sizes={isVertical ? "(max-width: 640px) 92vw, 400px" : "(max-width: 640px) 128px, 160px"}
+                sizes={isVertical ? "(max-width: 640px) 92vw, 400px" : "(max-width: 640px) 128px, 144px"}
                 priority={false}
               />
             </div>
@@ -179,7 +179,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
         {/* Content Section */}
         <div 
           dir={isRTL ? "rtl" : "ltr"}
-          className={`flex flex-col flex-grow ${isVertical ? "p-4 sm:p-5" : "p-3 sm:p-5"} justify-between relative z-10 w-full min-w-0 bg-[#F7F2E7] text-start`}
+          className={`flex flex-col flex-grow ${isVertical ? "p-4 sm:p-5" : "p-3 sm:p-4"} justify-between relative z-10 w-full min-w-0 bg-[#F7F2E7] text-start`}
         >
           {/* Top part — clickable for modal */}
           <div 
@@ -187,7 +187,7 @@ export default function FoodCard({ item, index, isVertical = false }) {
             onClick={() => setIsModalOpen(true)}
           >
             <div className="flex items-start justify-between gap-2 mb-1">
-              <h3 className="font-bold text-base md:text-lg text-[#2B2620] leading-tight truncate md:whitespace-normal group-hover:text-[#6E4F1A] transition-colors text-start" style={{ fontFamily: "var(--font-cairo)" }}>
+              <h3 className="font-bold text-base md:text-lg text-[#2B2620] leading-tight min-w-0 break-words [overflow-wrap:anywhere] line-clamp-2 group-hover:text-[#6E4F1A] transition-colors text-start" style={{ fontFamily: "var(--font-cairo)" }}>
                 {name}
               </h3>
               {/* Click Affordance Chevron */}

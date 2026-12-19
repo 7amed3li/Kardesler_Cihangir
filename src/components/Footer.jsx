@@ -33,7 +33,7 @@ export default function Footer({ lang = "tr", t = {} }) {
 
   return (
     <footer className="bg-[#F7F2E7] border-t border-[#9C7A3F]/20 pt-12 pb-36 sm:pb-44 px-4">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-7xl mx-auto">
 
         {/* Ottoman Divider */}
         <div className="ottoman-divider max-w-md mx-auto mb-12"></div>

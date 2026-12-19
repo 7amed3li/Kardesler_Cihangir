@@ -84,7 +84,7 @@ function DishCard({ item, lang, t, menuT, prices, priority = false }) {
     >
       {item.image && (
         <div
-          className="w-32 sm:w-40 h-full shrink-0 relative overflow-hidden bg-white z-10 cursor-pointer"
+          className="w-32 sm:w-36 h-full shrink-0 relative overflow-hidden bg-white z-10 cursor-pointer"
           data-open-modal
         >
           <div className="absolute inset-0 group-hover:scale-105 transition-transform duration-500">
@@ -93,7 +93,7 @@ function DishCard({ item, lang, t, menuT, prices, priority = false }) {
               alt={name}
               fill
               style={{ objectFit: "contain" }}
-              sizes="(max-width: 640px) 128px, 160px"
+              sizes="(max-width: 640px) 128px, 144px"
               priority={priority}
               fetchPriority={priority ? "high" : undefined}
             />
@@ -129,11 +129,11 @@ function DishCard({ item, lang, t, menuT, prices, priority = false }) {
 
       <div
         dir={isRTL ? "rtl" : "ltr"}
-        className="flex flex-col flex-grow p-3 sm:p-5 justify-between relative z-10 w-full min-w-0 bg-[#F7F2E7] text-start"
+        className="flex flex-col flex-grow p-3 sm:p-4 justify-between relative z-10 w-full min-w-0 bg-[#F7F2E7] text-start"
       >
         <div className="cursor-pointer flex-1 text-start flex flex-col" data-open-modal>
           <div className="flex items-start justify-between gap-2 mb-1">
-            <h3 className="font-bold text-base md:text-lg text-[#2B2620] leading-tight truncate md:whitespace-normal group-hover:text-[#6E4F1A] transition-colors text-start" style={{ fontFamily: "var(--font-cairo)" }}>
+            <h3 className="font-bold text-base md:text-lg text-[#2B2620] leading-tight min-w-0 break-words [overflow-wrap:anywhere] line-clamp-2 group-hover:text-[#6E4F1A] transition-colors text-start" style={{ fontFamily: "var(--font-cairo)" }}>
               {name}
             </h3>
             <div className="shrink-0 w-6 h-6 rounded-full bg-[#9C7A3F]/10 flex items-center justify-center text-[#6E4F1A] group-hover:bg-[#9C7A3F] group-hover:text-white transition-colors">
@@ -152,7 +152,7 @@ function DishCard({ item, lang, t, menuT, prices, priority = false }) {
             <div
               role="radiogroup"
               aria-label={portionLabels.label || "Porsiyon"}
-              className="inline-flex items-center rounded-lg border border-[#9C7A3F]/30 bg-[#EDE3CE] p-0.5 gap-0.5 self-start"
+              className="inline-flex max-w-full overflow-x-auto no-scrollbar items-center rounded-lg border border-[#9C7A3F]/30 bg-[#EDE3CE] p-0.5 gap-0.5 self-start"
             >
               {portionOptions.map((opt) => (
                 <button
@@ -174,13 +174,13 @@ function DishCard({ item, lang, t, menuT, prices, priority = false }) {
               {price === null ? "-" : formatPrice(price, lang)}
             </span>
           )}
-          <div className="flex items-center justify-between gap-2">
-            <button type="button" data-ask-ai aria-haspopup="menu" aria-expanded="false" className="inline-flex items-center gap-1.5 rounded-full border border-[#D8C9AE] bg-white/70 px-3 py-2 text-xs font-bold text-[#5C4A2E] transition-colors hover:border-[#9C7A3F] hover:bg-white">
+          <div className="flex min-w-0 items-center justify-between gap-2">
+            <button type="button" data-ask-ai aria-haspopup="menu" aria-expanded="false" className="inline-flex min-w-0 max-w-full items-center gap-1 rounded-full border border-[#D8C9AE] bg-white/70 px-2.5 py-2 text-[11px] xl:text-xs font-bold text-[#5C4A2E] transition-colors hover:border-[#9C7A3F] hover:bg-white">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="shrink-0"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z" /><path d="M19 15l.9 3.1L23 19l-3.1.9L19 23l-.9-3.1L15 19l3.1-.9z" /></svg>
-              <span className="whitespace-nowrap">{askText.label}</span>
+              <span className="min-w-0 break-words text-center leading-tight">{askText.label}</span>
               <svg data-ask-chevron width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 transition-transform duration-200"><path d="m6 9 6 6 6-6" /></svg>
             </button>
-            <div data-counter>
+            <div data-counter className="shrink-0">
               <button data-add aria-label={ariaLabels(lang).addToList} className="flex items-center justify-center rounded-md border border-[#9C7A3F] text-[#6E4F1A] hover:bg-[#9C7A3F] hover:text-white transition-colors w-8 h-8">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M12 5v14M5 12h14" /></svg>
               </button>
@@ -259,13 +259,13 @@ export default async function MenuServer({ lang = "tr" }) {
 
         {/* Featured dishes */}
         <section className="relative w-full overflow-hidden bg-[#F7F2E7] pt-2.5 pb-1">
-          <div className="max-w-5xl mx-auto px-2.5 sm:px-5">
+          <div className="max-w-7xl mx-auto px-2.5 sm:px-5 lg:px-8">
             <div className="bg-[#FAF7F0] border-2 border-[#9C7A3F]/35 rounded-xl p-3 sm:p-4 shadow-xs relative">
               <h2 className="text-base sm:text-lg font-black text-[#2B2620] mb-2.5 flex items-center gap-1.5" style={{ fontFamily: "var(--font-cairo)" }}>
                 <KebabSkewer size={16} className="text-[#6E4F1A]" />
                 <span>{bestSellersTitle[lang] || bestSellersTitle.en}</span>
               </h2>
-              <div className="flex overflow-x-auto gap-2.5 sm:gap-4 no-scrollbar pb-1 px-0.5 snap-x snap-mandatory">
+              <div className="flex overflow-x-auto gap-2.5 sm:gap-4 xl:gap-3 no-scrollbar pb-1 px-0.5 snap-x snap-mandatory">
                 {featuredDishes.map((dish, dishIndex) => {
                   const name = menuT.items?.[dish.id]?.name || "Special Dish";
                   const desc = menuT.items?.[dish.id]?.desc || "";
@@ -280,7 +280,7 @@ export default async function MenuServer({ lang = "tr" }) {
                       data-desc={desc}
                       data-image={dish.image}
                       data-price={price}
-                      className="relative flex flex-col items-center gap-1.5 shrink-0 cursor-pointer group w-[78px] sm:w-[96px] snap-center"
+                      className="relative flex flex-col items-center gap-1.5 shrink-0 cursor-pointer group w-[78px] sm:w-[96px] xl:w-[88px] snap-center"
                     >
                       <div className="relative w-[68px] h-[68px] sm:w-[84px] sm:h-[84px] rounded-full p-[2px] bg-[#9C7A3F]/30 group-hover:bg-[#9C7A3F] transition-colors shadow-xs">
                         <div className="relative w-full h-full rounded-full overflow-hidden bg-[#EDE3CE] border border-[#F7F2E7] p-0.5">
@@ -313,7 +313,7 @@ export default async function MenuServer({ lang = "tr" }) {
         </section>
 
         {/* Breakfast banner */}
-        <div className="max-w-5xl mx-auto px-3 sm:px-6 py-3">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3">
           <Link
             prefetch={false}
             href={breakfastHref}
@@ -331,12 +331,12 @@ export default async function MenuServer({ lang = "tr" }) {
         {/* Sticky category bar + filters */}
         <div className="sticky top-[56px] z-30 shadow-sm">
           <div className="relative w-full bg-[#F7F2E7] pt-1 pb-2">
-            <div className="max-w-5xl mx-auto px-4 my-1 flex items-center justify-center gap-2">
+            <div className="max-w-7xl mx-auto px-4 lg:px-8 my-1 flex items-center justify-center gap-2">
               <div className="h-[1px] bg-gradient-to-r from-transparent via-[#9C7A3F]/30 to-transparent flex-grow max-w-[120px]" />
               <OttomanStar size={10} className="text-[#6E4F1A]/40 shrink-0" />
               <div className="h-[1px] bg-gradient-to-r from-transparent via-[#9C7A3F]/30 to-transparent flex-grow max-w-[120px]" />
             </div>
-            <div className="max-w-5xl mx-auto px-2.5 sm:px-5">
+            <div className="max-w-7xl mx-auto px-2.5 sm:px-5 lg:px-8">
               <div className="bg-[#FAF7F0] border-2 border-[#9C7A3F]/35 rounded-xl p-2.5 sm:p-3.5 shadow-xs relative">
                 <div className="px-0.5 mb-2">
                   <h3 className="text-xs sm:text-sm font-bold text-[#514A3C] tracking-wide" style={{ fontFamily: "var(--font-cairo)" }}>
@@ -393,7 +393,7 @@ export default async function MenuServer({ lang = "tr" }) {
             </div>
           </div>
           <div className="bg-[#F7F2E7] border-b border-[#9C7A3F]/20 py-1">
-            <div className="px-4 py-3 flex flex-wrap items-center gap-2 bg-transparent">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center gap-2 bg-transparent">
               {filters.map((f) => (
                 <button
                   key={f.id}
@@ -408,7 +408,7 @@ export default async function MenuServer({ lang = "tr" }) {
         </div>
 
         {/* All category sections, server-rendered; island toggles visibility */}
-        <section className="px-3 sm:px-6 py-6 min-h-[60vh] bg-[#EDE3CE] scroll-mt-[120px]">
+        <section className="w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 min-h-[60vh] bg-[#EDE3CE] scroll-mt-[120px]">
           {menuData.map((category) => (
             <div
               key={category.id}
@@ -417,7 +417,7 @@ export default async function MenuServer({ lang = "tr" }) {
               className={category.id === firstCategory ? "" : "hidden"}
             >
               {category.id === firstCategory ? (
-                <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3.5 sm:gap-4 animate-fadeIn">
+                <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-3.5 sm:gap-4 animate-fadeIn">
                   {category.items.filter((item) => item && item.id).map((item, itemIndex) => (
                     <DishCard key={item.id} item={item} lang={lang} t={t} menuT={menuT} prices={prices} priority={itemIndex < 2} />
                   ))}

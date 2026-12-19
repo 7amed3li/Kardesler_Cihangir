@@ -30,7 +30,7 @@ export default function AskAiButton({ itemId, dishName, lang, children }) {
 
   return (
     <div className="min-w-0">
-      <div className="flex items-center justify-between gap-2">
+      <div className="flex min-w-0 items-center justify-between gap-2">
         <button
           type="button"
           aria-haspopup="menu"
@@ -39,13 +39,13 @@ export default function AskAiButton({ itemId, dishName, lang, children }) {
             e.stopPropagation();
             setOpen((v) => !v);
           }}
-          className="inline-flex items-center gap-1.5 rounded-full border border-[#D8C9AE] bg-white/70 px-3 py-2 text-xs font-bold text-[#5C4A2E] transition-colors hover:border-[#9C7A3F] hover:bg-white"
+          className="inline-flex min-w-0 max-w-full items-center gap-1 rounded-full border border-[#D8C9AE] bg-white/70 px-2.5 py-2 text-[11px] xl:text-xs font-bold text-[#5C4A2E] transition-colors hover:border-[#9C7A3F] hover:bg-white"
         >
           <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="shrink-0">
             <path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z" />
             <path d="M19 15l.9 3.1L23 19l-3.1.9L19 23l-.9-3.1L15 19l3.1-.9z" />
           </svg>
-          <span className="whitespace-nowrap">{text.label}</span>
+          <span className="min-w-0 break-words text-center leading-tight">{text.label}</span>
           <CaretDown size={12} weight="bold" className={`shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`} />
         </button>
         {children}
