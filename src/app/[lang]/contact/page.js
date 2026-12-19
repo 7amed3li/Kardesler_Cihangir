@@ -25,7 +25,7 @@ const contactContent = {
     addressLabel: "Address",
     phoneLabel: "Order Line",
     hoursLabel: "Working Hours",
-    hours: "Everyday: 09:00 AM - 02:00 AM",
+    hours: "Daily: 9:00 AM to 2:00 AM",
     whatsapp: "WhatsApp Order",
     directions: "Get Directions",
     findUs: "Find Us",
@@ -117,7 +117,7 @@ export default function ContactPage() {
             <div>
               <h3 className="font-bold text-[#2B2620] text-sm mb-1">{c.phoneLabel}</h3>
               <p className="text-[#514A3C] text-sm font-medium" style={{ fontFamily: "var(--font-inter)" }}>
-                <bdi dir="ltr">+90 543 923 36 96</bdi>
+                <bdi dir="ltr" className="whitespace-nowrap">+90 543 923 36 96</bdi>
               </p>
             </div>
           </a>

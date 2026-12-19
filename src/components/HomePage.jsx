@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import ReserveButton from "@/components/ReserveButton";
 import { getLocaleData } from "@/lib/serverLocale";
-import { MapPin, ChevronDown, ArrowRight, Medal, Phone, Clock, Star } from "lucide-react";
+import { MapPin, ChevronDown, ArrowRight, Medal, Phone, Clock, Star, MessageCircle } from "lucide-react";
 import dynamic from "next/dynamic";
 import LandingVerifiedReviews from "@/components/LandingVerifiedReviews";
 import { OttomanStar, OttomanSeal, KebabSkewer, StoneOven } from "@/components/BrandIcons";
@@ -79,17 +79,17 @@ const timelineContent = {
     ko: "2대가 가업을 이어받았습니다. 같은 가족 레시피, 같은 장작불, 같은 장인 정신에 새로운 활력을 더해 변하지 않는 맛을 지켜갑니다.",
   },
   e2026: {
-    tr: "28 yıllık köklü gelenek. 106+ lezzet çeşidi, 11 kategori. Google'da 1.747+ doğrulanmış misafir yorumu. Hâlâ ilk günkü aşk ve ateşle pişiriyoruz.",
-    en: "28 years of culinary heritage. 106+ dishes across 11 categories. Over 1,747+ verified Google reviews. Still cooking with the same love and fire.",
-    ar: "28 عاماً من العراقة والريادة. أكثر من 106 أطباق ضمن 11 فئة متنوعة. أكثر من 1,747 تقييم معتمد على Google. وما زلنا نطهو بنفس الشغف والنار الأولى.",
-    fa: "۲۸ سال اصالت و افتخار. بیش از ۱۰۶ نوع غذای متنوع در ۱۱ دسته‌بندی. بیش از ۱۷۴۷ نظر تایید شده در گوگل. همچنان با همان عشق و حرارت می‌پزیم.",
-    ru: "28 лет гастрономического наследия. Более 106 блюд в 11 категориях. 1 747+ отзывов на Google. Мы готовим с той же любовью и страстью.",
-    fr: "28 ans d'héritage culinaire. Plus de 106 plats dans 11 catégories. Plus de 1 747 avis vérifiés sur Google. Cuisiné avec le même amour et la même flamme.",
-    de: "28 Jahre kulinarische Tradition. Über 106 Spezialitäten in 11 Kategorien. Mehr als 1.747 verifizierte Google-Bewertungen. Zubereitet mit derselben Liebe und Glut.",
-    it: "28 anni di tradizione gastronomica. Oltre 106 piatti in 11 categorie. Più di 1.747 recensioni verificate su Google. Cucinati con lo stesso amore e fuoco.",
-    es: "28 años de tradición culinaria. Más de 106 platos en 11 categorías. Más de 1.747 reseñas verificadas en Google. Cocinados con el mismo amor y fuego.",
-    zh: "28年深厚美食底蕴。11大品类超过106道佳肴，Google 地图上超过1,747+条真实好评。始终以最初的热情与炭火精心烹制。",
-    ko: "28년간 이어온 요리 전통. 11개 카테고리에 106가지가 넘는 메뉴, 구글 리뷰 1,747개 이상. 처음 그날의 열정과 불맛 그대로 요리합니다.",
+    tr: "28 yıllık köklü gelenek. 106+ lezzet çeşidi, 11 kategori. Google'da 1.751+ doğrulanmış misafir yorumu. Hâlâ ilk günkü aşk ve ateşle pişiriyoruz.",
+    en: "28 years of culinary heritage. 106+ dishes across 11 categories. Over 1,751+ verified Google reviews. Still cooking with the same love and fire.",
+    ar: "28 عاماً من العراقة والريادة. أكثر من 106 أطباق ضمن 11 فئة متنوعة. أكثر من 1,751 تقييم معتمد على Google. وما زلنا نطهو بنفس الشغف والنار الأولى.",
+    fa: "۲۸ سال اصالت و افتخار. بیش از ۱۰۶ نوع غذای متنوع در ۱۱ دسته‌بندی. بیش از ۱۷۵۱ نظر تایید شده در گوگل. همچنان با همان عشق و حرارت می‌پزیم.",
+    ru: "28 лет гастрономического наследия. Более 106 блюд в 11 категориях. 1 751+ отзывов на Google. Мы готовим с той же любовью и страстью.",
+    fr: "28 ans d'héritage culinaire. Plus de 106 plats dans 11 catégories. Plus de 1 751 avis vérifiés sur Google. Cuisiné avec le même amour et la même flamme.",
+    de: "28 Jahre kulinarische Tradition. Über 106 Spezialitäten in 11 Kategorien. Mehr als 1.751 verifizierte Google-Bewertungen. Zubereitet mit derselben Liebe und Glut.",
+    it: "28 anni di tradizione gastronomica. Oltre 106 piatti in 11 categorie. Più di 1.751 recensioni verificate su Google. Cucinati con lo stesso amore e fuoco.",
+    es: "28 años de tradición culinaria. Más de 106 platos en 11 categorías. Más de 1.751 reseñas verificadas en Google. Cocinados con el mismo amor y fuego.",
+    zh: "28年深厚美食底蕴。11大品类超过106道佳肴，Google 地图上超过1,751+条真实好评。始终以最初的热情与炭火精心烹制。",
+    ko: "28년간 이어온 요리 전통. 11개 카테고리에 106가지가 넘는 메뉴, 구글 리뷰 1,751개 이상. 처음 그날의 열정과 불맛 그대로 요리합니다.",
   }
 };
 
@@ -156,7 +156,7 @@ export default function HomePage({ lang = "tr" }) {
         <div className="absolute inset-0 bg-[#2B2620]/55 z-[1]"></div>
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#EDE3CE] z-[1]"></div>
 
-        <div className="relative z-10 w-full max-w-2xl mx-auto flex flex-col items-center space-y-7">
+        <div className="relative z-10 w-full max-w-4xl mx-auto flex flex-col items-center space-y-7">
           
           {/* Location Pill */}
           <div className="inline-flex items-center justify-center gap-2 px-5 py-2 rounded-full border border-[#9C7A3F]/30 bg-[#F7F2E7]/80 backdrop-blur-sm text-xs font-semibold tracking-wider text-[#4E5F4C] shadow-sm mb-4">
@@ -181,10 +181,10 @@ export default function HomePage({ lang = "tr" }) {
           {/* Main Brand Lockup */}
           <div className="flex flex-col items-center space-y-3">
             <h1
-              className="text-6xl sm:text-7xl md:text-8xl font-black text-white tracking-tighter leading-none drop-shadow-lg"
+              className="text-5xl sm:text-6xl md:text-7xl font-black text-white tracking-tight leading-[1.05] drop-shadow-lg max-w-3xl"
               style={{ fontFamily: "var(--font-cairo)" }}
             >
-              {timeBasedHero === "breakfast" 
+              {timeBasedHero === "breakfast"
                 ? ({
                     tr: "Türk Kahvaltısı",
                     en: "Turkish Breakfast",
@@ -198,7 +198,19 @@ export default function HomePage({ lang = "tr" }) {
                     zh: "土耳其传统早餐",
                     ko: "터키식 아침 식사"
                   }[lang] || "Turkish Breakfast")
-                : (t.welcome || "Kardeşler")}
+                : ({
+                    tr: "Cihangir'de Kebap ve Pide",
+                    en: "Kebab and Pide in Cihangir",
+                    ar: "كباب وبيدة في جيهانغير",
+                    ru: "Кебаб и пиде в Джихангире",
+                    fa: "کباب و پیده در جهانگیر",
+                    fr: "Kebab et pide à Cihangir",
+                    de: "Kebab und Pide in Cihangir",
+                    it: "Kebab e pide a Cihangir",
+                    es: "Kebab y pide en Cihangir",
+                    zh: "吉汉吉尔的烤肉与皮塔饼",
+                    ko: "지한기르 케밥과 피데"
+                  }[lang] || "Kebab and Pide in Cihangir")}
             </h1>
             
             <div className="flex items-center gap-4 w-full max-w-xs mx-auto opacity-80">
@@ -267,8 +279,13 @@ export default function HomePage({ lang = "tr" }) {
             </div>
           </div>
 
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 rounded-full border border-[#9C7A3F]/25 bg-[#F7F2E7]/80 px-5 py-2.5 text-xs sm:text-sm font-bold text-[#2B2620] shadow-sm">
+            <span className="inline-flex items-center gap-1.5"><Clock size={15} className="text-[#4E5F4C]" />{{ tr: "Her gün 02:00'a kadar açık", en: "Open daily until 2:00 AM", ar: "مفتوح يوميًا حتى 02:00", ru: "Открыто ежедневно до 02:00", fa: "هر روز تا ساعت ۰۲:۰۰ باز است", fr: "Ouvert tous les jours jusqu'à 02h00", de: "Täglich bis 02:00 Uhr geöffnet", it: "Aperto ogni giorno fino alle 02:00", es: "Abierto todos los días hasta las 02:00", zh: "每天营业至凌晨02:00", ko: "매일 새벽 02:00까지 영업" }[lang] || "Open daily until 2:00 AM"}</span>
+            <span className="inline-flex items-center gap-1.5"><Star size={15} className="fill-[#9C7A3F] text-[#9C7A3F]" />{{ tr: "Google'da 4,6 puan", en: "4.6 on Google", ar: "تقييم 4.6 على Google", ru: "4,6 на Google", fa: "امتیاز ۴٫۶ در گوگل", fr: "4,6 sur Google", de: "4,6 bei Google", it: "4,6 su Google", es: "4,6 en Google", zh: "Google 评分 4.6", ko: "Google 평점 4.6" }[lang] || "4.6 on Google"}</span>
+          </div>
+
           {/* Elegant CTAs */}
-          <div className="pt-6 flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-md mx-auto">
+          <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 sm:gap-4 w-full max-w-3xl mx-auto">
             <Link prefetch={false}
               href={timeBasedHero === "breakfast" ? `/${lang}/menu?category=kahvalti` : `/${lang}/menu`}
               className="w-full sm:w-auto min-h-[56px] px-10 bg-[#4E5F4C] hover:bg-[#3D4B3B] text-[#EAF0E6] font-bold text-xs sm:text-sm tracking-widest uppercase rounded-full transition-all duration-300 shadow-lg hover:shadow-xl inline-flex items-center justify-center gap-3 group"
@@ -281,9 +298,19 @@ export default function HomePage({ lang = "tr" }) {
               <ArrowRight size={16} className="group-hover:translate-x-1.5 transition-transform" />
             </Link>
             <a
-              href="tel:+905439233696"
-              className="w-full sm:w-auto min-h-[56px] px-10 bg-transparent hover:bg-[#F7F2E7] text-[#4E5F4C] border border-[#4E5F4C] font-bold text-xs sm:text-sm tracking-widest uppercase rounded-full transition-all duration-300 inline-flex items-center justify-center gap-3"
+              href={`https://wa.me/905439233696?text=${encodeURIComponent({ tr: "Merhaba, sipariş vermek istiyorum.", en: "Hello, I would like to place an order.", ar: "مرحباً، أريد تقديم طلب.", fa: "سلام، می‌خواهم سفارش بدهم.", ru: "Здравствуйте, хочу сделать заказ.", fr: "Bonjour, je souhaite passer une commande.", de: "Hallo, ich möchte bestellen.", it: "Buongiorno, vorrei fare un ordine.", es: "Hola, quiero hacer un pedido.", zh: "您好，我想点餐。", ko: "안녕하세요, 주문하고 싶습니다." }[lang] || "Hello")}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto min-h-[56px] px-8 bg-[#25D366] hover:bg-[#1DA851] text-white font-bold text-xs sm:text-sm tracking-widest uppercase rounded-full transition-all duration-300 shadow-lg hover:shadow-xl inline-flex items-center justify-center gap-2.5"
             >
+              <MessageCircle size={18} />
+              <span>{{ tr: "WhatsApp ile Sipariş", en: "Order on WhatsApp", ar: "اطلب عبر واتساب", fa: "سفارش واتس‌اپ", ru: "Заказать в WhatsApp", fr: "Commander sur WhatsApp", de: "Per WhatsApp bestellen", it: "Ordina su WhatsApp", es: "Pedir por WhatsApp", zh: "通过 WhatsApp 点餐", ko: "WhatsApp으로 주문" }[lang] || "Order on WhatsApp"}</span>
+            </a>
+            <a
+              href="tel:+905439233696"
+              className="w-full sm:w-auto min-h-[56px] px-8 bg-[#F7F2E7]/90 hover:bg-[#F7F2E7] text-[#4E5F4C] border border-[#4E5F4C] font-bold text-xs sm:text-sm tracking-widest uppercase rounded-full transition-all duration-300 inline-flex items-center justify-center gap-3"
+            >
+              <Phone size={16} />
               <span>{t.callToOrder || "TELEFONLA SİPARİŞ"}</span>
             </a>
           </div>
@@ -536,7 +563,7 @@ export default function HomePage({ lang = "tr" }) {
           <div className="relative space-y-5 flex flex-col items-center">
             <span className="inline-flex items-center gap-2 text-[#F7F2E7] text-xs font-bold uppercase tracking-widest">
               <Clock size={16} />
-              <span>{t.locationHours || "Everyday: 09:00 AM – 02:00 AM"}</span>
+              <span>{t.locationHours || "Daily: 9:00 AM to 2:00 AM"}</span>
             </span>
             <h2 className="text-3xl sm:text-5xl font-black text-[#F7F2E7] leading-tight" style={{ fontFamily: "var(--font-cairo)" }}>
               {reservationContent.title[lang] || reservationContent.title.en}
@@ -581,8 +608,8 @@ export default function HomePage({ lang = "tr" }) {
                 <div className="w-10 h-10 rounded-full bg-[#EDE3CE] flex items-center justify-center shrink-0 group-hover:bg-[#4E5F4C] group-hover:text-[#EDE3CE] transition-colors">
                   <Phone size={20} />
                 </div>
-                <p className="text-[#2B2620] text-sm sm:text-base font-semibold group-hover:text-[#6E4F1A] transition-colors">
-                  +90 543 923 36 96
+                <p className="text-[#2B2620] text-sm sm:text-base font-semibold group-hover:text-[#6E4F1A] transition-colors whitespace-nowrap">
+                  <bdi dir="ltr">+90 543 923 36 96</bdi>
                 </p>
               </a>
 
@@ -591,7 +618,7 @@ export default function HomePage({ lang = "tr" }) {
                   <Clock size={20} />
                 </div>
                 <p className="text-[#514A3C] text-sm sm:text-base font-medium" style={{ fontFamily: "var(--font-inter)" }}>
-                  {t.locationHours || "Everyday: 09:00 AM – 02:00 AM"}
+                  {t.locationHours || "Daily: 9:00 AM to 2:00 AM"}
                 </p>
               </div>
 

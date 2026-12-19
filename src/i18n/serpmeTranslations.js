@@ -322,7 +322,7 @@ const serpmeTranslations = {
       {
         title: "Где это",
         paras: [
-          "Kardeşler Кебаб и Завтрак в Джихангире с 1998 года, на Дефтердар Йокушу 1/А, в пяти минутах ходьбы от площади Таксим. Спуститесь от площади, и вы на месте раньше, чем остынет кофе.",
+          "Kardeşler Кебаб и Завтрак в Джихангире с 1998 года, на Дефтердар Йокушу 1/А, в десяти минутах ходьбы от площади Таксим. Спуститесь от площади, и вы на месте раньше, чем остынет кофе.",
           "Серпме подают за теми же столами, что и всё остальное, в том же зале, с той же каменной печью за спиной. Завтрак здесь не отдельное место. Это та же кухня, только раньше утром.",
         ],
         link: { slug: "late-night-food-taksim", label: "Еда после полуночи у Таксима: наша ночная страница" },
@@ -348,7 +348,7 @@ const serpmeTranslations = {
       },
       {
         q: "Где находится Kardeşler?",
-        a: "На Дефтердар Йокушу 1/А в Джихангире, Бейоглу, в пяти минутах ходьбы от площади Таксим. Мы здесь с 1998 года.",
+        a: "На Дефтердар Йокушу 1/А в Джихангире, Бейоглу, в десяти минутах ходьбы от площади Таксим. Мы здесь с 1998 года.",
       },
     ],
     relatedTitle: "Ещё истории из меню",
@@ -586,7 +586,7 @@ const serpmeTranslations = {
       {
         title: "Wo man es findet",
         paras: [
-          "Kardeşler Kebap und Frühstück ist seit 1998 in Cihangir, Firuzağa Camii Sok. Nr. 1/A, fünf Gehminuten vom Taksim-Platz. Gehen Sie vom Platz herunter, und Sie sind da, bevor der Kaffee kalt wird.",
+          "Kardeşler Kebap und Frühstück ist seit 1998 in Cihangir, Firuzağa Camii Sok. Nr. 1/A, zehn Gehminuten vom Taksim-Platz. Gehen Sie vom Platz herunter, und Sie sind da, bevor der Kaffee kalt wird.",
           "Das Serpme wird an denselben Tischen serviert wie alles andere, im selben Raum, mit demselben Steinofen dahinter. Das Frühstück hier ist kein eigener Ort. Es ist dieselbe Küche, nur früher am Tag.",
         ],
         link: { slug: "late-night-food-taksim", label: "Spät essen am Taksim: unsere Nachtseite" },
@@ -612,7 +612,7 @@ const serpmeTranslations = {
       },
       {
         q: "Wo ist Kardeşler?",
-        a: "Firuzağa Camii Sok. Nr. 1/A in Cihangir, Beyoğlu, fünf Gehminuten vom Taksim-Platz. Wir sind seit 1998 hier.",
+        a: "Firuzağa Camii Sok. Nr. 1/A in Cihangir, Beyoğlu, zehn Gehminuten vom Taksim-Platz. Wir sind seit 1998 hier.",
       },
     ],
     relatedTitle: "Weitere Geschichten von der Karte",

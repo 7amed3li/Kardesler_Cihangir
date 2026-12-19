@@ -30,7 +30,7 @@ export async function GET() {
     const googlePlaceId = process.env.GOOGLE_PLACE_ID || "ChIJMz3TWu23yhQRZJD_LzDM82g"; // Kardeşler Kebap Cihangir
 
     let liveGoogleRating = "4.6";
-    let liveGoogleCount = "1,747+";
+    let liveGoogleCount = "1,751+";
     let liveYemeksepetiRating = "4.5";
     let liveYemeksepetiCount = "2,450+";
     let liveYandexRating = "4.7";

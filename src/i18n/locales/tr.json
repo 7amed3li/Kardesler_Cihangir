@@ -67,8 +67,8 @@
     "errorHint": "Tekrar deneyin",
     "clear": "Temizle",
     "table": "Masa",
-    "sendWhatsApp": "Sipariş İçin Ara",
-    "whatsappRedirect": "Sipariş İçin Ara",
+    "sendWhatsApp": "WhatsApp ile Sipariş",
+    "whatsappRedirect": "WhatsApp ile Sipariş",
     "subtotal": "Ara Toplam",
     "paymentMethod": "Ödeme Yöntemi",
     "payCashAtDoor": "Kapıda Nakit",
@@ -166,7 +166,7 @@
     "workHours": "Her gün: 09:00 - 02:00",
     "lateNightNote": "Gece geç saatte de açığız: her gün 09.00 ile 02.00 arasında, menünün tamamı servis edilir. Gece yarısından sonra Cihangir'de kebap için sayfamıza bakın.",
     "followUs": "Bizi Takip Edin",
-    "whatsapp": "Telefonla Sipariş",
+    "whatsapp": "WhatsApp ile Sipariş",
     "findUs": "Bizi Bulun"
   },
   "contactPage": {
@@ -177,7 +177,7 @@
     "phoneLabel": "Sipariş Hattı",
     "hoursLabel": "Çalışma Saatleri",
     "hours": "Her gün: 09:00 - 02:00",
-    "whatsapp": "Telefonla Sipariş",
+    "whatsapp": "WhatsApp ile Sipariş",
     "directions": "Yol Tarifi Al",
     "findUs": "Bizi Bulun"
   },

@@ -3,6 +3,7 @@
 import React, { createContext, useContext, useState, useEffect, useCallback, useRef, useMemo } from "react";
 // WhatsApp functionality removed based on user request (phone calls only)
 import SaudiRiyalIcon from "../components/SaudiRiyalIcon";
+import { formatPriceNumber } from "../lib/formatPrice";
 import {
   DEFAULT_PORTION,
   getPortionOptions,
@@ -254,6 +255,7 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
     if (priceInTRY == null) return null;
     const rateData = exchangeRates[currency] || HARDCODED_FALLBACK[currency];
     const { rate } = rateData;
+    if (currency === "TRY") return formatPriceNumber(priceInTRY, lang);
     return (priceInTRY * rate).toFixed(2);
   };
 

@@ -325,7 +325,7 @@ export default function ReviewSection() {
           >
             <PlatformIcon id="google" size="sm" />
             <span>Google Maps</span>
-            <span className="text-[10px] opacity-80 font-semibold">{googlePlatform.reviewsCount || "1,747+"}</span>
+            <span className="text-[10px] opacity-80 font-semibold">{googlePlatform.reviewsCount || "1,751+"}</span>
           </button>
 
           {/* 4. Yemeksepeti Filter */}
@@ -392,7 +392,6 @@ export default function ReviewSection() {
           {displayItems.map((item, index) => {
             const currentPlatform = livePlatformsData.find((p) => p.id === item.platform);
             const reviewText = item.text[lang] || item.text.en || item.text.tr;
-            const reviewDate = item.date[lang] || item.date.en || item.date.tr;
             const reviewTag = item.tag[lang] || item.tag.en || item.tag.tr;
             const photoCaptionText = item.photoCaption ? (item.photoCaption[lang] || item.photoCaption.en || item.photoCaption.tr) : item.dish;
 
@@ -466,8 +465,6 @@ export default function ReviewSection() {
                       </div>
                       <div className="flex items-center gap-2 text-[10px] text-[#514A3C]">
                         <span className="font-semibold text-[#6E4F1A]">{reviewTag}</span>
-                        <span>•</span>
-                        <span>{reviewDate}</span>
                       </div>
                     </div>
                   </div>
@@ -509,9 +506,6 @@ export default function ReviewSection() {
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} size={11} className="fill-[#9C7A3F]" />
                     ))}
-                    <span className="text-[#514A3C] ms-1">
-                      {activePhotoModal.date[lang] || activePhotoModal.date.en || activePhotoModal.date.tr}
-                    </span>
                   </div>
                 </div>
               </div>

@@ -304,6 +304,9 @@ export default async function MenuServer({ lang = "tr" }) {
                       <span className="text-[10px] sm:text-[11px] text-center font-bold text-[#2B2620] leading-tight mt-0.5 group-hover:text-[#6E4F1A] transition-colors line-clamp-2 px-0.5" style={{ fontFamily: "var(--font-cairo)" }}>
                         {name}
                       </span>
+                      <span data-bestseller-price className="text-[10px] sm:text-[11px] text-center font-black text-[#6E4F1A] leading-none whitespace-nowrap" style={{ fontFamily: "var(--font-inter)" }}>
+                        {price === "" || price === null || price === undefined ? "-" : formatPrice(price, lang)}
+                      </span>
                     </div>
                   );
                 })}

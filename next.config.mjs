@@ -44,6 +44,11 @@ const nextConfig = {
         destination: 'https://www.kardeslercihangir.com/:path*',
         permanent: true,
       },
+      {
+        source: "/delivery-areas",
+        destination: "/tr/delivery-areas",
+        permanent: true,
+      },
       // Old WordPress WooCommerce product pages -> /menu
       {
         source: "/urun/:slug*",

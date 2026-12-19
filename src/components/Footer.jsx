@@ -276,7 +276,7 @@ export default function Footer({ lang = "tr", t = {} }) {
             <div className="flex items-center gap-2.5 mb-2.5">
               <Phone size={15} className="text-[#4E5F4C] shrink-0" />
               <a href="tel:+905439233696" className="text-[#2B2620] text-xs sm:text-sm font-semibold hover:text-[#6E4F1A] transition-colors">
-                <bdi dir="ltr">+90 543 923 36 96</bdi>
+                <bdi dir="ltr" className="whitespace-nowrap">+90 543 923 36 96</bdi>
               </a>
             </div>
             <div className="flex items-center gap-2.5 mb-4">
@@ -289,7 +289,7 @@ export default function Footer({ lang = "tr", t = {} }) {
                   lang === "de" ? "Täglich: 09:00 - 02:00 Uhr" :
                   lang === "it" ? "Tutti i giorni: 09:00 - 02:00" :
                   lang === "es" ? "Todos los días: 09:00 - 02:00" :
-                  "Everyday: 09:00 - 02:00"
+                  "Daily: 9:00 AM to 2:00 AM"
                 )}
               </p>
             </div>

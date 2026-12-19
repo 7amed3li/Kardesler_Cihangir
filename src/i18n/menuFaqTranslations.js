@@ -30,7 +30,7 @@ const menuFaqTranslations = {
   ru: {
     faqTitle: "Частые вопросы",
     faq: [
-      { q: "Где поесть настоящий лахмаджун рядом с площадью Таксим?", a: "В Kardeşler Kebap в Джихангире, в пяти минутах ходьбы от площади Таксим. Наш лахмаджун выходит из каменной печи хрустящим, со свежим фаршем из баранины и говядины и зеленью, а подаётся с луком с сумахом и свежим лимоном." },
+      { q: "Где поесть настоящий лахмаджун рядом с площадью Таксим?", a: "В Kardeşler Kebap в Джихангире, в десяти минутах ходьбы от площади Таксим. Наш лахмаджун выходит из каменной печи хрустящим, со свежим фаршем из баранины и говядины и зеленью, а подаётся с луком с сумахом и свежим лимоном." },
       { q: "Какие блюда фирменные в Kardeşler Kebap?", a: "Гости чаще всего возвращаются за ассорти кебабов, кебабом Адана, пиде с суджуком и сыром из каменной печи, хрустящим лахмаджуном, кебабом Мардин и турецким завтраком серпме на двоих." },
       { q: "Какие часы работы и где посмотреть актуальные цены?", a: "Мы открыты каждый день с 09:00 до 02:00, и всё меню действует до закрытия. Актуальные цены указаны на этой странице рядом с каждым блюдом, а заказать или спросить можно по телефону +90 543 923 36 96." },
     ],
@@ -54,7 +54,7 @@ const menuFaqTranslations = {
   de: {
     faqTitle: "Häufige Fragen",
     faq: [
-      { q: "Wo gibt es echtes Lahmacun in der Nähe des Taksim-Platzes?", a: "Bei Kardeşler Kebap in Cihangir, fünf Gehminuten vom Taksim-Platz. Unser Lahmacun kommt knusprig aus dem Steinofen, mit frisch gehacktem Lamm und Rind und Kräutern, serviert mit Sumach-Zwiebeln und frischer Zitrone." },
+      { q: "Wo gibt es echtes Lahmacun in der Nähe des Taksim-Platzes?", a: "Bei Kardeşler Kebap in Cihangir, zehn Gehminuten vom Taksim-Platz. Unser Lahmacun kommt knusprig aus dem Steinofen, mit frisch gehacktem Lamm und Rind und Kräutern, serviert mit Sumach-Zwiebeln und frischer Zitrone." },
       { q: "Was sind die Spezialitäten von Kardeşler Kebap?", a: "Unsere Gäste kommen vor allem für die gemischte Kebab-Platte, Adana Kebab, Sucuk-Käse-Pide aus dem Steinofen, knuspriges Lahmacun, Mardin Kebab und das Serpme-Frühstück für zwei zurück." },
       { q: "Wie sind die Öffnungszeiten und wo stehen die aktuellen Preise?", a: "Wir haben täglich von 09:00 bis 02:00 Uhr geöffnet, und die ganze Speisekarte gilt bis zum Schluss. Die aktuellen Preise stehen auf dieser Seite bei jedem Gericht, und unter +90 543 923 36 96 können Sie bestellen oder nachfragen." },
     ],

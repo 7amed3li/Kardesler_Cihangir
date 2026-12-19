@@ -221,7 +221,7 @@ export default async function BestKebabTaksimPage({ params }) {
                 {t.reservationsText}
               </p>
               <a href={phoneCallUrl} className="text-[#6E4F1A] font-bold text-xs uppercase tracking-[0.1em] hover:text-[#2B2620] transition-colors">
-                +90 543 923 36 96
+                <bdi dir="ltr" className="whitespace-nowrap">+90 543 923 36 96</bdi>
               </a>
             </div>
           </div>

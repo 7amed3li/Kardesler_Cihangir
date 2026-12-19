@@ -73,13 +73,13 @@ const lateNightTranslations = {
     deliveryTitle: "Delivery",
     deliveryText: "Eating in instead? Kardeşler delivers to Beyoğlu, Şişli, Beşiktaş and Fatih.",
     hoursLabel: "Working Hours",
-    hoursText: "Everyday: 09:00 AM - 02:00 AM",
+    hoursText: "Daily: 9:00 AM to 2:00 AM",
     addressLabel: "Address",
     cuisineLabel: "Cuisine",
     cuisineText: "Turkish, Kebab, Pide, Lahmacun",
     priceLabel: "Price Range",
     ratingLabel: "Google Rating",
-    ratingText: "4.6/5 (1,747 reviews)",
+    ratingText: "4.6/5 (1,751 reviews)",
     faqTitle: "Frequently Asked Questions",
     breakfastLinkText: "Explore Turkish Breakfast",
     faq: [
@@ -187,7 +187,7 @@ const lateNightTranslations = {
     cuisineText: "Türk Mutfağı, Kebap, Pide, Lahmacun",
     priceLabel: "Fiyat Aralığı",
     ratingLabel: "Google Puanı",
-    ratingText: "4.6/5 (1.747 yorum)",
+    ratingText: "4.6/5 (1.751 yorum)",
     faqTitle: "Sık Sorulan Sorular",
     breakfastLinkText: "Türk Kahvaltısını Keşfet",
     faq: [
@@ -295,7 +295,7 @@ const lateNightTranslations = {
     cuisineText: "تركي: كباب وبيدا ولحم بعجين",
     priceLabel: "الأسعار",
     ratingLabel: "تقييم جوجل",
-    ratingText: "4.6/5 (1,747 تقييم)",
+    ratingText: "4.6/5 (1,751 تقييم)",
     faqTitle: "الأسئلة الشائعة",
     breakfastLinkText: "اكتشف الفطور التركي",
     faq: [
@@ -339,7 +339,7 @@ const lateNightTranslations = {
   // ═══════════════════════════════════════════════════════════════
   ru: {
     metaTitle: "Где поесть ночью рядом с Таксимом: кебаб в Джихангире до двух ночи | Kardeşler Kebap",
-    metaDescription: "Проголодались ночью рядом с Таксимом? Kardeşler Kebap в Джихангире работает каждый день с 09:00 до 02:00, и кухня готовит всё меню до самого закрытия. Кебаб, пиде и лахмаджун после полуночи, в пяти минутах ходьбы от площади Таксим.",
+    metaDescription: "Проголодались ночью рядом с Таксимом? Kardeşler Kebap в Джихангире работает каждый день с 09:00 до 02:00, и кухня готовит всё меню до самого закрытия. Кебаб, пиде и лахмаджун после полуночи, в десяти минутах ходьбы от площади Таксим.",
     badge: "ОТКРЫТЫ КАЖДЫЙ ДЕНЬ ДО ДВУХ НОЧИ",
     h1: "Кебаб ночью в Джихангире: открыты до двух ночи",
     lead: "Kardeşler Kebap в Джихангире работает каждый день с 09:00 до 02:00, и всё это время можно заказать любое блюдо из меню. После полуночи кебаб, пиде и лахмаджун подают точно так же, как в обед.",
@@ -383,7 +383,7 @@ const lateNightTranslations = {
     routes: [
       {
         title: "Пешком от площади Таксим",
-        text: "От монумента Республики спускайтесь по улице Сырасельвилер в Джихангир. Мы на Дефтердар Йокушу, примерно в пяти минутах от площади.",
+        text: "От монумента Республики спускайтесь по улице Сырасельвилер в Джихангир. Мы на Дефтердар Йокушу, примерно в десяти минутах от площади.",
       },
       {
         title: "Метро M2",
@@ -403,7 +403,7 @@ const lateNightTranslations = {
     cuisineText: "Турецкая: кебаб, пиде, лахмаджун",
     priceLabel: "Цены",
     ratingLabel: "Оценка Google",
-    ratingText: "4,6/5 (1 747 отзывов)",
+    ratingText: "4,6/5 (1 751 отзывов)",
     faqTitle: "Частые вопросы",
     breakfastLinkText: "Турецкий завтрак",
     faq: [
@@ -413,7 +413,7 @@ const lateNightTranslations = {
       },
       {
         q: "Где поесть кебаб после полуночи рядом с Таксимом?",
-        a: "У нас, в Kardeşler Kebap в Джихангире, в пяти минутах от площади Таксим. Кебаб, пиде и лахмаджун есть в полном меню, которое действует каждый день до 02:00.",
+        a: "У нас, в Kardeşler Kebap в Джихангире, в десяти минутах от площади Таксим. Кебаб, пиде и лахмаджун есть в полном меню, которое действует каждый день до 02:00.",
       },
       {
         q: "Ночью меню становится меньше?",
@@ -619,7 +619,7 @@ const lateNightTranslations = {
     cuisineText: "Turque : kebab, pide, lahmacun",
     priceLabel: "Prix",
     ratingLabel: "Note Google",
-    ratingText: "4,6/5 (1 747 avis)",
+    ratingText: "4,6/5 (1 751 avis)",
     faqTitle: "Questions fréquentes",
     breakfastLinkText: "Le petit-déjeuner turc",
     faq: [
@@ -663,11 +663,11 @@ const lateNightTranslations = {
   // ═══════════════════════════════════════════════════════════════
   de: {
     metaTitle: "Nachts noch Hunger? Kebap in Cihangir, warme Küche bis 2 Uhr | Kardeşler Kebap",
-    metaDescription: "Nach Mitternacht noch Hunger und in der Nähe vom Taksim? Kardeşler Kebap in Cihangir hat täglich von 09:00 bis 02:00 Uhr geöffnet, warme Küche bis zum Schluss. Kebap, Pide und Lahmacun, fünf Gehminuten vom Taksim-Platz.",
+    metaDescription: "Nach Mitternacht noch Hunger und in der Nähe vom Taksim? Kardeşler Kebap in Cihangir hat täglich von 09:00 bis 02:00 Uhr geöffnet, warme Küche bis zum Schluss. Kebap, Pide und Lahmacun, zehn Gehminuten vom Taksim-Platz.",
     badge: "TÄGLICH BIS 2 UHR NACHTS GEÖFFNET",
     h1: "Kebap in Cihangir, bis 2 Uhr nachts",
     lead: "Kardeşler Kebap in Cihangir ist jeden Tag von 09:00 bis 02:00 Uhr geöffnet, und die warme Küche läuft bis zum Schluss. Was nach Mitternacht auf den Tisch kommt, ist dasselbe wie mittags: Kebap, Pide und Lahmacun, ohne gekürzte Nachtkarte.",
-    second: "Wer nach Mitternacht nahe dem Taksim noch etwas essen will: Von uns trennen Sie nur fünf Gehminuten vom Taksim-Platz, die Sıraselviler-Allee hinunter Richtung Cihangir.",
+    second: "Wer nach Mitternacht nahe dem Taksim noch etwas essen will: Von uns trennen Sie nur zehn Gehminuten vom Taksim-Platz, die Sıraselviler-Allee hinunter Richtung Cihangir.",
     btnMenu: "Speisekarte",
     btnDirections: "Anfahrt",
     factsTitle: "Auf einen Blick",
@@ -727,7 +727,7 @@ const lateNightTranslations = {
     cuisineText: "Türkisch: Kebap, Pide, Lahmacun",
     priceLabel: "Preise",
     ratingLabel: "Google-Bewertung",
-    ratingText: "4,6/5 (1.747 Bewertungen)",
+    ratingText: "4,6/5 (1.751 Bewertungen)",
     faqTitle: "Häufige Fragen",
     breakfastLinkText: "Türkisches Frühstück",
     faq: [
@@ -737,7 +737,7 @@ const lateNightTranslations = {
       },
       {
         q: "Wo kann man nach Mitternacht nahe dem Taksim Kebap essen?",
-        a: "Bei Kardeşler Kebap in Cihangir, fünf Gehminuten vom Taksim-Platz. Kebap, Pide und Lahmacun stehen auf der ganzen Karte, die jeden Tag bis 02:00 Uhr gilt.",
+        a: "Bei Kardeşler Kebap in Cihangir, zehn Gehminuten vom Taksim-Platz. Kebap, Pide und Lahmacun stehen auf der ganzen Karte, die jeden Tag bis 02:00 Uhr gilt.",
       },
       {
         q: "Wird die Karte nachts kleiner?",
@@ -835,7 +835,7 @@ const lateNightTranslations = {
     cuisineText: "Turca: kebab, pide, lahmacun",
     priceLabel: "Prezzi",
     ratingLabel: "Valutazione Google",
-    ratingText: "4,6/5 (1.747 recensioni)",
+    ratingText: "4,6/5 (1.751 recensioni)",
     faqTitle: "Domande frequenti",
     breakfastLinkText: "La colazione turca",
     faq: [
@@ -943,7 +943,7 @@ const lateNightTranslations = {
     cuisineText: "Turca: kebab, pide, lahmacun",
     priceLabel: "Precios",
     ratingLabel: "Nota en Google",
-    ratingText: "4,6/5 (1.747 reseñas)",
+    ratingText: "4,6/5 (1.751 reseñas)",
     faqTitle: "Preguntas frecuentes",
     breakfastLinkText: "El desayuno turco",
     faq: [
@@ -1051,7 +1051,7 @@ const lateNightTranslations = {
     cuisineText: "土耳其菜：烤肉、皮塔饼、土耳其薄饼",
     priceLabel: "价格",
     ratingLabel: "谷歌评分",
-    ratingText: "4.6/5（1,747 条评价）",
+    ratingText: "4.6/5（1,751 条评价）",
     faqTitle: "常见问题",
     breakfastLinkText: "土耳其早餐",
     faq: [
@@ -1159,7 +1159,7 @@ const lateNightTranslations = {
     cuisineText: "터키 음식: 케밥, 피데, 라흐마준",
     priceLabel: "가격대",
     ratingLabel: "구글 평점",
-    ratingText: "5점 만점에 4.6점 (리뷰 1,747개)",
+    ratingText: "5점 만점에 4.6점 (리뷰 1,751개)",
     faqTitle: "자주 묻는 질문",
     breakfastLinkText: "터키식 아침 식사",
     faq: [

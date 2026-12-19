@@ -29,7 +29,7 @@ const aboutContent = {
     address: "Firuzağa Camii Sok. No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, Istanbul",
     orderLine: "Order Line",
     workHoursLabel: "Working Hours",
-    workHours: "Everyday: 09:00 AM - 02:00 AM",
+    workHours: "Daily: 9:00 AM to 2:00 AM",
     lateNightNote: "We are open late every night: 09:00 to 02:00, full menu until close. See our page on eating late in Cihangir.",
     followUs: "Follow Us",
     whatsapp: "WhatsApp Order",
@@ -191,7 +191,7 @@ export default function AboutPage() {
               </div>
               <div>
                 <h3 className="font-bold text-[#2B2620] text-sm mb-1">{content.orderLine}</h3>
-                <a href="tel:+905439233696" className="text-[#514A3C] text-sm font-medium hover:text-[#2B2620] transition-colors">+90 543 923 36 96</a>
+                <a href="tel:+905439233696" className="text-[#514A3C] text-sm font-medium hover:text-[#2B2620] transition-colors"><bdi dir="ltr" className="whitespace-nowrap">+90 543 923 36 96</bdi></a>
               </div>
             </div>
 

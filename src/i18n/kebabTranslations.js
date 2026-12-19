@@ -25,7 +25,7 @@ const kebabTranslations = {
     addressLabel: "Address",
     addressText: "Firuzağa Camii Sok. No:1/A, Firuzağa Mah., Cihangir, Beyoğlu, Istanbul",
     hoursLabel: "Hours",
-    hoursText: "Open Everyday | 09:00 AM – 02:00 AM",
+    hoursText: "Open daily | 9:00 AM to 2:00 AM",
     reservationsLabel: "Reservations",
     reservationsText: "Walk-ins are always welcome.",
     faqTitle: "Frequently Asked Questions",

@@ -243,7 +243,7 @@ export default function BreakfastLandingPage({ locale = "en" }) {
               className="inline-flex items-center gap-2 px-6 py-3 border border-[#2B2620]/30 hover:bg-[#2B2620]/5 text-[#2B2620] font-bold text-[10px] tracking-[0.2em] uppercase transition-colors mt-2"
             >
               <Phone size={14} />
-              <span>+90 543 923 36 96</span>
+              <bdi dir="ltr" className="whitespace-nowrap">+90 543 923 36 96</bdi>
             </a>
           </div>
         </div>
