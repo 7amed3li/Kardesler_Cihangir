@@ -1,7 +1,8 @@
 import React from "react";
 import { Banknote, CreditCard } from "lucide-react";
 
-export const PAYMENT_METHODS = [
+export function getPaymentMethods(fc = {}) {
+  return [
   {
     id: "cash",
     name: "Nakit / Cash",
@@ -10,8 +11,7 @@ export const PAYMENT_METHODS = [
       <div className="flex items-center justify-center gap-1.5 w-full h-full">
         <Banknote className="w-5 h-5 text-teal shrink-0" />
         <div className="flex flex-col text-start leading-none">
-          <span className="text-[11px] font-black text-cream tracking-tight">NAKİT</span>
-          <span className="text-[8px] text-[#EDE3CE] font-semibold uppercase">Cash / كاش</span>
+          <span className="text-[11px] font-black text-cream tracking-tight">{fc.cashLabel || "NAKİT"}</span>
         </div>
       </div>
     ),
@@ -70,7 +70,7 @@ export const PAYMENT_METHODS = [
           <span className="font-extrabold text-[11px] text-[#008375] tracking-tight">
             istanbul<span className="text-[#E30613]">kart</span>
           </span>
-          <span className="text-[7px] text-slate-700 font-semibold tracking-tighter">TEMASSIZ ÖDEME</span>
+          <span className="text-[7px] text-slate-700 font-semibold tracking-tighter">{fc.contactlessLabel || "TEMASSIZ ÖDEME"}</span>
         </div>
       </div>
     ),
@@ -87,7 +87,7 @@ export const PAYMENT_METHODS = [
           <span className="font-extrabold text-[11px] text-[#E30613] tracking-tight">
             multi<span className="text-[#2D3192]">net</span>
           </span>
-          <span className="text-[7px] text-slate-700 font-semibold tracking-tighter">YEMEK KARTI & APP</span>
+          <span className="text-[7px] text-slate-700 font-semibold tracking-tighter">{fc.mealCardLabel || "YEMEK KARTI"}</span>
         </div>
       </div>
     ),
@@ -151,7 +151,8 @@ export const PAYMENT_METHODS = [
     ),
     isDark: false
   }
-];
+  ];
+}
 
 export default function PaymentMethods({ variant = "default", t = {} }) {
   const fc = t?.footer || {};
@@ -164,7 +165,7 @@ export default function PaymentMethods({ variant = "default", t = {} }) {
           <span>{fc.paymentMethods || "Ödeme Seçenekleri"}</span>
         </div>
         <div className="grid grid-cols-3 sm:grid-cols-5 gap-2">
-          {PAYMENT_METHODS.map((pm) => (
+          {getPaymentMethods(fc).map((pm) => (
             <div
               key={pm.id}
               className={`h-10 rounded-xl px-2 py-1 flex items-center justify-center border shadow-xs transition-transform hover:scale-102 ${
@@ -201,7 +202,7 @@ export default function PaymentMethods({ variant = "default", t = {} }) {
 
       {/* Uniform Responsive Card Grid */}
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2.5 sm:gap-3 max-w-4xl mx-auto">
-        {PAYMENT_METHODS.map((pm) => (
+        {getPaymentMethods(fc).map((pm) => (
           <div
             key={pm.id}
             className={`h-12 rounded-lg px-3 py-1 flex items-center justify-center border transition-transform hover:scale-102 cursor-default ${

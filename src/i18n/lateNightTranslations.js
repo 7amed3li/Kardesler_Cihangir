@@ -761,7 +761,7 @@ const lateNightTranslations = {
       },
       {
         q: "Wie komme ich spät abends zu Ihnen?",
-        a: "Fünf Gehminuten über die Sıraselviler-Allee vom Taksim-Platz, mit der Metro M2 bis Taksim oder mit der Standseilbahn F1 von Kabataş zum Taksim und vom Platz zu Fuß hinunter.",
+        a: "Zehn Gehminuten über die Sıraselviler-Allee vom Taksim-Platz, mit der Metro M2 bis Taksim oder mit der Standseilbahn F1 von Kabataş zum Taksim und vom Platz zu Fuß hinunter.",
       },
     ],
   },
