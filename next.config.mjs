@@ -197,6 +197,32 @@ const nextConfig = {
         destination: "/en/contact",
         permanent: true,
       },
+      // Language-prefixed money-path guesses (cycle 175: were 404)
+      {
+        source: "/:locale(en|ar|fa|ru|de|fr|es|it|zh|ko)/order",
+        destination: "/:locale/menu",
+        permanent: true,
+      },
+      {
+        source: "/:locale(en|ar|fa|ru|de|fr|es|it|zh|ko)/reservation",
+        destination: "/:locale/contact",
+        permanent: true,
+      },
+      {
+        source: "/tr/order",
+        destination: "/menu",
+        permanent: true,
+      },
+      {
+        source: "/tr/reservation",
+        destination: "/contact",
+        permanent: true,
+      },
+      {
+        source: "/tr/iletisim",
+        destination: "/contact",
+        permanent: true,
+      },
       // Old WordPress Admin & System paths -> /
       {
         source: "/wp-admin/:slug*",

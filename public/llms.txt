@@ -24,7 +24,7 @@
 
 ## Localized menus
 
-- [Türkçe menü](https://www.kardeslercihangir.com/tr/menu)
+- [Türkçe menü](https://www.kardeslercihangir.com/menu)
 - [English menu](https://www.kardeslercihangir.com/en/menu)
 - [القائمة بالعربية](https://www.kardeslercihangir.com/ar/menu)
 - [Меню на русском](https://www.kardeslercihangir.com/ru/menu)
