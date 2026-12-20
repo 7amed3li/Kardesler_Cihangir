@@ -11,7 +11,7 @@ export function getPaymentMethods(fc = {}) {
       <div className="flex items-center justify-center gap-1.5 w-full h-full">
         <Banknote className="w-4 h-4 text-teal shrink-0" />
         <div className="flex flex-col text-start leading-none">
-          <span className="text-[10px] font-black text-cream tracking-tight whitespace-nowrap">{fc.cashLabel || "NAKİT"}</span>
+          <span className="text-[10px] font-black text-[#EDE3CE] tracking-tight whitespace-nowrap">{fc.cashLabel || "NAKİT"}</span>
         </div>
       </div>
     ),
