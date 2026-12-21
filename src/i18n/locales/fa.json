@@ -220,6 +220,7 @@
     "address": "نشانی",
     "note": "توضیحات",
     "greeting": "سلام، می‌خواهم سفارش بدهم.",
+    "dishOrder": "سلام، می‌خواهم {dish} سفارش بدهم. ({price})",
     "payment": "پرداخت",
     "payCashAtDoor": "پرداخت نقدی دم در",
     "payCardAtDoor": "پرداخت با کارت دم در",

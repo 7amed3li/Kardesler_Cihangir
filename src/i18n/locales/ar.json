@@ -220,6 +220,7 @@
     "address": "العنوان",
     "note": "ملاحظة",
     "greeting": "مرحبًا، أودّ تقديم طلب.",
+    "dishOrder": "مرحبًا، أودّ طلب {dish}. ({price})",
     "payment": "الدفع",
     "payCashAtDoor": "نقدًا عند الباب",
     "payCardAtDoor": "بالبطاقة عند الباب",

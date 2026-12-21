@@ -8,7 +8,7 @@ const uiTexts = {
     title: "آراء حقيقية لضيوف مطعم كارديشلر",
     subtitle: "تقييمات حقيقية مسجلة على خرائط Google Maps ومنصات التوصيل الرسمية. انقر على أي تقييم للتحقق منه:",
     verifiedBadge: "تقييم معتمد على Google",
-    viewAllReviews: "قراءة كافة التقييمات على خرائط Google Maps (+1751 تقييم)",
+    viewAllReviews: "قراءة كافة التقييمات على خرائط Google Maps (+1753 تقييم)",
     verifyReview: "التحقق من المصدر",
   },
   en: {
@@ -16,7 +16,7 @@ const uiTexts = {
     title: "What Our Real Guests Say",
     subtitle: "Genuine reviews recorded on Google Maps and official platforms. Click any review to verify directly on the source:",
     verifiedBadge: "Verified on Google",
-    viewAllReviews: "Read all 1,751+ reviews on Google Maps",
+    viewAllReviews: "Read all 1,753+ reviews on Google Maps",
     verifyReview: "Verify on Google",
   },
   tr: {
@@ -24,7 +24,7 @@ const uiTexts = {
     title: "Misafirlerimiz Ne Diyor?",
     subtitle: "Google Maps ve resmi sipariş platformlarındaki gerçek yorumlar. Kaynağında doğrulamak için tıklayın:",
     verifiedBadge: "Google'da Doğrulandı",
-    viewAllReviews: "Google Maps'teki 1.751+ yorumun tümünü oku",
+    viewAllReviews: "Google Maps'teki 1.753+ yorumun tümünü oku",
     verifyReview: "Yorumu İncele",
   },
   ru: {
@@ -32,7 +32,7 @@ const uiTexts = {
     title: "Что говорят наши гости?",
     subtitle: "Реальные отзывы с Google Maps и официальных платформ. Нажмите, чтобы проверить источник:",
     verifiedBadge: "Проверено на Google",
-    viewAllReviews: "Читать все 1 751+ отзывов на Google Maps",
+    viewAllReviews: "Читать все 1 753+ отзывов на Google Maps",
     verifyReview: "Проверить отзыв",
   },
   fa: {
@@ -48,7 +48,7 @@ const uiTexts = {
     title: "Ce que disent nos clients",
     subtitle: "Avis réels déposés sur Google Maps et plateformes officielles. Cliquez pour vérifier la source :",
     verifiedBadge: "Vérifié sur Google",
-    viewAllReviews: "Lire tous les 1 751+ avis sur Google Maps",
+    viewAllReviews: "Lire tous les 1 753+ avis sur Google Maps",
     viewAllGoogle: "Lire tous les avis",
     verifyReview: "Vérifier la source",
   },
@@ -57,7 +57,7 @@ const uiTexts = {
     title: "Was unsere echten Gäste sagen",
     subtitle: "Echte Bewertungen auf Google Maps und offiziellen Plattformen. Klicken Sie auf eine Bewertung, um sie direkt an der Quelle zu überprüfen:",
     verifiedBadge: "Auf Google verifiziert",
-    viewAllReviews: "Alle 1.751+ Bewertungen auf Google Maps lesen",
+    viewAllReviews: "Alle 1.753+ Bewertungen auf Google Maps lesen",
     viewAllGoogle: "Alle Bewertungen lesen",
     verifyReview: "Auf Google prüfen",
   },
@@ -66,7 +66,7 @@ const uiTexts = {
     title: "Cosa dicono i nostri ospiti",
     subtitle: "Recensioni autentiche registrate su Google Maps e piattaforme ufficiali. Clicca su qualsiasi recensione per verificarla direttamente alla fonte:",
     verifiedBadge: "Verificato su Google",
-    viewAllReviews: "Leggi tutte le 1.751+ recensioni su Google Maps",
+    viewAllReviews: "Leggi tutte le 1.753+ recensioni su Google Maps",
     viewAllGoogle: "Leggi tutte le recensioni",
     verifyReview: "Verifica su Google",
   },
@@ -75,7 +75,7 @@ const uiTexts = {
     title: "Lo que dicen nuestros comensales reales",
     subtitle: "Reseñas genuinas registradas en Google Maps y plataformas oficiales. Haz clic en cualquier reseña para verificarla directamente en la fuente:",
     verifiedBadge: "Verificado en Google",
-    viewAllReviews: "Leer las más de 1.751 reseñas en Google Maps",
+    viewAllReviews: "Leer las más de 1.753 reseñas en Google Maps",
     viewAllGoogle: "Leer todas las reseñas",
     verifyReview: "Verificar en Google",
   },
@@ -84,7 +84,7 @@ const uiTexts = {
     title: "我们真实宾客的心声",
     subtitle: "记录在 Google 地图和官方平台上的真实评价。点击任意评价可在源网站直接核实：",
     verifiedBadge: "Google 已核实",
-    viewAllReviews: "在 Google 地图上阅读全部 1,751+ 条评价",
+    viewAllReviews: "在 Google 地图上阅读全部 1,753+ 条评价",
     viewAllGoogle: "阅读所有评价",
     verifyReview: "在 Google 上核实",
   },
@@ -93,7 +93,7 @@ const uiTexts = {
     title: "실제 손님들의 이야기",
     subtitle: "Google 지도와 공식 플랫폼에 기록된 실제 리뷰예요. 리뷰를 누르면 출처에서 바로 확인할 수 있어요:",
     verifiedBadge: "Google에서 검증됨",
-    viewAllReviews: "Google 지도에서 1,751개 이상의 리뷰 모두 읽기",
+    viewAllReviews: "Google 지도에서 1,753개 이상의 리뷰 모두 읽기",
     viewAllGoogle: "모든 리뷰 읽기",
     verifyReview: "Google에서 확인하기",
   },
@@ -107,7 +107,7 @@ export default function LandingVerifiedReviews({ currentLocale = "ar" }) {
   const googlePlatform = platforms.find((p) => p.id === "google") || {
     link: "https://www.google.com/maps/place/?q=place_id:ChIJMz3TWu23yhQRZJD_LzDM82g",
     rating: "4.6",
-    reviewsCount: "1,751+",
+    reviewsCount: "1,753+",
   };
 
   return (

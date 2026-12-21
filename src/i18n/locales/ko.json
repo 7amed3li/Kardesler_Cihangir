@@ -220,6 +220,7 @@
     "address": "주소",
     "note": "메모",
     "greeting": "안녕하세요, 주문하고 싶어요.",
+    "dishOrder": "안녕하세요, {dish} 주문하고 싶어요. ({price})",
     "payment": "결제",
     "payCashAtDoor": "배달 시 현금 결제",
     "payCardAtDoor": "배달 시 카드 결제",

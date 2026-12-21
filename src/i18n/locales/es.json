@@ -220,6 +220,7 @@
     "address": "Dirección",
     "note": "Nota",
     "greeting": "Hola, quiero hacer un pedido.",
+    "dishOrder": "Hola, quiero pedir {dish}. ({price})",
     "payment": "Pago",
     "payCashAtDoor": "Efectivo en la puerta",
     "payCardAtDoor": "Tarjeta en la puerta",

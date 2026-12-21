@@ -5,6 +5,8 @@ import Link from "next/link";
 import { ChevronLeft } from "lucide-react";
 import { getLivePricesMap } from "@/lib/services/priceService";
 import { formatPrice } from "@/lib/formatPrice";
+import { buildWhatsAppDishUrl } from "@/lib/whatsappOrder";
+import trLocale from "@/i18n/locales/tr.json";
 
 import tr from "@/i18n/menu/tr.json";
 import en from "@/i18n/menu/en.json";
@@ -105,6 +107,12 @@ export default async function DishPage({ params }) {
 
   const livePrices = await getLivePricesMap();
   const displayPrice = livePrices[id] || 0;
+  const hasPrice = displayPrice > 0;
+  const whatsappUrl = buildWhatsAppDishUrl(
+    trLocale.whatsappOrder?.dishOrder,
+    itemName,
+    hasPrice ? formatPrice(displayPrice, "tr") : null
+  );
 
   return (
     <main className="min-h-screen bg-[#EDE3CE]" dir={isRTL ? "rtl" : "ltr"}>
@@ -136,9 +144,11 @@ export default async function DishPage({ params }) {
               <h1 className="text-3xl font-black text-[#2B2620] leading-tight" style={{ fontFamily: "var(--font-cairo)" }}>
                 {itemName}
               </h1>
-              <span className="shrink-0 text-xl font-bold text-[#6E4F1A] bg-[#EDE3CE] px-3 py-1 rounded-md border border-[#9C7A3F]/30" style={{ fontFamily: "var(--font-inter)" }}>
-                {formatPrice(displayPrice, "tr")}
-              </span>
+              {hasPrice && (
+                <span className="shrink-0 text-xl font-bold text-[#6E4F1A] bg-[#EDE3CE] px-3 py-1 rounded-md border border-[#9C7A3F]/30" style={{ fontFamily: "var(--font-inter)" }}>
+                  {formatPrice(displayPrice, "tr")}
+                </span>
+              )}
             </div>
             
             <div className="flex flex-wrap gap-2 mb-6">
@@ -164,6 +174,23 @@ export default async function DishPage({ params }) {
                 {itemDesc}
               </p>
             )}
+
+            <div className="flex flex-col sm:flex-row gap-3">
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 text-center bg-[#25D366] text-white font-bold py-3 px-4 rounded-xl hover:bg-[#1DA851] transition-colors"
+              >
+                {trLocale.whatsappOrder?.button || "WhatsApp ile Sipariş Ver"}
+              </a>
+              <a
+                href="tel:+905439233696"
+                className="flex-1 text-center bg-[#6E4F1A] text-white font-bold py-3 px-4 rounded-xl hover:bg-[#2B2620] transition-colors"
+              >
+                <span dir="ltr">+90 543 923 36 96</span>
+              </a>
+            </div>
 
           </div>
         </div>

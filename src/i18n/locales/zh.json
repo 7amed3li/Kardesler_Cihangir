@@ -220,6 +220,7 @@
     "address": "地址",
     "note": "备注",
     "greeting": "您好，我想点餐。",
+    "dishOrder": "您好，我想点{dish}。({price})",
     "payment": "付款",
     "payCashAtDoor": "上门现金付款",
     "payCardAtDoor": "上门刷卡付款",

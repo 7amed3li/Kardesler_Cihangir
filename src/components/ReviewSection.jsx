@@ -325,7 +325,7 @@ export default function ReviewSection() {
           >
             <PlatformIcon id="google" size="sm" />
             <span>Google Maps</span>
-            <span className="text-[10px] opacity-80 font-semibold">{googlePlatform.reviewsCount || "1,751+"}</span>
+            <span className="text-[10px] opacity-80 font-semibold">{googlePlatform.reviewsCount || "1,753+"}</span>
           </button>
 
           {/* 4. Yemeksepeti Filter */}

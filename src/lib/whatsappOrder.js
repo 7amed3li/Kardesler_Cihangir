@@ -30,6 +30,19 @@ export function buildWhatsAppChatUrl(greeting) {
   return greeting ? waUrl(greeting) : `https://api.whatsapp.com/send?phone=${RESTAURANT_WHATSAPP_NUMBER}`;
 }
 
+// Single-dish order link for dish detail pages: the localized dishOrder
+// template carries {dish} and {price} placeholders. The price text must
+// come from the live price source (database), formatted by the caller;
+// when no live price exists the parenthetical price segment is dropped
+// instead of sending a zero or invented figure.
+export function buildWhatsAppDishUrl(template, dishName, priceText) {
+  const base = template || "Hello, I would like to order {dish}. ({price})";
+  const message = priceText
+    ? base.replace("{dish}", dishName).replace("{price}", priceText)
+    : base.replace("{dish}", dishName).replace(/\s*\([^)]*\{price\}[^)]*\)/, "");
+  return waUrl(message);
+}
+
 // Cart checkout link: composes a structured order message from the cart.
 // - cart: [{ id, qty, portion? }] from AppContext (lines are keyed by
 //   dish + portion, so the same dish can appear at several portions)

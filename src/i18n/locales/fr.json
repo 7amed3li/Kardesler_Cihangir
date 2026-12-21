@@ -220,6 +220,7 @@
     "address": "Adresse",
     "note": "Note",
     "greeting": "Bonjour, je souhaite passer une commande.",
+    "dishOrder": "Bonjour, je souhaite commander {dish}. ({price})",
     "payment": "Paiement",
     "payCashAtDoor": "Espèces à la livraison",
     "payCardAtDoor": "Carte à la livraison",

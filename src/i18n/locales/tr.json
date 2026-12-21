@@ -220,6 +220,7 @@
     "address": "Adres",
     "note": "Not",
     "greeting": "Merhaba, sipariş vermek istiyorum.",
+    "dishOrder": "Merhaba, {dish} sipariş vermek istiyorum. ({price})",
     "payment": "Ödeme",
     "payCashAtDoor": "Kapıda Nakit Ödeme",
     "payCardAtDoor": "Kapıda Kart ile Ödeme",

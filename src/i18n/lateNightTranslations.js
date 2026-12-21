@@ -79,7 +79,7 @@ const lateNightTranslations = {
     cuisineText: "Turkish, Kebab, Pide, Lahmacun",
     priceLabel: "Price Range",
     ratingLabel: "Google Rating",
-    ratingText: "4.6/5 (1,751 reviews)",
+    ratingText: "4.6/5 (1,753 reviews)",
     faqTitle: "Frequently Asked Questions",
     breakfastLinkText: "Explore Turkish Breakfast",
     faq: [
@@ -187,7 +187,7 @@ const lateNightTranslations = {
     cuisineText: "Türk Mutfağı, Kebap, Pide, Lahmacun",
     priceLabel: "Fiyat Aralığı",
     ratingLabel: "Google Puanı",
-    ratingText: "4.6/5 (1.751 yorum)",
+    ratingText: "4.6/5 (1.753 yorum)",
     faqTitle: "Sık Sorulan Sorular",
     breakfastLinkText: "Türk Kahvaltısını Keşfet",
     faq: [
@@ -295,7 +295,7 @@ const lateNightTranslations = {
     cuisineText: "تركي: كباب وبيدا ولحم بعجين",
     priceLabel: "الأسعار",
     ratingLabel: "تقييم جوجل",
-    ratingText: "4.6/5 (1,751 تقييم)",
+    ratingText: "4.6/5 (1,753 تقييم)",
     faqTitle: "الأسئلة الشائعة",
     breakfastLinkText: "اكتشف الفطور التركي",
     faq: [
@@ -403,7 +403,7 @@ const lateNightTranslations = {
     cuisineText: "Турецкая: кебаб, пиде, лахмаджун",
     priceLabel: "Цены",
     ratingLabel: "Оценка Google",
-    ratingText: "4,6/5 (1 751 отзывов)",
+    ratingText: "4,6/5 (1 753 отзывов)",
     faqTitle: "Частые вопросы",
     breakfastLinkText: "Турецкий завтрак",
     faq: [
@@ -619,7 +619,7 @@ const lateNightTranslations = {
     cuisineText: "Turque : kebab, pide, lahmacun",
     priceLabel: "Prix",
     ratingLabel: "Note Google",
-    ratingText: "4,6/5 (1 751 avis)",
+    ratingText: "4,6/5 (1 753 avis)",
     faqTitle: "Questions fréquentes",
     breakfastLinkText: "Le petit-déjeuner turc",
     faq: [
@@ -727,7 +727,7 @@ const lateNightTranslations = {
     cuisineText: "Türkisch: Kebap, Pide, Lahmacun",
     priceLabel: "Preise",
     ratingLabel: "Google-Bewertung",
-    ratingText: "4,6/5 (1.751 Bewertungen)",
+    ratingText: "4,6/5 (1.753 Bewertungen)",
     faqTitle: "Häufige Fragen",
     breakfastLinkText: "Türkisches Frühstück",
     faq: [
@@ -835,7 +835,7 @@ const lateNightTranslations = {
     cuisineText: "Turca: kebab, pide, lahmacun",
     priceLabel: "Prezzi",
     ratingLabel: "Valutazione Google",
-    ratingText: "4,6/5 (1.751 recensioni)",
+    ratingText: "4,6/5 (1.753 recensioni)",
     faqTitle: "Domande frequenti",
     breakfastLinkText: "La colazione turca",
     faq: [
@@ -943,7 +943,7 @@ const lateNightTranslations = {
     cuisineText: "Turca: kebab, pide, lahmacun",
     priceLabel: "Precios",
     ratingLabel: "Nota en Google",
-    ratingText: "4,6/5 (1.751 reseñas)",
+    ratingText: "4,6/5 (1.753 reseñas)",
     faqTitle: "Preguntas frecuentes",
     breakfastLinkText: "El desayuno turco",
     faq: [
@@ -1051,7 +1051,7 @@ const lateNightTranslations = {
     cuisineText: "土耳其菜：烤肉、皮塔饼、土耳其薄饼",
     priceLabel: "价格",
     ratingLabel: "谷歌评分",
-    ratingText: "4.6/5（1,751 条评价）",
+    ratingText: "4.6/5（1,753 条评价）",
     faqTitle: "常见问题",
     breakfastLinkText: "土耳其早餐",
     faq: [
@@ -1159,7 +1159,7 @@ const lateNightTranslations = {
     cuisineText: "터키 음식: 케밥, 피데, 라흐마준",
     priceLabel: "가격대",
     ratingLabel: "구글 평점",
-    ratingText: "5점 만점에 4.6점 (리뷰 1,751개)",
+    ratingText: "5점 만점에 4.6점 (리뷰 1,753개)",
     faqTitle: "자주 묻는 질문",
     breakfastLinkText: "터키식 아침 식사",
     faq: [
