@@ -186,7 +186,7 @@ export default async function DishPage({ params }) {
               </a>
               <a
                 href="tel:+905439233696"
-                className="flex-1 text-center bg-[#6E4F1A] text-white font-bold py-3 px-4 rounded-xl hover:bg-[#2B2620] transition-colors"
+                className="flex-1 text-center bg-[#6E4F1A] text-white font-bold py-3 px-2 rounded-xl whitespace-nowrap hover:bg-[#2B2620] transition-colors"
               >
                 <span dir="ltr">+90 543 923 36 96</span>
               </a>
