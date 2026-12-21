@@ -303,3 +303,44 @@ html[lang="ko"] .font-sans {
   color: var(--accent);
 }
 
+
+/* Moving gallery strip (homepage GALERI): two auto-scrolling rows.
+   Flat solid colors only. Pauses on hover, touch press and focus.
+   Reduced motion: no animation, rows become swipeable strips. */
+.gallery-marquee { display: flex; flex-direction: column; gap: 20px; }
+.gallery-row { overflow: hidden; }
+.gallery-track {
+  display: flex; width: max-content;
+  animation: gallery-scroll 55s linear infinite;
+  will-change: transform;
+}
+.gallery-track-reverse { animation-direction: reverse; }
+.gallery-marquee:hover .gallery-track,
+.gallery-marquee:focus-within .gallery-track,
+.gallery-marquee:active .gallery-track { animation-play-state: paused; }
+.gallery-set { display: flex; gap: 20px; padding-inline-end: 20px; }
+.gallery-card {
+  position: relative; flex: none; margin: 0;
+  width: 260px; aspect-ratio: 4 / 3;
+  border-radius: 24px; overflow: hidden;
+  background: #F7F2E7; border: 1px solid rgba(156, 122, 63, 0.25);
+  box-shadow: 0 10px 24px rgba(43, 38, 32, 0.14);
+}
+@media (min-width: 640px) { .gallery-card { width: 340px; } }
+.gallery-card-img { object-fit: cover; }
+.gallery-card-caption {
+  position: absolute; inset-inline-start: 12px; bottom: 12px;
+  background: #2B2620; color: #F7F2E7;
+  font-size: 13px; font-weight: 700; line-height: 1.35;
+  padding: 6px 12px; border-radius: 999px;
+  max-width: calc(100% - 24px);
+}
+@keyframes gallery-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery-row { overflow-x: auto; }
+  .gallery-track { animation: none !important; }
+  .gallery-set[aria-hidden] { display: none; }
+}

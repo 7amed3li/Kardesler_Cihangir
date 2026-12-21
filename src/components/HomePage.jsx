@@ -6,6 +6,7 @@ import { getLocaleData } from "@/lib/serverLocale";
 import { MapPin, ChevronDown, ArrowRight, Medal, Phone, Clock, Star, MessageCircle } from "lucide-react";
 import dynamic from "next/dynamic";
 import LandingVerifiedReviews from "@/components/LandingVerifiedReviews";
+import GalleryMarquee from "@/components/GalleryMarquee";
 import { OttomanStar, OttomanSeal, KebabSkewer, StoneOven } from "@/components/BrandIcons";
 const RestaurantMap = dynamic(() => import("@/components/RestaurantMap"));
 import { mediaUrl } from "@/lib/media";
@@ -410,7 +411,7 @@ export default function HomePage({ lang = "tr" }) {
       </div>
 
       {/* ═══════════════════════════════════════════
-          3. ASYMMETRIC CINEMATIC GALLERY
+          3. MOVING GALLERY STRIP
           ═══════════════════════════════════════════ */}
       <section className={`py-24 px-4 max-w-7xl mx-auto transition-all duration-1000 ease-out opacity-100 translate-y-0`}>
         <div className="text-center mb-16 space-y-4">
@@ -424,22 +425,8 @@ export default function HomePage({ lang = "tr" }) {
           </h2>
         </div>
 
-        {/* Asymmetric Masonry-style Layout */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 auto-rows-[300px]">
-          {/* Large Hero Image */}
-          <div className="md:col-span-8 md:row-span-2 relative rounded-3xl overflow-hidden shadow-lg group">
-            <Image src="/images/Serpme-Kahvalti-2-Kisilik.webp" alt="Serpme Kahvaltı" fill style={{ objectFit: 'cover' }} className="group-hover:scale-105 transition-transform duration-[1.5s] ease-in-out" sizes="(max-width: 768px) 100vw, 66vw" />
-            <div className="absolute inset-0 bg-[#2B2620]/10 mix-blend-overlay"></div>
-          </div>
-          {/* Top Right Small */}
-          <div className="md:col-span-4 md:row-span-1 relative rounded-3xl overflow-hidden shadow-lg group">
-            <Image src="/images/karisik_meze.webp" alt="Turkish Meze" fill style={{ objectFit: 'cover' }} className="group-hover:scale-105 transition-transform duration-[1.5s] ease-in-out" sizes="(max-width: 768px) 100vw, 33vw" />
-          </div>
-          {/* Bottom Right Small */}
-          <div className="md:col-span-4 md:row-span-1 relative rounded-3xl overflow-hidden shadow-lg group">
-            <Image src="/images/durum.webp" alt="Kebab Roll" fill style={{ objectFit: 'cover' }} className="group-hover:scale-105 transition-transform duration-[1.5s] ease-in-out" sizes="(max-width: 768px) 100vw, 33vw" />
-          </div>
-        </div>
+        {/* Moving photo strip: two rows, opposite directions */}
+        <GalleryMarquee lang={lang} />
       </section>
 
       
