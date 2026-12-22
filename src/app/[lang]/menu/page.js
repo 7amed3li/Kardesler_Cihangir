@@ -9,7 +9,7 @@ export async function generateMetadata({ params }) {
     tr: "Menü Fiyatları | Kardeşler Kebap Cihangir, Taksim",
     en: "Menu and Prices | Kardeşler Kebap Cihangir, Taksim",
     ar: "منيو مطعم كارديشلر والأسعار | كباب جيهانكير قرب تقسيم",
-    fa: "منو و قیمت‌های رستوران کاردشلر | کباب جهانگیر نزدیک تقسیم",
+    fa: "منو و قیمت‌های رستوران کاردشلر | کباب جهانگیر نزدیک تکسیم",
     ru: "Меню и цены | Ресторан Kardeşler Kebap, Джихангир",
     fr: "Menu et prix | Restaurant Kardeşler Kebap Cihangir",
     de: "Speisekarte und Preise | Kardeşler Kebap Cihangir",

@@ -175,7 +175,7 @@ export const reviewsList = [
       tr: "Karışık kebap porsiyonu inanılmaz zengin ve lezzetliydi. Kuzu pirzola ve şişler lokum gibi. Fiyatlar Taksim civarına göre son derece makul.",
       en: "The mixed kebab platter was astonishingly generous and flavorful. Lamb chops and skewers melted like butter. Very reasonable prices near Taksim.",
       ar: "طبق الكباب المشكل كان غنياً جداً ولذيذاً للغاية. ريش الغنم والشيش طري يذوب في الفم. والأسعار ممتازة جداً مقارنة بتقسيم.",
-      fa: "سینی کباب مخلوط بسیار پر و لذیذ بود. دنده‌های گوسفندی و سیخ‌ها مثل پنبه نرم بودند. قیمت‌ها نسبت به منطقه تقسیم بسیار عالی و منصفانه است.",
+      fa: "سینی کباب مخلوط بسیار پر و لذیذ بود. دنده‌های گوسفندی و سیخ‌ها مثل پنبه نرم بودند. قیمت‌ها نسبت به منطقه تکسیم بسیار عالی و منصفانه است.",
       fr: "Le plateau de kebabs mixtes était incroyablement copieux et savoureux. Les côtelettes d'agneau fondaient en bouche. Prix très abordables.",
       ru: "Порция ассорти кебаб невероятно богатая и вкусная. Бараньи ребрышки тают во рту. Цены очень разумные для Таксима.",
       de: "Die gemischte Kebab-Platte war unglaublich reichhaltig und lecker. Lammkoteletts und Spieße zart wie Butter. Sehr faire Preise nahe Taksim.",

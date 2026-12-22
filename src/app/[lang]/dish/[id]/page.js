@@ -100,7 +100,7 @@ export async function generateMetadata({ params }) {
   };
   const inCihangir = {
     en: "in Cihangir", tr: "", ar: "في جيهانغير", ru: "в Джихангире", 
-    fr: "à Cihangir", fa: "در جیهانگیر", de: "in Cihangir", it: "a Cihangir", es: "en Cihangir", zh: "在吉汉吉尔", ko: "지한기르"
+    fr: "à Cihangir", fa: "در جهانگیر", de: "in Cihangir", it: "a Cihangir", es: "en Cihangir", zh: "在吉汉吉尔", ko: "지한기르"
   };
 
   const prefix = seoPrefix[lang] || seoPrefix.en;

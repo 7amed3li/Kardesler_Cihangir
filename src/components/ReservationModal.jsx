@@ -175,7 +175,7 @@ const reservationTranslations = {
   },
   fa: {
     title: "رزرو میز",
-    subtitle: "میز خود را در رستوران کارداشلر جهانگیر رزرو کنید",
+    subtitle: "میز خود را در رستوران کاردشلر جهانگیر رزرو کنید",
     nameLabel: "نام و نام خانوادگی",
     namePlaceholder: "مثال: علی رضایی",
     phoneLabel: "شماره تلفن شما",

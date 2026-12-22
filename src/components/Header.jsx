@@ -101,7 +101,7 @@ export default function Header({ lang = "tr", t = {} }) {
       if (lang === "it") return "Guida Miglior Kebab Taksim";
       if (lang === "es") return "Guía Mejor Kebab en Taksim";
       if (lang === "tr") return "Taksim En İyi Kebap Rehberi";
-      if (lang === "fa") return "راهنمای بهترین کباب تقسیم";
+      if (lang === "fa") return "راهنمای بهترین کباب تکسیم";
       if (lang === "fr") return "Guide Meilleur Kebab Taksim";
       if (lang === "ru") return "Гид по лучшему кебабу";
       return "Best Kebab Taksim Guide";
