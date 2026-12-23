@@ -340,6 +340,9 @@ export default function Footer({ lang = "tr", t = {} }) {
           </div>
         </div>
 
+        {/* Stories, Guides & Special Pages */}
+        <FooterStories lang={lang} />
+
         {/* Dark-themed Google Maps Embed */}
         <RestaurantMap heightClass="h-48 sm:h-56" className="mb-8" />
 
@@ -348,8 +351,6 @@ export default function Footer({ lang = "tr", t = {} }) {
 
         {/* Ottoman Divider */}
         <div className="ottoman-divider max-w-sm mx-auto mb-6"></div>
-
-        <FooterStories lang={lang} />
 
         {/* Bottom Bar */}
         <div className="pt-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-start">

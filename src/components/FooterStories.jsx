@@ -17,6 +17,10 @@ const LABELS = {
       "İlk Kez Kebapçıda Nasıl Sipariş Verilir",
       "Adana mı Urfa mı? Fark Biberde",
       "Cihangir'de Yemek, Saat Saat",
+      "Cihangir'de Pide ve Lahmacun",
+      "Taksim Yakınında Helal Restoran",
+      "Taksim'de Grup ve Aile Yemeği",
+      "Karaköy ve Galataport'a Teslimat",
     ],
   },
   ar: {
@@ -31,6 +35,10 @@ const LABELS = {
       "إزاي تطلب في مطعم كباب زي أهل البلد",
       "أضنة أم أورفا؟ الفرق في الفلفل",
       "الأكل في جيهانكير، ساعة بساعة",
+      "بيدا ولحم بعجين في جيهانغير",
+      "مطعم حلال قرب تقسيم",
+      "عشاء العائلات والمجموعات قرب تقسيم",
+      "توصيل كاراكوي وغلاطة بورت",
     ],
   },
   en: {
@@ -45,6 +53,10 @@ const LABELS = {
       "Ordering at a Kebab House Like a Local",
       "Adana vs Urfa: The Difference Is the Pepper",
       "Eating in Cihangir, Hour by Hour",
+      "Pide & Lahmacun in Cihangir",
+      "Halal Restaurant near Taksim",
+      "Group & Family Dinner near Taksim",
+      "Kebab Delivery to Karaköy & Galataport",
     ],
   },
   fa: {
@@ -59,6 +71,10 @@ const LABELS = {
       "در کبابی مثل محلی‌ها سفارش بدهید",
       "آدانا یا اورفا؟ تفاوت در فلفل است",
       "خوردن در جهانگیر، ساعت به ساعت",
+      "پیده و لحم‌عجین در جهانگیر",
+      "رستوران حلال نزدیک تقسیم",
+      "شام خانوادگی و گروهی نزدیک تقسیم",
+      "ارسال به کاراکوی و گالاتاپورت",
     ],
   },
   fr: {
@@ -73,6 +89,10 @@ const LABELS = {
       "Commander dans un kebab comme un habitué",
       "Adana ou Urfa : la différence, c'est le piment",
       "Manger à Cihangir, heure par heure",
+      "Pide & Lahmacun à Cihangir",
+      "Restaurant Halal près de Taksim",
+      "Dîner de groupe & famille près de Taksim",
+      "Livraison Karaköy & Galataport",
     ],
   },
   ru: {
@@ -87,6 +107,10 @@ const LABELS = {
       "Как заказать в кебабной как местный",
       "Адана или Урфа: разница в перце",
       "Еда в Джихангире, час за часом",
+      "Пиде и лахмаджун в Джихангире",
+      "Халяльный ресторан у Таксима",
+      "Ужин для групп и семей у Таксима",
+      "Доставка в Каракёй и Галатапорт",
     ],
   },
   de: {
@@ -101,6 +125,10 @@ const LABELS = {
       "Im Kebabhaus bestellen wie ein Einheimischer",
       "Adana oder Urfa: Der Unterschied ist der Pfeffer",
       "Essen in Cihangir, Stunde für Stunde",
+      "Pide & Lahmacun in Cihangir",
+      "Halal-Restaurant nahe Taksim",
+      "Gruppen- & Familienessen nahe Taksim",
+      "Lieferung nach Karaköy & Galataport",
     ],
   },
   it: {
@@ -115,6 +143,10 @@ const LABELS = {
       "Ordinare in una kebabberia da locale",
       "Adana o Urfa: la differenza è il peperoncino",
       "Mangiare a Cihangir, ora per ora",
+      "Pide e Lahmacun a Cihangir",
+      "Ristorante Halal vicino a Taksim",
+      "Cena per gruppi e famiglie vicino a Taksim",
+      "Consegna a Karaköy e Galataport",
     ],
   },
   es: {
@@ -129,6 +161,10 @@ const LABELS = {
       "Pedir en un kebab como un local",
       "Adana o Urfa: la diferencia es el pimiento",
       "Comer en Cihangir, hora a hora",
+      "Pide y Lahmacun en Cihangir",
+      "Restaurante Halal cerca de Taksim",
+      "Cena para grupos y familias cerca de Taksim",
+      "Entrega a Karaköy y Galataport",
     ],
   },
   zh: {
@@ -143,6 +179,10 @@ const LABELS = {
       "像本地人一样在烤肉店点单",
       "阿达纳还是乌尔法：区别就在辣椒",
       "在 Cihangir 吃饭，一个小时一个小时来",
+      "吉汉吉尔 Pide 与 Lahmacun",
+      "塔克西姆附近清真餐厅",
+      "塔克西姆团队与家庭聚餐",
+      "卡拉柯伊与加拉塔港外送",
     ],
   },
   ko: {
@@ -157,6 +197,10 @@ const LABELS = {
       "케밥집에서 현지인처럼 주문하기",
       "아다나 vs 우르파: 차이는 고추예요",
       "지한기르에서 먹기, 시간마다",
+      "지한기르 피데 & 라흐마준",
+      "탁심 근처 할랄 레스토랑",
+      "탁심 단체 & 가족 식사",
+      "카라쾨이 & 갈라타포트 배달",
     ],
   },
 };
@@ -171,6 +215,10 @@ const SLUGS = [
   "first-visit-kebab-guide",
   "adana-vs-urfa-kebab",
   "cihangir-food-guide",
+  "pide-lahmacun-cihangir",
+  "halal-restaurant-taksim",
+  "group-dinner-taksim",
+  "galataport-karakoy-delivery",
 ];
 
 export default function FooterStories({ lang = "tr" }) {
@@ -219,7 +267,7 @@ export default function FooterStories({ lang = "tr" }) {
           hidden={!open}
           className="px-5 sm:px-6 pb-5 sm:pb-6"
         >
-          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2.5 text-xs sm:text-sm">
+          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-2.5 text-xs sm:text-sm">
             {SLUGS.map((slug, index) => (
               <li key={slug}>
                 <Link

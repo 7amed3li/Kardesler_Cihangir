@@ -1,0 +1,13 @@
+import SeoLandingPage, { buildSeoLandingMetadata } from "@/components/SeoLandingPage";
+
+const SLUG = "halal-restaurant-taksim";
+
+export async function generateMetadata({ params }) {
+  const { lang = "tr" } = (await params) || {};
+  return buildSeoLandingMetadata(SLUG, lang);
+}
+
+export default async function Page({ params }) {
+  const { lang = "tr" } = (await params) || {};
+  return <SeoLandingPage slug={SLUG} lang={lang} />;
+}

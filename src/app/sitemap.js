@@ -182,6 +182,30 @@ export default async function sitemap() {
         alternates: { languages: lnAlternates },
       }));
     })(),
+    // ── Additional Ad & SEO Landing Pages (All 11 Languages) ──
+    ...['pide-lahmacun-cihangir', 'halal-restaurant-taksim', 'group-dinner-taksim', 'galataport-karakoy-delivery'].flatMap((slug) => {
+      const alternates = {
+        'x-default': `${baseUrl}/${slug}`,
+        tr: `${baseUrl}/${slug}`,
+        en: `${baseUrl}/en/${slug}`,
+        ar: `${baseUrl}/ar/${slug}`,
+        ru: `${baseUrl}/ru/${slug}`,
+        fa: `${baseUrl}/fa/${slug}`,
+        fr: `${baseUrl}/fr/${slug}`,
+        de: `${baseUrl}/de/${slug}`,
+        it: `${baseUrl}/it/${slug}`,
+        es: `${baseUrl}/es/${slug}`,
+        zh: `${baseUrl}/zh/${slug}`,
+        ko: `${baseUrl}/ko/${slug}`,
+      };
+      return ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh', 'ko'].map((loc) => ({
+        url: loc === 'tr' ? `${baseUrl}/${slug}` : `${baseUrl}/${loc}/${slug}`,
+        lastModified: currentDate,
+        changeFrequency: 'weekly',
+        priority: loc === 'tr' || loc === 'en' || loc === 'ar' ? 0.9 : 0.85,
+        alternates: { languages: alternates },
+      }));
+    }),
     // ── Delivery Areas Pages (All 11 Languages) ──
     // Locale URLs only: this slug has no root-level page, so x-default
     // points at the Turkish locale URL.

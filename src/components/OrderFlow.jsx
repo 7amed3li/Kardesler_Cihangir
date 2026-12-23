@@ -1859,10 +1859,53 @@ export default function OrderFlow() {
                         revealAddressForm(false);
                         return;
                       }
+                      const orderValueTRY =
+                        typeof cartTotal === "number" && Number.isFinite(cartTotal) && cartTotal > 0
+                          ? Math.round(cartTotal * 100) / 100
+                          : undefined;
+                      const orderPayload = {
+                        items: cart.map((item) => ({
+                          id: item.id,
+                          portion: item.portion || "full",
+                          qty: item.qty,
+                          unitPriceTRY: getPortionUnitPrice(item, item.portion || "full"),
+                        })),
+                        totalTRY: orderValueTRY || 0,
+                        district: address.district,
+                        neighborhood: address.neighborhood,
+                        paymentMethod,
+                        lang,
+                        pagePath: window.location.pathname,
+                      };
+                      try {
+                        const serialized = JSON.stringify(orderPayload);
+                        const sent =
+                          typeof navigator !== "undefined" &&
+                          typeof navigator.sendBeacon === "function" &&
+                          navigator.sendBeacon(
+                            "/api/orders",
+                            new Blob([serialized], { type: "application/json" })
+                          );
+                        if (!sent) {
+                          fetch("/api/orders", {
+                            method: "POST",
+                            headers: { "Content-Type": "application/json" },
+                            body: serialized,
+                            keepalive: true,
+                          }).catch(() => {});
+                        }
+                      } catch (_) { /* non-blocking order log */ }
+                      trackEvent("begin_checkout", {
+                        ...(orderValueTRY ? { value: orderValueTRY, currency: "TRY" } : {}),
+                        items_count: cartCount,
+                        district: address.district,
+                        neighborhood: address.neighborhood,
+                      });
                       trackEvent("whatsapp_click", {
                         event_category: "order",
                         event_label: "cart_drawer_checkout",
                         items_count: cartCount,
+                        ...(orderValueTRY ? { value: orderValueTRY, currency: "TRY" } : {}),
                       });
                       // Safe address saving: with the consent box
                       // checked, this sent address becomes (or
