@@ -313,12 +313,39 @@ const nextConfig = {
         ],
       },
       {
-        // Cache static media assets aggressively
+        // Pre-sized WebP variants live in a versioned folder (/img/v2/...).
+        // Bump the folder version whenever variant files change, so a
+        // 1 year immutable cache is safe and repeat visits and CDN hits
+        // never revalidate against the origin.
+        source: "/img/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
+        // Video files carry a version in the filename (hero-promo-v3.mp4),
+        // so they can be cached immutably for a year as well.
+        source: "/videos/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
+        // Source images keep fixed filenames, so no immutable: fresh for
+        // 30 days, then served stale while revalidating in the background
+        // for up to a year. A replaced photo propagates after 30 days
+        // instead of being stuck in caches for a year.
         source: "/images/:path*",
         headers: [
           {
             key: "Cache-Control",
-            value: "public, max-age=2592000, immutable", // 30 days
+            value: "public, max-age=2592000, stale-while-revalidate=31536000",
           },
         ],
       },
@@ -327,10 +354,23 @@ const nextConfig = {
         headers: [
           {
             key: "Cache-Control",
-            value: "public, max-age=2592000, immutable",
+            value: "public, max-age=2592000, stale-while-revalidate=31536000",
           },
         ],
       },
+      // Icons keep fixed filenames: same 30 day fresh plus background
+      // revalidation policy as the source images above.
+      ...["/icon-192.png", "/icon-512.png", "/apple-icon.png", "/icon.png", "/favicon.ico"].map(
+        (source) => ({
+          source,
+          headers: [
+            {
+              key: "Cache-Control",
+              value: "public, max-age=2592000, stale-while-revalidate=31536000",
+            },
+          ],
+        })
+      ),
     ];
   },
 };
