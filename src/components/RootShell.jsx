@@ -17,7 +17,7 @@ export const rootMetadata = {
   metadataBase: new URL("https://www.kardeslercihangir.com"),
   title: "Kardeşler Kebap & Pide Cihangir | 1998'den Beri Geleneksel Lezzetler",
   description:
-    "Cihangir'in kalbinde 1998'den beri hizmet veren Kardeşler Kebap — Adana kebap, taş fırın pide, lahmacun, serpme kahvaltı ve 100+ geleneksel lezzet. Taksim Meydanı'na on dakika yürüme mesafesinde. Her gün 09:00–02:00.",
+    "Cihangir'de 1998'den beri Kardeşler Kebap: Adana kebap, taş fırın pide, lahmacun, serpme kahvaltı, 100+ lezzet. Taksim'e 10 dakika, her gün 09:00–02:00.",
   keywords: [
     // Core Brand & Location
     "Kardeşler Cihangir",
@@ -94,7 +94,7 @@ export const rootMetadata = {
     title: "Kardeşler Kebap & Pide Cihangir | Geleneksel Türk Mutfağı",
     description:
       "Cihangir'in kalbinde 1998'den beri: Adana kebap, taş fırın pide, lahmacun, serpme kahvaltı ve 100+ geleneksel lezzet.",
-    url: "https://www.kardeslercihangir.com",
+    url: "https://www.kardeslercihangir.com/",
     siteName: "Kardeşler Cihangir",
     locale: "tr_TR",
     type: "website",

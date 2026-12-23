@@ -33,12 +33,12 @@ export async function generateMetadata({ params }) {
   // Localized titles per language
   const titles = {
     tr: "Kardeşler Kebap & Pide Cihangir | 1998'den Beri Geleneksel Lezzetler",
-    en: "Kardeşler Kebap & Pide Cihangir | Authentic Turkish Cuisine Since 1998",
+    en: "Kardeşler Kebap & Pide Cihangir | Turkish Cuisine Since 1998",
     ar: "مطعم كاردشلر كباب و بيدة جيهانكير | مأكولات تركية أصيلة منذ 1998",
     ru: "Kardeşler Kebap & Pide Cihangir | Турецкая кухня с 1998 года",
     fa: "رستوران کاردشلر کباب و پیده جهانگیر | غذای اصیل ترکی از سال ۱۹۹۸",
-    fr: "Kardeşler Kebap & Pide Cihangir | Cuisine turque authentique depuis 1998",
-    de: "Kardeşler Kebap & Pide Cihangir | Authentische türkische Küche seit 1998",
+    fr: "Kardeşler Kebap & Pide Cihangir | Cuisine turque depuis 1998",
+    de: "Kardeşler Kebap & Pide Cihangir | Türkische Küche seit 1998",
     it: "Kardeşler Kebap & Pide Cihangir | Cucina turca autentica dal 1998",
     es: "Kardeşler Kebap & Pide Cihangir | Cocina turca auténtica desde 1998",
     zh: "Kardeşler 烤肉 & 土耳其披萨 吉汉吉尔 | 1998年至今的正宗土耳其美食",
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }) {
 
   // Localized descriptions per language
   const descriptions = {
-    tr: "Cihangir'de 1998'den beri Kardeşler Kebap: Adana kebap, taş fırın pide, lahmacun, serpme kahvaltı ve 100'den fazla lezzet. Taksim Meydanı'na on dakika, her gün 09.00 ile 02.00 arası açık.",
+    tr: "Cihangir'de 1998'den beri Kardeşler Kebap: Adana kebap, taş fırın pide, lahmacun, serpme kahvaltı, 100+ lezzet. Taksim'e 10 dakika, her gün 09:00–02:00.",
     en: "Kebab restaurant in Cihangir since 1998, ten minutes from Taksim Square: Adana kebab, stone-oven pide, lahmacun and serpme Turkish breakfast, over 100 dishes. Open daily 09:00 to 02:00.",
     ar: "مطعم كارديشلر كباب في جيهانكير منذ 1998: كباب أضنة، بيدا من الفرن الحجري، لحم بعجين وفطور تركي مشكل، أكثر من 100 طبق. عشر دقائق من ميدان تقسيم، مفتوح يوميًا 09:00 حتى 02:00.",
     ru: "Аутентичная турецкая кухня в сердце Джихангира, 10 мин от площади Таксим. 100+ блюд — Адана-кебаб, пиде, лахмаджун, турецкий завтрак. Ежедневно 09:00–02:00.",
@@ -61,7 +61,7 @@ export async function generateMetadata({ params }) {
   };
   
   const currentLocale = localeMap[lang] || 'tr_TR';
-  const url = lang === "tr" ? baseUrl : `${baseUrl}/${lang}`;
+  const url = lang === "tr" ? `${baseUrl}/` : `${baseUrl}/${lang}`;
 
   return {
     ...rootMetadata,
@@ -70,8 +70,8 @@ export async function generateMetadata({ params }) {
     alternates: {
       canonical: url,
       languages: {
-        "x-default": baseUrl,
-        tr: baseUrl,
+        "x-default": `${baseUrl}/`,
+        tr: `${baseUrl}/`,
         en: `${baseUrl}/en`,
         ar: `${baseUrl}/ar`,
         ru: `${baseUrl}/ru`,

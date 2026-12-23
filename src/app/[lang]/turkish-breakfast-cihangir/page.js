@@ -82,7 +82,7 @@ const restaurantSchema = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "@id": `${siteUrl}/#restaurant`,
-  name: RESTAURANT_INFO.name,
+  name: "Kardeşler Kebap & Cafe Cihangir", // homepage entity name (RootShell)
   alternateName: ["Kardeşler Cihangir", "Kardesler Cihangir", "كارديشلر جيهانكير"],
   description:
     "Authentic Turkish breakfast and kebab restaurant in Cihangir, Beyoğlu, Istanbul. Serving traditional Serpme Kahvaltı and freshly cooked egg dishes daily.",

@@ -15,7 +15,6 @@ import lateNightTranslations from "@/i18n/lateNightTranslations";
 import { menuTranslations } from "@/i18n/translations";
 import { menuData } from "@/data/menuData";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
-import { platforms } from "@/data/reviewsData";
 import FaqAccordion from "@/components/FaqAccordion";
 import ArticleImage from "@/components/ArticleImage";
 
@@ -76,7 +75,7 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
     "@context": "https://schema.org",
     "@type": "Restaurant",
     "@id": `${siteUrl}/#restaurant`,
-    name: RESTAURANT_INFO.name,
+    name: "Kardeşler Kebap & Cafe Cihangir", // homepage entity name (RootShell)
     alternateName: ["Kardeşler Cihangir", "Kardesler Cihangir"],
     description: t.metaDescription,
     url: siteUrl,
@@ -108,11 +107,6 @@ export default function ArticlePage({ t, lang, slug, livePrices }) {
     acceptsReservations: "False",
     currenciesAccepted: "TRY",
     paymentAccepted: "Cash, Credit Card",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.6",
-      reviewCount: String(platforms[0].totalCountNumber),
-    },
     sameAs: [
       RESTAURANT_INFO.instagram,
       `https://www.google.com/maps/place/?q=place_id:${RESTAURANT_INFO.googleMapsPlaceId}`,

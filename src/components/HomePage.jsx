@@ -185,6 +185,21 @@ export default function HomePage({ lang = "tr" }) {
               className="text-5xl sm:text-6xl md:text-7xl font-black text-white tracking-tight leading-[1.05] drop-shadow-lg max-w-3xl"
               style={{ fontFamily: "var(--font-cairo)" }}
             >
+              <span className="sr-only">
+                {{
+                  tr: "Kardeşler Kebap & Pide Cihangir — ",
+                  en: "Kardeşler Kebap & Pide Cihangir — ",
+                  ar: "كاردشلر كباب و بيدة جيهانكير — ",
+                  fa: "کاردشلر کباب و پیده جهانگیر — ",
+                  ru: "Kardeşler Kebap & Pide Cihangir — ",
+                  fr: "Kardeşler Kebap & Pide Cihangir — ",
+                  de: "Kardeşler Kebap & Pide Cihangir — ",
+                  it: "Kardeşler Kebap & Pide Cihangir — ",
+                  es: "Kardeşler Kebap & Pide Cihangir — ",
+                  zh: "Kardeşler 烤肉 & 土耳其披萨 吉汉吉尔 — ",
+                  ko: "Kardeşler Kebap & Pide Cihangir — ",
+                }[lang] || "Kardeşler Kebap & Pide Cihangir — "}
+              </span>
               {timeBasedHero === "breakfast"
                 ? ({
                     tr: "Türk Kahvaltısı",

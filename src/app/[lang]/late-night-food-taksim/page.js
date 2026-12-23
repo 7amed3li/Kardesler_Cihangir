@@ -141,7 +141,7 @@ export default async function LateNightFoodTaksimPage({ params }) {
     "@context": "https://schema.org",
     "@type": "Restaurant",
     "@id": `${siteUrl}/#restaurant`,
-    name: RESTAURANT_INFO.name,
+    name: "Kardeşler Kebap & Cafe Cihangir", // homepage entity name (RootShell)
     alternateName: ["Kardeşler Cihangir", "Kardesler Cihangir"],
     description: t.metaDescription,
     url: siteUrl,
