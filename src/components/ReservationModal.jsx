@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useMemo } from "react";
+import { trackGoogleAdsWhatsAppConversion } from "@/lib/trackingUtils";
 import Link from "next/link";
 import { useAppContext } from "@/context/AppContext";
 import { ariaLabels } from "@/lib/ariaLabels";
@@ -514,7 +515,7 @@ export default function ReservationModal({ isOpen, onClose }) {
     if (Object.keys(nextErrors).length > 0) return;
 
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(buildMessage())}`;
-    window.open(url, "_blank", "noopener,noreferrer");
+    trackGoogleAdsWhatsAppConversion(() => window.open(url, "_blank", "noopener,noreferrer"));
     setSentUrl(url);
   };
 

@@ -232,5 +232,7 @@
     "full": "1份",
     "oneHalf": "1.5份",
     "double": "双份"
-  }
+  },
+  "noResults": "没有符合所选筛选条件的菜品。",
+  "deliveryMinNote": "免费配送 — Cihangir 最低订单 ₺{min}。选择您的区域"
 }

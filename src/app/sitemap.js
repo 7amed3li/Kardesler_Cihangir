@@ -53,6 +53,7 @@ export default async function sitemap() {
     // ── Localized Menu Pages ──
     ...(() => {
       const menuAlternates = {
+        'x-default': `${baseUrl}/menu`,
         en: `${baseUrl}/en/menu`,
         ar: `${baseUrl}/ar/menu`,
         tr: `${baseUrl}/menu`,

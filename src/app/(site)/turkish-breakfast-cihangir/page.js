@@ -12,7 +12,6 @@ const allAlternates = {
   tr: `${siteUrl}/${slug}`,
   en: `${siteUrl}/en/${slug}`,
   ar: `${siteUrl}/ar/${slug}`,
-  tr: `${siteUrl}/tr/${slug}`,
   ru: `${siteUrl}/ru/${slug}`,
   fa: `${siteUrl}/fa/${slug}`,
   fr: `${siteUrl}/fr/${slug}`,

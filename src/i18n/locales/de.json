@@ -232,5 +232,7 @@
     "full": "1 Portion",
     "oneHalf": "1,5 Portionen",
     "double": "Doppelt"
-  }
+  },
+  "noResults": "Keine Gerichte entsprechen dem gewählten Filter.",
+  "deliveryMinNote": "Kostenlose Lieferung — Mindestbestellwert in Cihangir: ₺{min}. Gebiet wählen"
 }

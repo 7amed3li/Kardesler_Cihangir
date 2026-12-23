@@ -232,5 +232,7 @@
     "full": "1 porzione",
     "oneHalf": "1,5 porzioni",
     "double": "Doppia"
-  }
+  },
+  "noResults": "Nessun piatto corrisponde al filtro selezionato.",
+  "deliveryMinNote": "Consegna gratuita — ordine minimo a Cihangir: ₺{min}. Scegli la tua zona"
 }

@@ -231,7 +231,7 @@ export default function OrderFlow() {
     changeCartLinePortion,
     pricesLoading,
     pricesError,
-    deliveryZones,
+    deliveryZones, zonesStatus,
   } = useAppContext();
 
   // Portion labels inside the cart are ALWAYS Turkish (owner ruling
@@ -1812,18 +1812,25 @@ export default function OrderFlow() {
                   </button>
                 </div>
 
+                <p className="text-[13px] font-semibold text-[#2B2620] pb-2">
+                  <a href={`/${lang}/delivery-areas`} className="underline underline-offset-4">
+                    {(t.deliveryMinNote || "").replace("{min}", String(Math.min(...(deliveryZones.filter(z=>z.active&&/cihangir/i.test(z.neighborhood)).map(z=>z.minOrder).concat([400])))))}
+                  </a>
+                </p>
                 {/* Order via WhatsApp Button (primary) — same-tab
                     navigation on purpose: the tap hands off to the
                     WhatsApp app, and a popup tab only adds a
                     blank-tab wait. */}
                 {whatsappUrl && (
                   <a
+                    data-track="manual"
                     href={whatsappUrl}
                     onClick={(e) => {
                       // Delivery address is mandatory: block the order,
                       // open the address form, scroll to it and focus
                       // the first missing field — the tap takes the
                       // user to the problem instead of failing silently.
+                      if (zonesStatus === "loading") { e.preventDefault(); return; }
                       if (!addressComplete) {
                         e.preventDefault();
                         setOrderAttempted(true);

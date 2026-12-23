@@ -85,6 +85,8 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
   const [cartPulse, setCartPulse] = useState(false);
   const [orderStatus, setOrderStatus] = useState("idle"); // "idle" | "sent"
   const pulseTimeoutRef = useRef(null);
+  const cartHydratedRef = useRef(false);
+  const [zonesStatus, setZonesStatus] = useState("loading");
   const orderTimeoutRef = useRef(null);
 
   // ═══════════════════════════════════════════
@@ -146,10 +148,18 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
             if (existing) existing.qty += line.qty;
             else merged.push({ ...line });
           }
-          requestAnimationFrame(() => setCart(merged));
+          requestAnimationFrame(() => setCart((prev) => {
+            const out = [...merged];
+            for (const line of prev) {
+              const ex = out.find((i) => i.id === line.id && i.portion === line.portion);
+              if (ex) ex.qty += line.qty; else out.push({ ...line });
+            }
+            return out;
+          }));
         }
       }
     } catch (_) { /* ignore parse errors */ }
+    cartHydratedRef.current = true;
 
     // Load last known rates from localStorage immediately (instant, no network)
     const lastKnown = getLastKnownRates();
@@ -207,12 +217,13 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
     async function fetchZones() {
       try {
         const res = await fetch('/api/delivery-zones');
-        if (!res.ok) return;
+        if (!res.ok) { setZonesStatus("error"); return; }
         const result = await res.json();
         if (result.success && Array.isArray(result.data)) {
           setDeliveryZones(result.data);
-        }
-      } catch (_) { /* ignore: district minimums remain in effect */ }
+          setZonesStatus("ready");
+        } else setZonesStatus("error");
+      } catch (_) { setZonesStatus("error"); }
     }
     return () => {
       if (window.cancelIdleCallback) window.cancelIdleCallback(idle);
@@ -273,6 +284,7 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
 
   // Persist cart to localStorage on every change
   useEffect(() => {
+    if (!cartHydratedRef.current) return;
     try {
       localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
     } catch (_) { /* ignore storage errors */ }
@@ -375,6 +387,14 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
     return sum + price * item.qty;
   }, 0);
 
+  useEffect(() => {
+    if (cart.length === 0 || zonesStatus !== "loading") return;
+    fetch('/api/delivery-zones').then(r => r.ok ? r.json() : Promise.reject()).then(result => {
+      if (result.success && Array.isArray(result.data)) { setDeliveryZones(result.data); setZonesStatus("ready"); }
+      else setZonesStatus("error");
+    }).catch(() => setZonesStatus("error"));
+  }, [cart.length, zonesStatus]);
+
   // Global Google Ads conversion listener for Call, WhatsApp, and Directions links across the site
   useEffect(() => {
     const handleActionLinkClick = (e) => {
@@ -382,20 +402,24 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
       if (!anchor) return;
       const href = anchor.getAttribute("href") || "";
 
-      if (href.startsWith("tel:")) {
-        trackGoogleAdsCallConversion();
-      } else if (
+      if (anchor.dataset.track === "manual") return;
+      let fire = null;
+      if (href.startsWith("tel:")) fire = trackGoogleAdsCallConversion;
+      else if (
         (href.includes("wa.me/") || href.includes("api.whatsapp.com/")) &&
         !href.includes("905060453906") &&
-        !window.location.pathname.includes("tasarim-gelistirme")
-      ) {
-        trackGoogleAdsWhatsAppConversion();
-      } else if (
-        href.includes("google.com/maps") ||
-        href.includes("maps.app.goo.gl")
-      ) {
-        trackGoogleAdsDirectionsConversion();
-      }
+        !window.location.pathname.includes("tasarim-gelistirme") &&
+        !window.location.pathname.includes("design-development")
+      ) fire = trackGoogleAdsWhatsAppConversion;
+      else if (href.includes("google.com/maps") || href.includes("maps.app.goo.gl")) fire = trackGoogleAdsDirectionsConversion;
+      if (!fire) return;
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button > 0) { fire(); return; }
+      e.preventDefault();
+      const target = anchor.getAttribute("target");
+      fire(() => {
+        if (target === "_blank") window.open(href, "_blank", "noopener");
+        else window.location.href = href;
+      });
     };
     document.addEventListener("click", handleActionLinkClick, { capture: true });
     return () => document.removeEventListener("click", handleActionLinkClick, { capture: true });
@@ -480,8 +504,8 @@ export function AppProvider({ children, initialLang = "tr", initialTranslations,
     orderStatus,
     pricesLoading,
     pricesError,
-    deliveryZones,
-  }), [lang, t, menuT, isRtl, currency, exchangeRates, ratesSource, ratesLastUpdated, getLivePrice, cart, isCartOpen, isReservationOpen, cartCount, cartTotal, cartPulse, addToCart, removeFromCart, clearCart, getItemQuantity, getPortionQuantity, changeCartLinePortion, getPortionUnitPrice, submitOrder, orderStatus, pricesLoading, pricesError, deliveryZones]);
+    deliveryZones, zonesStatus,
+  }), [lang, t, menuT, isRtl, currency, exchangeRates, ratesSource, ratesLastUpdated, getLivePrice, cart, isCartOpen, isReservationOpen, cartCount, cartTotal, cartPulse, addToCart, removeFromCart, clearCart, getItemQuantity, getPortionQuantity, changeCartLinePortion, getPortionUnitPrice, submitOrder, orderStatus, pricesLoading, pricesError, deliveryZones, zonesStatus]);
 
   return (
     <AppContext.Provider value={value}>

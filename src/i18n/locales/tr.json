@@ -232,5 +232,7 @@
     "full": "1 Porsiyon",
     "oneHalf": "1,5 Porsiyon",
     "double": "Duble"
-  }
+  },
+  "noResults": "Seçilen filtreye uygun yemek bulunamadı.",
+  "deliveryMinNote": "Ücretsiz teslimat — Cihangir'de minimum sipariş ₺{min}. Bölgenizi seçin"
 }

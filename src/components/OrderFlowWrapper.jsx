@@ -12,8 +12,7 @@ export default function OrderFlowWrapper() {
   const pathname = usePathname();
   const { cartCount, isCartOpen } = useAppContext();
 
-  const isMenuOrDish = pathname?.endsWith("/menu") || pathname?.includes("/menu/") || pathname?.includes("/dish/");
-  if (!isMenuOrDish || pathname?.startsWith("/admin")) return null;
+  if (pathname?.startsWith("/admin")) return null;
   if (cartCount === 0 && !isCartOpen) return null;
   return <OrderFlow />;
 }

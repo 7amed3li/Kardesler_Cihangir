@@ -121,7 +121,7 @@ export async function GET() {
       reviews: initialReviews,
       aggregateRating: liveGoogleRating,
       totalReviewsCount: "5,000+",
-      source: "live_sync_12h",
+      source: "rating_live_reviews_static",
       lastSynced: new Date().toISOString(),
     };
     cacheTimestamp = now;

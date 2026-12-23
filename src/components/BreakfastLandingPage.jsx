@@ -114,6 +114,12 @@ export default function BreakfastLandingPage({ locale = "en" }) {
               <span>{t.ctaDirections}</span>
             </a>
           </div>
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 pt-6 text-sm font-bold text-[#2B2620]">
+            <span>Menemen {getCurrencySymbol()}{convertPrice(getLivePrice(dishes.find((d) => d.id === "menemen") || { id: "menemen" }))}</span>
+            <span>Serpme Kahvaltı (2) {getCurrencySymbol()}{convertPrice(getLivePrice(featured || { id: "serpme_kahvalti" }))}</span>
+            <span className="inline-flex items-center gap-1.5"><Clock size={15} />09:00–13:00</span>
+            <a href={`https://wa.me/${RESTAURANT_INFO.phone.replace(/\D/g, "")}`} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">WhatsApp</a>
+          </div>
         </div>
       </section>
 

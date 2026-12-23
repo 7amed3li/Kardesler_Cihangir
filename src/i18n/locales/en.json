@@ -232,5 +232,7 @@
     "full": "1 Portion",
     "oneHalf": "1.5 Portions",
     "double": "Double"
-  }
+  },
+  "noResults": "No dishes match the selected filter.",
+  "deliveryMinNote": "Free delivery — minimum order in Cihangir is ₺{min}. Choose your area"
 }

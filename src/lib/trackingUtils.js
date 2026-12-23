@@ -37,37 +37,44 @@ const lastConversionAt = {};
  * Fire a Google Ads conversion event with 500ms per-action debounce
  * to prevent duplicate firing across overlapping click handlers.
  */
-function fireGoogleAdsConversion(key) {
+function fireGoogleAdsConversion(key, onDone) {
   if (typeof window === "undefined") return;
   const target = GOOGLE_ADS_CONVERSIONS[key];
   if (!target) return;
 
   const now = Date.now();
-  if (now - (lastConversionAt[key] || 0) < 500) return;
-  lastConversionAt[key] = now;
-
+  if (now - (lastConversionAt[key] || 0) < 500) { if (onDone) onDone(); return; }
+  const named = { call: "phone_click", whatsapp: "whatsapp_click", directions: "directions_click" }[key];
+  if (Array.isArray(window.dataLayer)) window.dataLayer.push({ event: named, page_path: window.location.pathname });
   if (typeof window.gtag === "function") {
+    lastConversionAt[key] = now;
+    let done = false;
+    const finish = () => { if (!done) { done = true; if (onDone) onDone(); } };
+    window.gtag("event", named, { transport_type: "beacon", page_path: window.location.pathname });
     window.gtag("event", "conversion", {
       send_to: target.sendTo,
+      transport_type: "beacon",
+      event_callback: finish,
+      event_timeout: 300,
     });
+    setTimeout(finish, 300);
   } else if (Array.isArray(window.dataLayer)) {
-    window.dataLayer.push({
-      event: target.dlEvent,
-      send_to: target.sendTo,
-    });
-  }
+    lastConversionAt[key] = now;
+    window.dataLayer.push({ event: target.dlEvent, send_to: target.sendTo });
+    if (onDone) onDone();
+  } else if (onDone) onDone();
 }
 
-export function trackGoogleAdsCallConversion() {
-  fireGoogleAdsConversion("call");
+export function trackGoogleAdsCallConversion(onDone) {
+  fireGoogleAdsConversion("call", onDone);
 }
 
-export function trackGoogleAdsWhatsAppConversion() {
-  fireGoogleAdsConversion("whatsapp");
+export function trackGoogleAdsWhatsAppConversion(onDone) {
+  fireGoogleAdsConversion("whatsapp", onDone);
 }
 
-export function trackGoogleAdsDirectionsConversion() {
-  fireGoogleAdsConversion("directions");
+export function trackGoogleAdsDirectionsConversion(onDone) {
+  fireGoogleAdsConversion("directions", onDone);
 }
 
 /**
@@ -78,13 +85,9 @@ export function trackGoogleAdsDirectionsConversion() {
 export function trackEvent(eventName, params = {}) {
   if (typeof window === "undefined") return;
 
-  if (eventName === "phone_click") {
-    trackGoogleAdsCallConversion();
-  } else if (eventName === "whatsapp_click") {
-    trackGoogleAdsWhatsAppConversion();
-  } else if (eventName === "directions_click" || eventName === "click_directions") {
-    trackGoogleAdsDirectionsConversion();
-  }
+  if (eventName === "phone_click") { trackGoogleAdsCallConversion(); return; }
+  if (eventName === "whatsapp_click") { trackGoogleAdsWhatsAppConversion(); return; }
+  if (eventName === "directions_click" || eventName === "click_directions") { trackGoogleAdsDirectionsConversion(); return; }
 
   const utm = getUTMParams();
   const enrichedParams = {
