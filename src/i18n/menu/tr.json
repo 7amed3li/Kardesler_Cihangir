@@ -2,6 +2,7 @@
   "categories": {
     "kahvalti": "Kahvaltı",
     "kebap": "Kebap",
+    "kilo_ile_satis": "Kilo ile Satış",
     "ozel_menu": "Özel Menü Kebaplar",
     "mezeli_kebaplar": "Mezeli Kebaplar",
     "durumler": "Dürümler",
@@ -545,6 +546,26 @@
     "yogurtlu_karamelize_sogan": {
       "name": "Yoğurtlu Karamelize Soğan",
       "desc": "Ağır ateşte karamelize edilmiş tatlı soğanlar ve süzme yoğurdun ipeksi uyumu."
+    },
+    "kilo_kanat": {
+      "name": "1 Kilo Kanat",
+      "desc": "1 kilo ızgara kanat, kilo ile satılır."
+    },
+    "kilo_kuzu_sis": {
+      "name": "1 Kilo Kuzu Şiş",
+      "desc": "1 kilo ızgara kuzu şiş, kilo ile satılır."
+    },
+    "kilo_kebap": {
+      "name": "1 Kilo Kebap",
+      "desc": "1 kilo ızgara kebap, kilo ile satılır."
+    },
+    "kilo_tavuk_sis": {
+      "name": "1 Kilo Tavuk Şiş",
+      "desc": "1 kilo ızgara tavuk şiş, kilo ile satılır."
+    },
+    "kilo_dana_sis": {
+      "name": "1 Kilo Dana Şiş",
+      "desc": "1 kilo ızgara dana şiş, kilo ile satılır."
     }
   }
 }

@@ -2,6 +2,7 @@
   "categories": {
     "kahvalti": "Colazione",
     "kebap": "Specialità Kebab",
+    "kilo_ile_satis": "Vendita al chilo",
     "ozel_menu": "Kebab dello Chef",
     "mezeli_kebaplar": "Kebab con Piatto Meze",
     "durumler": "Dürüm Wraps",
@@ -545,6 +546,26 @@
     "simitli_yumurta": {
       "name": "Simitli Yumurta",
       "desc": "Simit con Uovo e Formaggio — Ciambella croccante al sesamo (simit) con formaggio kashar fuso e uovo fresco cotto al burro in padella."
+    },
+    "kilo_kanat": {
+      "name": "1 chilo di alette di pollo alla griglia",
+      "desc": "Un chilo intero di alette di pollo alla griglia, venduto a peso."
+    },
+    "kilo_kuzu_sis": {
+      "name": "1 chilo di spiedini di agnello",
+      "desc": "Un chilo intero di spiedini di agnello alla griglia, venduto a peso."
+    },
+    "kilo_kebap": {
+      "name": "1 chilo di kebab",
+      "desc": "Un chilo intero di kebab alla griglia, venduto a peso."
+    },
+    "kilo_tavuk_sis": {
+      "name": "1 chilo di spiedini di pollo",
+      "desc": "Un chilo intero di spiedini di pollo alla griglia, venduto a peso."
+    },
+    "kilo_dana_sis": {
+      "name": "1 chilo di spiedini di manzo",
+      "desc": "Un chilo intero di spiedini di manzo alla griglia, venduto a peso."
     }
   }
 }

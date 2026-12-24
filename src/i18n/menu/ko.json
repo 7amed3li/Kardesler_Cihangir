@@ -2,6 +2,7 @@
   "categories": {
     "kahvalti": "터키식 아침 식사",
     "kebap": "케밥",
+    "kilo_ile_satis": "킬로그램 단위 판매",
     "ozel_menu": "셰프 특선 케밥",
     "mezeli_kebaplar": "메제를 곁들인 케밥",
     "durumler": "뒤륌 랩",
@@ -545,6 +546,26 @@
     "yogurtlu_karamelize_sogan": {
       "name": "Yoğurtlu Karamelize Soğan",
       "desc": "약한 불에서 캐러멜화한 달콤한 양파와 걸쭉한 요거트가 부드럽게 어우러진 요리입니다."
+    },
+    "kilo_kanat": {
+      "name": "닭날개 1kg",
+      "desc": "무게 단위로 판매하는 구운 닭날개 1kg입니다."
+    },
+    "kilo_kuzu_sis": {
+      "name": "양고기 꼬치 1kg",
+      "desc": "무게 단위로 판매하는 양고기 꼬치구이 1kg입니다."
+    },
+    "kilo_kebap": {
+      "name": "케밥 1kg",
+      "desc": "무게 단위로 판매하는 케밥 1kg입니다."
+    },
+    "kilo_tavuk_sis": {
+      "name": "닭고기 꼬치 1kg",
+      "desc": "무게 단위로 판매하는 닭고기 꼬치구이 1kg입니다."
+    },
+    "kilo_dana_sis": {
+      "name": "소고기 꼬치 1kg",
+      "desc": "무게 단위로 판매하는 소고기 꼬치구이 1kg입니다."
     }
   }
 }

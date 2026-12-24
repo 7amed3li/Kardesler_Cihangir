@@ -9,6 +9,7 @@
 - Hours: every day 09:00-02:00, breakfast 09:00-13:00
 - Cuisine: Turkish, kebab, stone-oven pide, lahmacun, serpme breakfast, desserts
 - Languages on the website: Turkish, English, Arabic, Russian, Persian, French, German, Italian, Spanish, Chinese, Korean
+- Sold by the kilo: chicken wings, lamb shish, kebab, chicken shish and beef shish, 1 kilo each; current prices are on the menu page
 - Ordering: full menu on the website, orders and reservations through WhatsApp
 
 ## Pages

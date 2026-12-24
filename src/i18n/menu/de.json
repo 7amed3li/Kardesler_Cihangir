@@ -2,6 +2,7 @@
   "categories": {
     "kahvalti": "Frühstück",
     "kebap": "Kebab Spezialitäten",
+    "kilo_ile_satis": "Verkauf pro Kilo",
     "ozel_menu": "Chef Kebab Spezialitäten",
     "mezeli_kebaplar": "Kebab mit Vorspeisen-Platte",
     "durumler": "Dürüm Wraps",
@@ -545,6 +546,26 @@
     "simitli_yumurta": {
       "name": "Simitli Yumurta",
       "desc": "Simit mit Spiegelei — Knuspriger Sesamkringel (Simit) gefüllt mit geschmolzenem Kaschar-Käse und Spiegelei, zischend in feiner Butter serviert."
+    },
+    "kilo_kanat": {
+      "name": "1 Kilo Hähnchenflügel vom Grill",
+      "desc": "Ein ganzes Kilo Hähnchenflügel vom Grill, Verkauf nach Gewicht."
+    },
+    "kilo_kuzu_sis": {
+      "name": "1 Kilo Lammspieße",
+      "desc": "Ein ganzes Kilo Lammspieße vom Grill, Verkauf nach Gewicht."
+    },
+    "kilo_kebap": {
+      "name": "1 Kilo Kebab",
+      "desc": "Ein ganzes Kilo Kebab vom Grill, Verkauf nach Gewicht."
+    },
+    "kilo_tavuk_sis": {
+      "name": "1 Kilo Hähnchenspieße",
+      "desc": "Ein ganzes Kilo Hähnchenspieße vom Grill, Verkauf nach Gewicht."
+    },
+    "kilo_dana_sis": {
+      "name": "1 Kilo Rinderspieße",
+      "desc": "Ein ganzes Kilo Rinderspieße vom Grill, Verkauf nach Gewicht."
     }
   }
 }

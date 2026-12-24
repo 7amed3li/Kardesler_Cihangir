@@ -2,6 +2,7 @@
   "categories": {
     "kahvalti": "Breakfast",
     "kebap": "Kebab",
+    "kilo_ile_satis": "Sold by the Kilo",
     "ozel_menu": "Chef's Special Kebabs",
     "mezeli_kebaplar": "Kebabs with Meze Platters",
     "durumler": "Wraps (Dürüm)",
@@ -545,6 +546,26 @@
     "simitli_yumurta": {
       "name": "Simitli Yumurta",
       "desc": "Simit with Egg — Freshly baked crispy sesame simit ring centered with melted kashar cheese and farm eggs sizzled in rich butter."
+    },
+    "kilo_kanat": {
+      "name": "1 Kilo Chicken Wings",
+      "desc": "One kilo of grilled chicken wings, sold by weight."
+    },
+    "kilo_kuzu_sis": {
+      "name": "1 Kilo Lamb Shish",
+      "desc": "One kilo of grilled lamb shish, sold by weight."
+    },
+    "kilo_kebap": {
+      "name": "1 Kilo Kebab",
+      "desc": "One kilo of grilled kebab, sold by weight."
+    },
+    "kilo_tavuk_sis": {
+      "name": "1 Kilo Chicken Shish",
+      "desc": "One kilo of grilled chicken shish, sold by weight."
+    },
+    "kilo_dana_sis": {
+      "name": "1 Kilo Beef Shish",
+      "desc": "One kilo of grilled beef shish, sold by weight."
     }
   }
 }

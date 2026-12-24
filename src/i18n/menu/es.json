@@ -2,6 +2,7 @@
   "categories": {
     "kahvalti": "Desayuno",
     "kebap": "Especialidades de Kebab",
+    "kilo_ile_satis": "Venta por kilo",
     "ozel_menu": "Kebab Especial del Chef",
     "mezeli_kebaplar": "Kebab con Plato de Mezze",
     "durumler": "Dürüm Wraps",
@@ -545,6 +546,26 @@
     "simitli_yumurta": {
       "name": "Simitli Yumurta",
       "desc": "Simit con Huevo y Queso — Anillo de pan crujiente con sésamo (simit) cocinado a la sartén con queso kashar fundido y huevo fresco a la mantequilla."
+    },
+    "kilo_kanat": {
+      "name": "1 kilo de alitas de pollo a la parrilla",
+      "desc": "Un kilo entero de alitas de pollo a la parrilla, se vende por peso."
+    },
+    "kilo_kuzu_sis": {
+      "name": "1 kilo de brochetas de cordero",
+      "desc": "Un kilo entero de brochetas de cordero a la parrilla, se vende por peso."
+    },
+    "kilo_kebap": {
+      "name": "1 kilo de kebab",
+      "desc": "Un kilo entero de kebab a la parrilla, se vende por peso."
+    },
+    "kilo_tavuk_sis": {
+      "name": "1 kilo de brochetas de pollo",
+      "desc": "Un kilo entero de brochetas de pollo a la parrilla, se vende por peso."
+    },
+    "kilo_dana_sis": {
+      "name": "1 kilo de brochetas de ternera",
+      "desc": "Un kilo entero de brochetas de ternera a la parrilla, se vende por peso."
     }
   }
 }

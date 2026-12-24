@@ -229,6 +229,37 @@ export const menuData = [
     ]
   },
   {
+    id: "kilo_ile_satis",
+    category: { en: "Sold by the Kilo" },
+    items: [
+      {
+        id: "kilo_kanat",
+        image: "/images/30-Tavuk-Kanat.webp",
+        tags: [],
+      },
+      {
+        id: "kilo_kuzu_sis",
+        image: "/images/26-Kuzu-Sis-Kebap.webp",
+        tags: [],
+      },
+      {
+        id: "kilo_kebap",
+        image: "/images/adana.webp",
+        tags: [],
+      },
+      {
+        id: "kilo_tavuk_sis",
+        image: "/images/31-Tavuk-Sis-Izgara.webp",
+        tags: [],
+      },
+      {
+        id: "kilo_dana_sis",
+        image: "/images/29-Dana-Cop-Sis.webp",
+        tags: [],
+      }
+    ]
+  },
+  {
     id: "ozel_menu",
     category: { en: "Special Menu" },
     items: [

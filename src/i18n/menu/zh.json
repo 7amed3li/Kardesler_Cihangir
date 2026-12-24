@@ -2,6 +2,7 @@
   "categories": {
     "kahvalti": "经典土耳其早餐",
     "kebap": "特色炭火烤肉",
+    "kilo_ile_satis": "按公斤出售",
     "ozel_menu": "主厨特色精选",
     "mezeli_kebaplar": "烤肉拼盘（配特色冷盘）",
     "durumler": "烤肉卷饼 (Dürüm)",
@@ -617,6 +618,26 @@
     "simitli_yumurta": {
       "name": "芝麻圈煎蛋 (Simitli Yumurta)",
       "desc": "芝麻圈芝士煎蛋 — 酥脆的现烤伊斯坦布尔芝麻圈（Simit），中央注入融化的卡夏尔奶酪与黄油煎蛋，麦香与奶香融合的热门早餐。"
+    },
+    "kilo_kanat": {
+      "name": "1公斤烤鸡翅",
+      "desc": "整整一公斤烤鸡翅，按重量出售。"
+    },
+    "kilo_kuzu_sis": {
+      "name": "1公斤羊肉串",
+      "desc": "整整一公斤烤羊肉串，按重量出售。"
+    },
+    "kilo_kebap": {
+      "name": "1公斤烤肉",
+      "desc": "整整一公斤烤肉，按重量出售。"
+    },
+    "kilo_tavuk_sis": {
+      "name": "1公斤鸡肉串",
+      "desc": "整整一公斤烤鸡肉串，按重量出售。"
+    },
+    "kilo_dana_sis": {
+      "name": "1公斤牛肉串",
+      "desc": "整整一公斤烤牛肉串，按重量出售。"
     }
   }
 }

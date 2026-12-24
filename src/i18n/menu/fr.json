@@ -2,6 +2,7 @@
   "categories": {
     "kahvalti": "Petit-déjeuner",
     "kebap": "Kebab",
+    "kilo_ile_satis": "Vente au kilo",
     "ozel_menu": "Kebabs Menu Spécial",
     "mezeli_kebaplar": "Kebabs avec Entrées",
     "durumler": "Wraps",
@@ -545,6 +546,26 @@
     "simitli_yumurta": {
       "name": "Simitli Yumurta",
       "desc": "Simit aux Œufs et Fromage — Anneau de pain au sésame croustillant (simit) garni de fromage kashar fondu et d'œufs frais mijotés au beurre."
+    },
+    "kilo_kanat": {
+      "name": "1 kilo d'ailes de poulet grillées",
+      "desc": "Un kilo entier d'ailes de poulet grillées, vendu au poids."
+    },
+    "kilo_kuzu_sis": {
+      "name": "1 kilo de brochettes d'agneau",
+      "desc": "Un kilo entier de brochettes d'agneau grillées, vendu au poids."
+    },
+    "kilo_kebap": {
+      "name": "1 kilo de kebab",
+      "desc": "Un kilo entier de kebab grillé, vendu au poids."
+    },
+    "kilo_tavuk_sis": {
+      "name": "1 kilo de brochettes de poulet",
+      "desc": "Un kilo entier de brochettes de poulet grillées, vendu au poids."
+    },
+    "kilo_dana_sis": {
+      "name": "1 kilo de brochettes de bœuf",
+      "desc": "Un kilo entier de brochettes de bœuf grillées, vendu au poids."
     }
   }
 }
