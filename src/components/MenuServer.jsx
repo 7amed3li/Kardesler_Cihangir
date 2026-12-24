@@ -4,7 +4,6 @@ import { Coffee, ChevronRight, UtensilsCrossed, CupSoda } from "lucide-react";
 import { menuData } from "@/data/menuData";
 import { getLocaleData } from "@/lib/serverLocale";
 import { getLivePricesMap } from "@/lib/services/priceService";
-import { getDeliveryZones } from "@/lib/services/zoneService";
 import { getPortionOptions } from "@/lib/portions";
 import { OttomanStar, KebabSkewer } from "@/components/BrandIcons";
 import MenuInteractive from "@/components/MenuInteractive";
@@ -229,12 +228,6 @@ export default async function MenuServer({ lang = "tr" }) {
   const { t, menuT } = getLocaleData(lang);
   let prices = {};
   try { prices = await getLivePricesMap(); } catch (_) { prices = {}; }
-  let cihangirMin = 400;
-  try {
-    const zones = await getDeliveryZones();
-    const row = zones.find((z) => z.active && /cihangir/i.test(z.neighborhood));
-    if (row?.minOrder) cihangirMin = row.minOrder;
-  } catch (_) { /* district fallback */ }
   const firstCategory = menuData[0].id;
   const breakfastHref = `/${lang}/turkish-breakfast-cihangir`;
   const filters = [
@@ -263,12 +256,6 @@ export default async function MenuServer({ lang = "tr" }) {
         <h1 className="sr-only">
           {menuH1[lang] || menuH1.en}
         </h1>
-        <p className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 pt-3 text-[13px] font-semibold text-[#2B2620]">
-          <Link href={`/${lang}/delivery-areas`} className="underline underline-offset-4">
-            {(t.deliveryMinNote || "").replace("{min}", String(cihangirMin))}
-          </Link>
-        </p>
-
         {/* Featured dishes */}
         <section className="relative w-full overflow-hidden bg-[#F7F2E7] pt-2.5 pb-1">
           <div className="max-w-7xl mx-auto px-2.5 sm:px-5 lg:px-8">
@@ -408,12 +395,12 @@ export default async function MenuServer({ lang = "tr" }) {
             </div>
           </div>
           <div className="bg-[#F7F2E7] border-b border-[#9C7A3F]/20 py-1">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center gap-2 bg-transparent">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-nowrap items-center gap-2 overflow-x-auto no-scrollbar scroll-px-4 bg-transparent">
               {filters.map((f) => (
                 <button
                   key={f.id}
                   data-filter-btn={f.id}
-                  className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-md text-xs font-semibold tracking-wider uppercase transition-colors border bg-[#F7F2E7] border-[#9C7A3F]/30 text-[#2B2620] hover:border-[#9C7A3F]"
+                  className="flex shrink-0 whitespace-nowrap items-center gap-1.5 px-3.5 py-1.5 rounded-md text-xs font-semibold tracking-wider uppercase transition-colors border bg-[#F7F2E7] border-[#9C7A3F]/30 text-[#2B2620] hover:border-[#9C7A3F] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4E5F4C]"
                 >
                   <span>{f.label}</span>
                 </button>
