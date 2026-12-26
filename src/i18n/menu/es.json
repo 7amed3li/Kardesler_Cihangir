@@ -16,7 +16,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "Desayuno serpme (para 2)",
+      "name": "Serpme Kahvaltı (2 Kişilik)",
       "desc": "Plato de quesos, variedades de aceitunas, miel y crema, variedades de mermelada, queso halloumi, papas fritas, chocolate, halva de nuez, huevos, babagannoush, damascos secos y nueces, simit."
     },
     "pacanga_boregi": {
@@ -336,11 +336,11 @@
       "desc": "Ensalada del Pastor — Tomates a dados, pepino, pimientos y perejil."
     },
     "cig_kofte": {
-      "name": "Çiğ köfte (ración)",
+      "name": "Çiğ Köfte Porsiyon",
       "desc": "Plato Çiğköfte Vegano — Albóndigas de bulgur especiado con lechuga."
     },
     "icli_kofte": {
-      "name": "İçli köfte (3 piezas)",
+      "name": "İçli Köfte (3 Adet/Porsiyon)",
       "desc": "Kibbeh (Unidad) — Bola de bulgur crujiente rellena de carne y nueces."
     },
     "cacik": {
@@ -488,35 +488,35 @@
       "desc": "170 g Trozos de carne tierna sobre puré de berenjena ahumada."
     },
     "adana_kuzu_sis_kebap": {
-      "name": "Kebab Adana y Brocheta de Cordero",
+      "name": "Adana & Kuzu Şiş Kebap",
       "desc": "350 g Combinación de kebab Adana y brocheta de cordero a la brasa."
     },
     "adana_tavuk_sis_kebap": {
-      "name": "Kebab Adana y Brocheta de Pollo",
+      "name": "Adana & Tavuk Şiş Kebap",
       "desc": "350 g Combinación de kebab Adana picante y brocheta de pollo marinada."
     },
     "kuzu_tavuk_sis_kebap": {
-      "name": "Brocheta de Cordero y Pollo",
+      "name": "Kuzu & Tavuk Şiş Kebap",
       "desc": "350 g Combinación de brocheta de cordero y brocheta de pollo a la brasa."
     },
     "vejetaryen_vegan_tabagi": {
-      "name": "Plato Vegetariano y Vegano",
+      "name": "Vejetaryen & Vegan Tabağı",
       "desc": "Selección variada de mezzes en aceite de oliva y verduras asadas."
     },
     "pastirma_kavurmali_kasarli_pide": {
-      "name": "Pide de Pastırma, Kavurma y Queso",
+      "name": "Pastırma Kavurmalı Kaşarlı Pide",
       "desc": "Pide crujiente con pastırma curado, carne kavurma y queso fundido."
     },
     "ispanakli_pide": {
-      "name": "Pide de Espinacas",
+      "name": "Ispanaklı Pide",
       "desc": "Pide al horno de piedra relleno de espinacas frescas y cebolla."
     },
     "patatesli_pide": {
-      "name": "Pide de Patata",
+      "name": "Patatesli Pide",
       "desc": "Pide horneado relleno de suave puré de patata especiado."
     },
     "peymacun": {
-      "name": "Peymacun (Lahmacun de Queso)",
+      "name": "Peymacun",
       "desc": "Masa fina y crujiente horneada con abundante mezcla de quesos y especias."
     },
     "kopogl": {
@@ -528,7 +528,7 @@
       "desc": "Berenjenas y pimientos fritos en aceite de oliva con salsa de tomate y ajo."
     },
     "yogurtlu_karamelize_sogan": {
-      "name": "Cebolla Caramelizada con Yogur",
+      "name": "Yoğurtlu Karamelize Soğan",
       "desc": "Cebollas dulces caramelizadas a fuego lento sobre yogur cremoso."
     },
     "sigara_boregi": {
@@ -536,7 +536,7 @@
       "desc": "Rollitos Crujientes de Queso — Finas hojas de masa filo enrolladas y rellenas de queso blanco turco y perejil fresco, fritas hasta quedar doradas y crujientes."
     },
     "gozleme_cesitleri": {
-      "name": "Variedades de gözleme",
+      "name": "Gözleme Çeşitleri",
       "desc": "Variedad de Gözleme — Pan plano tradicional estirado a mano y cocinado a la plancha, relleno de queso, patata especiada o carne picada, untado con mantequilla derretida."
     },
     "pastirmali_yumurta": {
@@ -548,23 +548,23 @@
       "desc": "Simit con Huevo y Queso — Anillo de pan crujiente con sésamo (simit) cocinado a la sartén con queso kashar fundido y huevo fresco a la mantequilla."
     },
     "kilo_kanat": {
-      "name": "1 kilo de alitas de pollo a la parrilla",
+      "name": "1 Kilo Kanat",
       "desc": "Un kilo entero de alitas de pollo a la parrilla, se vende por peso."
     },
     "kilo_kuzu_sis": {
-      "name": "1 kilo de brochetas de cordero",
+      "name": "1 Kilo Kuzu Şiş",
       "desc": "Un kilo entero de brochetas de cordero a la parrilla, se vende por peso."
     },
     "kilo_kebap": {
-      "name": "1 kilo de kebab",
+      "name": "1 Kilo Kebap",
       "desc": "Un kilo entero de kebab a la parrilla, se vende por peso."
     },
     "kilo_tavuk_sis": {
-      "name": "1 kilo de brochetas de pollo",
+      "name": "1 Kilo Tavuk Şiş",
       "desc": "Un kilo entero de brochetas de pollo a la parrilla, se vende por peso."
     },
     "kilo_dana_sis": {
-      "name": "1 kilo de brochetas de ternera",
+      "name": "1 Kilo Dana Şiş",
       "desc": "Un kilo entero de brochetas de ternera a la parrilla, se vende por peso."
     }
   }

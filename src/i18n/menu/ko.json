@@ -16,7 +16,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "세르프메 아침식사 (2인분)",
+      "name": "Serpme Kahvaltı (2 Kişilik)",
       "desc": "치즈 플레이트, 여러 가지 올리브, 꿀과 카이막, 여러 가지 잼, 할루미 치즈, 감자튀김, 초콜릿, 호두 헬와, 달걀, 바바가누시, 말린 살구와 호두, 시미트를 함께 내는 2인용 아침 식사입니다."
     },
     "pacanga_boregi": {
@@ -36,7 +36,7 @@
       "desc": "얇고 바삭한 유프카에 화이트 치즈와 잘게 다진 파슬리를 말아 황금빛으로 튀겨 따뜻하게 내는 뵈렉입니다."
     },
     "gozleme_cesitleri": {
-      "name": "괴즐레메 종류",
+      "name": "Gözleme Çeşitleri",
       "desc": "손으로 얇게 편 유프카를 철판에서 구운 전통 음식으로, 치즈와 감자, 다진 고기 중에서 속을 고를 수 있으며 버터를 발라 따뜻하게 냅니다."
     },
     "pastirmali_yumurta": {
@@ -120,7 +120,7 @@
       "desc": "특별한 다진 고기로 만든 부드러운 이네괼식 그릴 쾨프테 150g입니다."
     },
     "vali_kebabi": {
-      "name": "발리 케밥",
+      "name": "Vali Kebabı",
       "desc": "세 꼬치: 닭고기 시시, 양고기 시시와 아다나 케밥을 곁들이고 아래 바바 가누시, 위 토마토 소스와 치즈, 토기 güveç에 구웠습니다."
     },
     "tavuk_sis_izgara": {
@@ -368,11 +368,11 @@
       "desc": "깍둑썰기한 토마토와 오이, 고추와 양파, 파슬리에 올리브오일을 곁들인 샐러드입니다."
     },
     "cig_kofte": {
-      "name": "치으 쾨프테 (1인분)",
+      "name": "Çiğ Köfte Porsiyon",
       "desc": "전통 매콤한 고기 없는 치으쾨프테를 석류 소스와 상추와 함께 내는 한 접시입니다."
     },
     "icli_kofte": {
-      "name": "이칠리 쾨프테 (3개)",
+      "name": "İçli Köfte (3 Adet/Porsiyon)",
       "desc": "다진 고기와 호두 소를 채워 바삭하게 구우거나 튀긴 이칠리 쾨프테 3개입니다."
     },
     "cacik": {
@@ -548,23 +548,23 @@
       "desc": "약한 불에서 캐러멜화한 달콤한 양파와 걸쭉한 요거트가 부드럽게 어우러진 요리입니다."
     },
     "kilo_kanat": {
-      "name": "닭날개 1kg",
+      "name": "1 Kilo Kanat",
       "desc": "무게 단위로 판매하는 구운 닭날개 1kg입니다."
     },
     "kilo_kuzu_sis": {
-      "name": "양고기 꼬치 1kg",
+      "name": "1 Kilo Kuzu Şiş",
       "desc": "무게 단위로 판매하는 양고기 꼬치구이 1kg입니다."
     },
     "kilo_kebap": {
-      "name": "케밥 1kg",
+      "name": "1 Kilo Kebap",
       "desc": "무게 단위로 판매하는 케밥 1kg입니다."
     },
     "kilo_tavuk_sis": {
-      "name": "닭고기 꼬치 1kg",
+      "name": "1 Kilo Tavuk Şiş",
       "desc": "무게 단위로 판매하는 닭고기 꼬치구이 1kg입니다."
     },
     "kilo_dana_sis": {
-      "name": "소고기 꼬치 1kg",
+      "name": "1 Kilo Dana Şiş",
       "desc": "무게 단위로 판매하는 소고기 꼬치구이 1kg입니다."
     }
   }

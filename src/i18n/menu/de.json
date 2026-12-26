@@ -16,7 +16,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "Serpme-Frühstück (für 2)",
+      "name": "Serpme Kahvaltı (2 Kişilik)",
       "desc": "Käseteller, Olivensorten, Honig & Rahm, Marmeladensorten, Halloumi-Käse, Pommes frites, Schokolade, Walnuss-Halva, Eier, Babagannoush, getrocknete Aprikosen und Walnüsse, Simit."
     },
     "pacanga_boregi": {
@@ -336,11 +336,11 @@
       "desc": "Türkischer Bauernsalat — Würfel-Tomaten, Gurken, Paprika, Zwiebeln & Petersilie."
     },
     "cig_kofte": {
-      "name": "Çiğ Köfte (Portion)",
+      "name": "Çiğ Köfte Porsiyon",
       "desc": "Çiğköfte Teller — Gewürzte Bulgur-Bällchen mit Salat & Granatapfelsirup."
     },
     "icli_kofte": {
-      "name": "İçli Köfte (3 Stück)",
+      "name": "İçli Köfte (3 Adet/Porsiyon)",
       "desc": "İçli Köfte (Stück) — Knuspriges Bulgur-Bällchen gefüllt mit Hackfleisch & Walnüssen."
     },
     "cacik": {
@@ -488,35 +488,35 @@
       "desc": "170 g Zartes Fleisch auf samtigem Auberginenpüree."
     },
     "adana_kuzu_sis_kebap": {
-      "name": "Adana & Lammspieß Kebab",
+      "name": "Adana & Kuzu Şiş Kebap",
       "desc": "350 g Kombination aus Adana Kebab und gegrilltem Lammspieß über Holzkohle."
     },
     "adana_tavuk_sis_kebap": {
-      "name": "Adana & Hähnchenspieß Kebab",
+      "name": "Adana & Tavuk Şiş Kebap",
       "desc": "350 g Kombination aus scharfem Adana Kebab und mariniertem Hähnchenspieß."
     },
     "kuzu_tavuk_sis_kebap": {
-      "name": "Lamm- & Hähnchenspieß Kebab",
+      "name": "Kuzu & Tavuk Şiş Kebap",
       "desc": "350 g Kombination aus zartem Lammspieß und mariniertem Hähnchenspieß."
     },
     "vejetaryen_vegan_tabagi": {
-      "name": "Vegetarische & Vegane Platte",
+      "name": "Vejetaryen & Vegan Tabağı",
       "desc": "Reichhaltige Auswahl an Mezes mit Olivenöl und gegrilltem Gemüse."
     },
     "pastirma_kavurmali_kasarli_pide": {
-      "name": "Pide mit Pastırma, Kavurma & Käse",
+      "name": "Pastırma Kavurmalı Kaşarlı Pide",
       "desc": "Knuspriges Pide belegt mit Pastırma, Rinder-Kavurma und geschmolzenem Käse."
     },
     "ispanakli_pide": {
-      "name": "Spinat Pide",
+      "name": "Ispanaklı Pide",
       "desc": "Im Steinofen gebackenes Pide mit frischem Spinat und Zwiebeln."
     },
     "patatesli_pide": {
-      "name": "Kartoffel Pide",
+      "name": "Patatesli Pide",
       "desc": "Steinofen-Pide mit würziger Kartoffelfüllung."
     },
     "peymacun": {
-      "name": "Peymacun (Käse-Lahmacun)",
+      "name": "Peymacun",
       "desc": "Dünner, knuspriger Teig mit einer feinen Käse- und Kräutermischung überbacken."
     },
     "kopogl": {
@@ -528,7 +528,7 @@
       "desc": "In Olivenöl gebratene Auberginen und Paprika in würziger Knoblauch-Tomatensauce."
     },
     "yogurtlu_karamelize_sogan": {
-      "name": "Karamellisierte Zwiebeln mit Joghurt",
+      "name": "Yoğurtlu Karamelize Soğan",
       "desc": "Süßlich karamellisierte Zwiebeln auf cremigem stichfestem Joghurt."
     },
     "sigara_boregi": {
@@ -536,7 +536,7 @@
       "desc": "Zigarren-Börek — Knusprig gerollter Filoteig gefüllt mit feinem Schafskäse und frischer Petersilie, goldbraun frittiert."
     },
     "gozleme_cesitleri": {
-      "name": "Gözleme-Sorten",
+      "name": "Gözleme Çeşitleri",
       "desc": "Traditionelle Gözleme — Handgerollte dünne Teigfladen auf dem heißen Sac gebacken, wahlweise mit Käse, gewürzten Kartoffeln oder Hackfleisch gefüllt und mit Butter bestrichen."
     },
     "pastirmali_yumurta": {
@@ -548,23 +548,23 @@
       "desc": "Simit mit Spiegelei — Knuspriger Sesamkringel (Simit) gefüllt mit geschmolzenem Kaschar-Käse und Spiegelei, zischend in feiner Butter serviert."
     },
     "kilo_kanat": {
-      "name": "1 Kilo Hähnchenflügel vom Grill",
+      "name": "1 Kilo Kanat",
       "desc": "Ein ganzes Kilo Hähnchenflügel vom Grill, Verkauf nach Gewicht."
     },
     "kilo_kuzu_sis": {
-      "name": "1 Kilo Lammspieße",
+      "name": "1 Kilo Kuzu Şiş",
       "desc": "Ein ganzes Kilo Lammspieße vom Grill, Verkauf nach Gewicht."
     },
     "kilo_kebap": {
-      "name": "1 Kilo Kebab",
+      "name": "1 Kilo Kebap",
       "desc": "Ein ganzes Kilo Kebab vom Grill, Verkauf nach Gewicht."
     },
     "kilo_tavuk_sis": {
-      "name": "1 Kilo Hähnchenspieße",
+      "name": "1 Kilo Tavuk Şiş",
       "desc": "Ein ganzes Kilo Hähnchenspieße vom Grill, Verkauf nach Gewicht."
     },
     "kilo_dana_sis": {
-      "name": "1 Kilo Rinderspieße",
+      "name": "1 Kilo Dana Şiş",
       "desc": "Ein ganzes Kilo Rinderspieße vom Grill, Verkauf nach Gewicht."
     }
   }

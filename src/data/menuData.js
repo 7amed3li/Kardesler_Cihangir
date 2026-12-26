@@ -26,28 +26,24 @@ export const menuData = [
       {
         id: "sigara_boregi",
         price: 200,
-        name: { en: "Cheese-Filled Pastry Rolls" },
         image: "/images/sigara_boregi.webp",
         tags: ["vegetarian"],
       },
       {
         id: "gozleme_cesitleri",
         price: 350,
-        name: { en: "Assorted Gözleme" },
         image: "/images/gozleme_cesitleri.webp",
         tags: ["vegetarian"],
       },
       {
         id: "pastirmali_yumurta",
         price: 350.00,
-        name: { en: "Eggs with Pastırma" },
         image: "/images/pastirmali_yumurta.webp",
         tags: [],
       },
       {
         id: "simitli_yumurta",
         price: 350,
-        name: { en: "Simit with Egg" },
         image: "/images/simitli_yumurta.webp",
         tags: [],
       },

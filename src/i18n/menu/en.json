@@ -16,7 +16,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "Serpme Breakfast (for 2)",
+      "name": "Serpme Kahvaltı (2 Kişilik)",
       "desc": "Cheese plate, olive varieties, honey & clotted cream, jam varieties, halloumi cheese, french fries, chocolate, walnut halva, eggs, babagannoush, dried apricots and walnuts, simit."
     },
     "pacanga_boregi": {
@@ -336,11 +336,11 @@
       "desc": "Traditional Shepherd's Salad — Diced tomatoes, cucumbers, bell peppers, onions, parsley & extra virgin olive oil."
     },
     "cig_kofte": {
-      "name": "Çiğ Köfte (portion)",
+      "name": "Çiğ Köfte Porsiyon",
       "desc": "Vegan Çiğköfte Platter — Spiced bulgur pate served with fresh lettuce leaves & pomegranate glaze."
     },
     "icli_kofte": {
-      "name": "İçli Köfte (3 pieces)",
+      "name": "İçli Köfte (3 Adet/Porsiyon)",
       "desc": "Kibbeh (İçli Köfte) — Crispy bulgur shell stuffed with spiced minced beef & walnuts."
     },
     "cacik": {
@@ -488,35 +488,35 @@
       "desc": "170 gr. Tender sautéed meat served on a bed of velvety smoked eggplant puree."
     },
     "adana_kuzu_sis_kebap": {
-      "name": "Adana & Lamb Shish Kebab",
+      "name": "Adana & Kuzu Şiş Kebap",
       "desc": "350 gr. Combo of Adana kebab and grilled lamb skewers cooked over oak charcoal."
     },
     "adana_tavuk_sis_kebap": {
-      "name": "Adana & Chicken Shish Kebab",
+      "name": "Adana & Tavuk Şiş Kebap",
       "desc": "350 gr. Combo of spicy Adana kebab and marinated grilled chicken skewers."
     },
     "kuzu_tavuk_sis_kebap": {
-      "name": "Lamb & Chicken Shish Kebab",
+      "name": "Kuzu & Tavuk Şiş Kebap",
       "desc": "350 gr. Combo of tender lamb skewers and marinated chicken skewers."
     },
     "vejetaryen_vegan_tabagi": {
-      "name": "Vegetarian & Vegan Platter",
+      "name": "Vejetaryen & Vegan Tabağı",
       "desc": "Rich assortment of olive oil mezes, roasted vegetables, and fresh sides."
     },
     "pastirma_kavurmali_kasarli_pide": {
-      "name": "Pastırma, Kavurma & Cheese Pide",
+      "name": "Pastırma Kavurmalı Kaşarlı Pide",
       "desc": "Crispy pide topped with seasoned pastırma, roasted beef kavurma, and melted kashar cheese."
     },
     "ispanakli_pide": {
-      "name": "Spinach Pide",
+      "name": "Ispanaklı Pide",
       "desc": "Stone-baked pide filled with fresh seasoned spinach and onions."
     },
     "patatesli_pide": {
-      "name": "Potato Pide",
+      "name": "Patatesli Pide",
       "desc": "Stone-baked pide stuffed with seasoned mashed potato filling."
     },
     "peymacun": {
-      "name": "Peymacun (Cheese Lahmacun)",
+      "name": "Peymacun",
       "desc": "Thin, crispy dough baked with a special melted cheese and herbs blend."
     },
     "kopogl": {
@@ -528,7 +528,7 @@
       "desc": "Fried eggplants, zucchini, and peppers sautéed in rich garlic tomato sauce."
     },
     "yogurtlu_karamelize_sogan": {
-      "name": "Caramelized Onion with Yogurt",
+      "name": "Yoğurtlu Karamelize Soğan",
       "desc": "Sweet slow-caramelized onions blended with thick strained yogurt."
     },
     "sigara_boregi": {
@@ -536,7 +536,7 @@
       "desc": "Cheese-Filled Pastry Rolls — Crispy rolled phyllo pastry filled with seasoned Turkish white cheese and fresh parsley, fried to golden perfection."
     },
     "gozleme_cesitleri": {
-      "name": "Gözleme Varieties",
+      "name": "Gözleme Çeşitleri",
       "desc": "Assorted Turkish Gözleme — Traditional hand-rolled flatbread cooked on a hot griddle, filled with savory cheese, spiced potato, or minced meat, brushed with melted butter."
     },
     "pastirmali_yumurta": {
@@ -548,23 +548,23 @@
       "desc": "Simit with Egg — Freshly baked crispy sesame simit ring centered with melted kashar cheese and farm eggs sizzled in rich butter."
     },
     "kilo_kanat": {
-      "name": "1 Kilo Chicken Wings",
+      "name": "1 Kilo Kanat",
       "desc": "One kilo of grilled chicken wings, sold by weight."
     },
     "kilo_kuzu_sis": {
-      "name": "1 Kilo Lamb Shish",
+      "name": "1 Kilo Kuzu Şiş",
       "desc": "One kilo of grilled lamb shish, sold by weight."
     },
     "kilo_kebap": {
-      "name": "1 Kilo Kebab",
+      "name": "1 Kilo Kebap",
       "desc": "One kilo of grilled kebab, sold by weight."
     },
     "kilo_tavuk_sis": {
-      "name": "1 Kilo Chicken Shish",
+      "name": "1 Kilo Tavuk Şiş",
       "desc": "One kilo of grilled chicken shish, sold by weight."
     },
     "kilo_dana_sis": {
-      "name": "1 Kilo Beef Shish",
+      "name": "1 Kilo Dana Şiş",
       "desc": "One kilo of grilled beef shish, sold by weight."
     }
   }

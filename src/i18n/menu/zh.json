@@ -16,7 +16,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "土耳其 serpme 早餐（2人份）",
+      "name": "Serpme Kahvaltı (2 Kişilik)",
       "desc": "奶酪拼盘、各种橄榄、蜂蜜和凝乳、各种果酱、哈罗米奶酪、炸薯条、巧克力、核桃哈尔瓦、鸡蛋、巴巴加努什、杏干和核桃、土耳其芝麻圈（Simit）。"
     },
     "pacanga_boregi": {
@@ -88,7 +88,7 @@
       "desc": "伊内格尔烤肉丸 — 150克。土耳其传统的鲜嫩牛肉烤肉丸。"
     },
     "vali_kebabi": {
-      "name": "瓦利烤肉",
+      "name": "Vali Kebabı",
       "desc": "三串：鸡肉串、羊肉串和 Adana 烤肉，下面 baba ganoush，上面番茄酱和奶酪，在陶土 güveç 里烤制。"
     },
     "tavuk_sis_izgara": {
@@ -164,7 +164,7 @@
       "desc": "炭烤羊肉串套餐 — 150克。包含极品羊肉串、冷盘小吃、沙拉与饮料。"
     },
     "lahmacun_menu": {
-      "name": "Lahmacun 套餐（2张）",
+      "name": "Lahmacun Menü (2 Adet)",
       "desc": "土耳其薄饼套餐 (2片) — 2片传统石炉薄饼 (Lahmacun)，配以冷盘小吃、沙拉与饮料。"
     },
     "adana_durum": {
@@ -232,11 +232,11 @@
       "desc": "白奶酪烤饼 — 特色羊乳白奶酪搭配新鲜欧芹烤制。"
     },
     "cig_kofte": {
-      "name": "Çiğ köfte 生肉丸（1份）",
+      "name": "Çiğ Köfte Porsiyon",
       "desc": "土耳其生肉丸 (纯素) — 传统手揉纯素小麦碎肉丸，配新鲜生菜叶、柠檬与浓郁石榴糖浆。"
     },
     "icli_kofte": {
-      "name": "İçli köfte 炸肉丸（3个）",
+      "name": "İçli Köfte (3 Adet/Porsiyon)",
       "desc": "炸碎麦肉丸 (单个) — 酥脆的碎麦外壳，包裹着核桃肉末馅料。"
     },
     "suzem_yogurt": {
@@ -560,83 +560,83 @@
       "desc": "苏丹之喜 — 170克 慢炖嫩肉搭配丝滑烟熏茄子泥。"
     },
     "adana_kuzu_sis_kebap": {
-      "name": "阿达纳烤肉配羊肉串烤肉",
+      "name": "Adana & Kuzu Şiş Kebap",
       "desc": "350克 阿达纳烤肉碎肉与炭烤嫩羊肉串拼盘。"
     },
     "adana_tavuk_sis_kebap": {
-      "name": "阿达纳烤肉配鸡肉串烤肉",
+      "name": "Adana & Tavuk Şiş Kebap",
       "desc": "350克 经典辣味阿达纳烤肉与腌制鸡肉串拼盘。"
     },
     "kuzu_tavuk_sis_kebap": {
-      "name": "羊肉串配鸡肉串烤肉",
+      "name": "Kuzu & Tavuk Şiş Kebap",
       "desc": "350克 嫩羊肉串与炭烤香脆鸡肉串双拼。"
     },
     "vejetaryen_vegan_tabagi": {
-      "name": "素食与纯素拼盘",
+      "name": "Vejetaryen & Vegan Tabağı",
       "desc": "精选橄榄油冷盘小吃、炭烤蔬菜与新鲜配菜拼盘。"
     },
     "pastirma_kavurmali_kasarli_pide": {
-      "name": "熏牛肉碎肉干酪皮德",
+      "name": "Pastırma Kavurmalı Kaşarlı Pide",
       "desc": "酥脆皮德面饼搭配土耳其风干牛肉 (Pastırma)、炖牛肉与浓郁奶酪。"
     },
     "ispanakli_pide": {
-      "name": "菠菜皮德",
+      "name": "Ispanaklı Pide",
       "desc": "石炉现烤面饼，包裹鲜嫩菠菜、洋葱与秘制香料。"
     },
     "patatesli_pide": {
-      "name": "土豆皮德",
+      "name": "Patatesli Pide",
       "desc": "烤制香脆面饼，包裹风味马铃薯泥馅料。"
     },
     "peymacun": {
-      "name": "芝士拉赫马琼 (Peymacun)",
+      "name": "Peymacun",
       "desc": "薄脆面饼搭配浓郁混合奶酪与香草烘烤而成。"
     },
     "kopogl": {
-      "name": "烤茄子蒜香酸奶 (Köpoğlu)",
+      "name": "Köpoğlu",
       "desc": "烤茄子与彩椒搭配蒜香过滤酸奶及浓郁番茄酱。"
     },
     "saksuka": {
-      "name": "橄榄油茄子杂烩 (Şakşuka)",
+      "name": "Şakşuka",
       "desc": "橄榄油慢炒茄子与甜椒，裹挟浓郁蒜香番茄汁。"
     },
     "yogurtlu_karamelize_sogan": {
-      "name": "焦糖洋葱浓缩酸奶",
+      "name": "Yoğurtlu Karamelize Soğan",
       "desc": "慢火熬制焦糖洋葱与浓醇过滤酸奶的丝滑融合。"
     },
     "sigara_boregi": {
-      "name": "酥脆芝士奶酪卷 (Sigara Böreği)",
+      "name": "Sigara Böreği",
       "desc": "酥脆芝士春卷 — 传统薄脆千层酥皮包裹香浓白芝士与新鲜香芹碎，油炸至金黄酥脆，趁热享用口感绝佳。"
     },
     "gozleme_cesitleri": {
-      "name": "土耳其馅饼拼选",
+      "name": "Gözleme Çeşitleri",
       "desc": "传统土耳其铁板馅饼 — 现擀薄面皮在圆形铁板（Sac）上烙烤，可选用香浓奶酪、风味土豆或调味碎肉为馅，出锅刷上醇香黄油。"
     },
     "pastirmali_yumurta": {
-      "name": "风干牛肉煎蛋 (Pastırmalı Yumurta)",
+      "name": "Pastırmalı Yumurta",
       "desc": "土耳其风干牛肉煎蛋 — 精选传统特调香料风干牛肉薄片（Pastırma），在铜锅中以纯黄油微微翻炒，打入新鲜农场鸡蛋煎熟，香气浓郁诱人。"
     },
     "simitli_yumurta": {
-      "name": "芝麻圈煎蛋 (Simitli Yumurta)",
+      "name": "Simitli Yumurta",
       "desc": "芝麻圈芝士煎蛋 — 酥脆的现烤伊斯坦布尔芝麻圈（Simit），中央注入融化的卡夏尔奶酪与黄油煎蛋，麦香与奶香融合的热门早餐。"
     },
     "kilo_kanat": {
-      "name": "1公斤烤鸡翅",
+      "name": "1 Kilo Kanat",
       "desc": "整整一公斤烤鸡翅，按重量出售。"
     },
     "kilo_kuzu_sis": {
-      "name": "1公斤羊肉串",
+      "name": "1 Kilo Kuzu Şiş",
       "desc": "整整一公斤烤羊肉串，按重量出售。"
     },
     "kilo_kebap": {
-      "name": "1公斤烤肉",
+      "name": "1 Kilo Kebap",
       "desc": "整整一公斤烤肉，按重量出售。"
     },
     "kilo_tavuk_sis": {
-      "name": "1公斤鸡肉串",
+      "name": "1 Kilo Tavuk Şiş",
       "desc": "整整一公斤烤鸡肉串，按重量出售。"
     },
     "kilo_dana_sis": {
-      "name": "1公斤牛肉串",
+      "name": "1 Kilo Dana Şiş",
       "desc": "整整一公斤烤牛肉串，按重量出售。"
     }
   }

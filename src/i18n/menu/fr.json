@@ -16,7 +16,7 @@
   },
   "items": {
     "serpme_kahvalti": {
-      "name": "Petit-déjeuner serpme (pour 2)",
+      "name": "Serpme Kahvaltı (2 Kişilik)",
       "desc": "Assiette de fromages, variétés d'olives, miel et crème, variétés de confitures, fromage halloumi, frites, chocolat, halva aux noix, œufs, babagannoush, abricots secs et noix, simit."
     },
     "pacanga_boregi": {
@@ -336,11 +336,11 @@
       "desc": "Çoban Salata — Salade du berger - Tomates, concombre, poivron, légumes"
     },
     "cig_kofte": {
-      "name": "Çiğ köfte (portion)",
+      "name": "Çiğ Köfte Porsiyon",
       "desc": "Çiğ Köfte — Boulettes crues végétariennes"
     },
     "icli_kofte": {
-      "name": "İçli köfte (3 pièces)",
+      "name": "İçli Köfte (3 Adet/Porsiyon)",
       "desc": "İçli Köfte — Boulettes farcies aux noix"
     },
     "cacik": {
@@ -488,35 +488,35 @@
       "desc": "170 g Morceaux de viande fondante sur une purée d'aubergines fumées."
     },
     "adana_kuzu_sis_kebap": {
-      "name": "Kebab Adana & Brochette d'Agneau",
+      "name": "Adana & Kuzu Şiş Kebap",
       "desc": "350 g Combinaison de kebab Adana et brochette d'agneau grillée au charbon."
     },
     "adana_tavuk_sis_kebap": {
-      "name": "Kebab Adana & Brochette de Poulet",
+      "name": "Adana & Tavuk Şiş Kebap",
       "desc": "350 g Combinaison de kebab Adana épicé et brochette de poulet marinée."
     },
     "kuzu_tavuk_sis_kebap": {
-      "name": "Brochettes d'Agneau et Poulet",
+      "name": "Kuzu & Tavuk Şiş Kebap",
       "desc": "350 g Combinaison de brochette d'agneau et brochette de poulet mariné."
     },
     "vejetaryen_vegan_tabagi": {
-      "name": "Assiette Végétarienne & Végane",
+      "name": "Vejetaryen & Vegan Tabağı",
       "desc": "Assortiment de mezzés à l'huile d'olive et légumes grillés."
     },
     "pastirma_kavurmali_kasarli_pide": {
-      "name": "Pidé au Pastırma, Kavurma & Fromage",
+      "name": "Pastırma Kavurmalı Kaşarlı Pide",
       "desc": "Pidé croustillant garni de pastırma, viande kavurma et fromage fondu."
     },
     "ispanakli_pide": {
-      "name": "Pidé aux Épinards",
+      "name": "Ispanaklı Pide",
       "desc": "Pidé cuit au four traditionnel garni d'épinards frais et oignons."
     },
     "patatesli_pide": {
-      "name": "Pidé à la Pomme de Terre",
+      "name": "Patatesli Pide",
       "desc": "Pidé doré au four garni d'une savoureuse purée de pommes de terre épicée."
     },
     "peymacun": {
-      "name": "Peymacun (Lahmacun au Fromage)",
+      "name": "Peymacun",
       "desc": "Pâte fine et croustillante cuite avec un mélange de fromages fondants et herbes."
     },
     "kopogl": {
@@ -528,7 +528,7 @@
       "desc": "Aubergines et poivrons sautés à l'huile d'olive dans une sauce tomate à l'ail."
     },
     "yogurtlu_karamelize_sogan": {
-      "name": "Oignons Caramélisés au Yaourt",
+      "name": "Yoğurtlu Karamelize Soğan",
       "desc": "Oignons doux caramélisés lentement mélangés à un yaourt épais et onctueux."
     },
     "sigara_boregi": {
@@ -536,7 +536,7 @@
       "desc": "Rouleaux de Féta Croustillants — Feuilles de pâte filo croustillantes roulées et farcies au fromage blanc turc et persil frais, dorées à point."
     },
     "gozleme_cesitleri": {
-      "name": "Variétés de gözleme",
+      "name": "Gözleme Çeşitleri",
       "desc": "Assortiment de Gözleme — Crêpe traditionnelle turque étalée à la main et cuite sur plaque (sac), garnie de fromage, pommes de terre épicées ou viande hachée, badigeonnée de beurre."
     },
     "pastirmali_yumurta": {
@@ -548,23 +548,23 @@
       "desc": "Simit aux Œufs et Fromage — Anneau de pain au sésame croustillant (simit) garni de fromage kashar fondu et d'œufs frais mijotés au beurre."
     },
     "kilo_kanat": {
-      "name": "1 kilo d'ailes de poulet grillées",
+      "name": "1 Kilo Kanat",
       "desc": "Un kilo entier d'ailes de poulet grillées, vendu au poids."
     },
     "kilo_kuzu_sis": {
-      "name": "1 kilo de brochettes d'agneau",
+      "name": "1 Kilo Kuzu Şiş",
       "desc": "Un kilo entier de brochettes d'agneau grillées, vendu au poids."
     },
     "kilo_kebap": {
-      "name": "1 kilo de kebab",
+      "name": "1 Kilo Kebap",
       "desc": "Un kilo entier de kebab grillé, vendu au poids."
     },
     "kilo_tavuk_sis": {
-      "name": "1 kilo de brochettes de poulet",
+      "name": "1 Kilo Tavuk Şiş",
       "desc": "Un kilo entier de brochettes de poulet grillées, vendu au poids."
     },
     "kilo_dana_sis": {
-      "name": "1 kilo de brochettes de bœuf",
+      "name": "1 Kilo Dana Şiş",
       "desc": "Un kilo entier de brochettes de bœuf grillées, vendu au poids."
     }
   }
