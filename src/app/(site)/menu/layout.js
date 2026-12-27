@@ -2,7 +2,7 @@ import React from "react";
 import { menuData } from "@/data/menuData";
 import trMenu from "@/i18n/menu/tr.json";
 
-export const metadata = {
+const baseMetadata = {
   title: "Menü Fiyatları | Kardeşler Kebap Cihangir, Taksim",
   description:
     "Cihangir menü fiyatları: kebap, taş fırın pide, lahmacun ve serpme kahvaltı güncel fiyatlarıyla. Taksim Meydanı'na on dakika, her gün 09.00 ile 02.00 arası açık.",
@@ -58,6 +58,29 @@ export const metadata = {
 };
 
 import { getLivePricesMap } from "@/lib/services/priceService";
+import { getSerpmePriceText, withSerpmePrice } from "@/lib/serpmeMetadata";
+
+// Turkish menu metadata carries the live serpme price from the price
+// database; omitted entirely when the database does not answer.
+export async function generateMetadata() {
+  const priceText = await getSerpmePriceText("tr");
+  const priced = withSerpmePrice(
+    { title: baseMetadata.title, description: baseMetadata.description },
+    "tr",
+    priceText
+  );
+  const pricedOg = withSerpmePrice(
+    { title: baseMetadata.openGraph.title, description: baseMetadata.openGraph.description },
+    "tr",
+    priceText
+  );
+  return {
+    ...baseMetadata,
+    title: priced.title,
+    description: priced.description,
+    openGraph: { ...baseMetadata.openGraph, title: pricedOg.title, description: pricedOg.description },
+  };
+}
 
 export default async function MenuLayout({ children }) {
   const siteUrl = "https://www.kardeslercihangir.com";

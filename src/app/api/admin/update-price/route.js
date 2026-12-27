@@ -146,6 +146,9 @@ export async function POST(request) {
     // Invalidate cached prices
     revalidateTag('menu-prices', { expire: 0 });
     revalidatePath('/api/prices');
+    // Home and menu metadata carry the live serpme price.
+    revalidatePath('/', 'page');
+    revalidatePath('/[lang]', 'page');
     revalidatePath('/menu');
     revalidatePath('/[lang]/menu', 'page');
     revalidatePath('/dish/[id]', 'page');

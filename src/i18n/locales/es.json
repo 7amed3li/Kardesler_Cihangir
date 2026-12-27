@@ -221,6 +221,7 @@
     "note": "Nota",
     "greeting": "Hola, quiero hacer un pedido.",
     "dishOrder": "Hola, quiero pedir {dish}. ({price})",
+    "kiloOrder": "Hola, quiero pedir {dish}. ({price}) ¿Podéis confirmar mi pedido?",
     "payment": "Pago",
     "payCashAtDoor": "Efectivo en la puerta",
     "payCardAtDoor": "Tarjeta en la puerta",

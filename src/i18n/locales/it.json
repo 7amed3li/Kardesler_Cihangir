@@ -221,6 +221,7 @@
     "note": "Nota",
     "greeting": "Buongiorno, vorrei effettuare un ordine.",
     "dishOrder": "Buongiorno, vorrei ordinare {dish}. ({price})",
+    "kiloOrder": "Buongiorno, vorrei ordinare {dish}. ({price}) Potete confermare il mio ordine?",
     "payment": "Pagamento",
     "payCashAtDoor": "Contanti alla porta",
     "payCardAtDoor": "Carta alla porta",

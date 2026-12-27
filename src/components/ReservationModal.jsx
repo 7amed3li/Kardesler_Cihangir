@@ -112,7 +112,7 @@ const reservationTranslations = {
   },
   ar: {
     title: "حجز طاولة",
-    subtitle: "احجز طاولتك في مطعم كارديشلر جيهانكير",
+    subtitle: "احجز طاولتك في مطعم كارديشلر جيهانغير",
     nameLabel: "الاسم الكامل",
     namePlaceholder: "مثال: أحمد محمد",
     phoneLabel: "رقم هاتفك",

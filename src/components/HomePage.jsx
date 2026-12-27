@@ -43,7 +43,7 @@ const timelineContent = {
   e1998: {
     tr: "Kardeşler, Firuzağa köşesinde küçük bir lokanta olarak açıldı. Tek bir odun fırını ve meşe kömürü mangalıyla hizmete başladı.",
     en: "Brothers opened their small eatery on the Firuzağa corner of Cihangir, with one wood-fired oven and an oak charcoal grill.",
-    ar: "افتتح الإخوة مطعمهم الصغير في زاوية فيروز آغا بجيهانكير، بفرن حطب حجري وشواية فحم بلوط نقية.",
+    ar: "افتتح الإخوة مطعمهم الصغير في زاوية فيروز آغا بجيهانغير، بفرن حطب حجري وشواية فحم بلوط نقية.",
     fa: "برادران رستوران کوچک خود را در گوشه فیروزآقا جهانگیر با یک تنور هیزمی و منقل زغال بلوط افتتاح کردند.",
     ru: "Братья открыли небольшое заведение на углу Фирузага в Джихангире с одной дровяной печью и мангалом на дубовых углях.",
     fr: "Les frères ouvrent leur petit restaurant au coin de Firuzağa à Cihangir, avec un four à bois et un gril au charbon de chêne.",
@@ -56,14 +56,14 @@ const timelineContent = {
   e2005: {
     tr: "Restoran genişledi. Menü, taş fırında pişen çıtır pide ve zırh kıyması lahmacun çeşitleriyle zenginleşti. Beyoğlu'nda tanınan bir lezzet durağı haline geldi.",
     en: "The restaurant expanded. The menu was enriched with stone-oven baked pides and hand-minced lahmacuns, becoming a landmark in Beyoğlu.",
-    ar: "توسع المطعم وأصبح وجهة شهيرة لعشاق الكباب في بيوغلو، وتوسعت القائمة لتشمل الفطائر والبيدة واللحم بعجين المقرمش.",
+    ar: "توسع المطعم وأصبح وجهة شهيرة لعشاق الكباب في بيوغلو، وتوسعت القائمة لتشمل الفطائر والبيدا واللحم بعجين المقرمش.",
     fa: "رستوران گسترش یافت و به مقصدی مشهور برای عاشقان کباب در بی اوغلو تبدیل شد و منو با انواع پیده و لاهماجون تنوری غنی‌تر گشت.",
     ru: "Ресторан расширился и стал известным местом для ценителей кебаба в Бейоглу. Меню пополнилось пиде и лахмаджуном из каменной печи.",
     fr: "Le restaurant s'agrandit et devient une adresse réputée de Beyoğlu, enrichissant sa carte de pides croustillantes et de lahmacuns au feu de bois.",
     de: "Das Restaurant vergrößerte sich und wurde zu einer bekannten Adresse in Beyoğlu, erweitert um knusprige Pide und Lahmacun aus dem Steinofen.",
     it: "Il ristorante si espande e diventa un punto di riferimento a Beyoğlu, arricchendo il menu con pide croccanti e lahmacun cotti nel forno a legna.",
     es: "El restaurante se amplió y se convirtió en un destino reconocido en Beyoğlu, incorporando pides crujientes y lahmacun al horno de leña.",
-    zh: "餐厅规模扩大，成为贝伊奥卢地区知名的烤肉胜地，菜单新增了石炉烤制的香脆土耳其披萨（Pide）和薄饼（Lahmacun）。",
+    zh: "餐厅规模扩大，成为贝伊奥卢地区知名的烤肉胜地，菜单新增了石炉烤制的香脆土耳其烤饼（Pide）和薄饼（Lahmacun）。",
     ko: "가게가 넓어졌습니다. 돌 화덕에서 구운 바삭한 피데와 손으로 다진 고기로 만든 라흐마준이 메뉴에 더해지며 베이올루에서 손꼽히는 맛집이 되었습니다.",
   },
   e2015: {
@@ -189,14 +189,14 @@ export default function HomePage({ lang = "tr" }) {
                 {{
                   tr: "Kardeşler Kebap & Pide Cihangir — ",
                   en: "Kardeşler Kebap & Pide Cihangir — ",
-                  ar: "كاردشلر كباب و بيدة جيهانكير — ",
+                  ar: "كاردشلر كباب و بيدا جيهانغير — ",
                   fa: "کاردشلر کباب و پیده جهانگیر — ",
                   ru: "Kardeşler Kebap & Pide Cihangir — ",
                   fr: "Kardeşler Kebap & Pide Cihangir — ",
                   de: "Kardeşler Kebap & Pide Cihangir — ",
                   it: "Kardeşler Kebap & Pide Cihangir — ",
                   es: "Kardeşler Kebap & Pide Cihangir — ",
-                  zh: "Kardeşler 烤肉 & 土耳其披萨 吉汉吉尔 — ",
+                  zh: "Kardeşler 烤肉 & 土耳其烤饼（Pide）吉汉吉尔 — ",
                   ko: "Kardeşler Kebap & Pide Cihangir — ",
                 }[lang] || "Kardeşler Kebap & Pide Cihangir — "}
               </span>
@@ -217,14 +217,14 @@ export default function HomePage({ lang = "tr" }) {
                 : ({
                     tr: "Cihangir'de Kebap ve Pide",
                     en: "Kebab and Pide in Cihangir",
-                    ar: "كباب وبيدة في جيهانغير",
+                    ar: "كباب وبيدا في جيهانغير",
                     ru: "Кебаб и пиде в Джихангире",
                     fa: "کباب و پیده در جهانگیر",
                     fr: "Kebab et pide à Cihangir",
                     de: "Kebab und Pide in Cihangir",
                     it: "Kebab e pide a Cihangir",
                     es: "Kebab y pide en Cihangir",
-                    zh: "吉汉吉尔的烤肉与皮塔饼",
+                    zh: "吉汉吉尔的烤肉与土耳其烤饼（Pide）",
                     ko: "지한기르 케밥과 피데"
                   }[lang] || "Kebab and Pide in Cihangir")}
             </h1>

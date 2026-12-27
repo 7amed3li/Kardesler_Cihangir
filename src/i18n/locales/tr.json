@@ -221,6 +221,7 @@
     "note": "Not",
     "greeting": "Merhaba, sipariş vermek istiyorum.",
     "dishOrder": "Merhaba, {dish} sipariş vermek istiyorum. ({price})",
+    "kiloOrder": "Merhaba, {dish} sipariş vermek istiyorum. ({price}) Siparişimi onaylar mısınız?",
     "payment": "Ödeme",
     "payCashAtDoor": "Kapıda Nakit Ödeme",
     "payCardAtDoor": "Kapıda Kart ile Ödeme",

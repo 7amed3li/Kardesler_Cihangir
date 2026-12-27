@@ -449,7 +449,7 @@ export default async function MenuServer({ lang = "tr" }) {
             </div>
           ))}
         </section>
-      <MenuInteractive firstCategory={firstCategory} lang={lang} labels={{ signature: t.signature, spicy: t.spicy, vegetarian: t.vegetarian, noResults: t.noResults, portions: t.portions || {} }} />
+      <MenuInteractive firstCategory={firstCategory} lang={lang} labels={{ signature: t.signature, spicy: t.spicy, vegetarian: t.vegetarian, noResults: t.noResults, portions: t.portions || {}, whatsappButton: t.whatsappOrder?.button, kiloOrder: t.whatsappOrder?.kiloOrder }} />
 
       <ReviewSectionLazy />
 

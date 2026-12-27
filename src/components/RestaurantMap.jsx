@@ -77,7 +77,7 @@ export default function RestaurantMap({
     ar: {
       openMaps: "افتح في الخرائط",
       restaurantName: "مطعم كارديشلر كباب",
-      address: "حي فيروز آغا رقم 1/A، جيهانكير",
+      address: "حي فيروز آغا رقم 1/A، جيهانغير",
       nearTaksim: "١٠ دقائق من ميدان تقسيم",
       getDirections: "الحصول على الاتجاهات",
       loading: "جاري تحميل الخريطة...",

@@ -59,14 +59,14 @@ const ROWS = [
       "names": {
         "tr": "Kaşarlı Sucuklu Pide",
         "en": "Pide with Kaşar and Sucuk",
-        "ar": "بيدة بالجبن والسجق التركي",
+        "ar": "بيدا بالجبن والسجق التركي",
         "fa": "پیده با پنیر و سوجوک",
         "ru": "Пиде с сыром и суджуком",
         "fr": "Pide au fromage et sucuk",
         "de": "Pide mit Käse und Sucuk",
         "it": "Pide con formaggio e sucuk",
         "es": "Pide de queso y sucuk",
-        "zh": "奶酪香肠土耳其披萨",
+        "zh": "奶酪香肠土耳其烤饼（Pide）",
         "ko": "치즈 수주크 피데"
       }
     },

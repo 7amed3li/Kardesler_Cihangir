@@ -221,6 +221,7 @@
     "note": "Anmerkung",
     "greeting": "Hallo, ich möchte eine Bestellung aufgeben.",
     "dishOrder": "Hallo, ich möchte {dish} bestellen. ({price})",
+    "kiloOrder": "Hallo, ich möchte {dish} bestellen. ({price}) Können Sie meine Bestellung bitte bestätigen?",
     "payment": "Zahlung",
     "payCashAtDoor": "Barzahlung an der Tür",
     "payCardAtDoor": "Kartenzahlung an der Tür",
