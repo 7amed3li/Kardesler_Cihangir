@@ -4,7 +4,7 @@ import { getSerpmePriceText, withSerpmePrice } from "@/lib/serpmeMetadata";
 
 // Menu metadata carries the live serpme price; regenerate on ISR so
 // the figure follows the price database instead of freezing at build.
-export const revalidate = 300;
+export const revalidate = 86400;
 
 const siteUrl = RESTAURANT_INFO.siteUrl;
 
