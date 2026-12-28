@@ -9,6 +9,7 @@ import { getLocaleData } from "@/lib/serverLocale";
 import { getLivePricesMap } from "@/lib/services/priceService";
 import "@/app/globals.css";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import Script from "next/script";
 
 
@@ -371,6 +372,7 @@ export default async function RootShell({ locale = 'en', appLocale, children }) 
           return inner;
         })()}
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
