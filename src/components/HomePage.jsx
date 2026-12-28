@@ -80,17 +80,17 @@ const timelineContent = {
     ko: "2대가 가업을 이어받았습니다. 같은 가족 레시피, 같은 장작불, 같은 장인 정신에 새로운 활력을 더해 변하지 않는 맛을 지켜갑니다.",
   },
   e2026: {
-    tr: "28 yıllık köklü gelenek. 106+ lezzet çeşidi, 11 kategori. Google'da 1.753+ doğrulanmış misafir yorumu. Hâlâ ilk günkü aşk ve ateşle pişiriyoruz.",
-    en: "28 years of culinary heritage. 106+ dishes across 11 categories. Over 1,753+ verified Google reviews. Still cooking with the same love and fire.",
-    ar: "28 عاماً من العراقة والريادة. أكثر من 106 أطباق ضمن 11 فئة متنوعة. أكثر من 1,753 تقييم معتمد على Google. وما زلنا نطهو بنفس الشغف والنار الأولى.",
-    fa: "۲۸ سال اصالت و افتخار. بیش از ۱۰۶ نوع غذای متنوع در ۱۱ دسته‌بندی. بیش از ۱۷۵۳ نظر تایید شده در گوگل. همچنان با همان عشق و حرارت می‌پزیم.",
-    ru: "28 лет гастрономического наследия. Более 106 блюд в 11 категориях. 1 753+ отзывов на Google. Мы готовим с той же любовью и страстью.",
-    fr: "28 ans d'héritage culinaire. Plus de 106 plats dans 11 catégories. Plus de 1 753 avis vérifiés sur Google. Cuisiné avec le même amour et la même flamme.",
-    de: "28 Jahre kulinarische Tradition. Über 106 Spezialitäten in 11 Kategorien. Mehr als 1.753 verifizierte Google-Bewertungen. Zubereitet mit derselben Liebe und Glut.",
-    it: "28 anni di tradizione gastronomica. Oltre 106 piatti in 11 categorie. Più di 1.753 recensioni verificate su Google. Cucinati con lo stesso amore e fuoco.",
-    es: "28 años de tradición culinaria. Más de 106 platos en 11 categorías. Más de 1.753 reseñas verificadas en Google. Cocinados con el mismo amor y fuego.",
-    zh: "28年深厚美食底蕴。11大品类超过106道佳肴，Google 地图上超过1,753+条真实好评。始终以最初的热情与炭火精心烹制。",
-    ko: "28년간 이어온 요리 전통. 11개 카테고리에 106가지가 넘는 메뉴, 구글 리뷰 1,753개 이상. 처음 그날의 열정과 불맛 그대로 요리합니다.",
+    tr: "28 yıllık köklü gelenek. 106+ lezzet çeşidi, 11 kategori. Google'da 1.755+ doğrulanmış misafir yorumu. Hâlâ ilk günkü aşk ve ateşle pişiriyoruz.",
+    en: "28 years of culinary heritage. 106+ dishes across 11 categories. Over 1,755+ verified Google reviews. Still cooking with the same love and fire.",
+    ar: "28 عاماً من العراقة والريادة. أكثر من 106 أطباق ضمن 11 فئة متنوعة. أكثر من 1,755 تقييم معتمد على Google. وما زلنا نطهو بنفس الشغف والنار الأولى.",
+    fa: "۲۸ سال اصالت و افتخار. بیش از ۱۰۶ نوع غذای متنوع در ۱۱ دسته‌بندی. بیش از ۱۷۵۵ نظر تایید شده در گوگل. همچنان با همان عشق و حرارت می‌پزیم.",
+    ru: "28 лет гастрономического наследия. Более 106 блюд в 11 категориях. 1 755+ отзывов на Google. Мы готовим с той же любовью и страстью.",
+    fr: "28 ans d'héritage culinaire. Plus de 106 plats dans 11 catégories. Plus de 1 755 avis vérifiés sur Google. Cuisiné avec le même amour et la même flamme.",
+    de: "28 Jahre kulinarische Tradition. Über 106 Spezialitäten in 11 Kategorien. Mehr als 1.755 verifizierte Google-Bewertungen. Zubereitet mit derselben Liebe und Glut.",
+    it: "28 anni di tradizione gastronomica. Oltre 106 piatti in 11 categorie. Più di 1.755 recensioni verificate su Google. Cucinati con lo stesso amore e fuoco.",
+    es: "28 años de tradición culinaria. Más de 106 platos en 11 categorías. Más de 1.755 reseñas verificadas en Google. Cocinados con el mismo amor y fuego.",
+    zh: "28年深厚美食底蕴。11大品类超过106道佳肴，Google 地图上超过1,755+条真实好评。始终以最初的热情与炭火精心烹制。",
+    ko: "28년간 이어온 요리 전통. 11개 카테고리에 106가지가 넘는 메뉴, 구글 리뷰 1,755개 이상. 처음 그날의 열정과 불맛 그대로 요리합니다.",
   }
 };
 
@@ -361,7 +361,7 @@ export default function HomePage({ lang = "tr" }) {
             </p>
           </div>
           <div className="flex-1 w-full aspect-square md:aspect-[4/5] relative rounded-[2rem] overflow-hidden shadow-2xl">
-            <Image src="/images/adana.webp" alt="Authentic Charcoal Kebab — Kardeşler Cihangir Since 1998" fill sizes="(max-width: 768px) 92vw, 560px" style={{ objectFit: 'cover' }} className="hover:scale-105 transition-transform duration-1000" />
+            <Image src="/images/adana.webp" alt="Adana Kebap" fill sizes="(max-width: 768px) 92vw, 560px" style={{ objectFit: 'cover' }} className="hover:scale-105 transition-transform duration-1000" />
             <div className="absolute inset-0 bg-[#2B2620]/10 mix-blend-multiply"></div>
           </div>
         </section>
@@ -400,14 +400,14 @@ export default function HomePage({ lang = "tr" }) {
             </p>
           </div>
           <div className="flex-1 w-full aspect-[4/3] relative rounded-[2rem] overflow-hidden shadow-2xl">
-            <Image src="/images/lahmacun.webp" alt="Wood-fired Pide" fill sizes="(max-width: 768px) 92vw, 560px" style={{ objectFit: 'cover' }} className="hover:scale-105 transition-transform duration-1000" />
+            <Image src="/images/lahmacun.webp" alt="Çıtır Fırın Lahmacun" fill sizes="(max-width: 768px) 92vw, 560px" style={{ objectFit: 'cover' }} className="hover:scale-105 transition-transform duration-1000" />
           </div>
         </section>
 
         {/* Item 3: Turkish Breakfast (Image Left, Text Right) */}
         <section className={`flex flex-col-reverse md:flex-row items-center gap-12 lg:gap-24 transition-all duration-1000 ease-out opacity-100 translate-y-0`}>
           <div className="flex-1 w-full aspect-[4/3] relative rounded-[2rem] overflow-hidden shadow-2xl">
-            <Image src="/images/menemen.webp" alt="Turkish Breakfast & Menemen" fill sizes="(max-width: 768px) 92vw, 560px" style={{ objectFit: 'cover' }} className="hover:scale-105 transition-transform duration-1000" />
+            <Image src="/images/menemen.webp" alt="Menemen" fill sizes="(max-width: 768px) 92vw, 560px" style={{ objectFit: 'cover' }} className="hover:scale-105 transition-transform duration-1000" />
           </div>
           <div className="flex-1 space-y-6 text-center md:text-start">
             <div className="inline-flex items-center gap-2 text-[#4E5F4C] text-xs font-bold uppercase tracking-widest">
@@ -441,7 +441,7 @@ export default function HomePage({ lang = "tr" }) {
         </div>
 
         {/* Moving photo strip: two rows, opposite directions */}
-        <GalleryMarquee lang={lang} />
+        <GalleryMarquee />
       </section>
 
       
