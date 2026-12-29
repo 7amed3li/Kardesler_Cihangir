@@ -1,4 +1,4 @@
-export const revalidate = 604800;
+export const revalidate = false;
 import LahmacunStoryPage, { generateMetadata as localizedMetadata } from "../../[lang]/lahmacun-story/page";
 
 export async function generateMetadata() {

@@ -4,8 +4,8 @@ import { formatPrice } from "@/lib/formatPrice";
 // Serpme price for home and menu metadata, always read from the live
 // price database (same source as /api/prices, key serpme_kahvalti).
 // No number is ever written into content or translations: when the
-// database does not answer or the key is missing, the whole price
-// phrase is omitted instead of showing a stale figure.
+// key is missing, the whole price phrase is omitted instead of
+// showing a stale figure.
 const SERPME_PHRASES = {
   tr: "İki kişilik serpme kahvaltı {price}.",
   en: "Serpme breakfast for two {price}.",
@@ -21,14 +21,12 @@ const SERPME_PHRASES = {
 };
 
 export async function getSerpmePriceText(lang = "tr") {
-  try {
-    const prices = await getLivePricesMap();
-    const price = Number(prices?.serpme_kahvalti);
-    if (!Number.isFinite(price) || price <= 0) return null;
-    return formatPrice(price, lang);
-  } catch (_) {
-    return null;
-  }
+  // No catch: with the no-expiry price cache, a swallowed database
+  // failure would freeze price-less metadata into the static pages.
+  const prices = await getLivePricesMap();
+  const price = Number(prices?.serpme_kahvalti);
+  if (!Number.isFinite(price) || price <= 0) return null;
+  return formatPrice(price, lang);
 }
 
 // Title gets a compact "Serpme {price}" suffix so the restaurant name

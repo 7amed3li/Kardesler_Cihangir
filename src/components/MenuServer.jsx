@@ -226,8 +226,7 @@ function DishCard({ item, lang, t, menuT, prices, priority = false }) {
  */
 export default async function MenuServer({ lang = "tr" }) {
   const { t, menuT } = getLocaleData(lang);
-  let prices = {};
-  try { prices = await getLivePricesMap(); } catch (_) { prices = {}; }
+  const prices = await getLivePricesMap();
   const firstCategory = menuData[0].id;
   const breakfastHref = `/${lang}/turkish-breakfast-cihangir`;
   const filters = [

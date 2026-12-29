@@ -1,4 +1,4 @@
-export const revalidate = 604800;
+export const revalidate = false;
 import BestKebabTaksimPage, { generateMetadata as localizedMetadata } from "../../[lang]/best-kebab-taksim/page";
 
 export async function generateMetadata() {

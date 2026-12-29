@@ -1,8 +1,11 @@
 import HomePage from "@/components/HomePage";
 
-// ISR so the time-based hero and the database serpme price in the
-// metadata stay current and identical across all 11 languages.
-export const revalidate = 86400;
+// Static (no timed revalidation): the breakfast hero swap happens
+// client-side by Istanbul time, and the database serpme price in the
+// metadata refreshes on demand when the admin edits a price
+// (revalidateTag + revalidatePath('/', 'layout')). Identical across
+// all 11 languages, with zero daily ISR writes.
+export const revalidate = false;
 
 export default function Home() {
   return <HomePage lang="tr" />;

@@ -317,10 +317,12 @@ import Footer from "@/components/Footer";
 export default async function RootShell({ locale = 'en', appLocale, children }) {
   const initialLang = appLocale || locale;
   const { t, menuT } = getLocaleData(initialLang);
-  // Database prices rendered on the server (ISR, 60s) so first paint
-  // already shows live prices with zero client fetch.
-  let initialLivePrices = {};
-  try { initialLivePrices = await getLivePricesMap(); } catch (_) { initialLivePrices = {}; }
+  // Database prices rendered on the server into the static pages
+  // (cache has no time expiry; admin price edits invalidate it on
+  // demand) so first paint shows live prices with zero client fetch.
+  // No catch: a database failure must fail the build/regeneration
+  // rather than freeze priceless static pages (no-expiry cache).
+  const initialLivePrices = await getLivePricesMap();
   const dir = locale === 'ar' || locale === 'fa' ? 'rtl' : 'ltr';
   
   return (

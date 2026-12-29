@@ -143,16 +143,17 @@ export async function POST(request) {
       console.error('History error:', historyError);
     }
 
-    // Invalidate cached prices
+    // Pages are static with no timed revalidation, and database
+    // prices render everywhere (root layout, home/menu metadata,
+    // dish, story and landing pages), so a price edit purges the
+    // price cache tag plus every page under the root layout.
+    // Regeneration then happens once, on the next visit to each
+    // page, instead of daily ISR writes.
     revalidateTag('menu-prices', { expire: 0 });
+    revalidatePath('/', 'layout');
     revalidatePath('/api/prices');
-    // Home and menu metadata carry the live serpme price.
-    revalidatePath('/', 'page');
-    revalidatePath('/[lang]', 'page');
-    revalidatePath('/menu');
-    revalidatePath('/[lang]/menu', 'page');
-    revalidatePath('/dish/[id]', 'page');
-    revalidatePath('/[lang]/dish/[id]', 'page');
+    revalidatePath('/api/menu-data/[lang]', 'page');
+    revalidatePath('/sitemap.xml');
 
     return NextResponse.json({ 
       success: true, 

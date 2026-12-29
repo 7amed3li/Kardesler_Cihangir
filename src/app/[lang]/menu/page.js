@@ -2,9 +2,10 @@ import MenuServer from "@/components/MenuServer";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 import { getSerpmePriceText, withSerpmePrice } from "@/lib/serpmeMetadata";
 
-// Menu metadata carries the live serpme price; regenerate on ISR so
-// the figure follows the price database instead of freezing at build.
-export const revalidate = 86400;
+// Menu metadata carries the live serpme price from the database; the
+// page is static and regenerates on demand when the admin edits a
+// price, so the figure follows the database with no timed ISR writes.
+export const revalidate = false;
 
 const siteUrl = RESTAURANT_INFO.siteUrl;
 

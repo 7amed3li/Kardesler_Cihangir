@@ -1,4 +1,4 @@
-export const revalidate = 604800;
+export const revalidate = false;
 import SerpmeStoryPage, { generateMetadata as localizedMetadata } from "../../[lang]/serpme-story/page";
 
 export async function generateMetadata() {

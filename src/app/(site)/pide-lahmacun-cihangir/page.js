@@ -1,4 +1,4 @@
-export const revalidate = 604800;
+export const revalidate = false;
 import Page, { generateMetadata as localizedMetadata } from "../../[lang]/pide-lahmacun-cihangir/page";
 
 export async function generateMetadata() {

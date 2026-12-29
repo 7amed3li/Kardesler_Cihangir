@@ -1,4 +1,4 @@
-export const revalidate = 604800;
+export const revalidate = false;
 import SeoLandingPage, { buildSeoLandingMetadata } from "@/components/SeoLandingPage";
 
 const SLUG = "halal-restaurant-taksim";

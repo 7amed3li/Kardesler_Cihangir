@@ -1,4 +1,4 @@
-export const revalidate = 604800;
+export const revalidate = false;
 import ValiKebabiStoryPage, { generateMetadata as localizedMetadata } from "../../[lang]/vali-kebabi-story/page";
 
 export async function generateMetadata() {

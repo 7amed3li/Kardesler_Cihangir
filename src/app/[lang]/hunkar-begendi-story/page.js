@@ -1,4 +1,4 @@
-export const revalidate = 604800;
+export const revalidate = false;
 import React from "react";
 import ArticlePage from "@/components/ArticlePage";
 import hunkarBegendiTranslations from "@/i18n/hunkarBegendiTranslations";

@@ -8,7 +8,7 @@
 // or blocked, which left menu and hero photos blank even though the
 // files existed. Same-origin variants always render and consume no
 // Vercel Image Optimization transformations.
-const VARIANT_WIDTHS = [96, 192, 384, 640, 1024];
+const VARIANT_WIDTHS = [96, 192, 384, 512, 1024];
 
 export default function mediaLoader({ src, width }) {
   if (src.startsWith("http://") || src.startsWith("https://")) return src;

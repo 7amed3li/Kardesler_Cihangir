@@ -1,4 +1,4 @@
-export const revalidate = 604800;
+export const revalidate = false;
 import CihangirGuidePage, { generateMetadata as localizedMetadata } from "../../[lang]/cihangir-food-guide/page";
 
 export async function generateMetadata() {

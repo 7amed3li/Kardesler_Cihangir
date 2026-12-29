@@ -1,4 +1,4 @@
-export const revalidate = 604800;
+export const revalidate = false;
 import Page, { generateMetadata as localizedMetadata } from "../../[lang]/group-dinner-taksim/page";
 
 export async function generateMetadata() {

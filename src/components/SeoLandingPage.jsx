@@ -150,8 +150,7 @@ export default async function SeoLandingPage({ slug, lang = "tr" }) {
   const menuT = menuTranslations[contentLang] || menuTranslations.en;
   const HeroIcon = config.icon || UtensilsCrossed;
 
-  let livePrices = {};
-  try { livePrices = await getLivePricesMap(); } catch (_) { livePrices = {}; }
+  const livePrices = await getLivePricesMap();
   const livePrice = (id) => {
     const v = livePrices[id];
     return v == null || v === "" ? null : Number(v);

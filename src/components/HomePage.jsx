@@ -1,4 +1,5 @@
 import HeroVideo from "@/components/HeroVideo";
+import { HeroSwap, HeroCtaLink } from "@/components/TimeHeroText";
 import Image from "next/image";
 import Link from "next/link";
 import ReserveButton from "@/components/ReserveButton";
@@ -138,10 +139,9 @@ const reservationContent = {
 
 export default function HomePage({ lang = "tr" }) {
   const { t } = getLocaleData(lang);
-  // Breakfast hero between 08:00 and 15:00 Istanbul time, decided on the
-  // server during ISR rendering (revalidates every minute).
-  const istanbulHour = Number(new Intl.DateTimeFormat("en-GB", { hour: "numeric", hour12: false, timeZone: "Europe/Istanbul" }).format(new Date()));
-  const timeBasedHero = istanbulHour >= 8 && istanbulHour < 15 ? "breakfast" : "default";
+  // Breakfast hero between 08:00 and 15:00 Istanbul time is swapped in
+  // client-side (TimeHeroText): the page itself is static with no
+  // timed revalidation, so no daily ISR writes are generated.
 
   return (
     <div className="bg-[#EDE3CE] min-h-screen text-[#2B2620] font-sans selection:bg-[#4E5F4C] selection:text-[#EDE3CE]">
@@ -200,8 +200,7 @@ export default function HomePage({ lang = "tr" }) {
                   ko: "Kardeşler Kebap & Pide Cihangir — ",
                 }[lang] || "Kardeşler Kebap & Pide Cihangir — "}
               </span>
-              {timeBasedHero === "breakfast"
-                ? ({
+              <HeroSwap breakfast={{
                     tr: "Türk Kahvaltısı",
                     en: "Turkish Breakfast",
                     ar: "إفطار تركي",
@@ -213,8 +212,7 @@ export default function HomePage({ lang = "tr" }) {
                     es: "Desayuno Turco",
                     zh: "土耳其传统早餐",
                     ko: "터키식 아침 식사"
-                  }[lang] || "Turkish Breakfast")
-                : ({
+                  }[lang] || "Turkish Breakfast"} fallback={{
                     tr: "Cihangir'de Kebap ve Pide",
                     en: "Kebab and Pide in Cihangir",
                     ar: "كباب وبيدا في جيهانغير",
@@ -226,7 +224,7 @@ export default function HomePage({ lang = "tr" }) {
                     es: "Kebab y pide en Cihangir",
                     zh: "吉汉吉尔的烤肉与土耳其烤饼（Pide）",
                     ko: "지한기르 케밥과 피데"
-                  }[lang] || "Kebab and Pide in Cihangir")}
+                  }[lang] || "Kebab and Pide in Cihangir"}/>
             </h1>
             
             <div className="flex items-center gap-4 w-full max-w-xs mx-auto opacity-80">
@@ -235,8 +233,7 @@ export default function HomePage({ lang = "tr" }) {
                 className="text-[#6E4F1A] text-sm sm:text-base md:text-lg font-bold tracking-[0.4em] uppercase whitespace-nowrap"
                 style={{ fontFamily: "var(--font-inter)" }}
               >
-                {timeBasedHero === "breakfast" 
-                  ? ({
+                <HeroSwap breakfast={{
                       tr: "GÜNAYDIN",
                       en: "GOOD MORNING",
                       ar: "صباح الخير",
@@ -248,8 +245,7 @@ export default function HomePage({ lang = "tr" }) {
                       es: "BUENOS DÍAS",
                       zh: "早上好",
                       ko: "좋은 아침입니다"
-                    }[lang] || "GOOD MORNING")
-                  : (t.heroTagline || "KEBAP & PİDE")}
+                    }[lang] || "GOOD MORNING"} fallback={t.heroTagline || "KEBAP & PİDE"}/>
               </p>
               <div className="h-px bg-[#EDE3CE]/40 flex-1"></div>
             </div>
@@ -260,8 +256,7 @@ export default function HomePage({ lang = "tr" }) {
             className="text-[#EDE3CE]/90 text-sm sm:text-base md:text-lg font-medium leading-relaxed max-w-md mx-auto pt-2"
             style={{ fontFamily: "var(--font-inter)" }}
           >
-            {timeBasedHero === "breakfast"
-              ? ({
+            <HeroSwap breakfast={{
                   tr: "Güne Taksim'in en iyi kahvaltısıyla başlayın",
                   en: "Start your day with the best breakfast spread in Taksim",
                   ar: "ابدأ يومك بأفضل تشكيلة إفطار في تقسيم",
@@ -273,8 +268,7 @@ export default function HomePage({ lang = "tr" }) {
                   es: "Comienza el día con el mejor desayuno tradicional en Taksim",
                   zh: "在塔克西姆享用最地道的土耳其传统早餐开启新的一天",
                   ko: "탁심 최고의 아침 식사로 하루를 시작하세요"
-                }[lang] || "Start your day with the best breakfast spread in Taksim")
-              : (t.subtitle || "Where tradition meets taste in the heart of Cihangir")}
+                }[lang] || "Start your day with the best breakfast spread in Taksim"} fallback={t.subtitle || "Where tradition meets taste in the heart of Cihangir"}/>
           </p>
 
           {/* Refined Stats Block */}
@@ -302,17 +296,15 @@ export default function HomePage({ lang = "tr" }) {
 
           {/* Elegant CTAs */}
           <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 sm:gap-4 w-full max-w-3xl mx-auto">
-            <Link prefetch={false}
-              href={timeBasedHero === "breakfast" ? `/${lang}/menu?category=kahvalti` : `/${lang}/menu`}
+            <HeroCtaLink
+              breakfastHref={`/${lang}/menu?category=kahvalti`}
+              defaultHref={`/${lang}/menu`}
+              breakfastLabel={t.orderBreakfastCta || "KAHVALTI SİPARİŞİ VER"}
+              defaultLabel={t.exploreMenu || "MENÜYÜ KEŞFET"}
               className="w-full sm:w-auto min-h-[56px] px-10 bg-[#4E5F4C] hover:bg-[#3D4B3B] text-[#EAF0E6] font-bold text-xs sm:text-sm tracking-widest uppercase rounded-full transition-all duration-300 shadow-lg hover:shadow-xl inline-flex items-center justify-center gap-3 group"
             >
-              <span>
-                {timeBasedHero === "breakfast" 
-                  ? (t.orderBreakfastCta || "KAHVALTI SİPARİŞİ VER") 
-                  : (t.exploreMenu || "MENÜYÜ KEŞFET")}
-              </span>
               <ArrowRight size={16} className="group-hover:translate-x-1.5 transition-transform" />
-            </Link>
+            </HeroCtaLink>
             <a
               href={`https://wa.me/905439233696?text=${encodeURIComponent({ tr: "Merhaba, sipariş vermek istiyorum.", en: "Hello, I would like to place an order.", ar: "مرحباً، أريد تقديم طلب.", fa: "سلام، می‌خواهم سفارش بدهم.", ru: "Здравствуйте, хочу сделать заказ.", fr: "Bonjour, je souhaite passer une commande.", de: "Hallo, ich möchte bestellen.", it: "Buongiorno, vorrei fare un ordine.", es: "Hola, quiero hacer un pedido.", zh: "您好，我想点餐。", ko: "안녕하세요, 주문하고 싶습니다." }[lang] || "Hello")}`}
               target="_blank"

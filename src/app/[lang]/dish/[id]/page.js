@@ -1,4 +1,4 @@
-export const revalidate = 604800;
+export const revalidate = false;
 import { menuData } from "@/data/menuData";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 import Image from "next/image";

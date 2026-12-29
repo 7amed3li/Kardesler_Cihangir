@@ -43,9 +43,11 @@ async function fetchZonesFromDb() {
   }
 }
 
-// Next.js cached function to ensure deduplication and caching across requests
+// Cached with no time expiry, same as menu prices: zones stay frozen
+// in the static pages until an admin zone edit invalidates the
+// 'delivery-zones' tag on demand, so no timed ISR writes occur.
 export const getDeliveryZones = unstable_cache(
   fetchZonesFromDb,
   ['delivery-zones-v1'],
-  { tags: ['delivery-zones'], revalidate: 604800 }
+  { tags: ['delivery-zones'], revalidate: false }
 );

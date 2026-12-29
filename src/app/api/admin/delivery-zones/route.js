@@ -102,9 +102,12 @@ async function writeHistory(adminClient, entry) {
 
 // Runs only after a mutation and its history row both succeeded.
 function revalidateZones() {
+  // Pages are static with no timed revalidation and zones render on
+  // the delivery-areas and SEO landing pages, so a zone edit purges
+  // the zone cache tag plus every page under the root layout.
   revalidateTag('delivery-zones', { expire: 0 });
+  revalidatePath('/', 'layout');
   revalidatePath('/api/delivery-zones');
-  revalidatePath('/[lang]/delivery-areas', 'page');
 }
 
 function zonePayload(row) {
