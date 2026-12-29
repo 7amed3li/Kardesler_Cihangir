@@ -272,6 +272,7 @@ export default async function sitemap() {
       const staticPages = [
         { slug: 'about', priority: 0.8 },
         { slug: 'contact', priority: 0.7 },
+        { slug: 'rezervasyon', priority: 0.9 },
         { slug: 'kvkk', priority: 0.5 },
       ];
       const entries = [];

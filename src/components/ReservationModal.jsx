@@ -5,7 +5,7 @@ import { trackGoogleAdsWhatsAppConversion } from "@/lib/trackingUtils";
 import Link from "next/link";
 import { useAppContext } from "@/context/AppContext";
 import { ariaLabels } from "@/lib/ariaLabels";
-import { X, Calendar, Clock, Users, User, MessageCircle, Phone, CheckCircle } from "lucide-react";
+import { X, Calendar, Clock, Users, User, MessageCircle, Phone, CheckCircle, Share2 } from "lucide-react";
 
 // Restaurant WhatsApp number — the same wa.me number used across the site
 // (about pages, chat widget, AI system prompt).
@@ -77,6 +77,9 @@ const reservationTranslations = {
     kvkkNotice: "Rezervasyon bilgileriniz, talebinizin karşılanması amacıyla işlenir. Rezervasyonunuzu gönderdiğinizde talebiniz WhatsApp üzerinden işletmemize iletilir; WhatsApp altyapısı yurt dışında bulunduğundan bilgileriniz bu yolla yurt dışına aktarılır. Ayrıntılar için:",
     kvkkLinkLabel: "Aydınlatma Metni",
     notesHint: "Lütfen bu alana sağlık bilgisi (alerji vb.) yazmayınız.",
+    shareLabel: "Bağlantıyı Paylaş",
+    linkCopied: "Bağlantı kopyalandı",
+    shareText: "Kardeşler Cihangir masa rezervasyonu",
   },
   en: {
     title: "Table Reservation",
@@ -109,6 +112,9 @@ const reservationTranslations = {
     kvkkNotice: "Your reservation details are processed so we can fulfil your request. When you send your reservation, your request is transmitted to us via WhatsApp; as WhatsApp's infrastructure is located abroad, your details are transferred abroad through this channel. For details, see:",
     kvkkLinkLabel: "Information Notice",
     notesHint: "Please do not enter health information (allergies, etc.) in this field.",
+    shareLabel: "Share Link",
+    linkCopied: "Link copied",
+    shareText: "Table reservation at Kardeşler Cihangir",
   },
   ar: {
     title: "حجز طاولة",
@@ -141,6 +147,9 @@ const reservationTranslations = {
     kvkkNotice: "تُعالج بيانات حجزك لغرض تلبية طلبك. عند إرسال حجزك، يُرسل طلبك إلينا عبر واتساب؛ وبما أن البنية التحتية لواتساب موجودة خارج البلاد، تُنقل بياناتك إلى الخارج عبر هذه القناة. للتفاصيل، راجع:",
     kvkkLinkLabel: "نص الإفصاح",
     notesHint: "يرجى عدم كتابة معلومات صحية (حساسية وغيرها) في هذا الحقل.",
+    shareLabel: "مشاركة الرابط",
+    linkCopied: "تم نسخ الرابط",
+    shareText: "حجز طاولة في مطعم كاردشلر جيهانغير",
   },
   ru: {
     title: "Бронирование Столика",
@@ -173,6 +182,9 @@ const reservationTranslations = {
     kvkkNotice: "Данные вашего бронирования обрабатываются для выполнения вашего запроса. При отправке бронирования ваш запрос передаётся нам через WhatsApp; поскольку инфраструктура WhatsApp находится за рубежом, ваши данные при этом передаются за границу. Подробнее см.:",
     kvkkLinkLabel: "Информационное уведомление",
     notesHint: "Пожалуйста, не указывайте в этом поле сведения о здоровье (аллергии и т. п.).",
+    shareLabel: "Поделиться ссылкой",
+    linkCopied: "Ссылка скопирована",
+    shareText: "Бронирование столика в Kardeşler Cihangir",
   },
   fa: {
     title: "رزرو میز",
@@ -205,6 +217,9 @@ const reservationTranslations = {
     kvkkNotice: "اطلاعات رزرو شما برای انجام درخواستتان پردازش می‌شود. هنگام ارسال رزرو، درخواست شما از طریق واتس‌اپ برای ما ارسال می‌شود؛ از آنجا که زیرساخت واتس‌اپ در خارج از کشور قرار دارد، اطلاعات شما از این طریق به خارج از کشور منتقل می‌شود. برای جزئیات، به این متن مراجعه کنید:",
     kvkkLinkLabel: "متن اطلاع‌رسانی",
     notesHint: "لطفاً در این قسمت اطلاعات سلامتی (حساسیت و غیره) ننویسید.",
+    shareLabel: "اشتراک‌گذاری لینک",
+    linkCopied: "لینک کپی شد",
+    shareText: "رزرو میز در رستوران کاردشلر جهانگیر",
   },
   fr: {
     title: "Réservation de Table",
@@ -237,6 +252,9 @@ const reservationTranslations = {
     kvkkNotice: "Les informations de votre réservation sont traitées afin de répondre à votre demande. Lorsque vous envoyez votre réservation, votre demande nous est transmise via WhatsApp ; l'infrastructure de WhatsApp étant située à l'étranger, vos informations sont ainsi transférées à l'étranger. Pour plus de détails, consultez la :",
     kvkkLinkLabel: "Notice d'information",
     notesHint: "Veuillez ne pas indiquer d'informations de santé (allergies, etc.) dans ce champ.",
+    shareLabel: "Partager le lien",
+    linkCopied: "Lien copié",
+    shareText: "Réservation de table chez Kardeşler Cihangir",
   },
   de: {
     title: "Tischreservierung",
@@ -269,6 +287,9 @@ const reservationTranslations = {
     kvkkNotice: "Ihre Reservierungsdaten werden verarbeitet, um Ihre Anfrage zu erfüllen. Wenn Sie Ihre Reservierung senden, wird Ihre Anfrage uns über WhatsApp übermittelt; da sich die WhatsApp-Infrastruktur im Ausland befindet, werden Ihre Daten auf diesem Weg ins Ausland übertragen. Einzelheiten finden Sie im:",
     kvkkLinkLabel: "Aufklärungstext",
     notesHint: "Bitte geben Sie in diesem Feld keine Gesundheitsdaten (Allergien usw.) an.",
+    shareLabel: "Link teilen",
+    linkCopied: "Link kopiert",
+    shareText: "Tischreservierung im Kardeşler Cihangir",
   },
   it: {
     title: "Prenotazione Tavolo",
@@ -301,6 +322,9 @@ const reservationTranslations = {
     kvkkNotice: "I dati della sua prenotazione vengono trattati per evadere la sua richiesta. Quando invia la prenotazione, la sua richiesta ci viene trasmessa tramite WhatsApp; poiché l'infrastruttura di WhatsApp si trova all'estero, i suoi dati vengono trasferiti all'estero tramite questo canale. Per i dettagli, consultare l':",
     kvkkLinkLabel: "Informativa",
     notesHint: "Si prega di non inserire informazioni sanitarie (allergie, ecc.) in questo campo.",
+    shareLabel: "Condividi link",
+    linkCopied: "Link copiato",
+    shareText: "Prenotazione tavolo da Kardeşler Cihangir",
   },
   es: {
     title: "Reserva de Mesa",
@@ -333,6 +357,9 @@ const reservationTranslations = {
     kvkkNotice: "Los datos de su reserva se tratan para atender su solicitud. Al enviar su reserva, su solicitud se nos transmite por WhatsApp; dado que la infraestructura de WhatsApp se encuentra en el extranjero, sus datos se transfieren al extranjero por esta vía. Para más detalles, consulte el:",
     kvkkLinkLabel: "Texto de información",
     notesHint: "Por favor, no escriba información de salud (alergias, etc.) en este campo.",
+    shareLabel: "Compartir enlace",
+    linkCopied: "Enlace copiado",
+    shareText: "Reserva de mesa en Kardeşler Cihangir",
   },
   zh: {
     title: "餐位预订",
@@ -365,6 +392,9 @@ const reservationTranslations = {
     kvkkNotice: "您的预订信息仅用于处理您的请求。提交预订时，您的请求将通过 WhatsApp 发送给我们；由于 WhatsApp 的基础设施位于境外，您的信息将由此传输至境外。详情请参阅：",
     kvkkLinkLabel: "信息告知文本",
     notesHint: "请勿在此栏填写健康信息（如过敏等）。",
+    shareLabel: "分享链接",
+    linkCopied: "链接已复制",
+    shareText: "Kardeşler Cihangir 餐位预订",
   },
   ko: {
     title: "테이블 예약",
@@ -397,6 +427,9 @@ const reservationTranslations = {
     kvkkNotice: "예약 정보는 요청을 처리하기 위해 처리됩니다. 예약을 보내시면 요청이 WhatsApp을 통해 저희에게 전달되며, WhatsApp의 인프라는 해외에 있어 정보가 이 경로로 해외로 이전됩니다. 자세한 내용은 다음을 확인하세요:",
     kvkkLinkLabel: "안내문",
     notesHint: "이 칸에는 건강 정보(알레르기 등)를 적지 마세요.",
+    shareLabel: "링크 공유",
+    linkCopied: "링크가 복사됐어요",
+    shareText: "Kardeşler Cihangir 테이블 예약",
   },
 };
 
@@ -425,6 +458,25 @@ export default function ReservationModal({ isOpen, onClose }) {
   const [notes, setNotes] = useState("");
   const [errors, setErrors] = useState({});
   const [sentUrl, setSentUrl] = useState(null);
+  const [linkCopied, setLinkCopied] = useState(false);
+
+  // Direct link to this form, in the visitor's language.
+  const shareUrl = `https://www.kardeslercihangir.com${lang === "tr" ? "/rezervasyon" : `/${lang}/rezervasyon`}`;
+  const handleShare = async () => {
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: t.title, text: t.shareText, url: shareUrl });
+        return;
+      } catch (_) {
+        return; // user dismissed the share sheet
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(shareUrl);
+      setLinkCopied(true);
+      setTimeout(() => setLinkCopied(false), 2500);
+    } catch (_) {}
+  };
 
   // Sensible defaults each time the modal opens: today + a clean slate.
   // (Render-time state adjustment — the pattern React recommends for
@@ -532,17 +584,28 @@ export default function ReservationModal({ isOpen, onClose }) {
         aria-modal="true"
         aria-label={t.title}
       >
-        {/* Close Button */}
-        <button
-          onClick={onClose}
-          className="absolute top-4 end-4 w-9 h-9 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/20 flex items-center justify-center text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
-          aria-label={ariaLabels(lang).close}
-        >
-          <X size={18} />
-        </button>
+        {/* Share + Close Buttons */}
+        <div className="absolute top-4 end-4 flex items-center gap-2">
+          <button
+            type="button"
+            onClick={handleShare}
+            className="h-9 px-3 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/20 flex items-center gap-1.5 text-xs font-bold text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
+            aria-label={t.shareLabel}
+          >
+            {linkCopied ? <CheckCircle size={15} className="text-[#4E5F4C]" /> : <Share2 size={15} />}
+            <span>{linkCopied ? t.linkCopied : t.shareLabel}</span>
+          </button>
+          <button
+            onClick={onClose}
+            className="w-9 h-9 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/20 flex items-center justify-center text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
+            aria-label={ariaLabels(lang).close}
+          >
+            <X size={18} />
+          </button>
+        </div>
 
         {/* Header */}
-        <div className="text-center mb-6">
+        <div className="text-center mb-6 pt-9">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#6E4F1A] text-xs font-bold uppercase tracking-wider mb-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#9C7A3F]"></span>
             <span>{appT?.vipBooking || "VIP & Table Booking"}</span>
