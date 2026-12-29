@@ -434,9 +434,9 @@ const reservationTranslations = {
 };
 
 const inputClass =
-  "w-full rounded-xl border border-[#9C7A3F]/30 bg-white/70 px-4 py-3 text-sm text-[#2B2620] placeholder:text-[#514A3C]/70 focus:outline-none focus:border-[#9C7A3F] focus:ring-2 focus:ring-[#9C7A3F]/25 transition";
+  "w-full h-12 rounded-lg border border-[#D8C9A8] bg-white px-3.5 text-[15px] text-[#2B2620] placeholder:text-[#7A7364] focus:outline-none focus:border-[#4E5F4C] focus:ring-2 focus:ring-[#4E5F4C]/20 transition";
 const labelClass =
-  "flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#514A3C] mb-1.5";
+  "flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.12em] text-[#6E4F1A] mb-1.5";
 const errorClass = "text-[#B3261E] text-xs font-semibold mt-1.5";
 
 export default function ReservationModal({ isOpen, onClose }) {
@@ -577,7 +577,7 @@ export default function ReservationModal({ isOpen, onClose }) {
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-lg rounded-2xl bg-[#F7F2E7] border border-[#9C7A3F]/30 shadow-xl p-6 sm:p-8 text-[#2B2620] overflow-hidden max-h-[90vh] overflow-y-auto"
+        className="relative w-full max-w-lg rounded-2xl bg-[#F7F2E7] border border-[#9C7A3F]/40 shadow-2xl text-[#2B2620] overflow-hidden max-h-[92vh] overflow-y-auto"
         dir={isRtl ? "rtl" : "ltr"}
         onClick={(e) => e.stopPropagation()}
         role="dialog"
@@ -585,19 +585,19 @@ export default function ReservationModal({ isOpen, onClose }) {
         aria-label={t.title}
       >
         {/* Share + Close Buttons */}
-        <div className="absolute top-4 end-4 flex items-center gap-2">
+        <div className="absolute top-4 end-4 z-10 flex items-center gap-2">
           <button
             type="button"
             onClick={handleShare}
-            className="h-9 px-3 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/20 flex items-center gap-1.5 text-xs font-bold text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
+            className="w-9 h-9 rounded-full bg-[#F7F2E7]/15 border border-[#F7F2E7]/40 flex items-center justify-center text-[#F7F2E7] hover:bg-[#F7F2E7]/30 transition-colors"
             aria-label={t.shareLabel}
+            title={linkCopied ? t.linkCopied : t.shareLabel}
           >
-            {linkCopied ? <CheckCircle size={15} className="text-[#4E5F4C]" /> : <Share2 size={15} />}
-            <span>{linkCopied ? t.linkCopied : t.shareLabel}</span>
+            {linkCopied ? <CheckCircle size={18} /> : <Share2 size={18} />}
           </button>
           <button
             onClick={onClose}
-            className="w-9 h-9 rounded-md bg-[#EDE3CE] border border-[#9C7A3F]/20 flex items-center justify-center text-[#2B2620] hover:text-[#6E4F1A] transition-colors"
+            className="w-9 h-9 rounded-full bg-[#F7F2E7]/15 border border-[#F7F2E7]/40 flex items-center justify-center text-[#F7F2E7] hover:bg-[#F7F2E7]/30 transition-colors"
             aria-label={ariaLabels(lang).close}
           >
             <X size={18} />
@@ -605,18 +605,18 @@ export default function ReservationModal({ isOpen, onClose }) {
         </div>
 
         {/* Header */}
-        <div className="text-center mb-6 pt-9">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#9C7A3F]/15 border border-[#9C7A3F]/30 text-[#6E4F1A] text-xs font-bold uppercase tracking-wider mb-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#9C7A3F]"></span>
-            <span>{appT?.vipBooking || "VIP & Table Booking"}</span>
-          </div>
-          <h3 className="text-2xl sm:text-3xl font-black text-[#2B2620] tracking-tight" style={{ fontFamily: "var(--font-cairo)" }}>
+        <div className="bg-[#3D4B3B] px-16 pt-6 pb-5 text-center border-b-4 border-[#9C7A3F]">
+          <p className="text-[#D8C9A8] text-[11px] font-bold uppercase tracking-[0.3em]" style={{ fontFamily: "var(--font-cairo)" }}>
+            Kardeşler · Cihangir
+          </p>
+          <h3 className="text-[26px] sm:text-3xl font-black text-[#F7F2E7] tracking-tight mt-1.5" style={{ fontFamily: "var(--font-cairo)" }}>
             {t.title}
           </h3>
-          <p className="text-[#514A3C] text-xs sm:text-sm mt-1" style={{ fontFamily: "var(--font-inter)" }}>
+          <p className="text-[#EDE3CE]/85 text-[13px] mt-1" style={{ fontFamily: "var(--font-inter)" }}>
             {t.subtitle}
           </p>
         </div>
+        <div className="px-5 sm:px-7 pt-5 pb-6">
 
         {sentUrl ? (
           /* ── Sent state: request handed to WhatsApp, confirmation follows in-chat ── */
@@ -766,7 +766,7 @@ export default function ReservationModal({ isOpen, onClose }) {
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
                 placeholder={t.notesPlaceholder}
-                className={`${inputClass} resize-none`}
+                className={`${inputClass} resize-none h-auto py-3`}
               />
               {/* Sensitive-data hint: free-text notes must not be used
                   for health data (KVKK Art. 6). */}
@@ -779,7 +779,7 @@ export default function ReservationModal({ isOpen, onClose }) {
             <div className="pt-2 space-y-3">
               <button
                 type="submit"
-                className="w-full py-4 px-6 rounded-xl bg-[#4E5F4C] hover:bg-[#3D4B3B] text-[#EAF0E6] font-bold text-base tracking-wider uppercase flex items-center justify-center gap-3 transition-colors shadow-lg"
+                className="w-full h-[52px] px-6 rounded-lg bg-[#4E5F4C] hover:bg-[#3D4B3B] text-[#F7F2E7] font-bold text-[15px] tracking-wide uppercase flex items-center justify-center gap-2.5 transition-colors"
               >
                 <MessageCircle size={22} />
                 <span>{t.submitWhatsApp}</span>
@@ -807,9 +807,10 @@ export default function ReservationModal({ isOpen, onClose }) {
           </form>
         )}
 
-        <p className="text-center text-[11px] text-[#514A3C] mt-4 flex items-center justify-center gap-1">
-          <span>Firuzağa Mah., Cihangir, Beyoğlu • 09:00 - 02:00</span>
+        <p className="text-center text-[11px] text-[#7A7364] mt-5 pt-4 border-t border-[#EDE3CE]">
+          Firuzağa Mah., Cihangir, Beyoğlu · 09:00 - 02:00
         </p>
+        </div>
       </div>
     </div>
   );
