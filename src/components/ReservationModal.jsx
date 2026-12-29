@@ -10,7 +10,6 @@ import { X, Calendar, Clock, Users, User, MessageCircle, Phone, CheckCircle, Sha
 // Restaurant WhatsApp number — the same wa.me number used across the site
 // (about pages, chat widget, AI system prompt).
 const WHATSAPP_NUMBER = "905439233696";
-const PHONE_DISPLAY = "+90 543 923 36 96";
 
 // Reservation slots inside opening hours (09:00 – 02:00), every 30 minutes.
 function buildAllSlots() {
@@ -76,6 +75,8 @@ const reservationTranslations = {
     doneButton: "Tamam",
     kvkkNotice: "Rezervasyon bilgileriniz, talebinizin karşılanması amacıyla işlenir. Rezervasyonunuzu gönderdiğinizde talebiniz WhatsApp üzerinden işletmemize iletilir; WhatsApp altyapısı yurt dışında bulunduğundan bilgileriniz bu yolla yurt dışına aktarılır. Ayrıntılar için:",
     kvkkLinkLabel: "Aydınlatma Metni",
+    kvkkShort: "Bilgileriniz rezervasyon için işlenir.",
+    kvkkMore: "Daha fazla",
     notesHint: "Lütfen bu alana sağlık bilgisi (alerji vb.) yazmayınız.",
     shareLabel: "Bağlantıyı Paylaş",
     linkCopied: "Bağlantı kopyalandı",
@@ -111,6 +112,8 @@ const reservationTranslations = {
     doneButton: "Done",
     kvkkNotice: "Your reservation details are processed so we can fulfil your request. When you send your reservation, your request is transmitted to us via WhatsApp; as WhatsApp's infrastructure is located abroad, your details are transferred abroad through this channel. For details, see:",
     kvkkLinkLabel: "Information Notice",
+    kvkkShort: "Your details are processed for your reservation.",
+    kvkkMore: "More",
     notesHint: "Please do not enter health information (allergies, etc.) in this field.",
     shareLabel: "Share Link",
     linkCopied: "Link copied",
@@ -146,6 +149,8 @@ const reservationTranslations = {
     doneButton: "تم",
     kvkkNotice: "تُعالج بيانات حجزك لغرض تلبية طلبك. عند إرسال حجزك، يُرسل طلبك إلينا عبر واتساب؛ وبما أن البنية التحتية لواتساب موجودة خارج البلاد، تُنقل بياناتك إلى الخارج عبر هذه القناة. للتفاصيل، راجع:",
     kvkkLinkLabel: "نص الإفصاح",
+    kvkkShort: "تُعالج بياناتك لغرض الحجز.",
+    kvkkMore: "المزيد",
     notesHint: "يرجى عدم كتابة معلومات صحية (حساسية وغيرها) في هذا الحقل.",
     shareLabel: "مشاركة الرابط",
     linkCopied: "تم نسخ الرابط",
@@ -181,6 +186,8 @@ const reservationTranslations = {
     doneButton: "Готово",
     kvkkNotice: "Данные вашего бронирования обрабатываются для выполнения вашего запроса. При отправке бронирования ваш запрос передаётся нам через WhatsApp; поскольку инфраструктура WhatsApp находится за рубежом, ваши данные при этом передаются за границу. Подробнее см.:",
     kvkkLinkLabel: "Информационное уведомление",
+    kvkkShort: "Данные обрабатываются для бронирования.",
+    kvkkMore: "Подробнее",
     notesHint: "Пожалуйста, не указывайте в этом поле сведения о здоровье (аллергии и т. п.).",
     shareLabel: "Поделиться ссылкой",
     linkCopied: "Ссылка скопирована",
@@ -216,6 +223,8 @@ const reservationTranslations = {
     doneButton: "تمام",
     kvkkNotice: "اطلاعات رزرو شما برای انجام درخواستتان پردازش می‌شود. هنگام ارسال رزرو، درخواست شما از طریق واتس‌اپ برای ما ارسال می‌شود؛ از آنجا که زیرساخت واتس‌اپ در خارج از کشور قرار دارد، اطلاعات شما از این طریق به خارج از کشور منتقل می‌شود. برای جزئیات، به این متن مراجعه کنید:",
     kvkkLinkLabel: "متن اطلاع‌رسانی",
+    kvkkShort: "اطلاعات شما برای رزرو پردازش می‌شود.",
+    kvkkMore: "بیشتر",
     notesHint: "لطفاً در این قسمت اطلاعات سلامتی (حساسیت و غیره) ننویسید.",
     shareLabel: "اشتراک‌گذاری لینک",
     linkCopied: "لینک کپی شد",
@@ -251,6 +260,8 @@ const reservationTranslations = {
     doneButton: "Terminé",
     kvkkNotice: "Les informations de votre réservation sont traitées afin de répondre à votre demande. Lorsque vous envoyez votre réservation, votre demande nous est transmise via WhatsApp ; l'infrastructure de WhatsApp étant située à l'étranger, vos informations sont ainsi transférées à l'étranger. Pour plus de détails, consultez la :",
     kvkkLinkLabel: "Notice d'information",
+    kvkkShort: "Vos informations sont traitées pour la réservation.",
+    kvkkMore: "Plus",
     notesHint: "Veuillez ne pas indiquer d'informations de santé (allergies, etc.) dans ce champ.",
     shareLabel: "Partager le lien",
     linkCopied: "Lien copié",
@@ -286,6 +297,8 @@ const reservationTranslations = {
     doneButton: "Fertig",
     kvkkNotice: "Ihre Reservierungsdaten werden verarbeitet, um Ihre Anfrage zu erfüllen. Wenn Sie Ihre Reservierung senden, wird Ihre Anfrage uns über WhatsApp übermittelt; da sich die WhatsApp-Infrastruktur im Ausland befindet, werden Ihre Daten auf diesem Weg ins Ausland übertragen. Einzelheiten finden Sie im:",
     kvkkLinkLabel: "Aufklärungstext",
+    kvkkShort: "Ihre Daten werden für die Reservierung verarbeitet.",
+    kvkkMore: "Mehr",
     notesHint: "Bitte geben Sie in diesem Feld keine Gesundheitsdaten (Allergien usw.) an.",
     shareLabel: "Link teilen",
     linkCopied: "Link kopiert",
@@ -321,6 +334,8 @@ const reservationTranslations = {
     doneButton: "Fatto",
     kvkkNotice: "I dati della sua prenotazione vengono trattati per evadere la sua richiesta. Quando invia la prenotazione, la sua richiesta ci viene trasmessa tramite WhatsApp; poiché l'infrastruttura di WhatsApp si trova all'estero, i suoi dati vengono trasferiti all'estero tramite questo canale. Per i dettagli, consultare l':",
     kvkkLinkLabel: "Informativa",
+    kvkkShort: "I tuoi dati sono trattati per la prenotazione.",
+    kvkkMore: "Altro",
     notesHint: "Si prega di non inserire informazioni sanitarie (allergie, ecc.) in questo campo.",
     shareLabel: "Condividi link",
     linkCopied: "Link copiato",
@@ -356,6 +371,8 @@ const reservationTranslations = {
     doneButton: "Listo",
     kvkkNotice: "Los datos de su reserva se tratan para atender su solicitud. Al enviar su reserva, su solicitud se nos transmite por WhatsApp; dado que la infraestructura de WhatsApp se encuentra en el extranjero, sus datos se transfieren al extranjero por esta vía. Para más detalles, consulte el:",
     kvkkLinkLabel: "Texto de información",
+    kvkkShort: "Tus datos se tratan para la reserva.",
+    kvkkMore: "Más",
     notesHint: "Por favor, no escriba información de salud (alergias, etc.) en este campo.",
     shareLabel: "Compartir enlace",
     linkCopied: "Enlace copiado",
@@ -391,6 +408,8 @@ const reservationTranslations = {
     doneButton: "完成",
     kvkkNotice: "您的预订信息仅用于处理您的请求。提交预订时，您的请求将通过 WhatsApp 发送给我们；由于 WhatsApp 的基础设施位于境外，您的信息将由此传输至境外。详情请参阅：",
     kvkkLinkLabel: "信息告知文本",
+    kvkkShort: "您的信息仅用于处理预订。",
+    kvkkMore: "更多",
     notesHint: "请勿在此栏填写健康信息（如过敏等）。",
     shareLabel: "分享链接",
     linkCopied: "链接已复制",
@@ -426,6 +445,8 @@ const reservationTranslations = {
     doneButton: "완료",
     kvkkNotice: "예약 정보는 요청을 처리하기 위해 처리됩니다. 예약을 보내시면 요청이 WhatsApp을 통해 저희에게 전달되며, WhatsApp의 인프라는 해외에 있어 정보가 이 경로로 해외로 이전됩니다. 자세한 내용은 다음을 확인하세요:",
     kvkkLinkLabel: "안내문",
+    kvkkShort: "정보는 예약 처리에 사용됩니다.",
+    kvkkMore: "더 보기",
     notesHint: "이 칸에는 건강 정보(알레르기 등)를 적지 마세요.",
     shareLabel: "링크 공유",
     linkCopied: "링크가 복사됐어요",
@@ -439,7 +460,7 @@ const labelClass =
   "flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.12em] text-[#6E4F1A] mb-1.5";
 const errorClass = "text-[#B3261E] text-xs font-semibold mt-1.5";
 
-export default function ReservationModal({ isOpen, onClose }) {
+export default function ReservationModal({ isOpen, onClose = () => {}, inline = false }) {
   const { lang, isRtl, t: appT } = useAppContext();
   const t = reservationTranslations[lang] || reservationTranslations.en;
 
@@ -451,7 +472,7 @@ export default function ReservationModal({ isOpen, onClose }) {
   }, []);
 
   const [guests, setGuests] = useState("2");
-  const [date, setDate] = useState("");
+  const [date, setDate] = useState(() => toISODate(new Date()));
   const [time, setTime] = useState("");
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -513,7 +534,7 @@ export default function ReservationModal({ isOpen, onClose }) {
 
   // Escape to close + body scroll lock while open.
   useEffect(() => {
-    if (!isOpen) return;
+    if (!isOpen || inline) return;
     const onKey = (e) => e.key === "Escape" && onClose();
     document.addEventListener("keydown", onKey);
     const prevOverflow = document.body.style.overflow;
@@ -522,7 +543,7 @@ export default function ReservationModal({ isOpen, onClose }) {
       document.removeEventListener("keydown", onKey);
       document.body.style.overflow = prevOverflow;
     };
-  }, [isOpen, onClose]);
+  }, [isOpen, onClose, inline]);
 
   if (!isOpen) return null;
 
@@ -573,11 +594,11 @@ export default function ReservationModal({ isOpen, onClose }) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-md animate-fadeIn"
-      onClick={onClose}
+      className={inline ? "w-full flex justify-center px-4 py-8 sm:py-12" : "fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-md animate-fadeIn"}
+      onClick={inline ? undefined : onClose}
     >
       <div
-        className="relative w-full max-w-lg rounded-2xl bg-[#F7F2E7] border border-[#9C7A3F]/40 shadow-2xl text-[#2B2620] overflow-hidden max-h-[92vh] overflow-y-auto"
+        className={`relative w-full max-w-lg rounded-2xl bg-[#F7F2E7] border border-[#9C7A3F]/40 shadow-2xl text-[#2B2620] overflow-hidden ${inline ? "" : "max-h-[92vh] overflow-y-auto"}`}
         dir={isRtl ? "rtl" : "ltr"}
         onClick={(e) => e.stopPropagation()}
         role="dialog"
@@ -585,34 +606,36 @@ export default function ReservationModal({ isOpen, onClose }) {
         aria-label={t.title}
       >
         {/* Share + Close Buttons */}
-        <div className="absolute top-4 end-4 z-10 flex items-center gap-2">
+        <div className="absolute top-2.5 end-3 z-10 flex items-center gap-2">
           <button
             type="button"
             onClick={handleShare}
-            className="w-9 h-9 rounded-full bg-[#F7F2E7]/15 border border-[#F7F2E7]/40 flex items-center justify-center text-[#F7F2E7] hover:bg-[#F7F2E7]/30 transition-colors"
+            className="w-8 h-8 rounded-full bg-[#F7F2E7]/15 border border-[#F7F2E7]/40 flex items-center justify-center text-[#F7F2E7] hover:bg-[#F7F2E7]/30 transition-colors"
             aria-label={t.shareLabel}
             title={linkCopied ? t.linkCopied : t.shareLabel}
           >
             {linkCopied ? <CheckCircle size={18} /> : <Share2 size={18} />}
           </button>
+          {!inline && (
           <button
             onClick={onClose}
-            className="w-9 h-9 rounded-full bg-[#F7F2E7]/15 border border-[#F7F2E7]/40 flex items-center justify-center text-[#F7F2E7] hover:bg-[#F7F2E7]/30 transition-colors"
+            className="w-8 h-8 rounded-full bg-[#F7F2E7]/15 border border-[#F7F2E7]/40 flex items-center justify-center text-[#F7F2E7] hover:bg-[#F7F2E7]/30 transition-colors"
             aria-label={ariaLabels(lang).close}
           >
             <X size={18} />
           </button>
+          )}
         </div>
 
         {/* Header */}
-        <div className="bg-[#3D4B3B] px-16 pt-6 pb-5 text-center border-b-4 border-[#9C7A3F]">
-          <p className="text-[#D8C9A8] text-[11px] font-bold uppercase tracking-[0.3em]" style={{ fontFamily: "var(--font-cairo)" }}>
+        <div className="bg-[#3D4B3B] px-12 pt-3 pb-2.5 text-center border-b-2 border-[#9C7A3F]">
+          <p className="text-[#D8C9A8] text-[9px] font-bold uppercase tracking-[0.22em] whitespace-nowrap" style={{ fontFamily: "var(--font-cairo)" }}>
             Kardeşler · Cihangir
           </p>
-          <h3 className="text-[26px] sm:text-3xl font-black text-[#F7F2E7] tracking-tight mt-1.5" style={{ fontFamily: "var(--font-cairo)" }}>
+          <h3 className="text-xl sm:text-2xl font-black text-[#F7F2E7] tracking-tight mt-0.5 leading-tight" style={{ fontFamily: "var(--font-cairo)" }}>
             {t.title}
           </h3>
-          <p className="text-[#EDE3CE]/85 text-[13px] mt-1" style={{ fontFamily: "var(--font-inter)" }}>
+          <p className="text-[#EDE3CE]/85 text-xs mt-0.5" style={{ fontFamily: "var(--font-inter)" }}>
             {t.subtitle}
           </p>
         </div>
@@ -786,22 +809,14 @@ export default function ReservationModal({ isOpen, onClose }) {
               </button>
               {/* KVKK short notice (Art. 10) — information only, no
                   consent checkbox: reservation data rests on Art. 5/2-c. */}
-              <p className="text-start text-[11px] leading-relaxed text-[#514A3C]" style={{ fontFamily: "var(--font-inter)" }}>
-                {t.kvkkNotice}{" "}
+              <p className="flex items-baseline gap-1.5 text-start text-[11px] text-[#514A3C]" style={{ fontFamily: "var(--font-inter)" }}>
+                <span className="truncate">{t.kvkkShort}</span>
                 <Link
-                  href={lang === "en" ? "/kvkk" : `/${lang}/kvkk`}
-                  className="font-semibold text-[#6E4F1A] underline underline-offset-2 hover:text-[#2B2620] transition-colors"
+                  href={lang === "tr" ? "/kvkk" : `/${lang}/kvkk`}
+                  className="shrink-0 font-semibold text-[#6E4F1A] underline underline-offset-2 hover:text-[#2B2620] transition-colors"
                 >
-                  {t.kvkkLinkLabel}
+                  {t.kvkkMore}
                 </Link>
-              </p>
-              <p className="text-center text-xs text-[#514A3C] flex items-center justify-center gap-1.5">
-                <CheckCircle size={13} className="text-[#4E5F4C]" />
-                {t.instantConfirmation}
-                <span aria-hidden="true">•</span>
-                <a href="tel:+905439233696" dir="ltr" className="font-semibold text-[#2B2620] hover:text-[#6E4F1A] transition-colors [unicode-bidi:isolate] whitespace-nowrap">
-                  {t.orCall}: {PHONE_DISPLAY}
-                </a>
               </p>
             </div>
           </form>

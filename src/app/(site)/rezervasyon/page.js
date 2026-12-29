@@ -1,5 +1,4 @@
-import HomePage from "@/components/HomePage";
-import OpenReservation from "@/components/OpenReservation";
+import ReservationModal from "@/components/ReservationModal";
 import { reservationMetadata } from "@/lib/reservationMeta";
 
 export const revalidate = 86400;
@@ -7,9 +6,6 @@ export const metadata = reservationMetadata("tr");
 
 export default function ReservationPage() {
   return (
-    <>
-      <OpenReservation />
-      <HomePage lang="tr" />
-    </>
+    <ReservationModal inline isOpen />
   );
 }
