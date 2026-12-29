@@ -183,18 +183,13 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: "/rezervasyon",
-        destination: "/contact",
-        permanent: true,
-      },
-      {
         source: "/reservation",
-        destination: "/en/contact",
+        destination: "/en/rezervasyon",
         permanent: true,
       },
       {
         source: "/reservations",
-        destination: "/en/contact",
+        destination: "/en/rezervasyon",
         permanent: true,
       },
       // Language-prefixed money-path guesses (cycle 175: were 404)
@@ -205,7 +200,7 @@ const nextConfig = {
       },
       {
         source: "/:locale(en|ar|fa|ru|de|fr|es|it|zh|ko)/reservation",
-        destination: "/:locale/contact",
+        destination: "/:locale/rezervasyon",
         permanent: true,
       },
       {
@@ -215,7 +210,7 @@ const nextConfig = {
       },
       {
         source: "/tr/reservation",
-        destination: "/contact",
+        destination: "/rezervasyon",
         permanent: true,
       },
       {
