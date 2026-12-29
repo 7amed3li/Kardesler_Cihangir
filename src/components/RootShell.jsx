@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 const OrderFlowWrapper = dynamic(() => import("@/components/OrderFlowWrapper"));
 const ReservationModalWrapper = dynamic(() => import("@/components/ReservationModalWrapper"));
 const MobileStickyCTA = dynamic(() => import("@/components/MobileStickyCTAWrapper"));
+const OfferPopup = dynamic(() => import("@/components/OfferPopup"));
 const CairoWrap = dynamic(() => import("@/components/CairoWrap"));
 import { getLocaleData } from "@/lib/serverLocale";
 import { getLivePricesMap } from "@/lib/services/priceService";
@@ -366,6 +367,7 @@ export default async function RootShell({ locale = 'en', appLocale, children }) 
               </main>
               <Footer lang={initialLang} t={t} />
               <MobileStickyCTA />
+              <OfferPopup />
               <OrderFlowWrapper />
               <ReservationModalWrapper />
             </AppProvider>

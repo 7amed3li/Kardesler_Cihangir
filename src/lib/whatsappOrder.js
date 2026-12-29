@@ -79,7 +79,7 @@ export function buildWhatsAppDishUrl(template, dishName, priceText) {
 //   Turkish.
 // Returns null when the cart is empty or any price is unavailable, so the
 // caller can hide the button instead of sending a broken order.
-export function buildWhatsAppOrderUrl({ cart, getItemName, getLivePrice, getUnitPrice, getPortionLabel, labels, payment, delivery, location, langLabel }) {
+export function buildWhatsAppOrderUrl({ cart, getItemName, getLivePrice, getUnitPrice, getPortionLabel, labels, payment, delivery, location, langLabel, discount }) {
   if (!Array.isArray(cart) || cart.length === 0) return null;
 
   const lines = [];
@@ -116,7 +116,13 @@ export function buildWhatsAppOrderUrl({ cart, getItemName, getLivePrice, getUnit
     divider,
     ...lines,
     divider,
-    `*${labels.total}: ${formatTRY(grandTotal)}*`,
+    ...(discount
+      ? [
+          `Ara Toplam: ${formatTRY(discount.subtotalTRY)}`,
+          `WhatsApp İndirimi (%${discount.percent}): -${formatTRY(discount.discountTRY)}`,
+          `*${labels.total}: ${formatTRY(discount.payableTRY)}*`,
+        ]
+      : [`*${labels.total}: ${formatTRY(grandTotal)}*`]),
     ...(payment ? [`${labels.payment}: ${payment}`] : []),
     ...contactLines,
     ...(location

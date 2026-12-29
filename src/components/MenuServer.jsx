@@ -13,6 +13,7 @@ import menuFaqTranslations from "@/i18n/menuFaqTranslations";
 import { ASK_AI_TEXT, ASK_AI_PROVIDERS, askAiQuestion, askAiLinks } from "@/lib/askAi";
 import { ariaLabels } from "@/lib/ariaLabels";
 import { formatPrice } from "@/lib/formatPrice";
+import OfferBanner from "@/components/OfferBanner";
 
 const featuredDishes = [
   { id: "karisik_kebap_2", image: "/images/28-Karisik-Kebap_2.webp", badgeKey: "signature", defaultBadge: "ŞEFİN SEÇİMİ" },
@@ -255,6 +256,9 @@ export default async function MenuServer({ lang = "tr" }) {
         <h1 className="sr-only">
           {menuH1[lang] || menuH1.en}
         </h1>
+        <div className="max-w-7xl mx-auto px-2.5 sm:px-5 lg:px-8 pt-3">
+          <OfferBanner lang={lang} />
+        </div>
         {/* Featured dishes */}
         <section className="relative w-full overflow-hidden bg-[#F7F2E7] pt-2.5 pb-1">
           <div className="max-w-7xl mx-auto px-2.5 sm:px-5 lg:px-8">

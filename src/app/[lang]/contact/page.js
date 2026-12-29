@@ -4,6 +4,7 @@ import React from "react";
 import { MapPin, Phone, Clock, MessageCircle, Mail, Navigation } from "lucide-react";
 import { useAppContext } from "@/context/AppContext";
 import RestaurantMap from "@/components/RestaurantMap";
+import OfferBanner from "@/components/OfferBanner";
 
 const contactContent = {
   tr: {
@@ -86,6 +87,7 @@ export default function ContactPage() {
       </section>
 
       <div className="max-w-3xl mx-auto px-4 space-y-6">
+        <OfferBanner lang={lang} />
         {/* Contact Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           {/* Address */}

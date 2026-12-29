@@ -1,4 +1,5 @@
 import HeroVideo from "@/components/HeroVideo";
+import OfferBanner from "@/components/OfferBanner";
 import { HeroSwap, HeroCtaLink } from "@/components/TimeHeroText";
 import Image from "next/image";
 import Link from "next/link";
@@ -324,6 +325,10 @@ export default function HomePage({ lang = "tr" }) {
           </div>
 
         </div>
+
+          <div className="relative z-10 mt-6 w-full max-w-2xl mx-auto px-2">
+            <OfferBanner lang={lang} dark />
+          </div>
 
         {/* Scroll Indicator */}
         <div className={`absolute bottom-8 start-1/2 -translate-x-1/2 z-10 transition-opacity duration-1000 delay-500 opacity-100`}>

@@ -14,6 +14,8 @@ import { PORTION_LABELS_TR } from "../lib/portions";
 import { MAHALLELER } from "../lib/mahalleler";
 import { zoneRowsFor } from "../lib/zoneMatch";
 import { trackEvent } from "../lib/trackingUtils";
+import { calculateWhatsAppDiscount } from "../lib/whatsappDiscount";
+import { discountCopy } from "../i18n/discountTranslations";
 
 // Two-stage position capture — shared by the address autofill and
 // the "add my location to the order" opt-in.
@@ -769,6 +771,16 @@ export default function OrderFlow() {
   const effectiveMinimum = zoneClosed ? null : (zoneMinimum ?? districtMinimum);
   const belowMinimum =
     effectiveMinimum !== null && cartTotal !== null && cartTotal < effectiveMinimum;
+  // Website WhatsApp discount (owner rule 2026-12-30): 10% off, and
+  // it applies only when the payable total after the discount still
+  // reaches the selected neighborhood's minimum (zone minimum when
+  // known, district minimum as fallback). Until district and
+  // mahalle are both chosen, no discount is applied yet.
+  const discount =
+    cartTotal !== null
+      ? calculateWhatsAppDiscount(cartTotal, mahalleChosen ? effectiveMinimum : null)
+      : null;
+  const discountLabels = discountCopy[lang] || discountCopy.tr;
   const fillMoney = (v) => `${convertPrice(v)} ${symbol}`;
   const fillTokens = (tpl, map) =>
     Object.entries(map).reduce((s, [k, v]) => s.split(`{${k}}`).join(String(v)), tpl);
@@ -808,6 +820,15 @@ export default function OrderFlow() {
           note: address.note.trim(),
         },
         langLabel: LANG_NAMES_TR[lang] || lang,
+        discount:
+          discount && discount.qualifies
+            ? {
+                percent: discount.percent,
+                subtotalTRY: discount.subtotalTRY,
+                discountTRY: discount.discountTRY,
+                payableTRY: discount.payableTRY,
+              }
+            : null,
       };
   const whatsappUrl = pricesLoading ? null : buildWhatsAppOrderUrl(waOrderArgs);
   // Mahalle picker list: the selected district's official mahalles,
@@ -1703,15 +1724,42 @@ export default function OrderFlow() {
             {cart.length > 0 && (
               <div className="relative z-10 px-5 py-3 border-t border-[#9C7A3F]/20 bg-[#FAF7F0] space-y-3 shrink-0">
                 
-                {/* Total (Subtle) */}
-                <div className="flex items-center justify-center gap-2 text-[#514A3C] text-xs font-medium" style={{ fontFamily: "var(--font-inter)" }}>
-                  <span>{t.estimatedTotal || labels.total || "Estimated Total:"}</span>
-                  {pricesLoading ? (
-                    <span className="animate-pulse">...</span>
-                  ) : cartTotal == null ? (
-                    <span className="text-[#A0422E]">-</span>
-                  ) : (
-                    <span>{convertPrice(cartTotal)} {symbol}</span>
+                {/* Totals: subtotal, WhatsApp discount when it
+                    qualifies, payable total. Delivery mode only for
+                    the discount lines; dine-in keeps the plain total. */}
+                <div className="space-y-1 text-[#514A3C] text-[13px] font-medium" style={{ fontFamily: "var(--font-inter)" }}>
+                  <div className="flex items-center justify-between gap-2">
+                    <span>{t.estimatedTotal || labels.total || "Estimated Total:"}</span>
+                    {pricesLoading ? (
+                      <span className="animate-pulse">...</span>
+                    ) : cartTotal == null ? (
+                      <span className="text-[#A0422E]">-</span>
+                    ) : (
+                      <span>{convertPrice(cartTotal)} {symbol}</span>
+                    )}
+                  </div>
+                  {!isDineIn && discount && cartTotal != null && (
+                    discount.qualifies ? (
+                      <>
+                        <div className="flex items-center justify-between gap-2 text-[#4E5F4C] font-bold">
+                          <span>{discountLabels.cartDiscount} (%{discount.percent})</span>
+                          <span>-{convertPrice(discount.discountTRY)} {symbol}</span>
+                        </div>
+                        <div className="flex items-center justify-between gap-2 text-[#2B2620] text-[15px] font-extrabold">
+                          <span>{discountLabels.cartPayable}</span>
+                          <span>{convertPrice(discount.payableTRY)} {symbol}</span>
+                        </div>
+                        <p className="text-[12px] font-semibold text-[#4E5F4C]">{discountLabels.cartApplied}</p>
+                      </>
+                    ) : (
+                      <p className="text-[12px] leading-relaxed">
+                        {discount.hasMinimum
+                          ? fillTokens(discountLabels.cartRemaining, {
+                              amount: fillMoney(discount.remainingSubtotalTRY),
+                            })
+                          : discountLabels.cartChooseArea}
+                      </p>
+                    )
                   )}
                 </div>
 
@@ -1859,9 +1907,11 @@ export default function OrderFlow() {
                         revealAddressForm(false);
                         return;
                       }
+                      const payableTotal =
+                        discount && discount.qualifies ? discount.payableTRY : cartTotal;
                       const orderValueTRY =
-                        typeof cartTotal === "number" && Number.isFinite(cartTotal) && cartTotal > 0
-                          ? Math.round(cartTotal * 100) / 100
+                        typeof payableTotal === "number" && Number.isFinite(payableTotal) && payableTotal > 0
+                          ? Math.round(payableTotal * 100) / 100
                           : undefined;
                       const orderPayload = {
                         items: cart.map((item) => ({
