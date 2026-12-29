@@ -1,3 +1,4 @@
+export const revalidate = 604800;
 import SeoLandingPage, { buildSeoLandingMetadata } from "@/components/SeoLandingPage";
 
 const SLUG = "group-dinner-taksim";

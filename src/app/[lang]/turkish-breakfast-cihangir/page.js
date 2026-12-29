@@ -1,3 +1,4 @@
+export const revalidate = 604800;
 import BreakfastLandingPage from "@/components/BreakfastLandingPage";
 import breakfastTranslations from "@/i18n/breakfastTranslations";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";

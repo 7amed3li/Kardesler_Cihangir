@@ -47,5 +47,5 @@ async function fetchZonesFromDb() {
 export const getDeliveryZones = unstable_cache(
   fetchZonesFromDb,
   ['delivery-zones-v1'],
-  { tags: ['delivery-zones'], revalidate: 86400 }
+  { tags: ['delivery-zones'], revalidate: 604800 }
 );

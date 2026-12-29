@@ -1,3 +1,4 @@
+export const revalidate = 604800;
 import React from "react";
 import ArticlePage from "@/components/ArticlePage";
 import adanaUrfaTranslations from "@/i18n/adanaUrfaTranslations";

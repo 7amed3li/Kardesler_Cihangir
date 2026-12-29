@@ -1,3 +1,4 @@
+export const revalidate = 604800;
 import React from "react";
 import DeveloperProfile from "@/components/DeveloperProfile";
 import { devProfileContent } from "@/data/developerProfile";

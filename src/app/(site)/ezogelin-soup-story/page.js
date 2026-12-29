@@ -1,3 +1,4 @@
+export const revalidate = 604800;
 import EzogelinStoryPage, { generateMetadata as localizedMetadata } from "../../[lang]/ezogelin-soup-story/page";
 
 export async function generateMetadata() {

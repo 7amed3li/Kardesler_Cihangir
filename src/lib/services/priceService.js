@@ -27,7 +27,7 @@ async function fetchPricesFromDb() {
 export const getCurrentMenuItems = unstable_cache(
   fetchPricesFromDb,
   ['menu-prices-v2'],
-  { tags: ['menu-prices'], revalidate: 86400 }
+  { tags: ['menu-prices'], revalidate: 604800 }
 );
 
 export async function getLivePricesMap() {

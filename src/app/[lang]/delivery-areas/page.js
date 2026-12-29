@@ -1,3 +1,4 @@
+export const revalidate = 604800;
 import React from "react";
 import Link from "next/link";
 import { MapPin, Phone, Truck } from "lucide-react";

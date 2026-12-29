@@ -34,6 +34,6 @@ export async function GET(_request, { params }) {
   );
   return NextResponse.json(
     { success: true, data },
-    { headers: { "Cache-Control": "public, max-age=0, s-maxage=60, stale-while-revalidate=120" } }
+    { headers: { "Cache-Control": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400" } }
   );
 }

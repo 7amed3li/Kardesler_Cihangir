@@ -1,3 +1,4 @@
+export const revalidate = 604800;
 import KunefeStoryPage, { generateMetadata as localizedMetadata } from "../../[lang]/kunefe-story/page";
 
 export async function generateMetadata() {
