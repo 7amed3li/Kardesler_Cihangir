@@ -4,6 +4,7 @@
 export const discountCopy = {
   tr: {
     offer: "Web sitemizden WhatsApp siparişlerinde %{percent} indirim. İndirim sonrası tutar, mahallenizin minimum sipariş tutarına ulaştığında uygulanır.",
+    pillTitle: "Web sitemizden WhatsApp siparişlerinde indirim",
     tag: "WEB SİTEMİZE ÖZEL",
     word: "İNDİRİM",
     condition: "İndirim, indirim sonrası tutar mahallenizin minimum sipariş tutarına ulaştığında uygulanır.",
@@ -18,6 +19,7 @@ export const discountCopy = {
   },
   en: {
     offer: "{percent}% off WhatsApp orders placed on our website. The discount applies when the total after the discount reaches your neighborhood minimum order.",
+    pillTitle: "Discount on WhatsApp orders from our website",
     tag: "WEBSITE ORDERS ONLY",
     word: "OFF",
     condition: "The discount applies when the total after the discount reaches your neighborhood minimum order.",
@@ -32,6 +34,7 @@ export const discountCopy = {
   },
   ar: {
     offer: "خصم {percent}% على طلبات واتساب من موقعنا. يطبق الخصم عندما يصل المبلغ بعد الخصم إلى الحد الأدنى لطلب منطقتك.",
+    pillTitle: "خصم على طلبات واتساب من موقعنا",
     tag: "خاص بطلبات الموقع",
     word: "خصم",
     condition: "يطبق الخصم عندما يصل المبلغ بعد الخصم إلى الحد الأدنى لطلب منطقتك.",
@@ -46,6 +49,7 @@ export const discountCopy = {
   },
   ru: {
     offer: "Скидка {percent}% на заказы в WhatsApp с нашего сайта. Скидка действует, когда сумма после скидки достигает минимального заказа для вашего района.",
+    pillTitle: "Скидка на заказы в WhatsApp с нашего сайта",
     tag: "ТОЛЬКО ЗАКАЗЫ С САЙТА",
     word: "СКИДКА",
     condition: "Скидка действует, когда сумма после скидки достигает минимального заказа для вашего района.",
@@ -60,6 +64,7 @@ export const discountCopy = {
   },
   fa: {
     offer: "{percent}٪ تخفیف برای سفارش‌های واتس‌اپ از وب‌سایت ما. تخفیف وقتی اعمال می‌شود که مبلغ پس از تخفیف به حداقل سفارش محله شما برسد.",
+    pillTitle: "تخفیف سفارش‌های واتس‌اپ از وب‌سایت ما",
     tag: "ویژه سفارش از وب‌سایت",
     word: "تخفیف",
     condition: "تخفیف وقتی اعمال می‌شود که مبلغ پس از تخفیف به حداقل سفارش محله شما برسد.",
@@ -74,6 +79,7 @@ export const discountCopy = {
   },
   fr: {
     offer: "{percent} % de réduction sur les commandes WhatsApp passées sur notre site. La réduction s'applique lorsque le total après réduction atteint le minimum de commande de votre quartier.",
+    pillTitle: "Réduction sur les commandes WhatsApp de notre site",
     tag: "COMMANDES SUR LE SITE",
     word: "DE RÉDUCTION",
     condition: "La réduction s'applique lorsque le total après réduction atteint le minimum de commande de votre quartier.",
@@ -88,6 +94,7 @@ export const discountCopy = {
   },
   de: {
     offer: "{percent} % Rabatt auf WhatsApp-Bestellungen über unsere Website. Der Rabatt gilt, wenn der Betrag nach dem Rabatt den Mindestbestellwert Ihres Viertels erreicht.",
+    pillTitle: "Rabatt auf WhatsApp-Bestellungen über unsere Website",
     tag: "NUR WEBSITE-BESTELLUNG",
     word: "RABATT",
     condition: "Der Rabatt gilt, wenn der Betrag nach dem Rabatt den Mindestbestellwert Ihres Viertels erreicht.",
@@ -102,6 +109,7 @@ export const discountCopy = {
   },
   it: {
     offer: "Sconto del {percent}% sugli ordini WhatsApp dal nostro sito. Lo sconto si applica quando il totale dopo lo sconto raggiunge l'ordine minimo del tuo quartiere.",
+    pillTitle: "Sconto sugli ordini WhatsApp dal nostro sito",
     tag: "SOLO ORDINI DAL SITO",
     word: "DI SCONTO",
     condition: "Lo sconto si applica quando il totale dopo lo sconto raggiunge l'ordine minimo del tuo quartiere.",
@@ -116,6 +124,7 @@ export const discountCopy = {
   },
   es: {
     offer: "{percent}% de descuento en pedidos de WhatsApp desde nuestra web. El descuento se aplica cuando el total tras el descuento alcanza el pedido mínimo de tu barrio.",
+    pillTitle: "Descuento en pedidos de WhatsApp desde nuestra web",
     tag: "SOLO PEDIDOS WEB",
     word: "DE DESCUENTO",
     condition: "El descuento se aplica cuando el total tras el descuento alcanza el pedido mínimo de tu barrio.",
@@ -130,6 +139,7 @@ export const discountCopy = {
   },
   zh: {
     offer: "通过本网站 WhatsApp 下单享 {percent}% 优惠。折扣后金额达到您所在街区的最低订单金额时即可享受。",
+    pillTitle: "通过本网站 WhatsApp 下单享优惠",
     tag: "仅限网站订餐",
     word: "优惠",
     condition: "折扣后金额达到您所在街区的最低订单金额时即可享受优惠。",
@@ -144,6 +154,7 @@ export const discountCopy = {
   },
   ko: {
     offer: "웹사이트 WhatsApp 주문 시 {percent}% 할인. 할인 후 금액이 거주 동네의 최소 주문 금액에 도달하면 적용됩니다.",
+    pillTitle: "웹사이트 WhatsApp 주문 할인",
     tag: "웹사이트 주문 전용",
     word: "할인",
     condition: "할인 후 금액이 거주 동네의 최소 주문 금액에 도달하면 적용됩니다.",

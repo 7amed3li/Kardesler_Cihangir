@@ -257,7 +257,7 @@ export default async function MenuServer({ lang = "tr" }) {
           {menuH1[lang] || menuH1.en}
         </h1>
         <div className="max-w-7xl mx-auto px-2.5 sm:px-5 lg:px-8 pt-3">
-          <OfferBanner lang={lang} />
+          <OfferBanner lang={lang} variant="pill" />
         </div>
         {/* Featured dishes */}
         <section className="relative w-full overflow-hidden bg-[#F7F2E7] pt-2.5 pb-1">
